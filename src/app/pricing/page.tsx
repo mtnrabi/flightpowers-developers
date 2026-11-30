@@ -26,6 +26,7 @@ import {
   GOOGLE_HOTELS_PLANS,
   GOOGLE_HOTELS_READ_ON,
   HOTEL_PLANS,
+  RENEWAL_LINE,
   type Plan,
 } from '@/lib/pricing';
 import { COUNTS, LINKS, SITE, rapidApiPricingUrl } from '@/lib/site';
@@ -315,6 +316,7 @@ export default function PricingPage() {
         <div className="mt-6">
           <PlanCards api="flights" label="Google Flights Live API" plans={FLIGHT_PLANS} />
         </div>
+        <p className="mt-3 max-w-3xl text-[13.5px] text-ink-400 leading-relaxed">{RENEWAL_LINE}</p>
         <p className="mt-6 max-w-3xl text-[14.5px] text-ink-300 leading-relaxed">
           Each of the four RapidAPI listings has a free BASIC plan and a PRO plan: {OPENER_LINE}.
         </p>
@@ -413,6 +415,7 @@ export default function PricingPage() {
             </p>
           </div>
         </div>
+        <p className="mt-6 max-w-3xl text-[13.5px] text-ink-400 leading-relaxed">{RENEWAL_LINE}</p>
         <div className="mt-8 max-w-4xl rounded-xl border rule bg-ink-900/40 px-5 py-3.5">
           <p className="text-[13px] text-ink-300 leading-relaxed">
             <strong className="text-ink-100">Live on RapidAPI:</strong> Google Flights Live API, 9.9 popularity. Booking

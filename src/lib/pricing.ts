@@ -18,6 +18,14 @@
  */
 export const READ_ON = '2026-11-25';
 
+/**
+ * What a subscription does after checkout, shown under the plan boxes.
+ * RapidAPI's terms: plans "automatically renew for additional periods" and a
+ * consumer cancels "by selecting Unsubscribe from the applicable API plan page".
+ */
+export const RENEWAL_LINE =
+  'Plans renew monthly. Cancel any time in RapidAPI; your key keeps working until the end of the period you paid for.';
+
 export type Plan = {
   name: string;
   priceMonthly: number; // USD
