@@ -19,7 +19,7 @@ import {
   type Faq,
 } from '@/components/ui';
 import { FIXTURES } from '@/lib/fixtures';
-import { FLIGHT_PLANS, RENEWAL_LINE } from '@/lib/pricing';
+import { FLIGHT_PLANS } from '@/lib/pricing';
 import { COUNTS, SITE, rapidApiPricingUrl } from '@/lib/site';
 import { apiNode } from '@/lib/schema-offers';
 
@@ -610,7 +610,6 @@ export default function FlightsApiHubPage() {
         <div className="mt-8">
           <PricingTable api="flights" plans={FLIGHT_PLANS} medium="endpoint" />
         </div>
-        <p className="mt-3 text-[13.5px] text-ink-400 leading-relaxed">{RENEWAL_LINE}</p>
         <p className="mt-6 text-[14.5px] text-ink-400">
           Need hotels too? The{' '}
           <Link href="/pricing" className="text-signal-400 underline underline-offset-4 hover:text-signal-500">
