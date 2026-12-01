@@ -6,24 +6,6 @@
  "trip": "one-way, 1 adult, economy",
  "points": [
   {
-   "date": "2026-11-25",
-   "status": "ok",
-   "fare": {
-    "price": 236,
-    "price_text": "$236",
-    "airline": "Hong Kong Express",
-    "stops": 1,
-    "duration": "15 hr 30 min",
-    "departure_description": "12:35 AM on Wed, Nov 25",
-    "verdict": "typical",
-    "band_low": 205,
-    "band_high": 245,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjYtMTEtMjUiHwoDQktLEgoyMDI2LTExLTI1GgNIS0cqAlVPMgM3MzUiHwoDSEtHEgoyMDI2LTExLTI1GgNOUlQqAlVPMgM2NDZqBRIDQktLcgUSA05SVEIBAUgBmAEC&curr=usd"
-   },
-   "fetched_at": "2026-11-11T22:16:13.731Z",
-   "source": "claude-mcp"
-  },
-  {
    "date": "2026-12-02",
    "status": "ok",
    "fare": {
@@ -63,18 +45,18 @@
    "date": "2026-12-16",
    "status": "ok",
    "fare": {
-    "price": 222,
-    "price_text": "$222",
-    "airline": "ZIPAIR Tokyo",
+    "price": 249,
+    "price_text": "$249",
+    "airline": "Thai Vietjet Air",
     "stops": 0,
-    "duration": "5 hr 45 min",
-    "departure_description": "11:45 PM on Wed, Dec 16",
+    "duration": "5 hr 55 min",
+    "departure_description": "9:35 AM on Wed, Dec 16",
     "verdict": "typical",
-    "band_low": 160,
-    "band_high": 260,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjoSCjIwMjYtMTItMTYiHgoDQktLEgoyMDI2LTEyLTE2GgNOUlQqAlpHMgI1MmoFEgNCS0tyBRIDTlJUQgEBSAGYAQI&curr=usd"
+    "band_low": 210,
+    "band_high": 275,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjYtMTItMTYiHwoDQktLEgoyMDI2LTEyLTE2GgNOUlQqAlZaMgM4MzJqBRIDQktLcgUSA05SVEIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:28:41.986Z",
+   "fetched_at": "2026-12-01T21:27:12.982Z",
    "source": "rest"
   },
   {
@@ -99,18 +81,18 @@
    "date": "2026-12-30",
    "status": "ok",
    "fare": {
-    "price": 290,
-    "price_text": "$290",
-    "airline": "ZIPAIR Tokyo",
-    "stops": 0,
-    "duration": "5 hr 45 min",
-    "departure_description": "11:45 PM on Wed, Dec 30",
+    "price": 277,
+    "price_text": "$277",
+    "airline": "Hainan",
+    "stops": 1,
+    "duration": "17 hr 35 min",
+    "departure_description": "4:20 PM on Wed, Dec 30",
     "verdict": "high",
-    "band_low": 160,
-    "band_high": 260,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjoSCjIwMjYtMTItMzAiHgoDQktLEgoyMDI2LTEyLTMwGgNOUlQqAlpHMgI1MmoFEgNCS0tyBRIDTlJUQgEBSAGYAQI&curr=usd"
+    "band_low": 210,
+    "band_high": 275,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjYtMTItMzAiHwoDQktLEgoyMDI2LTEyLTMwGgNQRUsqAkhVMgM0MzAiHwoDUEVLEgoyMDI2LTEyLTMxGgNOUlQqAkhVMgM0MzlqBRIDQktLcgUSA05SVEIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:28:41.986Z",
+   "fetched_at": "2026-12-01T21:27:12.982Z",
    "source": "rest"
   },
   {
@@ -135,18 +117,18 @@
    "date": "2027-01-13",
    "status": "ok",
    "fare": {
-    "price": 222,
-    "price_text": "$222",
-    "airline": "ZIPAIR Tokyo",
-    "stops": 0,
-    "duration": "5 hr 45 min",
-    "departure_description": "11:45 PM on Wed, Jan 13",
+    "price": 231,
+    "price_text": "$231",
+    "airline": "Shenzhen",
+    "stops": 1,
+    "duration": "13 hr 40 min",
+    "departure_description": "2:20 AM on Wed, Jan 13",
     "verdict": "typical",
     "band_low": 150,
-    "band_high": 290,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjoSCjIwMjctMDEtMTMiHgoDQktLEgoyMDI3LTAxLTEzGgNOUlQqAlpHMgI1MmoFEgNCS0tyBRIDTlJUQgEBSAGYAQI&curr=usd"
+    "band_high": 300,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDEtMTMiHwoDQktLEgoyMDI3LTAxLTEzGgNTWlgqAlpIMgMzMDYiHwoDU1pYEgoyMDI3LTAxLTEzGgNOUlQqAlpIMgM2NTFqBRIDQktLcgUSA05SVEIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:28:41.986Z",
+   "fetched_at": "2026-12-01T21:27:12.982Z",
    "source": "rest"
   },
   {
@@ -171,18 +153,18 @@
    "date": "2027-01-27",
    "status": "ok",
    "fare": {
-    "price": 222,
-    "price_text": "$222",
-    "airline": "ZIPAIR Tokyo",
-    "stops": 0,
-    "duration": "5 hr 45 min",
-    "departure_description": "11:45 PM on Wed, Jan 27",
+    "price": 236,
+    "price_text": "$236",
+    "airline": "Hong Kong Express",
+    "stops": 1,
+    "duration": "20 hr",
+    "departure_description": "4:25 PM on Wed, Jan 27",
     "verdict": "typical",
     "band_low": 150,
-    "band_high": 290,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjoSCjIwMjctMDEtMjciHgoDQktLEgoyMDI3LTAxLTI3GgNOUlQqAlpHMgI1MmoFEgNCS0tyBRIDTlJUQgEBSAGYAQI&curr=usd"
+    "band_high": 300,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDEtMjciHwoDQktLEgoyMDI3LTAxLTI3GgNIS0cqAlVPMgM3MDEiHwoDSEtHEgoyMDI3LTAxLTI4GgNOUlQqAlVPMgM4NDhqBRIDQktLcgUSA05SVEIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:28:41.986Z",
+   "fetched_at": "2026-12-01T21:27:12.982Z",
    "source": "rest"
   },
   {
@@ -207,18 +189,18 @@
    "date": "2027-02-10",
    "status": "ok",
    "fare": {
-    "price": 222,
-    "price_text": "$222",
-    "airline": "ZIPAIR Tokyo",
+    "price": 291,
+    "price_text": "$291",
+    "airline": "Thai Vietjet Air",
     "stops": 0,
-    "duration": "5 hr 45 min",
-    "departure_description": "11:45 PM on Wed, Feb 10",
+    "duration": "5 hr 55 min",
+    "departure_description": "10:05 AM on Wed, Feb 10",
     "verdict": "typical",
     "band_low": 150,
     "band_high": 295,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjoSCjIwMjctMDItMTAiHgoDQktLEgoyMDI3LTAyLTEwGgNOUlQqAlpHMgI1MmoFEgNCS0tyBRIDTlJUQgEBSAGYAQI&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDItMTAiHwoDQktLEgoyMDI3LTAyLTEwGgNOUlQqAlZaMgM4MzJqBRIDQktLcgUSA05SVEIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:28:41.986Z",
+   "fetched_at": "2026-12-01T21:27:12.982Z",
    "source": "rest"
   },
   {
@@ -243,18 +225,18 @@
    "date": "2027-02-24",
    "status": "ok",
    "fare": {
-    "price": 222,
-    "price_text": "$222",
-    "airline": "ZIPAIR Tokyo",
-    "stops": 0,
-    "duration": "5 hr 45 min",
-    "departure_description": "11:45 PM on Wed, Feb 24",
+    "price": 236,
+    "price_text": "$236",
+    "airline": "Hong Kong Express",
+    "stops": 1,
+    "duration": "11 hr 50 min",
+    "departure_description": "12:35 AM on Wed, Feb 24",
     "verdict": "typical",
     "band_low": 150,
     "band_high": 295,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjoSCjIwMjctMDItMjQiHgoDQktLEgoyMDI3LTAyLTI0GgNOUlQqAlpHMgI1MmoFEgNCS0tyBRIDTlJUQgEBSAGYAQI&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDItMjQiHwoDQktLEgoyMDI3LTAyLTI0GgNIS0cqAlVPMgM3MzUiHwoDSEtHEgoyMDI3LTAyLTI0GgNOUlQqAlVPMgM4NDhqBRIDQktLcgUSA05SVEIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:28:41.986Z",
+   "fetched_at": "2026-12-01T21:27:12.982Z",
    "source": "rest"
   },
   {
@@ -290,7 +272,7 @@
     "band_high": 375,
     "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDMtMTAiHwoDQktLEgoyMDI3LTAzLTEwGgNIS0cqAlVPMgM3MzUiHwoDSEtHEgoyMDI3LTAzLTEwGgNOUlQqAlVPMgM4NDhqBRIDQktLcgUSA05SVEIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:28:41.986Z",
+   "fetched_at": "2026-12-01T21:27:12.982Z",
    "source": "rest"
   },
   {
@@ -315,18 +297,18 @@
    "date": "2027-03-24",
    "status": "ok",
    "fare": {
-    "price": 346,
-    "price_text": "$346",
-    "airline": "Thai Vietjet Air",
+    "price": 289,
+    "price_text": "$289",
+    "airline": "ZIPAIR Tokyo",
     "stops": 0,
-    "duration": "5 hr 55 min",
-    "departure_description": "10:05 AM on Wed, Mar 24",
+    "duration": "5 hr 45 min",
+    "departure_description": "11:45 PM on Wed, Mar 24",
     "verdict": "typical",
     "band_low": 150,
     "band_high": 375,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDMtMjQiHwoDQktLEgoyMDI3LTAzLTI0GgNOUlQqAlZaMgM4MzJqBRIDQktLcgUSA05SVEIBAUgBmAEC&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjoSCjIwMjctMDMtMjQiHgoDQktLEgoyMDI3LTAzLTI0GgNOUlQqAlpHMgI1MmoFEgNCS0tyBRIDTlJUQgEBSAGYAQI&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:28:25.214Z",
+   "fetched_at": "2026-12-01T21:27:12.982Z",
    "source": "rest"
   },
   {
@@ -351,18 +333,18 @@
    "date": "2027-04-07",
    "status": "ok",
    "fare": {
-    "price": 308,
-    "price_text": "$308",
-    "airline": "China Southern",
+    "price": 295,
+    "price_text": "$295",
+    "airline": "Scoot",
     "stops": 1,
-    "duration": "40 hr 40 min",
-    "departure_description": "7:00 PM on Wed, Apr 7",
+    "duration": "30 hr 45 min",
+    "departure_description": "10:20 PM on Wed, Apr 7",
     "verdict": "typical",
     "band_low": 155,
     "band_high": 345,
-    "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjctMDQtMDciHwoDQktLEgoyMDI3LTA0LTA3GgNDQU4qAkNaMgMzNjQiIAoDQ0FOEgoyMDI3LTA0LTA5GgNOUlQqAkNaMgQ4MTAxagUSA0JLS3IFEgNOUlRCAQFIAZgBAg&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDQtMDciHwoDQktLEgoyMDI3LTA0LTA3GgNTSU4qAlRSMgM2MjEiHwoDU0lOEgoyMDI3LTA0LTA4GgNOUlQqAlRSMgM4OTRqBRIDQktLcgUSA05SVEIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:28:25.214Z",
+   "fetched_at": "2026-12-01T21:27:02.671Z",
    "source": "rest"
   },
   {
@@ -398,7 +380,7 @@
     "band_high": 345,
     "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDQtMjEiHwoDQktLEgoyMDI3LTA0LTIxGgNIS0cqAlVPMgM3MDMiHwoDSEtHEgoyMDI3LTA0LTIyGgNOUlQqAlVPMgM4NTRqBRIDQktLcgUSA05SVEIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:28:25.214Z",
+   "fetched_at": "2026-12-01T21:27:02.671Z",
    "source": "rest"
   },
   {
@@ -417,6 +399,24 @@
     "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDQtMjgiHwoDQktLEgoyMDI3LTA0LTI4GgNIS0cqAlVPMgM3MzMiHwoDSEtHEgoyMDI3LTA0LTI4GgNOUlQqAlVPMgM4NDhqBRIDQktLcgUSA05SVEIBAUgBmAEC&curr=usd"
    },
    "fetched_at": "2026-11-24T21:26:38.088Z",
+   "source": "rest"
+  },
+  {
+   "date": "2027-05-05",
+   "status": "ok",
+   "fare": {
+    "price": 342,
+    "price_text": "$342",
+    "airline": "ZIPAIR Tokyo",
+    "stops": 0,
+    "duration": "6 hr 20 min",
+    "departure_description": "11:10 PM on Wed, May 5",
+    "verdict": "high",
+    "band_low": 185,
+    "band_high": 290,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjoSCjIwMjctMDUtMDUiHgoDQktLEgoyMDI3LTA1LTA1GgNOUlQqAlpHMgI1MmoFEgNCS0tyBRIDTlJUQgEBSAGYAQI&curr=usd"
+   },
+   "fetched_at": "2026-12-01T21:27:02.671Z",
    "source": "rest"
   }
  ]

@@ -6,24 +6,6 @@
  "trip": "one-way, 1 adult, economy",
  "points": [
   {
-   "date": "2026-11-25",
-   "status": "ok",
-   "fare": {
-    "price": 191,
-    "price_text": "$191",
-    "airline": "ITA",
-    "stops": 1,
-    "duration": "10 hr 10 min",
-    "departure_description": "2:30 PM on Wed, Nov 25",
-    "verdict": "typical",
-    "band_low": 130,
-    "band_high": 210,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjYtMTEtMjUiHwoDVExWEgoyMDI2LTExLTI1GgNGQ08qAkFaMgM4MDciHwoDRkNPEgoyMDI2LTExLTI1GgNDREcqAkFaMgMzMzJqBRIDVExWcgUSA0NER0IBAUgBmAEC&curr=usd"
-   },
-   "fetched_at": "2026-11-11T22:13:17.044Z",
-   "source": "claude-mcp"
-  },
-  {
    "date": "2026-12-02",
    "status": "ok",
    "fare": {
@@ -63,18 +45,18 @@
    "date": "2026-12-16",
    "status": "ok",
    "fare": {
-    "price": 190,
-    "price_text": "$190",
-    "airline": "ITA",
-    "stops": 1,
-    "duration": "13 hr 10 min",
-    "departure_description": "5:15 AM on Wed, Dec 16",
+    "price": 194,
+    "price_text": "$194",
+    "airline": "El Al | Air France",
+    "stops": 0,
+    "duration": "5 hr 10 min",
+    "departure_description": "11:05 AM on Wed, Dec 16",
     "verdict": "typical",
     "band_low": 155,
     "band_high": 235,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjYtMTItMTYiHwoDVExWEgoyMDI2LTEyLTE2GgNGQ08qAkFaMgM4MDkiHwoDRkNPEgoyMDI2LTEyLTE2GgNDREcqAkFaMgMzMjRqBRIDVExWcgUSA0NER0IBAUgBmAEC&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjYtMTItMTYiHwoDVExWEgoyMDI2LTEyLTE2GgNDREcqAkxZMgMyMjFqBRIDVExWcgUSA0NER0IBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:28:06.595Z",
+   "fetched_at": "2026-12-01T21:26:43.109Z",
    "source": "rest"
   },
   {
@@ -99,8 +81,8 @@
    "date": "2026-12-30",
    "status": "ok",
    "fare": {
-    "price": 200,
-    "price_text": "$200",
+    "price": 198,
+    "price_text": "$198",
     "airline": "Condor",
     "stops": 1,
     "duration": "10 hr 55 min",
@@ -110,7 +92,7 @@
     "band_high": 235,
     "buy_link": "https://www.google.com/travel/flights?tfs=Gl4SCjIwMjYtMTItMzAiIAoDVExWEgoyMDI2LTEyLTMwGgNGUkEqAkRFMgQ0MzA5IiAKA0ZSQRIKMjAyNi0xMi0zMBoDQ0RHKgJERTIENDMwNGoFEgNUTFZyBRIDQ0RHQgEBSAGYAQI&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:28:06.595Z",
+   "fetched_at": "2026-12-01T21:26:43.109Z",
    "source": "rest"
   },
   {
@@ -146,7 +128,7 @@
     "band_high": 215,
     "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDEtMTMiHwoDVExWEgoyMDI3LTAxLTEzGgNPVFAqAlJPMgMxNTYiHwoDT1RQEgoyMDI3LTAxLTEzGgNDREcqAlJPMgMzODFqBRIDVExWcgUSA0NER0IBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:28:06.595Z",
+   "fetched_at": "2026-12-01T21:26:43.109Z",
    "source": "rest"
   },
   {
@@ -182,7 +164,7 @@
     "band_high": 215,
     "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDEtMjciHwoDVExWEgoyMDI3LTAxLTI3GgNPVFAqAlJPMgMxNTYiHwoDT1RQEgoyMDI3LTAxLTI3GgNDREcqAlJPMgMzODFqBRIDVExWcgUSA0NER0IBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:28:06.595Z",
+   "fetched_at": "2026-12-01T21:26:43.109Z",
    "source": "rest"
   },
   {
@@ -207,18 +189,18 @@
    "date": "2027-02-10",
    "status": "ok",
    "fare": {
-    "price": 135,
-    "price_text": "$135",
-    "airline": "TAROM",
+    "price": 124,
+    "price_text": "$124",
+    "airline": "SKY express",
     "stops": 1,
-    "duration": "11 hr 40 min",
-    "departure_description": "12:20 AM on Wed, Feb 10",
+    "duration": "14 hr 45 min",
+    "departure_description": "11:30 PM on Wed, Feb 10",
     "verdict": "low",
     "band_low": 145,
     "band_high": 190,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDItMTAiHwoDVExWEgoyMDI3LTAyLTEwGgNPVFAqAlJPMgMxNTYiHwoDT1RQEgoyMDI3LTAyLTEwGgNDREcqAlJPMgMzODFqBRIDVExWcgUSA0NER0IBAUgBmAEC&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDItMTAiHwoDVExWEgoyMDI3LTAyLTEwGgNBVEgqAkdRMgM3MjEiHwoDQVRIEgoyMDI3LTAyLTExGgNDREcqAkdRMgM5MDBqBRIDVExWcgUSA0NER0IBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:28:06.595Z",
+   "fetched_at": "2026-12-01T21:26:43.109Z",
    "source": "rest"
   },
   {
@@ -243,18 +225,18 @@
    "date": "2027-02-24",
    "status": "ok",
    "fare": {
-    "price": 135,
-    "price_text": "$135",
-    "airline": "TAROM",
+    "price": 124,
+    "price_text": "$124",
+    "airline": "SKY express",
     "stops": 1,
-    "duration": "11 hr 40 min",
-    "departure_description": "12:20 AM on Wed, Feb 24",
+    "duration": "14 hr 45 min",
+    "departure_description": "11:30 PM on Wed, Feb 24",
     "verdict": "low",
     "band_low": 145,
     "band_high": 190,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDItMjQiHwoDVExWEgoyMDI3LTAyLTI0GgNPVFAqAlJPMgMxNTYiHwoDT1RQEgoyMDI3LTAyLTI0GgNDREcqAlJPMgMzODFqBRIDVExWcgUSA0NER0IBAUgBmAEC&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDItMjQiHwoDVExWEgoyMDI3LTAyLTI0GgNBVEgqAkdRMgM3MjEiHwoDQVRIEgoyMDI3LTAyLTI1GgNDREcqAkdRMgM5MDBqBRIDVExWcgUSA0NER0IBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:28:06.595Z",
+   "fetched_at": "2026-12-01T21:26:43.109Z",
    "source": "rest"
   },
   {
@@ -290,7 +272,7 @@
     "band_high": 255,
     "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDMtMTAiHwoDVExWEgoyMDI3LTAzLTEwGgNPVFAqAlJPMgMxNTYiHwoDT1RQEgoyMDI3LTAzLTEwGgNDREcqAlJPMgMzODFqBRIDVExWcgUSA0NER0IBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:28:06.595Z",
+   "fetched_at": "2026-12-01T21:26:43.109Z",
    "source": "rest"
   },
   {
@@ -315,8 +297,8 @@
    "date": "2027-03-24",
    "status": "ok",
    "fare": {
-    "price": 133,
-    "price_text": "$133",
+    "price": 135,
+    "price_text": "$135",
     "airline": "TAROM",
     "stops": 1,
     "duration": "11 hr 40 min",
@@ -326,7 +308,7 @@
     "band_high": 255,
     "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDMtMjQiHwoDVExWEgoyMDI3LTAzLTI0GgNPVFAqAlJPMgMxNTYiHwoDT1RQEgoyMDI3LTAzLTI0GgNDREcqAlJPMgMzODFqBRIDVExWcgUSA0NER0IBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:27:26.610Z",
+   "fetched_at": "2026-12-01T21:26:43.109Z",
    "source": "rest"
   },
   {
@@ -351,8 +333,8 @@
    "date": "2027-04-07",
    "status": "ok",
    "fare": {
-    "price": 145,
-    "price_text": "$145",
+    "price": 129,
+    "price_text": "$129",
     "airline": "SKY express",
     "stops": 1,
     "duration": "14 hr 45 min",
@@ -362,7 +344,7 @@
     "band_high": 365,
     "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDQtMDciHwoDVExWEgoyMDI3LTA0LTA3GgNBVEgqAkdRMgM3MjEiHwoDQVRIEgoyMDI3LTA0LTA4GgNDREcqAkdRMgM5MDBqBRIDVExWcgUSA0NER0IBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:27:26.610Z",
+   "fetched_at": "2026-12-01T21:26:37.925Z",
    "source": "rest"
   },
   {
@@ -387,8 +369,8 @@
    "date": "2027-04-21",
    "status": "ok",
    "fare": {
-    "price": 244,
-    "price_text": "$244",
+    "price": 269,
+    "price_text": "$269",
     "airline": "TAROM",
     "stops": 1,
     "duration": "18 hr 55 min",
@@ -398,7 +380,7 @@
     "band_high": 365,
     "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDQtMjEiHwoDVExWEgoyMDI3LTA0LTIxGgNPVFAqAlJPMgMxNTYiHwoDT1RQEgoyMDI3LTA0LTIxGgNDREcqAlJPMgMzODNqBRIDVExWcgUSA0NER0IBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:27:26.610Z",
+   "fetched_at": "2026-12-01T21:26:37.925Z",
    "source": "rest"
   },
   {
@@ -417,6 +399,24 @@
     "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDQtMjgiHwoDVExWEgoyMDI3LTA0LTI4GgNPVFAqAlJPMgMxNTYiHwoDT1RQEgoyMDI3LTA0LTI4GgNDREcqAlJPMgMzODNqBRIDVExWcgUSA0NER0IBAUgBmAEC&curr=usd"
    },
    "fetched_at": "2026-11-24T21:25:43.676Z",
+   "source": "rest"
+  },
+  {
+   "date": "2027-05-05",
+   "status": "ok",
+   "fare": {
+    "price": 164,
+    "price_text": "$164",
+    "airline": "TAROM",
+    "stops": 1,
+    "duration": "11 hr 40 min",
+    "departure_description": "12:20 AM on Wed, May 5",
+    "verdict": "low",
+    "band_low": 190,
+    "band_high": 320,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDUtMDUiHwoDVExWEgoyMDI3LTA1LTA1GgNPVFAqAlJPMgMxNTYiHwoDT1RQEgoyMDI3LTA1LTA1GgNDREcqAlJPMgMzODFqBRIDVExWcgUSA0NER0IBAUgBmAEC&curr=usd"
+   },
+   "fetched_at": "2026-12-01T21:26:37.925Z",
    "source": "rest"
   }
  ]

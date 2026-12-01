@@ -6,24 +6,6 @@
  "trip": "one-way, 1 adult, economy",
  "points": [
   {
-   "date": "2026-11-25",
-   "status": "ok",
-   "fare": {
-    "price": 267,
-    "price_text": "$267",
-    "airline": "Frontier",
-    "stops": 1,
-    "duration": "13 hr 37 min",
-    "departure_description": "5:57 PM on Wed, Nov 25",
-    "verdict": "typical",
-    "band_low": 175,
-    "band_high": 290,
-    "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjYtMTEtMjUiIAoDTEFYEgoyMDI2LTExLTI1GgNBVEwqAkY5MgQ0NTQ4Ih8KA0FUTBIKMjAyNi0xMS0yNhoDQ1VOKgJGOTIDMTUzagUSA0xBWHIFEgNDVU5CAQFIAZgBAg&curr=usd"
-   },
-   "fetched_at": "2026-11-11T22:03:12.025Z",
-   "source": "claude-mcp"
-  },
-  {
    "date": "2026-12-02",
    "status": "ok",
    "fare": {
@@ -63,18 +45,18 @@
    "date": "2026-12-16",
    "status": "ok",
    "fare": {
-    "price": 351,
-    "price_text": "$351",
-    "airline": "Delta | Aeromexico",
+    "price": 321,
+    "price_text": "$321",
+    "airline": "United",
     "stops": 0,
-    "duration": "4 hr 38 min",
-    "departure_description": "10:36 AM on Wed, Dec 16",
-    "verdict": "high",
-    "band_low": 150,
-    "band_high": 305,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjYtMTItMTYiHwoDTEFYEgoyMDI2LTEyLTE2GgNDVU4qAkRMMgM2MTVqBRIDTEFYcgUSA0NVTkIBAUgBmAEC&curr=usd"
+    "duration": "4 hr 48 min",
+    "departure_description": "8:42 AM on Wed, Dec 16",
+    "verdict": "typical",
+    "band_low": 190,
+    "band_high": 330,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjwSCjIwMjYtMTItMTYiIAoDTEFYEgoyMDI2LTEyLTE2GgNDVU4qAlVBMgQxMjc2agUSA0xBWHIFEgNDVU5CAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:24:05.095Z",
+   "fetched_at": "2026-12-01T21:24:13.420Z",
    "source": "rest"
   },
   {
@@ -99,18 +81,18 @@
    "date": "2026-12-30",
    "status": "ok",
    "fare": {
-    "price": 222,
-    "price_text": "$222",
-    "airline": "Southwest",
-    "stops": 1,
-    "duration": "11 hr 30 min",
-    "departure_description": "10:15 PM on Wed, Dec 30",
+    "price": 216,
+    "price_text": "$216",
+    "airline": "United",
+    "stops": 0,
+    "duration": "4 hr 48 min",
+    "departure_description": "8:42 AM on Wed, Dec 30",
     "verdict": "typical",
-    "band_low": 150,
-    "band_high": 305,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjYtMTItMzAiHwoDTEFYEgoyMDI2LTEyLTMwGgNNQ08qAldOMgM0MzQiHwoDTUNPEgoyMDI2LTEyLTMxGgNDVU4qAldOMgM5MjNqBRIDTEFYcgUSA0NVTkIBAUgBmAEC&curr=usd"
+    "band_low": 190,
+    "band_high": 330,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjwSCjIwMjYtMTItMzAiIAoDTEFYEgoyMDI2LTEyLTMwGgNDVU4qAlVBMgQxMjc2agUSA0xBWHIFEgNDVU5CAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:24:05.095Z",
+   "fetched_at": "2026-12-01T21:24:13.420Z",
    "source": "rest"
   },
   {
@@ -143,10 +125,10 @@
     "departure_description": "1:55 PM on Wed, Jan 13",
     "verdict": "typical",
     "band_low": 115,
-    "band_high": 170,
+    "band_high": 180,
     "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjctMDEtMTMiHwoDTEFYEgoyMDI3LTAxLTEzGgNNVFkqAlZCMgM2MjMiIAoDTVRZEgoyMDI3LTAxLTEzGgNDVU4qAlZCMgQ3NDA0agUSA0xBWHIFEgNDVU5CAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:24:05.095Z",
+   "fetched_at": "2026-12-01T21:24:13.420Z",
    "source": "rest"
   },
   {
@@ -179,10 +161,10 @@
     "departure_description": "1:55 PM on Wed, Jan 27",
     "verdict": "typical",
     "band_low": 115,
-    "band_high": 170,
+    "band_high": 180,
     "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjctMDEtMjciHwoDTEFYEgoyMDI3LTAxLTI3GgNNVFkqAlZCMgM2MjMiIAoDTVRZEgoyMDI3LTAxLTI3GgNDVU4qAlZCMgQ3NDA0agUSA0xBWHIFEgNDVU5CAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:24:05.095Z",
+   "fetched_at": "2026-12-01T21:24:13.420Z",
    "source": "rest"
   },
   {
@@ -218,7 +200,7 @@
     "band_high": 155,
     "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjctMDItMTAiHwoDTEFYEgoyMDI3LTAyLTEwGgNNVFkqAlZCMgM2MjMiIAoDTVRZEgoyMDI3LTAyLTEwGgNDVU4qAlZCMgQ3NDA0agUSA0xBWHIFEgNDVU5CAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:24:05.095Z",
+   "fetched_at": "2026-12-01T21:24:13.420Z",
    "source": "rest"
   },
   {
@@ -254,7 +236,7 @@
     "band_high": 155,
     "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjctMDItMjQiHwoDTEFYEgoyMDI3LTAyLTI0GgNNVFkqAlZCMgM2MjMiIAoDTVRZEgoyMDI3LTAyLTI0GgNDVU4qAlZCMgQ3NDA0agUSA0xBWHIFEgNDVU5CAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:24:05.095Z",
+   "fetched_at": "2026-12-01T21:24:13.420Z",
    "source": "rest"
   },
   {
@@ -290,7 +272,7 @@
     "band_high": 180,
     "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjctMDMtMTAiHwoDTEFYEgoyMDI3LTAzLTEwGgNNVFkqAlZCMgM2MjMiIAoDTVRZEgoyMDI3LTAzLTEwGgNDVU4qAlZCMgQ3NDA0agUSA0xBWHIFEgNDVU5CAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:24:05.095Z",
+   "fetched_at": "2026-12-01T21:24:13.420Z",
    "source": "rest"
   },
   {
@@ -326,7 +308,7 @@
     "band_high": 180,
     "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjctMDMtMjQiHwoDTEFYEgoyMDI3LTAzLTI0GgNNRVgqAlZCMgMxNDciIAoDTUVYEgoyMDI3LTAzLTI0GgNDVU4qAlZCMgQxMDM4agUSA0xBWHIFEgNDVU5CAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:24:18.620Z",
+   "fetched_at": "2026-12-01T21:24:13.420Z",
    "source": "rest"
   },
   {
@@ -362,7 +344,7 @@
     "band_high": 170,
     "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjctMDQtMDciHwoDTEFYEgoyMDI3LTA0LTA3GgNHREwqAlZCMgM1MTkiIAoDR0RMEgoyMDI3LTA0LTA3GgNDVU4qAlZCMgQyMTQxagUSA0xBWHIFEgNDVU5CAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:24:18.620Z",
+   "fetched_at": "2026-12-01T21:23:47.475Z",
    "source": "rest"
   },
   {
@@ -391,14 +373,14 @@
     "price_text": "$130",
     "airline": "Viva",
     "stops": 1,
-    "duration": "8 hr",
-    "departure_description": "12:40 AM on Wed, Apr 21",
+    "duration": "9 hr 10 min",
+    "departure_description": "12:30 AM on Wed, Apr 21",
     "verdict": "typical",
     "band_low": 120,
     "band_high": 170,
-    "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjctMDQtMjEiHwoDTEFYEgoyMDI3LTA0LTIxGgNHREwqAlZCMgM1MTkiIAoDR0RMEgoyMDI3LTA0LTIxGgNDVU4qAlZCMgQyMTQxagUSA0xBWHIFEgNDVU5CAQFIAZgBAg&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjctMDQtMjEiHwoDTEFYEgoyMDI3LTA0LTIxGgNNRVgqAlZCMgMxNDciIAoDTUVYEgoyMDI3LTA0LTIxGgNDVU4qAlZCMgQxMzgwagUSA0xBWHIFEgNDVU5CAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:24:18.620Z",
+   "fetched_at": "2026-12-01T21:23:47.475Z",
    "source": "rest"
   },
   {
@@ -417,6 +399,24 @@
     "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjctMDQtMjgiHwoDTEFYEgoyMDI3LTA0LTI4GgNHREwqAlZCMgM1MTkiIAoDR0RMEgoyMDI3LTA0LTI4GgNDVU4qAlZCMgQyMTQxagUSA0xBWHIFEgNDVU5CAQFIAZgBAg&curr=usd"
    },
    "fetched_at": "2026-11-24T21:23:34.370Z",
+   "source": "rest"
+  },
+  {
+   "date": "2027-05-05",
+   "status": "ok",
+   "fare": {
+    "price": 130,
+    "price_text": "$130",
+    "airline": "Viva",
+    "stops": 1,
+    "duration": "8 hr",
+    "departure_description": "12:40 AM on Wed, May 5",
+    "verdict": "typical",
+    "band_low": 125,
+    "band_high": 195,
+    "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjctMDUtMDUiHwoDTEFYEgoyMDI3LTA1LTA1GgNHREwqAlZCMgM1MTkiIAoDR0RMEgoyMDI3LTA1LTA1GgNDVU4qAlZCMgQyMTQxagUSA0xBWHIFEgNDVU5CAQFIAZgBAg&curr=usd"
+   },
+   "fetched_at": "2026-12-01T21:23:47.475Z",
    "source": "rest"
   }
  ]

@@ -6,24 +6,6 @@
  "trip": "one-way, 1 adult, economy",
  "points": [
   {
-   "date": "2026-11-25",
-   "status": "ok",
-   "fare": {
-    "price": 651,
-    "price_text": "$651",
-    "airline": "LOTOperated by Hello Jets, EUROATLANTIC Airways",
-    "stops": 1,
-    "duration": "16 hr 50 min",
-    "departure_description": "10:45 AM on Wed, Nov 25",
-    "verdict": "high",
-    "band_low": 465,
-    "band_high": 650,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlsSCjIwMjYtMTEtMjUiHwoDVExWEgoyMDI2LTExLTI1GgNXQVcqAkxPMgMxNTYiHgoDV0FXEgoyMDI2LTExLTI1GgNKRksqAkxPMgIyNmoFEgNUTFZyBRIDSkZLQgEBSAGYAQI&curr=usd"
-   },
-   "fetched_at": "2026-11-11T22:13:17.044Z",
-   "source": "claude-mcp"
-  },
-  {
    "date": "2026-12-02",
    "status": "ok",
    "fare": {
@@ -70,11 +52,11 @@
     "duration": "12 hr",
     "departure_description": "9:05 AM on Wed, Dec 16",
     "verdict": "typical",
-    "band_low": 460,
-    "band_high": 750,
+    "band_low": 465,
+    "band_high": 730,
     "buy_link": "https://www.google.com/travel/flights?tfs=GjkSCjIwMjYtMTItMTYiHQoDVExWEgoyMDI2LTEyLTE2GgNKRksqAkxZMgE5agUSA1RMVnIFEgNKRktCAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:28:06.595Z",
+   "fetched_at": "2026-12-01T21:26:43.109Z",
    "source": "rest"
   },
   {
@@ -99,18 +81,18 @@
    "date": "2026-12-30",
    "status": "ok",
    "fare": {
-    "price": 722,
-    "price_text": "$722",
+    "price": 399,
+    "price_text": "$399",
     "airline": "El Al | Delta",
     "stops": 0,
     "duration": "12 hr",
     "departure_description": "9:05 AM on Wed, Dec 30",
-    "verdict": "typical",
-    "band_low": 460,
-    "band_high": 750,
+    "verdict": "low",
+    "band_low": 465,
+    "band_high": 730,
     "buy_link": "https://www.google.com/travel/flights?tfs=GjkSCjIwMjYtMTItMzAiHQoDVExWEgoyMDI2LTEyLTMwGgNKRksqAkxZMgE5agUSA1RMVnIFEgNKRktCAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:28:06.595Z",
+   "fetched_at": "2026-12-01T21:26:43.109Z",
    "source": "rest"
   },
   {
@@ -135,18 +117,18 @@
    "date": "2027-01-13",
    "status": "ok",
    "fare": {
-    "price": 516,
-    "price_text": "$516",
-    "airline": "Iberia | American, Finnair, British Airways | Operated by Iberia Express",
-    "stops": 1,
-    "duration": "17 hr 5 min",
-    "departure_description": "5:30 AM on Wed, Jan 13",
+    "price": 586,
+    "price_text": "$586",
+    "airline": "El Al | Delta",
+    "stops": 0,
+    "duration": "12 hr",
+    "departure_description": "9:05 AM on Wed, Jan 13",
     "verdict": "typical",
-    "band_low": 465,
+    "band_low": 480,
     "band_high": 1050,
-    "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjctMDEtMTMiIAoDVExWEgoyMDI3LTAxLTEzGgNNQUQqAklCMgQxODc0Ih8KA01BRBIKMjAyNy0wMS0xMxoDSkZLKgJJQjIDMjExagUSA1RMVnIFEgNKRktCAQFIAZgBAg&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjkSCjIwMjctMDEtMTMiHQoDVExWEgoyMDI3LTAxLTEzGgNKRksqAkxZMgE5agUSA1RMVnIFEgNKRktCAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:28:06.595Z",
+   "fetched_at": "2026-12-01T21:26:43.109Z",
    "source": "rest"
   },
   {
@@ -171,18 +153,18 @@
    "date": "2027-01-27",
    "status": "ok",
    "fare": {
-    "price": 516,
-    "price_text": "$516",
-    "airline": "Iberia | American | Operated by Iberia Express",
+    "price": 515,
+    "price_text": "$515",
+    "airline": "Iberia | American, Finnair, British Airways | Operated by Iberia Express",
     "stops": 1,
     "duration": "17 hr 5 min",
     "departure_description": "5:30 AM on Wed, Jan 27",
     "verdict": "typical",
-    "band_low": 465,
+    "band_low": 480,
     "band_high": 1050,
     "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjctMDEtMjciIAoDVExWEgoyMDI3LTAxLTI3GgNNQUQqAklCMgQxODc0Ih8KA01BRBIKMjAyNy0wMS0yNxoDSkZLKgJJQjIDMjExagUSA1RMVnIFEgNKRktCAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:28:06.595Z",
+   "fetched_at": "2026-12-01T21:26:43.109Z",
    "source": "rest"
   },
   {
@@ -207,18 +189,18 @@
    "date": "2027-02-10",
    "status": "ok",
    "fare": {
-    "price": 516,
-    "price_text": "$516",
-    "airline": "Iberia | American, Finnair, British Airways | Operated by Iberia Express",
+    "price": 515,
+    "price_text": "$515",
+    "airline": "Iberia | American | Operated by Iberia Express",
     "stops": 1,
-    "duration": "17 hr 5 min",
+    "duration": "20 hr 45 min",
     "departure_description": "5:30 AM on Wed, Feb 10",
     "verdict": "typical",
     "band_low": 405,
     "band_high": 590,
-    "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjctMDItMTAiIAoDVExWEgoyMDI3LTAyLTEwGgNNQUQqAklCMgQxODc0Ih8KA01BRBIKMjAyNy0wMi0xMBoDSkZLKgJJQjIDMjExagUSA1RMVnIFEgNKRktCAQFIAZgBAg&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjctMDItMTAiIAoDVExWEgoyMDI3LTAyLTEwGgNNQUQqAklCMgQxODc0Ih8KA01BRBIKMjAyNy0wMi0xMBoDSkZLKgJJQjIDMzI1agUSA1RMVnIFEgNKRktCAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:28:06.595Z",
+   "fetched_at": "2026-12-01T21:26:43.109Z",
    "source": "rest"
   },
   {
@@ -243,8 +225,8 @@
    "date": "2027-02-24",
    "status": "ok",
    "fare": {
-    "price": 516,
-    "price_text": "$516",
+    "price": 515,
+    "price_text": "$515",
     "airline": "Iberia | American, Finnair, British Airways | Operated by Iberia Express",
     "stops": 1,
     "duration": "17 hr 5 min",
@@ -254,7 +236,7 @@
     "band_high": 590,
     "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjctMDItMjQiIAoDVExWEgoyMDI3LTAyLTI0GgNNQUQqAklCMgQxODc0Ih8KA01BRBIKMjAyNy0wMi0yNBoDSkZLKgJJQjIDMjExagUSA1RMVnIFEgNKRktCAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:28:06.595Z",
+   "fetched_at": "2026-12-01T21:26:43.109Z",
    "source": "rest"
   },
   {
@@ -279,18 +261,18 @@
    "date": "2027-03-10",
    "status": "ok",
    "fare": {
-    "price": 516,
-    "price_text": "$516",
-    "airline": "Iberia | American | Operated by Iberia Express",
+    "price": 515,
+    "price_text": "$515",
+    "airline": "Iberia | American, Finnair, British Airways | Operated by Iberia Express",
     "stops": 1,
-    "duration": "20 hr 45 min",
+    "duration": "17 hr 5 min",
     "departure_description": "5:30 AM on Wed, Mar 10",
     "verdict": "typical",
     "band_low": 410,
     "band_high": 870,
-    "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjctMDMtMTAiIAoDVExWEgoyMDI3LTAzLTEwGgNNQUQqAklCMgQxODc0Ih8KA01BRBIKMjAyNy0wMy0xMBoDSkZLKgJJQjIDMzI1agUSA1RMVnIFEgNKRktCAQFIAZgBAg&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjctMDMtMTAiIAoDVExWEgoyMDI3LTAzLTEwGgNNQUQqAklCMgQxODc0Ih8KA01BRBIKMjAyNy0wMy0xMBoDSkZLKgJJQjIDMjExagUSA1RMVnIFEgNKRktCAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:28:06.595Z",
+   "fetched_at": "2026-12-01T21:26:43.109Z",
    "source": "rest"
   },
   {
@@ -315,18 +297,18 @@
    "date": "2027-03-24",
    "status": "ok",
    "fare": {
-    "price": 614,
-    "price_text": "$614",
-    "airline": "Iberia | American | Operated by Iberia Express",
-    "stops": 1,
-    "duration": "16 hr 55 min",
-    "departure_description": "5:30 AM on Wed, Mar 24",
+    "price": 586,
+    "price_text": "$586",
+    "airline": "El Al | Delta",
+    "stops": 0,
+    "duration": "12 hr",
+    "departure_description": "9:05 AM on Wed, Mar 24",
     "verdict": "typical",
     "band_low": 410,
     "band_high": 870,
-    "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjctMDMtMjQiIAoDVExWEgoyMDI3LTAzLTI0GgNNQUQqAklCMgQxODc0Ih8KA01BRBIKMjAyNy0wMy0yNBoDSkZLKgJJQjIDMjExagUSA1RMVnIFEgNKRktCAQFIAZgBAg&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjkSCjIwMjctMDMtMjQiHQoDVExWEgoyMDI3LTAzLTI0GgNKRksqAkxZMgE5agUSA1RMVnIFEgNKRktCAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:27:26.610Z",
+   "fetched_at": "2026-12-01T21:26:43.109Z",
    "source": "rest"
   },
   {
@@ -362,7 +344,7 @@
     "band_high": 810,
     "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDQtMDciIAoDVExWEgoyMDI3LTA0LTA3GgNNQUQqAlVYMgQxMzAyIh4KA01BRBIKMjAyNy0wNC0wOBoDSkZLKgJVWDICOTFqBRIDVExWcgUSA0pGS0IBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:27:26.610Z",
+   "fetched_at": "2026-12-01T21:26:37.925Z",
    "source": "rest"
   },
   {
@@ -398,7 +380,7 @@
     "band_high": 810,
     "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjctMDQtMjEiIAoDVExWEgoyMDI3LTA0LTIxGgNMSVMqAlRQMgQxNjA0Ih8KA0xJUxIKMjAyNy0wNC0yMRoDSkZLKgJUUDIDMjA5agUSA1RMVnIFEgNKRktCAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:27:26.610Z",
+   "fetched_at": "2026-12-01T21:26:37.925Z",
    "source": "rest"
   },
   {
@@ -417,6 +399,24 @@
     "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDQtMjgiIAoDVExWEgoyMDI3LTA0LTI4GgNNQUQqAlVYMgQxMzAyIh4KA01BRBIKMjAyNy0wNC0yORoDSkZLKgJVWDICOTFqBRIDVExWcgUSA0pGS0IBAUgBmAEC&curr=usd"
    },
    "fetched_at": "2026-11-24T21:25:43.676Z",
+   "source": "rest"
+  },
+  {
+   "date": "2027-05-05",
+   "status": "ok",
+   "fare": {
+    "price": 551,
+    "price_text": "$551",
+    "airline": "Air Europa",
+    "stops": 1,
+    "duration": "32 hr 40 min",
+    "departure_description": "4:05 PM on Wed, May 5",
+    "verdict": "typical",
+    "band_low": 405,
+    "band_high": 590,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDUtMDUiIAoDVExWEgoyMDI3LTA1LTA1GgNNQUQqAlVYMgQxMzAyIh4KA01BRBIKMjAyNy0wNS0wNhoDSkZLKgJVWDICOTFqBRIDVExWcgUSA0pGS0IBAUgBmAEC&curr=usd"
+   },
+   "fetched_at": "2026-12-01T21:26:37.925Z",
    "source": "rest"
   }
  ]

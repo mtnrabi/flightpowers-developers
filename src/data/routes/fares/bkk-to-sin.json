@@ -6,24 +6,6 @@
  "trip": "one-way, 1 adult, economy",
  "points": [
   {
-   "date": "2026-11-25",
-   "status": "ok",
-   "fare": {
-    "price": 167,
-    "price_text": "$167",
-    "airline": "Scoot",
-    "stops": 0,
-    "duration": "2 hr 35 min",
-    "departure_description": "9:15 AM on Wed, Nov 25",
-    "verdict": "high",
-    "band_low": 85,
-    "band_high": 145,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjYtMTEtMjUiHwoDQktLEgoyMDI2LTExLTI1GgNTSU4qAlRSMgM2MDlqBRIDQktLcgUSA1NJTkIBAUgBmAEC&curr=usd"
-   },
-   "fetched_at": "2026-11-11T22:16:13.731Z",
-   "source": "claude-mcp"
-  },
-  {
    "date": "2026-12-02",
    "status": "ok",
    "fare": {
@@ -63,18 +45,18 @@
    "date": "2026-12-16",
    "status": "ok",
    "fare": {
-    "price": 146,
-    "price_text": "$146",
+    "price": 68,
+    "price_text": "$68",
     "airline": "Scoot",
     "stops": 0,
     "duration": "2 hr 35 min",
     "departure_description": "9:15 AM on Wed, Dec 16",
-    "verdict": "typical",
-    "band_low": 85,
+    "verdict": "low",
+    "band_low": 95,
     "band_high": 165,
     "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjYtMTItMTYiHwoDQktLEgoyMDI2LTEyLTE2GgNTSU4qAlRSMgM2MDlqBRIDQktLcgUSA1NJTkIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:28:41.986Z",
+   "fetched_at": "2026-12-01T21:27:12.982Z",
    "source": "rest"
   },
   {
@@ -99,18 +81,18 @@
    "date": "2026-12-30",
    "status": "ok",
    "fare": {
-    "price": 167,
-    "price_text": "$167",
+    "price": 146,
+    "price_text": "$146",
     "airline": "Scoot",
     "stops": 0,
     "duration": "2 hr 35 min",
     "departure_description": "9:15 AM on Wed, Dec 30",
-    "verdict": "high",
-    "band_low": 85,
+    "verdict": "typical",
+    "band_low": 95,
     "band_high": 165,
     "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjYtMTItMzAiHwoDQktLEgoyMDI2LTEyLTMwGgNTSU4qAlRSMgM2MDlqBRIDQktLcgUSA1NJTkIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:28:41.986Z",
+   "fetched_at": "2026-12-01T21:27:12.982Z",
    "source": "rest"
   },
   {
@@ -135,18 +117,18 @@
    "date": "2027-01-13",
    "status": "ok",
    "fare": {
-    "price": 129,
-    "price_text": "$129",
+    "price": 88,
+    "price_text": "$88",
     "airline": "Scoot",
     "stops": 0,
     "duration": "2 hr 35 min",
-    "departure_description": "9:15 AM on Wed, Jan 13",
+    "departure_description": "8:15 PM on Wed, Jan 13",
     "verdict": "typical",
     "band_low": 50,
-    "band_high": 195,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDEtMTMiHwoDQktLEgoyMDI3LTAxLTEzGgNTSU4qAlRSMgM2MDlqBRIDQktLcgUSA1NJTkIBAUgBmAEC&curr=usd"
+    "band_high": 190,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDEtMTMiHwoDQktLEgoyMDI3LTAxLTEzGgNTSU4qAlRSMgM2MzdqBRIDQktLcgUSA1NJTkIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:28:41.986Z",
+   "fetched_at": "2026-12-01T21:27:12.982Z",
    "source": "rest"
   },
   {
@@ -171,18 +153,18 @@
    "date": "2027-01-27",
    "status": "ok",
    "fare": {
-    "price": 89,
-    "price_text": "$89",
+    "price": 77,
+    "price_text": "$77",
     "airline": "Scoot",
     "stops": 0,
     "duration": "2 hr 35 min",
-    "departure_description": "6:35 PM on Wed, Jan 27",
+    "departure_description": "8:15 PM on Wed, Jan 27",
     "verdict": "typical",
     "band_low": 50,
-    "band_high": 195,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDEtMjciHwoDQktLEgoyMDI3LTAxLTI3GgNTSU4qAlRSMgM2MTFqBRIDQktLcgUSA1NJTkIBAUgBmAEC&curr=usd"
+    "band_high": 190,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDEtMjciHwoDQktLEgoyMDI3LTAxLTI3GgNTSU4qAlRSMgM2MzdqBRIDQktLcgUSA1NJTkIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:28:41.986Z",
+   "fetched_at": "2026-12-01T21:27:12.982Z",
    "source": "rest"
   },
   {
@@ -207,18 +189,18 @@
    "date": "2027-02-10",
    "status": "ok",
    "fare": {
-    "price": 129,
-    "price_text": "$129",
+    "price": 128,
+    "price_text": "$128",
     "airline": "Scoot",
     "stops": 0,
     "duration": "2 hr 35 min",
-    "departure_description": "6:35 PM on Wed, Feb 10",
+    "departure_description": "10:20 PM on Wed, Feb 10",
     "verdict": "typical",
     "band_low": 45,
     "band_high": 140,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDItMTAiHwoDQktLEgoyMDI3LTAyLTEwGgNTSU4qAlRSMgM2MTFqBRIDQktLcgUSA1NJTkIBAUgBmAEC&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDItMTAiHwoDQktLEgoyMDI3LTAyLTEwGgNTSU4qAlRSMgM2MjFqBRIDQktLcgUSA1NJTkIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:28:41.986Z",
+   "fetched_at": "2026-12-01T21:27:12.982Z",
    "source": "rest"
   },
   {
@@ -243,8 +225,8 @@
    "date": "2027-02-24",
    "status": "ok",
    "fare": {
-    "price": 89,
-    "price_text": "$89",
+    "price": 77,
+    "price_text": "$77",
     "airline": "Scoot",
     "stops": 0,
     "duration": "2 hr 35 min",
@@ -254,7 +236,7 @@
     "band_high": 140,
     "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDItMjQiHwoDQktLEgoyMDI3LTAyLTI0GgNTSU4qAlRSMgM2MjFqBRIDQktLcgUSA1NJTkIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:28:41.986Z",
+   "fetched_at": "2026-12-01T21:27:12.982Z",
    "source": "rest"
   },
   {
@@ -279,18 +261,18 @@
    "date": "2027-03-10",
    "status": "ok",
    "fare": {
-    "price": 161,
-    "price_text": "$161",
-    "airline": "Sun Phu | Quoc Airways",
-    "stops": 1,
-    "duration": "23 hr 5 min",
-    "departure_description": "1:15 PM on Wed, Mar 10",
-    "verdict": "high",
-    "band_low": 55,
+    "price": 105,
+    "price_text": "$105",
+    "airline": "Scoot",
+    "stops": 0,
+    "duration": "2 hr 35 min",
+    "departure_description": "9:15 AM on Wed, Mar 10",
+    "verdict": "typical",
+    "band_low": 50,
     "band_high": 125,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDMtMTAiHwoDQktLEgoyMDI3LTAzLTEwGgNQUUMqAjlHMgM3MDIiHwoDUFFDEgoyMDI3LTAzLTExGgNTSU4qAjlHMgM3MjlqBRIDQktLcgUSA1NJTkIBAUgBmAEC&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDMtMTAiHwoDQktLEgoyMDI3LTAzLTEwGgNTSU4qAlRSMgM2MDlqBRIDQktLcgUSA1NJTkIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:28:41.986Z",
+   "fetched_at": "2026-12-01T21:27:12.982Z",
    "source": "rest"
   },
   {
@@ -315,18 +297,18 @@
    "date": "2027-03-24",
    "status": "ok",
    "fare": {
-    "price": 83,
-    "price_text": "$83",
+    "price": 88,
+    "price_text": "$88",
     "airline": "Scoot",
     "stops": 0,
     "duration": "2 hr 35 min",
     "departure_description": "8:15 PM on Wed, Mar 24",
     "verdict": "typical",
-    "band_low": 55,
+    "band_low": 50,
     "band_high": 125,
     "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDMtMjQiHwoDQktLEgoyMDI3LTAzLTI0GgNTSU4qAlRSMgM2MzdqBRIDQktLcgUSA1NJTkIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:28:25.214Z",
+   "fetched_at": "2026-12-01T21:27:12.982Z",
    "source": "rest"
   },
   {
@@ -351,8 +333,8 @@
    "date": "2027-04-07",
    "status": "ok",
    "fare": {
-    "price": 89,
-    "price_text": "$89",
+    "price": 88,
+    "price_text": "$88",
     "airline": "Scoot",
     "stops": 0,
     "duration": "2 hr 30 min",
@@ -362,7 +344,7 @@
     "band_high": 150,
     "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDQtMDciHwoDQktLEgoyMDI3LTA0LTA3GgNTSU4qAlRSMgM2MTFqBRIDQktLcgUSA1NJTkIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:28:25.214Z",
+   "fetched_at": "2026-12-01T21:27:02.671Z",
    "source": "rest"
   },
   {
@@ -387,8 +369,8 @@
    "date": "2027-04-21",
    "status": "ok",
    "fare": {
-    "price": 89,
-    "price_text": "$89",
+    "price": 88,
+    "price_text": "$88",
     "airline": "Scoot",
     "stops": 0,
     "duration": "2 hr 30 min",
@@ -398,7 +380,7 @@
     "band_high": 150,
     "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDQtMjEiHwoDQktLEgoyMDI3LTA0LTIxGgNTSU4qAlRSMgM2MTFqBRIDQktLcgUSA1NJTkIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:28:25.214Z",
+   "fetched_at": "2026-12-01T21:27:02.671Z",
    "source": "rest"
   },
   {
@@ -417,6 +399,24 @@
     "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDQtMjgiHwoDQktLEgoyMDI3LTA0LTI4GgNTSU4qAlRSMgM2MTFqBRIDQktLcgUSA1NJTkIBAUgBmAEC&curr=usd"
    },
    "fetched_at": "2026-11-24T21:26:38.088Z",
+   "source": "rest"
+  },
+  {
+   "date": "2027-05-05",
+   "status": "ok",
+   "fare": {
+    "price": 88,
+    "price_text": "$88",
+    "airline": "Scoot",
+    "stops": 0,
+    "duration": "2 hr 30 min",
+    "departure_description": "10:55 AM on Wed, May 5",
+    "verdict": "typical",
+    "band_low": 75,
+    "band_high": 155,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDUtMDUiHwoDQktLEgoyMDI3LTA1LTA1GgNTSU4qAlRSMgM2MjVqBRIDQktLcgUSA1NJTkIBAUgBmAEC&curr=usd"
+   },
+   "fetched_at": "2026-12-01T21:27:02.671Z",
    "source": "rest"
   }
  ]

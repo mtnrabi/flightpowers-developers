@@ -6,24 +6,6 @@
  "trip": "one-way, 1 adult, economy",
  "points": [
   {
-   "date": "2026-11-25",
-   "status": "ok",
-   "fare": {
-    "price": 456,
-    "price_text": "$456",
-    "airline": "Etihad",
-    "stops": 1,
-    "duration": "19 hr 20 min",
-    "departure_description": "9:55 AM on Wed, Nov 25",
-    "verdict": "low",
-    "band_low": 485,
-    "band_high": 790,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlsSCjIwMjYtMTEtMjUiHgoDQ0RHEgoyMDI2LTExLTI1GgNBVUgqAkVZMgIzMiIfCgNBVUgSCjIwMjYtMTEtMjUaA05SVCoCRVkyAzgwMGoFEgNDREdyBRIDTlJUQgEBSAGYAQI&curr=usd"
-   },
-   "fetched_at": "2026-11-11T22:10:01.560Z",
-   "source": "claude-mcp"
-  },
-  {
    "date": "2026-12-02",
    "status": "ok",
    "fare": {
@@ -63,18 +45,18 @@
    "date": "2026-12-16",
    "status": "ok",
    "fare": {
-    "price": 679,
-    "price_text": "$679",
-    "airline": "China Southern",
+    "price": 813,
+    "price_text": "$813",
+    "airline": "Qatar Airways",
     "stops": 1,
-    "duration": "42 hr 35 min",
-    "departure_description": "10:40 AM on Wed, Dec 16",
+    "duration": "19 hr 20 min",
+    "departure_description": "8:35 AM on Wed, Dec 16",
     "verdict": "typical",
-    "band_low": 530,
-    "band_high": 900,
-    "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjYtMTItMTYiHwoDQ0RHEgoyMDI2LTEyLTE2GgNDQU4qAkNaMgMzNDgiIAoDQ0FOEgoyMDI2LTEyLTE4GgNOUlQqAkNaMgQ4MTAxagUSA0NER3IFEgNOUlRCAQFIAZgBAg&curr=usd"
+    "band_low": 550,
+    "band_high": 880,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlsSCjIwMjYtMTItMTYiHgoDQ0RHEgoyMDI2LTEyLTE2GgNET0gqAlFSMgI0MiIfCgNET0gSCjIwMjYtMTItMTYaA05SVCoCUVIyAzgwOGoFEgNDREdyBRIDTlJUQgEBSAGYAQI&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:26:32.804Z",
+   "fetched_at": "2026-12-01T21:26:06.096Z",
    "source": "rest"
   },
   {
@@ -99,18 +81,18 @@
    "date": "2026-12-30",
    "status": "ok",
    "fare": {
-    "price": 791,
-    "price_text": "$791",
-    "airline": "EVA Air",
+    "price": 776,
+    "price_text": "$776",
+    "airline": "Qatar Airways",
     "stops": 1,
-    "duration": "17 hr 35 min",
-    "departure_description": "11:20 AM on Wed, Dec 30",
+    "duration": "35 hr 55 min",
+    "departure_description": "10:00 PM on Wed, Dec 30",
     "verdict": "typical",
-    "band_low": 530,
-    "band_high": 900,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlsSCjIwMjYtMTItMzAiHgoDQ0RHEgoyMDI2LTEyLTMwGgNUUEUqAkJSMgI4OCIfCgNUUEUSCjIwMjYtMTItMzEaA05SVCoCQlIyAzE5OGoFEgNDREdyBRIDTlJUQgEBSAGYAQI&curr=usd"
+    "band_low": 550,
+    "band_high": 880,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlsSCjIwMjYtMTItMzAiHgoDQ0RHEgoyMDI2LTEyLTMwGgNET0gqAlFSMgIzOCIfCgNET0gSCjIwMjctMDEtMDEaA05SVCoCUVIyAzgwNmoFEgNDREdyBRIDTlJUQgEBSAGYAQI&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:26:32.804Z",
+   "fetched_at": "2026-12-01T21:26:06.096Z",
    "source": "rest"
   },
   {
@@ -135,18 +117,18 @@
    "date": "2027-01-13",
    "status": "ok",
    "fare": {
-    "price": 752,
-    "price_text": "$752",
-    "airline": "Turkish Airlines",
+    "price": 670,
+    "price_text": "$670",
+    "airline": "China Southern",
     "stops": 1,
-    "duration": "16 hr 15 min",
-    "departure_description": "6:55 PM on Wed, Jan 13",
-    "verdict": "high",
-    "band_low": 380,
-    "band_high": 750,
-    "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjctMDEtMTMiIAoDQ0RHEgoyMDI3LTAxLTEzGgNJU1QqAlRLMgQxODI4Ih8KA0lTVBIKMjAyNy0wMS0xNBoDTlJUKgJUSzIDMzAwagUSA0NER3IFEgNOUlRCAQFIAZgBAg&curr=usd"
+    "duration": "42 hr 35 min",
+    "departure_description": "10:40 AM on Wed, Jan 13",
+    "verdict": "typical",
+    "band_low": 375,
+    "band_high": 740,
+    "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjctMDEtMTMiHwoDQ0RHEgoyMDI3LTAxLTEzGgNDQU4qAkNaMgMzNDgiIAoDQ0FOEgoyMDI3LTAxLTE1GgNOUlQqAkNaMgQ4MTAxagUSA0NER3IFEgNOUlRCAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:26:32.804Z",
+   "fetched_at": "2026-12-01T21:26:06.096Z",
    "source": "rest"
   },
   {
@@ -171,18 +153,18 @@
    "date": "2027-01-27",
    "status": "ok",
    "fare": {
-    "price": 752,
-    "price_text": "$752",
-    "airline": "Turkish Airlines",
+    "price": 695,
+    "price_text": "$695",
+    "airline": "Etihad",
     "stops": 1,
-    "duration": "16 hr 15 min",
-    "departure_description": "6:55 PM on Wed, Jan 27",
-    "verdict": "high",
-    "band_low": 380,
-    "band_high": 750,
-    "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjctMDEtMjciIAoDQ0RHEgoyMDI3LTAxLTI3GgNJU1QqAlRLMgQxODI4Ih8KA0lTVBIKMjAyNy0wMS0yOBoDTlJUKgJUSzIDMzAwagUSA0NER3IFEgNOUlRCAQFIAZgBAg&curr=usd"
+    "duration": "17 hr 45 min",
+    "departure_description": "9:55 AM on Wed, Jan 27",
+    "verdict": "typical",
+    "band_low": 375,
+    "band_high": 740,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlsSCjIwMjctMDEtMjciHgoDQ0RHEgoyMDI3LTAxLTI3GgNBVUgqAkVZMgIzMiIfCgNBVUgSCjIwMjctMDEtMjcaA05SVCoCRVkyAzgwMGoFEgNDREdyBRIDTlJUQgEBSAGYAQI&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:26:32.804Z",
+   "fetched_at": "2026-12-01T21:26:06.096Z",
    "source": "rest"
   },
   {
@@ -207,18 +189,18 @@
    "date": "2027-02-10",
    "status": "ok",
    "fare": {
-    "price": 679,
-    "price_text": "$679",
+    "price": 670,
+    "price_text": "$670",
     "airline": "China Southern",
     "stops": 1,
     "duration": "42 hr 35 min",
     "departure_description": "10:40 AM on Wed, Feb 10",
     "verdict": "typical",
-    "band_low": 530,
-    "band_high": 770,
+    "band_low": 520,
+    "band_high": 760,
     "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjctMDItMTAiHwoDQ0RHEgoyMDI3LTAyLTEwGgNDQU4qAkNaMgMzNDgiIAoDQ0FOEgoyMDI3LTAyLTEyGgNOUlQqAkNaMgQ4MTAxagUSA0NER3IFEgNOUlRCAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:26:32.804Z",
+   "fetched_at": "2026-12-01T21:26:06.096Z",
    "source": "rest"
   },
   {
@@ -243,18 +225,18 @@
    "date": "2027-02-24",
    "status": "ok",
    "fare": {
-    "price": 751,
-    "price_text": "$751",
-    "airline": "Turkish Airlines",
+    "price": 670,
+    "price_text": "$670",
+    "airline": "China Southern",
     "stops": 1,
-    "duration": "16 hr 15 min",
-    "departure_description": "6:55 PM on Wed, Feb 24",
+    "duration": "42 hr 35 min",
+    "departure_description": "10:40 AM on Wed, Feb 24",
     "verdict": "typical",
-    "band_low": 530,
-    "band_high": 770,
-    "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjctMDItMjQiIAoDQ0RHEgoyMDI3LTAyLTI0GgNJU1QqAlRLMgQxODI4Ih8KA0lTVBIKMjAyNy0wMi0yNRoDTlJUKgJUSzIDMzAwagUSA0NER3IFEgNOUlRCAQFIAZgBAg&curr=usd"
+    "band_low": 520,
+    "band_high": 760,
+    "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjctMDItMjQiHwoDQ0RHEgoyMDI3LTAyLTI0GgNDQU4qAkNaMgMzNDgiIAoDQ0FOEgoyMDI3LTAyLTI2GgNOUlQqAkNaMgQ4MTAxagUSA0NER3IFEgNOUlRCAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:26:32.804Z",
+   "fetched_at": "2026-12-01T21:26:06.096Z",
    "source": "rest"
   },
   {
@@ -279,18 +261,18 @@
    "date": "2027-03-10",
    "status": "ok",
    "fare": {
-    "price": 679,
-    "price_text": "$679",
+    "price": 670,
+    "price_text": "$670",
     "airline": "China Southern",
     "stops": 1,
     "duration": "42 hr 35 min",
     "departure_description": "10:40 AM on Wed, Mar 10",
     "verdict": "typical",
-    "band_low": 570,
-    "band_high": 910,
+    "band_low": 560,
+    "band_high": 890,
     "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjctMDMtMTAiHwoDQ0RHEgoyMDI3LTAzLTEwGgNDQU4qAkNaMgMzNDgiIAoDQ0FOEgoyMDI3LTAzLTEyGgNOUlQqAkNaMgQ4MTAxagUSA0NER3IFEgNOUlRCAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:26:32.804Z",
+   "fetched_at": "2026-12-01T21:26:06.096Z",
    "source": "rest"
   },
   {
@@ -315,18 +297,18 @@
    "date": "2027-03-24",
    "status": "ok",
    "fare": {
-    "price": 791,
-    "price_text": "$791",
+    "price": 802,
+    "price_text": "$802",
     "airline": "EVA Air",
     "stops": 1,
     "duration": "17 hr 35 min",
     "departure_description": "11:20 AM on Wed, Mar 24",
     "verdict": "typical",
-    "band_low": 570,
-    "band_high": 910,
+    "band_low": 560,
+    "band_high": 890,
     "buy_link": "https://www.google.com/travel/flights?tfs=GlsSCjIwMjctMDMtMjQiHgoDQ0RHEgoyMDI3LTAzLTI0GgNUUEUqAkJSMgI4OCIfCgNUUEUSCjIwMjctMDMtMjUaA05SVCoCQlIyAzE5OGoFEgNDREdyBRIDTlJUQgEBSAGYAQI&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:26:30.166Z",
+   "fetched_at": "2026-12-01T21:26:06.096Z",
    "source": "rest"
   },
   {
@@ -351,18 +333,18 @@
    "date": "2027-04-07",
    "status": "ok",
    "fare": {
-    "price": 784,
-    "price_text": "$784",
-    "airline": "Qatar Airways",
+    "price": 670,
+    "price_text": "$670",
+    "airline": "China Southern",
     "stops": 1,
-    "duration": "20 hr 45 min",
-    "departure_description": "9:10 AM on Wed, Apr 7",
-    "verdict": "high",
-    "band_low": 540,
-    "band_high": 750,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlsSCjIwMjctMDQtMDciHgoDQ0RHEgoyMDI3LTA0LTA3GgNET0gqAlFSMgI0MiIfCgNET0gSCjIwMjctMDQtMDcaA05SVCoCUVIyAzgwOGoFEgNDREdyBRIDTlJUQgEBSAGYAQI&curr=usd"
+    "duration": "42 hr 30 min",
+    "departure_description": "12:10 PM on Wed, Apr 7",
+    "verdict": "typical",
+    "band_low": 530,
+    "band_high": 740,
+    "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjctMDQtMDciHwoDQ0RHEgoyMDI3LTA0LTA3GgNDQU4qAkNaMgMzNDgiIAoDQ0FOEgoyMDI3LTA0LTA5GgNOUlQqAkNaMgQ4MTAxagUSA0NER3IFEgNOUlRCAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:26:30.166Z",
+   "fetched_at": "2026-12-01T21:25:33.700Z",
    "source": "rest"
   },
   {
@@ -387,18 +369,18 @@
    "date": "2027-04-21",
    "status": "ok",
    "fare": {
-    "price": 784,
-    "price_text": "$784",
-    "airline": "Qatar Airways",
+    "price": 670,
+    "price_text": "$670",
+    "airline": "China Southern",
     "stops": 1,
-    "duration": "19 hr 45 min",
-    "departure_description": "4:25 PM on Wed, Apr 21",
-    "verdict": "high",
-    "band_low": 540,
-    "band_high": 750,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlsSCjIwMjctMDQtMjEiHgoDQ0RHEgoyMDI3LTA0LTIxGgNET0gqAlFSMgI0MCIfCgNET0gSCjIwMjctMDQtMjIaA05SVCoCUVIyAzgwNmoFEgNDREdyBRIDTlJUQgEBSAGYAQI&curr=usd"
+    "duration": "42 hr 30 min",
+    "departure_description": "12:10 PM on Wed, Apr 21",
+    "verdict": "typical",
+    "band_low": 530,
+    "band_high": 740,
+    "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjctMDQtMjEiHwoDQ0RHEgoyMDI3LTA0LTIxGgNDQU4qAkNaMgMzNDgiIAoDQ0FOEgoyMDI3LTA0LTIzGgNOUlQqAkNaMgQ4MTAxagUSA0NER3IFEgNOUlRCAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:26:30.166Z",
+   "fetched_at": "2026-12-01T21:25:33.700Z",
    "source": "rest"
   },
   {
@@ -417,6 +399,24 @@
     "buy_link": "https://www.google.com/travel/flights?tfs=GlsSCjIwMjctMDQtMjgiHgoDQ0RHEgoyMDI3LTA0LTI4GgNET0gqAlFSMgI0MiIfCgNET0gSCjIwMjctMDQtMjgaA05SVCoCUVIyAzgwOGoFEgNDREdyBRIDTlJUQgEBSAGYAQI&curr=usd"
    },
    "fetched_at": "2026-11-24T21:24:52.656Z",
+   "source": "rest"
+  },
+  {
+   "date": "2027-05-05",
+   "status": "ok",
+   "fare": {
+    "price": 670,
+    "price_text": "$670",
+    "airline": "China Southern",
+    "stops": 1,
+    "duration": "42 hr 30 min",
+    "departure_description": "12:10 PM on Wed, May 5",
+    "verdict": "typical",
+    "band_low": 500,
+    "band_high": 750,
+    "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjctMDUtMDUiHwoDQ0RHEgoyMDI3LTA1LTA1GgNDQU4qAkNaMgMzNDgiIAoDQ0FOEgoyMDI3LTA1LTA3GgNOUlQqAkNaMgQ4MTAxagUSA0NER3IFEgNOUlRCAQFIAZgBAg&curr=usd"
+   },
+   "fetched_at": "2026-12-01T21:25:33.700Z",
    "source": "rest"
   }
  ]

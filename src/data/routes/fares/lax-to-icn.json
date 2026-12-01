@@ -6,24 +6,6 @@
  "trip": "one-way, 1 adult, economy",
  "points": [
   {
-   "date": "2026-11-25",
-   "status": "ok",
-   "fare": {
-    "price": 437,
-    "price_text": "$437",
-    "airline": "Cathay Pacific",
-    "stops": 1,
-    "duration": "31 hr 5 min",
-    "departure_description": "9:20 PM on Wed, Nov 25",
-    "verdict": "typical",
-    "band_low": 435,
-    "band_high": 540,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjYtMTEtMjUiHwoDTEFYEgoyMDI2LTExLTI1GgNIS0cqAkNYMgM4ODMiHwoDSEtHEgoyMDI2LTExLTI3GgNJQ04qAkNYMgM0MTZqBRIDTEFYcgUSA0lDTkIBAUgBmAEC&curr=usd"
-   },
-   "fetched_at": "2026-11-11T22:03:12.025Z",
-   "source": "claude-mcp"
-  },
-  {
    "date": "2026-12-02",
    "status": "ok",
    "fare": {
@@ -71,10 +53,10 @@
     "departure_description": "7:25 AM on Wed, Dec 16",
     "verdict": "typical",
     "band_low": 450,
-    "band_high": 1250,
+    "band_high": 1300,
     "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjYtMTItMTYiHwoDTEFYEgoyMDI2LTEyLTE2GgNTRk8qAlVBMgMzMzYiHwoDU0ZPEgoyMDI2LTEyLTE2GgNJQ04qAlVBMgM4OTNqBRIDTEFYcgUSA0lDTkIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:24:05.095Z",
+   "fetched_at": "2026-12-01T21:24:13.420Z",
    "source": "rest"
   },
   {
@@ -99,18 +81,18 @@
    "date": "2026-12-30",
    "status": "ok",
    "fare": {
-    "price": 533,
-    "price_text": "$533",
+    "price": 512,
+    "price_text": "$512",
     "airline": "American",
     "stops": 1,
     "duration": "23 hr 10 min",
     "departure_description": "12:35 AM on Wed, Dec 30",
     "verdict": "typical",
     "band_low": 450,
-    "band_high": 1250,
+    "band_high": 1300,
     "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjYtMTItMzAiIAoDTEFYEgoyMDI2LTEyLTMwGgNERlcqAkFBMgQxNzQxIh8KA0RGVxIKMjAyNi0xMi0zMBoDSUNOKgJBQTIDMjgxagUSA0xBWHIFEgNJQ05CAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:24:05.095Z",
+   "fetched_at": "2026-12-01T21:24:13.420Z",
    "source": "rest"
   },
   {
@@ -146,7 +128,7 @@
     "band_high": 530,
     "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDEtMTMiHwoDTEFYEgoyMDI3LTAxLTEzGgNIS0cqAkNYMgM4ODUiHwoDSEtHEgoyMDI3LTAxLTE0GgNJQ04qAkNYMgM0MjZqBRIDTEFYcgUSA0lDTkIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:24:05.095Z",
+   "fetched_at": "2026-12-01T21:24:13.420Z",
    "source": "rest"
   },
   {
@@ -182,7 +164,7 @@
     "band_high": 530,
     "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDEtMjciHwoDTEFYEgoyMDI3LTAxLTI3GgNIS0cqAkNYMgM4ODUiHwoDSEtHEgoyMDI3LTAxLTI4GgNJQ04qAkNYMgM0MjZqBRIDTEFYcgUSA0lDTkIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:24:05.095Z",
+   "fetched_at": "2026-12-01T21:24:13.420Z",
    "source": "rest"
   },
   {
@@ -218,7 +200,7 @@
     "band_high": 560,
     "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDItMTAiHwoDTEFYEgoyMDI3LTAyLTEwGgNIS0cqAkNYMgM4ODUiHwoDSEtHEgoyMDI3LTAyLTExGgNJQ04qAkNYMgM0MjZqBRIDTEFYcgUSA0lDTkIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:24:05.095Z",
+   "fetched_at": "2026-12-01T21:24:13.420Z",
    "source": "rest"
   },
   {
@@ -247,14 +229,14 @@
     "price_text": "$437",
     "airline": "Cathay Pacific",
     "stops": 1,
-    "duration": "22 hr 25 min",
-    "departure_description": "9:20 PM on Wed, Feb 24",
+    "duration": "32 hr 40 min",
+    "departure_description": "11:05 AM on Wed, Feb 24",
     "verdict": "low",
     "band_low": 450,
     "band_high": 560,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDItMjQiHwoDTEFYEgoyMDI3LTAyLTI0GgNIS0cqAkNYMgM4ODMiHwoDSEtHEgoyMDI3LTAyLTI2GgNJQ04qAkNYMgM0MzRqBRIDTEFYcgUSA0lDTkIBAUgBmAEC&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDItMjQiHwoDTEFYEgoyMDI3LTAyLTI0GgNIS0cqAkNYMgM4ODUiHwoDSEtHEgoyMDI3LTAyLTI2GgNJQ04qAkNYMgM0MzRqBRIDTEFYcgUSA0lDTkIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:24:05.095Z",
+   "fetched_at": "2026-12-01T21:24:13.420Z",
    "source": "rest"
   },
   {
@@ -290,7 +272,7 @@
     "band_high": 740,
     "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDMtMTAiHwoDTEFYEgoyMDI3LTAzLTEwGgNIS0cqAkNYMgM4ODUiHwoDSEtHEgoyMDI3LTAzLTExGgNJQ04qAkNYMgM0MjZqBRIDTEFYcgUSA0lDTkIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:24:05.095Z",
+   "fetched_at": "2026-12-01T21:24:13.420Z",
    "source": "rest"
   },
   {
@@ -326,7 +308,7 @@
     "band_high": 740,
     "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDMtMjQiHwoDTEFYEgoyMDI3LTAzLTI0GgNIS0cqAkNYMgM4ODMiHwoDSEtHEgoyMDI3LTAzLTI2GgNJQ04qAkNYMgM0MzRqBRIDTEFYcgUSA0lDTkIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:24:18.620Z",
+   "fetched_at": "2026-12-01T21:24:13.420Z",
    "source": "rest"
   },
   {
@@ -362,7 +344,7 @@
     "band_high": 560,
     "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDQtMDciHwoDTEFYEgoyMDI3LTA0LTA3GgNIS0cqAkNYMgM4ODUiHwoDSEtHEgoyMDI3LTA0LTA5GgNJQ04qAkNYMgM0MzRqBRIDTEFYcgUSA0lDTkIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:24:18.620Z",
+   "fetched_at": "2026-12-01T21:23:47.475Z",
    "source": "rest"
   },
   {
@@ -398,7 +380,7 @@
     "band_high": 560,
     "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDQtMjEiHwoDTEFYEgoyMDI3LTA0LTIxGgNIS0cqAkNYMgM4ODUiHwoDSEtHEgoyMDI3LTA0LTIzGgNJQ04qAkNYMgM0MzRqBRIDTEFYcgUSA0lDTkIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:24:18.620Z",
+   "fetched_at": "2026-12-01T21:23:47.475Z",
    "source": "rest"
   },
   {
@@ -417,6 +399,24 @@
     "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDQtMjgiIAoDTEFYEgoyMDI3LTA0LTI4GgNZWUMqAldTMgQxMDIxIh4KA1lZQxIKMjAyNy0wNC0yOBoDSUNOKgJXUzICODZqBRIDTEFYcgUSA0lDTkIBAUgBmAEC&curr=usd"
    },
    "fetched_at": "2026-11-24T21:23:34.370Z",
+   "source": "rest"
+  },
+  {
+   "date": "2027-05-05",
+   "status": "ok",
+   "fare": {
+    "price": 589,
+    "price_text": "$589",
+    "airline": "Philippine Airlines",
+    "stops": 1,
+    "duration": "28 hr 15 min",
+    "departure_description": "11:00 PM on Wed, May 5",
+    "verdict": "typical",
+    "band_low": 570,
+    "band_high": 980,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDUtMDUiHwoDTEFYEgoyMDI3LTA1LTA1GgNNTkwqAlBSMgMxMDMiHwoDTU5MEgoyMDI3LTA1LTA3GgNJQ04qAlBSMgM0MDJqBRIDTEFYcgUSA0lDTkIBAUgBmAEC&curr=usd"
+   },
+   "fetched_at": "2026-12-01T21:23:47.475Z",
    "source": "rest"
   }
  ]

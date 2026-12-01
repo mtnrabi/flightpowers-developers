@@ -6,24 +6,6 @@
  "trip": "one-way, 1 adult, economy",
  "points": [
   {
-   "date": "2026-11-25",
-   "status": "ok",
-   "fare": {
-    "price": 597,
-    "price_text": "$597",
-    "airline": "Air Serbia | Operated by Airbaltic for Air Serbia",
-    "stops": 1,
-    "duration": "20 hr 40 min",
-    "departure_description": "9:05 PM on Wed, Nov 25",
-    "verdict": "typical",
-    "band_low": 425,
-    "band_high": 630,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjYtMTEtMjUiHwoDQU1TEgoyMDI2LTExLTI1GgNCRUcqAkpVMgMyNjMiHwoDQkVHEgoyMDI2LTExLTI2GgNKRksqAkpVMgM1MDBqBRIDQU1TcgUSA0pGS0IBAUgBmAEC&curr=usd"
-   },
-   "fetched_at": "2026-11-11T22:10:40.150Z",
-   "source": "claude-mcp"
-  },
-  {
    "date": "2026-12-02",
    "status": "ok",
    "fare": {
@@ -63,18 +45,18 @@
    "date": "2026-12-16",
    "status": "ok",
    "fare": {
-    "price": 553,
-    "price_text": "$553",
-    "airline": "Royal Air Maroc",
+    "price": 559,
+    "price_text": "$559",
+    "airline": "Air Europa",
     "stops": 1,
-    "duration": "30 hr 40 min",
-    "departure_description": "5:15 PM on Wed, Dec 16",
+    "duration": "12 hr 50 min",
+    "departure_description": "11:00 AM on Wed, Dec 16",
     "verdict": "typical",
-    "band_low": 425,
-    "band_high": 760,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjYtMTItMTYiHwoDQU1TEgoyMDI2LTEyLTE2GgNDTU4qAkFUMgM4NTEiHwoDQ01OEgoyMDI2LTEyLTE3GgNKRksqAkFUMgMyMDBqBRIDQU1TcgUSA0pGS0IBAUgBmAEC&curr=usd"
+    "band_low": 415,
+    "band_high": 750,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjYtMTItMTYiIAoDQU1TEgoyMDI2LTEyLTE2GgNNQUQqAlVYMgQxMDk4Ih4KA01BRBIKMjAyNi0xMi0xNhoDSkZLKgJVWDICOTFqBRIDQU1TcgUSA0pGS0IBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:27:05.853Z",
+   "fetched_at": "2026-12-01T21:26:02.305Z",
    "source": "rest"
   },
   {
@@ -99,18 +81,18 @@
    "date": "2026-12-30",
    "status": "ok",
    "fare": {
-    "price": 647,
-    "price_text": "$647",
-    "airline": "Air Serbia | Operated by Airbaltic for Air Serbia",
+    "price": 716,
+    "price_text": "$716",
+    "airline": "Royal Air Maroc",
     "stops": 1,
-    "duration": "20 hr 40 min",
-    "departure_description": "9:05 PM on Wed, Dec 30",
+    "duration": "21 hr",
+    "departure_description": "5:15 PM on Wed, Dec 30",
     "verdict": "typical",
-    "band_low": 425,
-    "band_high": 760,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjYtMTItMzAiHwoDQU1TEgoyMDI2LTEyLTMwGgNCRUcqAkpVMgMyNjMiHwoDQkVHEgoyMDI2LTEyLTMxGgNKRksqAkpVMgM1MDBqBRIDQU1TcgUSA0pGS0IBAUgBmAEC&curr=usd"
+    "band_low": 415,
+    "band_high": 750,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjYtMTItMzAiHwoDQU1TEgoyMDI2LTEyLTMwGgNDTU4qAkFUMgM4NTEiHwoDQ01OEgoyMDI2LTEyLTMxGgNKRksqAkFUMgMyMDJqBRIDQU1TcgUSA0pGS0IBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:27:05.853Z",
+   "fetched_at": "2026-12-01T21:26:02.305Z",
    "source": "rest"
   },
   {
@@ -135,18 +117,18 @@
    "date": "2027-01-13",
    "status": "ok",
    "fare": {
-    "price": 453,
-    "price_text": "$453",
+    "price": 354,
+    "price_text": "$354",
     "airline": "Tap Air Portugal",
     "stops": 1,
-    "duration": "36 hr 25 min",
-    "departure_description": "1:40 PM on Wed, Jan 13",
-    "verdict": "typical",
-    "band_low": 395,
-    "band_high": 950,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDEtMTMiHwoDQU1TEgoyMDI3LTAxLTEzGgNMSVMqAlRQMgM2NjkiHwoDTElTEgoyMDI3LTAxLTE0GgNKRksqAlRQMgMyMDlqBRIDQU1TcgUSA0pGS0IBAUgBmAEC&curr=usd"
+    "duration": "19 hr 5 min",
+    "departure_description": "7:00 AM on Wed, Jan 13",
+    "verdict": "low",
+    "band_low": 400,
+    "band_high": 920,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDEtMTMiHwoDQU1TEgoyMDI3LTAxLTEzGgNMSVMqAlRQMgM2NzUiHwoDTElTEgoyMDI3LTAxLTEzGgNKRksqAlRQMgMyMDlqBRIDQU1TcgUSA0pGS0IBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:27:05.853Z",
+   "fetched_at": "2026-12-01T21:26:02.305Z",
    "source": "rest"
   },
   {
@@ -171,18 +153,18 @@
    "date": "2027-01-27",
    "status": "ok",
    "fare": {
-    "price": 469,
-    "price_text": "$469",
+    "price": 463,
+    "price_text": "$463",
     "airline": "Aer Lingus",
     "stops": 1,
     "duration": "11 hr 59 min",
     "departure_description": "1:30 PM on Wed, Jan 27",
     "verdict": "typical",
-    "band_low": 395,
-    "band_high": 950,
+    "band_low": 400,
+    "band_high": 920,
     "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDEtMjciHwoDQU1TEgoyMDI3LTAxLTI3GgNEVUIqAkVJMgM2MDUiHwoDRFVCEgoyMDI3LTAxLTI3GgNKRksqAkVJMgMxMDdqBRIDQU1TcgUSA0pGS0IBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:27:05.853Z",
+   "fetched_at": "2026-12-01T21:26:02.305Z",
    "source": "rest"
   },
   {
@@ -207,18 +189,18 @@
    "date": "2027-02-10",
    "status": "ok",
    "fare": {
-    "price": 469,
-    "price_text": "$469",
-    "airline": "Aer Lingus",
+    "price": 354,
+    "price_text": "$354",
+    "airline": "Tap Air Portugal",
     "stops": 1,
-    "duration": "11 hr 59 min",
-    "departure_description": "1:30 PM on Wed, Feb 10",
-    "verdict": "typical",
-    "band_low": 370,
-    "band_high": 600,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDItMTAiHwoDQU1TEgoyMDI3LTAyLTEwGgNEVUIqAkVJMgM2MDUiHwoDRFVCEgoyMDI3LTAyLTEwGgNKRksqAkVJMgMxMDdqBRIDQU1TcgUSA0pGS0IBAUgBmAEC&curr=usd"
+    "duration": "19 hr 5 min",
+    "departure_description": "7:00 AM on Wed, Feb 10",
+    "verdict": "low",
+    "band_low": 365,
+    "band_high": 590,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDItMTAiHwoDQU1TEgoyMDI3LTAyLTEwGgNMSVMqAlRQMgM2NzUiHwoDTElTEgoyMDI3LTAyLTEwGgNKRksqAlRQMgMyMDlqBRIDQU1TcgUSA0pGS0IBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:27:05.853Z",
+   "fetched_at": "2026-12-01T21:26:02.305Z",
    "source": "rest"
   },
   {
@@ -243,18 +225,18 @@
    "date": "2027-02-24",
    "status": "ok",
    "fare": {
-    "price": 453,
-    "price_text": "$453",
+    "price": 316,
+    "price_text": "$316",
     "airline": "Tap Air Portugal",
     "stops": 1,
     "duration": "36 hr 25 min",
     "departure_description": "1:40 PM on Wed, Feb 24",
-    "verdict": "typical",
-    "band_low": 370,
-    "band_high": 600,
+    "verdict": "low",
+    "band_low": 365,
+    "band_high": 590,
     "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDItMjQiHwoDQU1TEgoyMDI3LTAyLTI0GgNMSVMqAlRQMgM2NjkiHwoDTElTEgoyMDI3LTAyLTI1GgNKRksqAlRQMgMyMDlqBRIDQU1TcgUSA0pGS0IBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:27:05.853Z",
+   "fetched_at": "2026-12-01T21:26:02.305Z",
    "source": "rest"
   },
   {
@@ -279,18 +261,18 @@
    "date": "2027-03-10",
    "status": "ok",
    "fare": {
-    "price": 453,
-    "price_text": "$453",
+    "price": 316,
+    "price_text": "$316",
     "airline": "Tap Air Portugal",
     "stops": 1,
     "duration": "43 hr 5 min",
     "departure_description": "7:00 AM on Wed, Mar 10",
-    "verdict": "typical",
-    "band_low": 405,
-    "band_high": 630,
+    "verdict": "low",
+    "band_low": 400,
+    "band_high": 620,
     "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDMtMTAiHwoDQU1TEgoyMDI3LTAzLTEwGgNMSVMqAlRQMgM2NzUiHwoDTElTEgoyMDI3LTAzLTExGgNKRksqAlRQMgMyMDlqBRIDQU1TcgUSA0pGS0IBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:27:05.853Z",
+   "fetched_at": "2026-12-01T21:26:02.305Z",
    "source": "rest"
   },
   {
@@ -315,18 +297,18 @@
    "date": "2027-03-24",
    "status": "ok",
    "fare": {
-    "price": 469,
-    "price_text": "$469",
+    "price": 463,
+    "price_text": "$463",
     "airline": "Aer Lingus",
     "stops": 1,
     "duration": "11 hr 59 min",
     "departure_description": "1:30 PM on Wed, Mar 24",
     "verdict": "typical",
-    "band_low": 405,
-    "band_high": 630,
+    "band_low": 400,
+    "band_high": 620,
     "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDMtMjQiHwoDQU1TEgoyMDI3LTAzLTI0GgNEVUIqAkVJMgM2MDUiHwoDRFVCEgoyMDI3LTAzLTI0GgNKRksqAkVJMgMxMDdqBRIDQU1TcgUSA0pGS0IBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:26:54.930Z",
+   "fetched_at": "2026-12-01T21:26:02.305Z",
    "source": "rest"
   },
   {
@@ -351,18 +333,18 @@
    "date": "2027-04-07",
    "status": "ok",
    "fare": {
-    "price": 469,
-    "price_text": "$469",
-    "airline": "Aer Lingus",
+    "price": 353,
+    "price_text": "$353",
+    "airline": "Tap Air Portugal",
     "stops": 1,
-    "duration": "15 hr 40 min",
-    "departure_description": "9:35 AM on Wed, Apr 7",
-    "verdict": "typical",
-    "band_low": 420,
-    "band_high": 660,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDQtMDciHwoDQU1TEgoyMDI3LTA0LTA3GgNEVUIqAkVJMgM2MDMiHwoDRFVCEgoyMDI3LTA0LTA3GgNKRksqAkVJMgMxMDdqBRIDQU1TcgUSA0pGS0IBAUgBmAEC&curr=usd"
+    "duration": "12 hr 15 min",
+    "departure_description": "1:50 PM on Wed, Apr 7",
+    "verdict": "low",
+    "band_low": 415,
+    "band_high": 650,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDQtMDciHwoDQU1TEgoyMDI3LTA0LTA3GgNMSVMqAlRQMgM2NjkiHwoDTElTEgoyMDI3LTA0LTA3GgNKRksqAlRQMgMyMDlqBRIDQU1TcgUSA0pGS0IBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:26:54.930Z",
+   "fetched_at": "2026-12-01T21:25:58.392Z",
    "source": "rest"
   },
   {
@@ -387,18 +369,18 @@
    "date": "2027-04-21",
    "status": "ok",
    "fare": {
-    "price": 469,
-    "price_text": "$469",
-    "airline": "Aer Lingus",
+    "price": 353,
+    "price_text": "$353",
+    "airline": "Tap Air Portugal",
     "stops": 1,
-    "duration": "15 hr 40 min",
-    "departure_description": "9:35 AM on Wed, Apr 21",
-    "verdict": "typical",
-    "band_low": 420,
-    "band_high": 660,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDQtMjEiHwoDQU1TEgoyMDI3LTA0LTIxGgNEVUIqAkVJMgM2MDMiHwoDRFVCEgoyMDI3LTA0LTIxGgNKRksqAkVJMgMxMDdqBRIDQU1TcgUSA0pGS0IBAUgBmAEC&curr=usd"
+    "duration": "12 hr 15 min",
+    "departure_description": "1:50 PM on Wed, Apr 21",
+    "verdict": "low",
+    "band_low": 415,
+    "band_high": 650,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDQtMjEiHwoDQU1TEgoyMDI3LTA0LTIxGgNMSVMqAlRQMgM2NjkiHwoDTElTEgoyMDI3LTA0LTIxGgNKRksqAlRQMgMyMDlqBRIDQU1TcgUSA0pGS0IBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:26:54.930Z",
+   "fetched_at": "2026-12-01T21:25:58.392Z",
    "source": "rest"
   },
   {
@@ -417,6 +399,24 @@
     "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDQtMjgiHwoDQU1TEgoyMDI3LTA0LTI4GgNEVUIqAkVJMgM2MDUiHwoDRFVCEgoyMDI3LTA0LTI4GgNKRksqAkVJMgMxMDdqBRIDQU1TcgUSA0pGS0IBAUgBmAEC&curr=usd"
    },
    "fetched_at": "2026-11-24T21:25:13.483Z",
+   "source": "rest"
+  },
+  {
+   "date": "2027-05-05",
+   "status": "ok",
+   "fare": {
+    "price": 353,
+    "price_text": "$353",
+    "airline": "Tap Air Portugal",
+    "stops": 1,
+    "duration": "12 hr 15 min",
+    "departure_description": "1:50 PM on Wed, May 5",
+    "verdict": "low",
+    "band_low": 410,
+    "band_high": 560,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDUtMDUiHwoDQU1TEgoyMDI3LTA1LTA1GgNMSVMqAlRQMgM2NjkiHwoDTElTEgoyMDI3LTA1LTA1GgNKRksqAlRQMgMyMDlqBRIDQU1TcgUSA0pGS0IBAUgBmAEC&curr=usd"
+   },
+   "fetched_at": "2026-12-01T21:25:58.392Z",
    "source": "rest"
   }
  ]

@@ -6,24 +6,6 @@
  "trip": "one-way, 1 adult, economy",
  "points": [
   {
-   "date": "2026-11-25",
-   "status": "ok",
-   "fare": {
-    "price": 504,
-    "price_text": "$504",
-    "airline": "Qantas | Alaska, American",
-    "stops": 0,
-    "duration": "15 hr",
-    "departure_description": "8:25 PM on Wed, Nov 25",
-    "verdict": "typical",
-    "band_low": 500,
-    "band_high": 580,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjoSCjIwMjYtMTEtMjUiHgoDTEFYEgoyMDI2LTExLTI1GgNTWUQqAlFGMgIxMmoFEgNMQVhyBRIDU1lEQgEBSAGYAQI&curr=usd"
-   },
-   "fetched_at": "2026-11-11T22:03:12.025Z",
-   "source": "claude-mcp"
-  },
-  {
    "date": "2026-12-02",
    "status": "ok",
    "fare": {
@@ -63,18 +45,18 @@
    "date": "2026-12-16",
    "status": "ok",
    "fare": {
-    "price": 979,
-    "price_text": "$979",
+    "price": 1183,
+    "price_text": "$1183",
     "airline": "Alaska | Operated by Alaska as Hawaiian Airlines, Alaska as Hawaiian Airlines",
     "stops": 1,
     "duration": "17 hr 45 min",
     "departure_description": "7:00 AM on Wed, Dec 16",
-    "verdict": "typical",
-    "band_low": 445,
+    "verdict": "high",
+    "band_low": 500,
     "band_high": 1100,
     "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjYtMTItMTYiHwoDTEFYEgoyMDI2LTEyLTE2GgNITkwqAkFTMgM4MDEiHwoDSE5MEgoyMDI2LTEyLTE2GgNTWUQqAkFTMgM4NTFqBRIDTEFYcgUSA1NZREIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:24:05.095Z",
+   "fetched_at": "2026-12-01T21:24:13.420Z",
    "source": "rest"
   },
   {
@@ -106,11 +88,11 @@
     "duration": "15 hr",
     "departure_description": "8:25 PM on Wed, Dec 30",
     "verdict": "typical",
-    "band_low": 445,
+    "band_low": 500,
     "band_high": 1100,
     "buy_link": "https://www.google.com/travel/flights?tfs=GjoSCjIwMjYtMTItMzAiHgoDTEFYEgoyMDI2LTEyLTMwGgNTWUQqAlFGMgIxMmoFEgNMQVhyBRIDU1lEQgEBSAGYAQI&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:24:05.095Z",
+   "fetched_at": "2026-12-01T21:24:13.420Z",
    "source": "rest"
   },
   {
@@ -135,18 +117,18 @@
    "date": "2027-01-13",
    "status": "ok",
    "fare": {
-    "price": 503,
-    "price_text": "$503",
-    "airline": "Qantas | Alaska, American",
-    "stops": 0,
-    "duration": "15 hr",
-    "departure_description": "8:25 PM on Wed, Jan 13",
-    "verdict": "typical",
-    "band_low": 420,
-    "band_high": 760,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjoSCjIwMjctMDEtMTMiHgoDTEFYEgoyMDI3LTAxLTEzGgNTWUQqAlFGMgIxMmoFEgNMQVhyBRIDU1lEQgEBSAGYAQI&curr=usd"
+    "price": 1061,
+    "price_text": "$1061",
+    "airline": "Alaska | Operated by Alaska as Hawaiian Airlines",
+    "stops": 1,
+    "duration": "35 hr 18 min",
+    "departure_description": "1:27 PM on Wed, Jan 13",
+    "verdict": "high",
+    "band_low": 425,
+    "band_high": 950,
+    "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjctMDEtMTMiIAoDTEFYEgoyMDI3LTAxLTEzGgNITkwqAkFTMgQxNDAxIh8KA0hOTBIKMjAyNy0wMS0xNBoDU1lEKgJBUzIDODUxagUSA0xBWHIFEgNTWURCAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:24:05.095Z",
+   "fetched_at": "2026-12-01T21:24:13.420Z",
    "source": "rest"
   },
   {
@@ -171,18 +153,18 @@
    "date": "2027-01-27",
    "status": "ok",
    "fare": {
-    "price": 520,
-    "price_text": "$520",
-    "airline": "United",
+    "price": 518,
+    "price_text": "$518",
+    "airline": "Qantas | American, Alaska",
     "stops": 0,
-    "duration": "15 hr 25 min",
-    "departure_description": "10:40 PM on Wed, Jan 27",
+    "duration": "15 hr",
+    "departure_description": "8:25 PM on Wed, Jan 27",
     "verdict": "typical",
-    "band_low": 420,
-    "band_high": 760,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDEtMjciHwoDTEFYEgoyMDI3LTAxLTI3GgNTWUQqAlVBMgM4MzlqBRIDTEFYcgUSA1NZREIBAUgBmAEC&curr=usd"
+    "band_low": 425,
+    "band_high": 950,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjoSCjIwMjctMDEtMjciHgoDTEFYEgoyMDI3LTAxLTI3GgNTWUQqAlFGMgIxMmoFEgNMQVhyBRIDU1lEQgEBSAGYAQI&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:24:05.095Z",
+   "fetched_at": "2026-12-01T21:24:13.420Z",
    "source": "rest"
   },
   {
@@ -207,18 +189,18 @@
    "date": "2027-02-10",
    "status": "ok",
    "fare": {
-    "price": 517,
-    "price_text": "$517",
-    "airline": "American | Qantas, Alaska",
+    "price": 518,
+    "price_text": "$518",
+    "airline": "Qantas | American, Alaska",
     "stops": 0,
-    "duration": "15 hr 20 min",
-    "departure_description": "10:40 PM on Wed, Feb 10",
+    "duration": "15 hr",
+    "departure_description": "8:25 PM on Wed, Feb 10",
     "verdict": "high",
     "band_low": 405,
     "band_high": 440,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjoSCjIwMjctMDItMTAiHgoDTEFYEgoyMDI3LTAyLTEwGgNTWUQqAkFBMgI3M2oFEgNMQVhyBRIDU1lEQgEBSAGYAQI&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjoSCjIwMjctMDItMTAiHgoDTEFYEgoyMDI3LTAyLTEwGgNTWUQqAlFGMgIxMmoFEgNMQVhyBRIDU1lEQgEBSAGYAQI&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:24:05.095Z",
+   "fetched_at": "2026-12-01T21:24:13.420Z",
    "source": "rest"
   },
   {
@@ -243,18 +225,18 @@
    "date": "2027-02-24",
    "status": "ok",
    "fare": {
-    "price": 441,
-    "price_text": "$441",
-    "airline": "ANAOperated by Air Japan",
-    "stops": 1,
-    "duration": "23 hr 45 min",
-    "departure_description": "3:45 PM on Wed, Feb 24",
+    "price": 503,
+    "price_text": "$503",
+    "airline": "Qantas | Alaska, American",
+    "stops": 0,
+    "duration": "15 hr",
+    "departure_description": "8:25 PM on Wed, Feb 24",
     "verdict": "high",
     "band_low": 405,
     "band_high": 440,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDItMjQiHwoDTEFYEgoyMDI3LTAyLTI0GgNITkQqAk5IMgMxMjUiHwoDSE5EEgoyMDI3LTAyLTI1GgNTWUQqAk5IMgM4NzlqBRIDTEFYcgUSA1NZREIBAUgBmAEC&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjoSCjIwMjctMDItMjQiHgoDTEFYEgoyMDI3LTAyLTI0GgNTWUQqAlFGMgIxMmoFEgNMQVhyBRIDU1lEQgEBSAGYAQI&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:24:05.095Z",
+   "fetched_at": "2026-12-01T21:24:13.420Z",
    "source": "rest"
   },
   {
@@ -290,7 +272,7 @@
     "band_high": 540,
     "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDMtMTAiHwoDTEFYEgoyMDI3LTAzLTEwGgNITkQqAk5IMgMxMjUiHwoDSE5EEgoyMDI3LTAzLTExGgNTWUQqAk5IMgM4NzlqBRIDTEFYcgUSA1NZREIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:24:05.095Z",
+   "fetched_at": "2026-12-01T21:24:13.420Z",
    "source": "rest"
   },
   {
@@ -315,8 +297,8 @@
    "date": "2027-03-24",
    "status": "ok",
    "fare": {
-    "price": 492,
-    "price_text": "$492",
+    "price": 491,
+    "price_text": "$491",
     "airline": "Philippine Airlines",
     "stops": 1,
     "duration": "27 hr 40 min",
@@ -326,7 +308,7 @@
     "band_high": 540,
     "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDMtMjQiHwoDTEFYEgoyMDI3LTAzLTI0GgNNTkwqAlBSMgMxMTMiHwoDTU5MEgoyMDI3LTAzLTI1GgNTWUQqAlBSMgMyMTFqBRIDTEFYcgUSA1NZREIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:24:18.620Z",
+   "fetched_at": "2026-12-01T21:24:13.420Z",
    "source": "rest"
   },
   {
@@ -362,7 +344,7 @@
     "band_high": 550,
     "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDQtMDciHwoDTEFYEgoyMDI3LTA0LTA3GgNITkQqAk5IMgMxMjUiHwoDSE5EEgoyMDI3LTA0LTA4GgNTWUQqAk5IMgM4NzlqBRIDTEFYcgUSA1NZREIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:24:18.620Z",
+   "fetched_at": "2026-12-01T21:23:47.475Z",
    "source": "rest"
   },
   {
@@ -398,7 +380,7 @@
     "band_high": 550,
     "buy_link": "https://www.google.com/travel/flights?tfs=GjoSCjIwMjctMDQtMjEiHgoDTEFYEgoyMDI3LTA0LTIxGgNTWUQqAlFGMgIxMmoFEgNMQVhyBRIDU1lEQgEBSAGYAQI&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:24:18.620Z",
+   "fetched_at": "2026-12-01T21:23:47.475Z",
    "source": "rest"
   },
   {
@@ -417,6 +399,24 @@
     "buy_link": "https://www.google.com/travel/flights?tfs=GjoSCjIwMjctMDQtMjgiHgoDTEFYEgoyMDI3LTA0LTI4GgNTWUQqAlFGMgIxMmoFEgNMQVhyBRIDU1lEQgEBSAGYAQI&curr=usd"
    },
    "fetched_at": "2026-11-24T21:23:34.370Z",
+   "source": "rest"
+  },
+  {
+   "date": "2027-05-05",
+   "status": "ok",
+   "fare": {
+    "price": 499,
+    "price_text": "$499",
+    "airline": "Qantas | Alaska, American",
+    "stops": 0,
+    "duration": "15 hr",
+    "departure_description": "10:30 PM on Wed, May 5",
+    "verdict": "typical",
+    "band_low": 415,
+    "band_high": 570,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjoSCjIwMjctMDUtMDUiHgoDTEFYEgoyMDI3LTA1LTA1GgNTWUQqAlFGMgIxMmoFEgNMQVhyBRIDU1lEQgEBSAGYAQI&curr=usd"
+   },
+   "fetched_at": "2026-12-01T21:23:47.475Z",
    "source": "rest"
   }
  ]

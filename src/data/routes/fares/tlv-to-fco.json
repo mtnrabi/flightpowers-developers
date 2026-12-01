@@ -6,24 +6,6 @@
  "trip": "one-way, 1 adult, economy",
  "points": [
   {
-   "date": "2026-11-25",
-   "status": "ok",
-   "fare": {
-    "price": 85,
-    "price_text": "$85",
-    "airline": "Wizz Air",
-    "stops": 0,
-    "duration": "3 hr 55 min",
-    "departure_description": "7:35 PM on Wed, Nov 25",
-    "verdict": "high",
-    "band_low": 60,
-    "band_high": 80,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjwSCjIwMjYtMTEtMjUiIAoDVExWEgoyMDI2LTExLTI1GgNGQ08qAlc0MgQ2MDQ0agUSA1RMVnIFEgNGQ09CAQFIAZgBAg&curr=usd"
-   },
-   "fetched_at": "2026-11-11T22:13:17.044Z",
-   "source": "claude-mcp"
-  },
-  {
    "date": "2026-12-02",
    "status": "ok",
    "fare": {
@@ -63,18 +45,18 @@
    "date": "2026-12-16",
    "status": "ok",
    "fare": {
-    "price": 122,
-    "price_text": "$122",
-    "airline": "Wizz Air",
-    "stops": 0,
-    "duration": "3 hr 55 min",
-    "departure_description": "7:35 PM on Wed, Dec 16",
-    "verdict": "typical",
+    "price": 185,
+    "price_text": "$185",
+    "airline": "SKY express",
+    "stops": 1,
+    "duration": "13 hr 30 min",
+    "departure_description": "11:30 PM on Wed, Dec 16",
+    "verdict": "high",
     "band_low": 60,
     "band_high": 170,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjwSCjIwMjYtMTItMTYiIAoDVExWEgoyMDI2LTEyLTE2GgNGQ08qAlc0MgQ2MDQ0agUSA1RMVnIFEgNGQ09CAQFIAZgBAg&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjYtMTItMTYiHwoDVExWEgoyMDI2LTEyLTE2GgNBVEgqAkdRMgM3MjEiHwoDQVRIEgoyMDI2LTEyLTE3GgNGQ08qAkdRMgM4MjBqBRIDVExWcgUSA0ZDT0IBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:28:06.595Z",
+   "fetched_at": "2026-12-01T21:26:43.109Z",
    "source": "rest"
   },
   {
@@ -99,8 +81,8 @@
    "date": "2026-12-30",
    "status": "ok",
    "fare": {
-    "price": 84,
-    "price_text": "$84",
+    "price": 98,
+    "price_text": "$98",
     "airline": "Wizz Air",
     "stops": 0,
     "duration": "3 hr 55 min",
@@ -110,7 +92,7 @@
     "band_high": 170,
     "buy_link": "https://www.google.com/travel/flights?tfs=GjwSCjIwMjYtMTItMzAiIAoDVExWEgoyMDI2LTEyLTMwGgNGQ08qAlc0MgQ2MDQ0agUSA1RMVnIFEgNGQ09CAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:28:06.595Z",
+   "fetched_at": "2026-12-01T21:26:43.109Z",
    "source": "rest"
   },
   {
@@ -135,18 +117,18 @@
    "date": "2027-01-13",
    "status": "ok",
    "fare": {
-    "price": 67,
-    "price_text": "$67",
+    "price": 61,
+    "price_text": "$61",
     "airline": "Wizz Air",
     "stops": 0,
     "duration": "3 hr 55 min",
-    "departure_description": "11:05 AM on Wed, Jan 13",
+    "departure_description": "7:35 PM on Wed, Jan 13",
     "verdict": "typical",
     "band_low": 60,
-    "band_high": 125,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjwSCjIwMjctMDEtMTMiIAoDVExWEgoyMDI3LTAxLTEzGgNGQ08qAlc0MgQ2MDQyagUSA1RMVnIFEgNGQ09CAQFIAZgBAg&curr=usd"
+    "band_high": 115,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjwSCjIwMjctMDEtMTMiIAoDVExWEgoyMDI3LTAxLTEzGgNGQ08qAlc0MgQ2MDQ0agUSA1RMVnIFEgNGQ09CAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:28:06.595Z",
+   "fetched_at": "2026-12-01T21:26:43.109Z",
    "source": "rest"
   },
   {
@@ -171,18 +153,18 @@
    "date": "2027-01-27",
    "status": "ok",
    "fare": {
-    "price": 62,
-    "price_text": "$62",
+    "price": 61,
+    "price_text": "$61",
     "airline": "Wizz Air",
     "stops": 0,
     "duration": "3 hr 55 min",
     "departure_description": "7:35 PM on Wed, Jan 27",
     "verdict": "typical",
     "band_low": 60,
-    "band_high": 125,
+    "band_high": 115,
     "buy_link": "https://www.google.com/travel/flights?tfs=GjwSCjIwMjctMDEtMjciIAoDVExWEgoyMDI3LTAxLTI3GgNGQ08qAlc0MgQ2MDQ0agUSA1RMVnIFEgNGQ09CAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:28:06.595Z",
+   "fetched_at": "2026-12-01T21:26:43.109Z",
    "source": "rest"
   },
   {
@@ -207,18 +189,18 @@
    "date": "2027-02-10",
    "status": "ok",
    "fare": {
-    "price": 67,
-    "price_text": "$67",
+    "price": 72,
+    "price_text": "$72",
     "airline": "Wizz Air",
     "stops": 0,
     "duration": "3 hr 55 min",
-    "departure_description": "11:05 AM on Wed, Feb 10",
+    "departure_description": "7:35 PM on Wed, Feb 10",
     "verdict": "typical",
     "band_low": 55,
     "band_high": 130,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjwSCjIwMjctMDItMTAiIAoDVExWEgoyMDI3LTAyLTEwGgNGQ08qAlc0MgQ2MDQyagUSA1RMVnIFEgNGQ09CAQFIAZgBAg&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjwSCjIwMjctMDItMTAiIAoDVExWEgoyMDI3LTAyLTEwGgNGQ08qAlc0MgQ2MDQ0agUSA1RMVnIFEgNGQ09CAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:28:06.595Z",
+   "fetched_at": "2026-12-01T21:26:43.109Z",
    "source": "rest"
   },
   {
@@ -243,8 +225,8 @@
    "date": "2027-02-24",
    "status": "ok",
    "fare": {
-    "price": 73,
-    "price_text": "$73",
+    "price": 66,
+    "price_text": "$66",
     "airline": "Wizz Air",
     "stops": 0,
     "duration": "3 hr 55 min",
@@ -254,7 +236,7 @@
     "band_high": 130,
     "buy_link": "https://www.google.com/travel/flights?tfs=GjwSCjIwMjctMDItMjQiIAoDVExWEgoyMDI3LTAyLTI0GgNGQ08qAlc0MgQ2MDQ0agUSA1RMVnIFEgNGQ09CAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:28:06.595Z",
+   "fetched_at": "2026-12-01T21:26:43.109Z",
    "source": "rest"
   },
   {
@@ -279,8 +261,8 @@
    "date": "2027-03-10",
    "status": "ok",
    "fare": {
-    "price": 67,
-    "price_text": "$67",
+    "price": 66,
+    "price_text": "$66",
     "airline": "Wizz Air",
     "stops": 0,
     "duration": "3 hr 55 min",
@@ -290,7 +272,7 @@
     "band_high": 185,
     "buy_link": "https://www.google.com/travel/flights?tfs=GjwSCjIwMjctMDMtMTAiIAoDVExWEgoyMDI3LTAzLTEwGgNGQ08qAlc0MgQ2MDQ0agUSA1RMVnIFEgNGQ09CAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:28:06.595Z",
+   "fetched_at": "2026-12-01T21:26:43.109Z",
    "source": "rest"
   },
   {
@@ -315,8 +297,8 @@
    "date": "2027-03-24",
    "status": "ok",
    "fare": {
-    "price": 62,
-    "price_text": "$62",
+    "price": 83,
+    "price_text": "$83",
     "airline": "Wizz Air",
     "stops": 0,
     "duration": "3 hr 55 min",
@@ -326,7 +308,7 @@
     "band_high": 185,
     "buy_link": "https://www.google.com/travel/flights?tfs=GjwSCjIwMjctMDMtMjQiIAoDVExWEgoyMDI3LTAzLTI0GgNGQ08qAlc0MgQ2MDQ0agUSA1RMVnIFEgNGQ09CAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:27:26.610Z",
+   "fetched_at": "2026-12-01T21:26:43.109Z",
    "source": "rest"
   },
   {
@@ -351,18 +333,18 @@
    "date": "2027-04-07",
    "status": "ok",
    "fare": {
-    "price": 135,
-    "price_text": "$135",
-    "airline": "Israir Airlines",
+    "price": 98,
+    "price_text": "$98",
+    "airline": "Wizz Air",
     "stops": 0,
-    "duration": "3 hr 45 min",
-    "departure_description": "6:15 PM on Wed, Apr 7",
+    "duration": "3 hr 50 min",
+    "departure_description": "7:40 PM on Wed, Apr 7",
     "verdict": "typical",
     "band_low": 60,
     "band_high": 295,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDQtMDciHwoDVExWEgoyMDI3LTA0LTA3GgNGQ08qAjZIMgMzNDlqBRIDVExWcgUSA0ZDT0IBAUgBmAEC&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjwSCjIwMjctMDQtMDciIAoDVExWEgoyMDI3LTA0LTA3GgNGQ08qAlc0MgQ2MDM0agUSA1RMVnIFEgNGQ09CAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:27:26.610Z",
+   "fetched_at": "2026-12-01T21:26:37.925Z",
    "source": "rest"
   },
   {
@@ -387,18 +369,18 @@
    "date": "2027-04-21",
    "status": "ok",
    "fare": {
-    "price": 199,
-    "price_text": "$199",
-    "airline": "Wizz Air",
-    "stops": 0,
-    "duration": "3 hr 50 min",
-    "departure_description": "9:55 PM on Wed, Apr 21",
+    "price": 221,
+    "price_text": "$221",
+    "airline": "SKY express",
+    "stops": 1,
+    "duration": "13 hr 30 min",
+    "departure_description": "11:30 PM on Wed, Apr 21",
     "verdict": "typical",
     "band_low": 60,
     "band_high": 295,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjwSCjIwMjctMDQtMjEiIAoDVExWEgoyMDI3LTA0LTIxGgNGQ08qAlc0MgQ2MDM2agUSA1RMVnIFEgNGQ09CAQFIAZgBAg&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDQtMjEiHwoDVExWEgoyMDI3LTA0LTIxGgNBVEgqAkdRMgM3MjEiHwoDQVRIEgoyMDI3LTA0LTIyGgNGQ08qAkdRMgM4MjBqBRIDVExWcgUSA0ZDT0IBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:27:26.610Z",
+   "fetched_at": "2026-12-01T21:26:37.925Z",
    "source": "rest"
   },
   {
@@ -417,6 +399,24 @@
     "buy_link": "https://www.google.com/travel/flights?tfs=GjwSCjIwMjctMDQtMjgiIAoDVExWEgoyMDI3LTA0LTI4GgNGQ08qAlc0MgQ2MDM0agUSA1RMVnIFEgNGQ09CAQFIAZgBAg&curr=usd"
    },
    "fetched_at": "2026-11-24T21:25:43.676Z",
+   "source": "rest"
+  },
+  {
+   "date": "2027-05-05",
+   "status": "ok",
+   "fare": {
+    "price": 159,
+    "price_text": "$159",
+    "airline": "TAROM",
+    "stops": 1,
+    "duration": "12 hr 40 min",
+    "departure_description": "12:20 AM on Wed, May 5",
+    "verdict": "typical",
+    "band_low": 65,
+    "band_high": 235,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDUtMDUiHwoDVExWEgoyMDI3LTA1LTA1GgNPVFAqAlJPMgMxNTYiHwoDT1RQEgoyMDI3LTA1LTA1GgNGQ08qAlJPMgM0MDNqBRIDVExWcgUSA0ZDT0IBAUgBmAEC&curr=usd"
+   },
+   "fetched_at": "2026-12-01T21:26:37.925Z",
    "source": "rest"
   }
  ]

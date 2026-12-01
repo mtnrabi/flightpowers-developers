@@ -6,24 +6,6 @@
  "trip": "one-way, 1 adult, economy",
  "points": [
   {
-   "date": "2026-11-25",
-   "status": "ok",
-   "fare": {
-    "price": 467,
-    "price_text": "$467",
-    "airline": "United | Virgin Australia",
-    "stops": 0,
-    "duration": "13 hr 45 min",
-    "departure_description": "11:20 AM on Wed, Nov 25",
-    "verdict": "typical",
-    "band_low": 360,
-    "band_high": 600,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjYtMTEtMjUiHwoDU1lEEgoyMDI2LTExLTI1GgNMQVgqAlVBMgM4NDJqBRIDU1lEcgUSA0xBWEIBAUgBmAEC&curr=usd"
-   },
-   "fetched_at": "2026-11-11T22:16:53.686Z",
-   "source": "claude-mcp"
-  },
-  {
    "date": "2026-12-02",
    "status": "ok",
    "fare": {
@@ -63,18 +45,18 @@
    "date": "2026-12-16",
    "status": "ok",
    "fare": {
-    "price": 953,
-    "price_text": "$953",
+    "price": 1125,
+    "price_text": "$1125",
     "airline": "Delta",
     "stops": 0,
     "duration": "13 hr 55 min",
     "departure_description": "10:40 AM on Wed, Dec 16",
-    "verdict": "typical",
-    "band_low": 530,
-    "band_high": 960,
+    "verdict": "high",
+    "band_low": 480,
+    "band_high": 980,
     "buy_link": "https://www.google.com/travel/flights?tfs=GjoSCjIwMjYtMTItMTYiHgoDU1lEEgoyMDI2LTEyLTE2GgNMQVgqAkRMMgI0MGoFEgNTWURyBRIDTEFYQgEBSAGYAQI&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:29:14.795Z",
+   "fetched_at": "2026-12-01T21:27:31.943Z",
    "source": "rest"
   },
   {
@@ -99,18 +81,18 @@
    "date": "2026-12-30",
    "status": "ok",
    "fare": {
-    "price": 1014,
-    "price_text": "$1014",
-    "airline": "Jetstar, Delta",
-    "stops": 1,
-    "duration": "19 hr",
-    "departure_description": "6:00 AM on Wed, Dec 30",
-    "verdict": "high",
-    "band_low": 530,
-    "band_high": 960,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlsSCjIwMjYtMTItMzAiHwoDU1lEEgoyMDI2LTEyLTMwGgNNRUwqAkpRMgM1MDEiHgoDTUVMEgoyMDI2LTEyLTMwGgNMQVgqAkRMMgIxMmoFEgNTWURyBRIDTEFYQgEBSAGYAQI&curr=usd"
+    "price": 486,
+    "price_text": "$486",
+    "airline": "United | Virgin Australia",
+    "stops": 0,
+    "duration": "13 hr 45 min",
+    "departure_description": "11:20 AM on Wed, Dec 30",
+    "verdict": "typical",
+    "band_low": 480,
+    "band_high": 980,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjYtMTItMzAiHwoDU1lEEgoyMDI2LTEyLTMwGgNMQVgqAlVBMgM4NDJqBRIDU1lEcgUSA0xBWEIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:29:14.795Z",
+   "fetched_at": "2026-12-01T21:27:31.943Z",
    "source": "rest"
   },
   {
@@ -135,18 +117,18 @@
    "date": "2027-01-13",
    "status": "ok",
    "fare": {
-    "price": 686,
-    "price_text": "$686",
+    "price": 770,
+    "price_text": "$770",
     "airline": "Fiji Airways",
     "stops": 1,
     "duration": "16 hr 5 min",
     "departure_description": "2:55 PM on Wed, Jan 13",
     "verdict": "typical",
-    "band_low": 530,
-    "band_high": 1450,
+    "band_low": 500,
+    "band_high": 1400,
     "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDEtMTMiHwoDU1lEEgoyMDI3LTAxLTEzGgNOQU4qAkZKMgM5MTYiHwoDTkFOEgoyMDI3LTAxLTEzGgNMQVgqAkZKMgM4MTBqBRIDU1lEcgUSA0xBWEIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:29:14.795Z",
+   "fetched_at": "2026-12-01T21:27:31.943Z",
    "source": "rest"
   },
   {
@@ -171,18 +153,18 @@
    "date": "2027-01-27",
    "status": "ok",
    "fare": {
-    "price": 354,
-    "price_text": "$354",
+    "price": 349,
+    "price_text": "$349",
     "airline": "Fiji Airways",
     "stops": 1,
     "duration": "17 hr",
     "departure_description": "2:00 PM on Wed, Jan 27",
     "verdict": "low",
-    "band_low": 530,
-    "band_high": 1450,
+    "band_low": 500,
+    "band_high": 1400,
     "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDEtMjciHwoDU1lEEgoyMDI3LTAxLTI3GgNOQU4qAkZKMgM5MTAiHwoDTkFOEgoyMDI3LTAxLTI3GgNMQVgqAkZKMgM4MTBqBRIDU1lEcgUSA0xBWEIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:29:14.795Z",
+   "fetched_at": "2026-12-01T21:27:31.943Z",
    "source": "rest"
   },
   {
@@ -207,18 +189,18 @@
    "date": "2027-02-10",
    "status": "ok",
    "fare": {
-    "price": 354,
-    "price_text": "$354",
+    "price": 349,
+    "price_text": "$349",
     "airline": "Fiji Airways",
     "stops": 1,
     "duration": "17 hr",
     "departure_description": "2:00 PM on Wed, Feb 10",
     "verdict": "low",
-    "band_low": 390,
-    "band_high": 590,
+    "band_low": 385,
+    "band_high": 580,
     "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDItMTAiHwoDU1lEEgoyMDI3LTAyLTEwGgNOQU4qAkZKMgM5MTAiHwoDTkFOEgoyMDI3LTAyLTEwGgNMQVgqAkZKMgM4MTBqBRIDU1lEcgUSA0xBWEIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:29:14.795Z",
+   "fetched_at": "2026-12-01T21:27:31.943Z",
    "source": "rest"
   },
   {
@@ -243,18 +225,18 @@
    "date": "2027-02-24",
    "status": "ok",
    "fare": {
-    "price": 537,
-    "price_text": "$537",
-    "airline": "Jetstar, Delta",
+    "price": 349,
+    "price_text": "$349",
+    "airline": "Fiji Airways",
     "stops": 1,
-    "duration": "19 hr 2 min",
-    "departure_description": "6:00 AM on Wed, Feb 24",
-    "verdict": "typical",
-    "band_low": 390,
-    "band_high": 590,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlsSCjIwMjctMDItMjQiHwoDU1lEEgoyMDI3LTAyLTI0GgNNRUwqAkpRMgM1MDEiHgoDTUVMEgoyMDI3LTAyLTI0GgNMQVgqAkRMMgIxMmoFEgNTWURyBRIDTEFYQgEBSAGYAQI&curr=usd"
+    "duration": "17 hr",
+    "departure_description": "2:00 PM on Wed, Feb 24",
+    "verdict": "low",
+    "band_low": 385,
+    "band_high": 580,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDItMjQiHwoDU1lEEgoyMDI3LTAyLTI0GgNOQU4qAkZKMgM5MTAiHwoDTkFOEgoyMDI3LTAyLTI0GgNMQVgqAkZKMgM4MTBqBRIDU1lEcgUSA0xBWEIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:29:14.795Z",
+   "fetched_at": "2026-12-01T21:27:31.943Z",
    "source": "rest"
   },
   {
@@ -279,18 +261,18 @@
    "date": "2027-03-10",
    "status": "ok",
    "fare": {
-    "price": 354,
-    "price_text": "$354",
+    "price": 349,
+    "price_text": "$349",
     "airline": "Fiji Airways",
     "stops": 1,
     "duration": "17 hr",
     "departure_description": "2:00 PM on Wed, Mar 10",
     "verdict": "low",
-    "band_low": 390,
-    "band_high": 820,
+    "band_low": 385,
+    "band_high": 800,
     "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDMtMTAiHwoDU1lEEgoyMDI3LTAzLTEwGgNOQU4qAkZKMgM5MTAiHwoDTkFOEgoyMDI3LTAzLTEwGgNMQVgqAkZKMgM4MTBqBRIDU1lEcgUSA0xBWEIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:29:14.795Z",
+   "fetched_at": "2026-12-01T21:27:31.943Z",
    "source": "rest"
   },
   {
@@ -315,18 +297,18 @@
    "date": "2027-03-24",
    "status": "ok",
    "fare": {
-    "price": 460,
-    "price_text": "$460",
+    "price": 486,
+    "price_text": "$486",
     "airline": "United | Virgin Australia",
     "stops": 0,
     "duration": "13 hr 40 min",
     "departure_description": "10:20 AM on Wed, Mar 24",
     "verdict": "typical",
-    "band_low": 390,
-    "band_high": 820,
+    "band_low": 385,
+    "band_high": 800,
     "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDMtMjQiHwoDU1lEEgoyMDI3LTAzLTI0GgNMQVgqAlVBMgM4NDJqBRIDU1lEcgUSA0xBWEIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:28:59.152Z",
+   "fetched_at": "2026-12-01T21:27:31.943Z",
    "source": "rest"
   },
   {
@@ -351,18 +333,18 @@
    "date": "2027-04-07",
    "status": "ok",
    "fare": {
-    "price": 466,
-    "price_text": "$466",
+    "price": 486,
+    "price_text": "$486",
     "airline": "United | Virgin Australia",
-    "stops": 1,
-    "duration": "17 hr 13 min",
-    "departure_description": "10:20 AM on Wed, Apr 7",
+    "stops": 0,
+    "duration": "13 hr 40 min",
+    "departure_description": "9:20 AM on Wed, Apr 7",
     "verdict": "low",
-    "band_low": 520,
-    "band_high": 1200,
-    "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjctMDQtMDciHwoDU1lEEgoyMDI3LTA0LTA3GgNTRk8qAlVBMgM4NzAiIAoDU0ZPEgoyMDI3LTA0LTA3GgNMQVgqAlVBMgQxNDU3agUSA1NZRHIFEgNMQVhCAQFIAZgBAg&curr=usd"
+    "band_low": 510,
+    "band_high": 1150,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDQtMDciHwoDU1lEEgoyMDI3LTA0LTA3GgNMQVgqAlVBMgM4NDJqBRIDU1lEcgUSA0xBWEIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:28:59.152Z",
+   "fetched_at": "2026-12-01T21:27:25.000Z",
    "source": "rest"
   },
   {
@@ -387,18 +369,18 @@
    "date": "2027-04-21",
    "status": "ok",
    "fare": {
-    "price": 466,
-    "price_text": "$466",
+    "price": 492,
+    "price_text": "$492",
     "airline": "United | Virgin Australia",
     "stops": 1,
-    "duration": "17 hr 13 min",
-    "departure_description": "10:20 AM on Wed, Apr 21",
+    "duration": "17 hr 23 min",
+    "departure_description": "10:10 AM on Wed, Apr 21",
     "verdict": "low",
-    "band_low": 520,
-    "band_high": 1200,
+    "band_low": 510,
+    "band_high": 1150,
     "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjctMDQtMjEiHwoDU1lEEgoyMDI3LTA0LTIxGgNTRk8qAlVBMgM4NzAiIAoDU0ZPEgoyMDI3LTA0LTIxGgNMQVgqAlVBMgQxNDU3agUSA1NZRHIFEgNMQVhCAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:28:59.152Z",
+   "fetched_at": "2026-12-01T21:27:25.000Z",
    "source": "rest"
   },
   {
@@ -417,6 +399,24 @@
     "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDQtMjgiHwoDU1lEEgoyMDI3LTA0LTI4GgNOQU4qAkZKMgM5MTAiHwoDTkFOEgoyMDI3LTA0LTI4GgNMQVgqAkZKMgM4MTBqBRIDU1lEcgUSA0xBWEIBAUgBmAEC&curr=usd"
    },
    "fetched_at": "2026-11-24T21:26:50.571Z",
+   "source": "rest"
+  },
+  {
+   "date": "2027-05-05",
+   "status": "ok",
+   "fare": {
+    "price": 349,
+    "price_text": "$349",
+    "airline": "Fiji Airways",
+    "stops": 1,
+    "duration": "16 hr 50 min",
+    "departure_description": "1:15 PM on Wed, May 5",
+    "verdict": "low",
+    "band_low": 500,
+    "band_high": 580,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDUtMDUiHwoDU1lEEgoyMDI3LTA1LTA1GgNOQU4qAkZKMgM5MTAiHwoDTkFOEgoyMDI3LTA1LTA1GgNMQVgqAkZKMgM4MTBqBRIDU1lEcgUSA0xBWEIBAUgBmAEC&curr=usd"
+   },
+   "fetched_at": "2026-12-01T21:27:25.000Z",
    "source": "rest"
   }
  ]

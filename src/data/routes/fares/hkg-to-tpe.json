@@ -6,24 +6,6 @@
  "trip": "one-way, 1 adult, economy",
  "points": [
   {
-   "date": "2026-11-25",
-   "status": "ok",
-   "fare": {
-    "price": 85,
-    "price_text": "$85",
-    "airline": "Hong Kong Express",
-    "stops": 0,
-    "duration": "1 hr 45 min",
-    "departure_description": "11:25 AM on Wed, Nov 25",
-    "verdict": "typical",
-    "band_low": 75,
-    "band_high": 100,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjYtMTEtMjUiHwoDSEtHEgoyMDI2LTExLTI1GgNUUEUqAlVPMgMxMTBqBRIDSEtHcgUSA1RQRUIBAUgBmAEC&curr=usd"
-   },
-   "fetched_at": "2026-11-11T21:58:24.520Z",
-   "source": "claude-mcp"
-  },
-  {
    "date": "2026-12-02",
    "status": "ok",
    "fare": {
@@ -63,18 +45,18 @@
    "date": "2026-12-16",
    "status": "ok",
    "fare": {
-    "price": 79,
-    "price_text": "$79",
+    "price": 94,
+    "price_text": "$94",
     "airline": "Hong Kong Express",
     "stops": 0,
     "duration": "1 hr 45 min",
     "departure_description": "11:25 AM on Wed, Dec 16",
     "verdict": "typical",
     "band_low": 75,
-    "band_high": 140,
+    "band_high": 130,
     "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjYtMTItMTYiHwoDSEtHEgoyMDI2LTEyLTE2GgNUUEUqAlVPMgMxMTBqBRIDSEtHcgUSA1RQRUIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:28:58.177Z",
+   "fetched_at": "2026-12-01T21:27:19.615Z",
    "source": "rest"
   },
   {
@@ -99,18 +81,18 @@
    "date": "2026-12-30",
    "status": "ok",
    "fare": {
-    "price": 85,
-    "price_text": "$85",
+    "price": 79,
+    "price_text": "$79",
     "airline": "Hong Kong Express",
     "stops": 0,
     "duration": "1 hr 45 min",
-    "departure_description": "3:00 PM on Wed, Dec 30",
+    "departure_description": "6:40 PM on Wed, Dec 30",
     "verdict": "typical",
     "band_low": 75,
-    "band_high": 140,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjYtMTItMzAiHwoDSEtHEgoyMDI2LTEyLTMwGgNUUEUqAlVPMgMxMTRqBRIDSEtHcgUSA1RQRUIBAUgBmAEC&curr=usd"
+    "band_high": 130,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjYtMTItMzAiHwoDSEtHEgoyMDI2LTEyLTMwGgNUUEUqAlVPMgMxMTZqBRIDSEtHcgUSA1RQRUIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:28:58.177Z",
+   "fetched_at": "2026-12-01T21:27:19.615Z",
    "source": "rest"
   },
   {
@@ -135,18 +117,18 @@
    "date": "2027-01-13",
    "status": "ok",
    "fare": {
-    "price": 76,
-    "price_text": "$76",
+    "price": 79,
+    "price_text": "$79",
     "airline": "Hong Kong Express",
     "stops": 0,
     "duration": "1 hr 45 min",
-    "departure_description": "11:25 AM on Wed, Jan 13",
+    "departure_description": "12:10 PM on Wed, Jan 13",
     "verdict": "typical",
     "band_low": 70,
     "band_high": 85,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDEtMTMiHwoDSEtHEgoyMDI3LTAxLTEzGgNUUEUqAlVPMgMxMTBqBRIDSEtHcgUSA1RQRUIBAUgBmAEC&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDEtMTMiHwoDSEtHEgoyMDI3LTAxLTEzGgNUUEUqAlVPMgMxMTJqBRIDSEtHcgUSA1RQRUIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:28:58.177Z",
+   "fetched_at": "2026-12-01T21:27:19.615Z",
    "source": "rest"
   },
   {
@@ -171,8 +153,8 @@
    "date": "2027-01-27",
    "status": "ok",
    "fare": {
-    "price": 76,
-    "price_text": "$76",
+    "price": 79,
+    "price_text": "$79",
     "airline": "Hong Kong Express",
     "stops": 0,
     "duration": "1 hr 45 min",
@@ -182,7 +164,7 @@
     "band_high": 85,
     "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDEtMjciHwoDSEtHEgoyMDI3LTAxLTI3GgNUUEUqAlVPMgMxMTBqBRIDSEtHcgUSA1RQRUIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:28:58.177Z",
+   "fetched_at": "2026-12-01T21:27:19.615Z",
    "source": "rest"
   },
   {
@@ -207,18 +189,18 @@
    "date": "2027-02-10",
    "status": "ok",
    "fare": {
-    "price": 179,
-    "price_text": "$179",
+    "price": 160,
+    "price_text": "$160",
     "airline": "Hong Kong Express",
     "stops": 0,
     "duration": "1 hr 45 min",
-    "departure_description": "11:25 AM on Wed, Feb 10",
-    "verdict": "high",
+    "departure_description": "12:10 PM on Wed, Feb 10",
+    "verdict": "typical",
     "band_low": 75,
     "band_high": 170,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDItMTAiHwoDSEtHEgoyMDI3LTAyLTEwGgNUUEUqAlVPMgMxMTBqBRIDSEtHcgUSA1RQRUIBAUgBmAEC&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDItMTAiHwoDSEtHEgoyMDI3LTAyLTEwGgNUUEUqAlVPMgMxMTJqBRIDSEtHcgUSA1RQRUIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:28:58.177Z",
+   "fetched_at": "2026-12-01T21:27:19.615Z",
    "source": "rest"
   },
   {
@@ -243,8 +225,8 @@
    "date": "2027-02-24",
    "status": "ok",
    "fare": {
-    "price": 76,
-    "price_text": "$76",
+    "price": 79,
+    "price_text": "$79",
     "airline": "Hong Kong Express",
     "stops": 0,
     "duration": "1 hr 45 min",
@@ -254,7 +236,7 @@
     "band_high": 170,
     "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDItMjQiHwoDSEtHEgoyMDI3LTAyLTI0GgNUUEUqAlVPMgMxMTJqBRIDSEtHcgUSA1RQRUIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:28:58.177Z",
+   "fetched_at": "2026-12-01T21:27:19.615Z",
    "source": "rest"
   },
   {
@@ -279,8 +261,8 @@
    "date": "2027-03-10",
    "status": "ok",
    "fare": {
-    "price": 79,
-    "price_text": "$79",
+    "price": 85,
+    "price_text": "$85",
     "airline": "Hong Kong Express",
     "stops": 0,
     "duration": "1 hr 45 min",
@@ -290,7 +272,7 @@
     "band_high": 100,
     "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDMtMTAiHwoDSEtHEgoyMDI3LTAzLTEwGgNUUEUqAlVPMgMxMTBqBRIDSEtHcgUSA1RQRUIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:28:58.177Z",
+   "fetched_at": "2026-12-01T21:27:19.615Z",
    "source": "rest"
   },
   {
@@ -326,7 +308,7 @@
     "band_high": 100,
     "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDMtMjQiHwoDSEtHEgoyMDI3LTAzLTI0GgNUUEUqAlVPMgMxMTRqBRIDSEtHcgUSA1RQRUIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:28:51.089Z",
+   "fetched_at": "2026-12-01T21:27:19.615Z",
    "source": "rest"
   },
   {
@@ -362,7 +344,7 @@
     "band_high": 160,
     "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDQtMDciHwoDSEtHEgoyMDI3LTA0LTA3GgNUUEUqAlVPMgMxMTBqBRIDSEtHcgUSA1RQRUIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:28:51.089Z",
+   "fetched_at": "2026-12-01T21:27:18.429Z",
    "source": "rest"
   },
   {
@@ -398,7 +380,7 @@
     "band_high": 160,
     "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDQtMjEiHwoDSEtHEgoyMDI3LTA0LTIxGgNUUEUqAlVPMgMxMTBqBRIDSEtHcgUSA1RQRUIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:28:51.089Z",
+   "fetched_at": "2026-12-01T21:27:18.429Z",
    "source": "rest"
   },
   {
@@ -417,6 +399,24 @@
     "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDQtMjgiHwoDSEtHEgoyMDI3LTA0LTI4GgNUUEUqAlVPMgMxMTRqBRIDSEtHcgUSA1RQRUIBAUgBmAEC&curr=usd"
    },
    "fetched_at": "2026-11-24T21:26:30.722Z",
+   "source": "rest"
+  },
+  {
+   "date": "2027-05-05",
+   "status": "ok",
+   "fare": {
+    "price": 79,
+    "price_text": "$79",
+    "airline": "Hong Kong Express",
+    "stops": 0,
+    "duration": "1 hr 50 min",
+    "departure_description": "10:55 AM on Wed, May 5",
+    "verdict": "low",
+    "band_low": 95,
+    "band_high": 115,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDUtMDUiHwoDSEtHEgoyMDI3LTA1LTA1GgNUUEUqAlVPMgMxMTBqBRIDSEtHcgUSA1RQRUIBAUgBmAEC&curr=usd"
+   },
+   "fetched_at": "2026-12-01T21:27:18.429Z",
    "source": "rest"
   }
  ]

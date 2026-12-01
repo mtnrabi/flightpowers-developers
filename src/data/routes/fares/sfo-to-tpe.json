@@ -6,24 +6,6 @@
  "trip": "one-way, 1 adult, economy",
  "points": [
   {
-   "date": "2026-11-25",
-   "status": "ok",
-   "fare": {
-    "price": 540,
-    "price_text": "$540",
-    "airline": "EVA Air",
-    "stops": 0,
-    "duration": "14 hr",
-    "departure_description": "12:00 PM on Wed, Nov 25",
-    "verdict": "typical",
-    "band_low": 430,
-    "band_high": 540,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjkSCjIwMjYtMTEtMjUiHQoDU0ZPEgoyMDI2LTExLTI1GgNUUEUqAkJSMgE3agUSA1NGT3IFEgNUUEVCAQFIAZgBAg&curr=usd"
-   },
-   "fetched_at": "2026-11-11T22:04:05.385Z",
-   "source": "claude-mcp"
-  },
-  {
    "date": "2026-12-02",
    "status": "ok",
    "fare": {
@@ -63,18 +45,18 @@
    "date": "2026-12-16",
    "status": "ok",
    "fare": {
-    "price": 1178,
-    "price_text": "$1178",
-    "airline": "American, STARLUX Airlines | Operated by SkyWest Airlines as American Eagle",
-    "stops": 1,
-    "duration": "24 hr 30 min",
-    "departure_description": "12:00 PM on Wed, Dec 16",
+    "price": 1189,
+    "price_text": "$1189",
+    "airline": "Delta",
+    "stops": 2,
+    "duration": "22 hr 30 min",
+    "departure_description": "6:00 AM on Wed, Dec 16",
     "verdict": "typical",
     "band_low": 495,
-    "band_high": 1250,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlsSCjIwMjYtMTItMTYiIAoDU0ZPEgoyMDI2LTEyLTE2GgNMQVgqAkFBMgQ2MzE2Ih0KA09OVBIKMjAyNi0xMi0xNhoDVFBFKgJKWDIBOWoFEgNTRk9yBRIDVFBFQgEBSAGYAQI&curr=usd"
+    "band_high": 1300,
+    "buy_link": "https://www.google.com/travel/flights?tfs=Gn4SCjIwMjYtMTItMTYiIAoDU0ZPEgoyMDI2LTEyLTE2GgNTTEMqAkRMMgQxMzMxIiAKA1NMQxIKMjAyNi0xMi0xNhoDU0VBKgJETDIEMjk5NSIeCgNTRUESCjIwMjYtMTItMTYaA1RQRSoCREwyAjY5agUSA1NGT3IFEgNUUEVCAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:25:11.299Z",
+   "fetched_at": "2026-12-01T21:24:15.815Z",
    "source": "rest"
   },
   {
@@ -99,18 +81,18 @@
    "date": "2026-12-30",
    "status": "ok",
    "fare": {
-    "price": 591,
-    "price_text": "$591",
-    "airline": "Alaska, EVA Air",
-    "stops": 2,
-    "duration": "23 hr 40 min",
-    "departure_description": "6:00 AM on Wed, Dec 30",
+    "price": 671,
+    "price_text": "$671",
+    "airline": "STARLUX Airlines | American, Alaska",
+    "stops": 0,
+    "duration": "14 hr 5 min",
+    "departure_description": "11:10 PM on Wed, Dec 30",
     "verdict": "typical",
     "band_low": 495,
-    "band_high": 1250,
-    "buy_link": "https://www.google.com/travel/flights?tfs=Gn4SCjIwMjYtMTItMzAiIAoDU0ZPEgoyMDI2LTEyLTMwGgNTRUEqAkFTMgQxMzI3Ih8KA1NFQRIKMjAyNi0xMi0zMBoDSUNOKgJBUzIDMTE5Ih8KA0lDThIKMjAyNi0xMi0zMRoDVFBFKgJCUjIDMTU5agUSA1NGT3IFEgNUUEVCAQFIAZgBAg&curr=usd"
+    "band_high": 1300,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjoSCjIwMjYtMTItMzAiHgoDU0ZPEgoyMDI2LTEyLTMwGgNUUEUqAkpYMgIxMWoFEgNTRk9yBRIDVFBFQgEBSAGYAQI&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:25:11.299Z",
+   "fetched_at": "2026-12-01T21:24:15.815Z",
    "source": "rest"
   },
   {
@@ -135,18 +117,18 @@
    "date": "2027-01-13",
    "status": "ok",
    "fare": {
-    "price": 499,
-    "price_text": "$499",
-    "airline": "Asiana Airlines",
-    "stops": 1,
-    "duration": "18 hr 50 min",
-    "departure_description": "11:00 PM on Wed, Jan 13",
+    "price": 508,
+    "price_text": "$508",
+    "airline": "United",
+    "stops": 0,
+    "duration": "14 hr 15 min",
+    "departure_description": "1:35 PM on Wed, Jan 13",
     "verdict": "high",
     "band_low": 380,
-    "band_high": 415,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDEtMTMiHwoDU0ZPEgoyMDI3LTAxLTEzGgNJQ04qAk9aMgMyMTEiHwoDSUNOEgoyMDI3LTAxLTE1GgNUUEUqAk9aMgM3MTFqBRIDU0ZPcgUSA1RQRUIBAUgBmAEC&curr=usd"
+    "band_high": 490,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDEtMTMiHwoDU0ZPEgoyMDI3LTAxLTEzGgNUUEUqAlVBMgM4NzFqBRIDU0ZPcgUSA1RQRUIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:25:11.299Z",
+   "fetched_at": "2026-12-01T21:24:15.815Z",
    "source": "rest"
   },
   {
@@ -171,18 +153,18 @@
    "date": "2027-01-27",
    "status": "ok",
    "fare": {
-    "price": 430,
-    "price_text": "$430",
+    "price": 475,
+    "price_text": "$475",
     "airline": "Cathay Pacific",
     "stops": 1,
     "duration": "21 hr 25 min",
     "departure_description": "11:25 AM on Wed, Jan 27",
-    "verdict": "high",
+    "verdict": "typical",
     "band_low": 380,
-    "band_high": 415,
+    "band_high": 490,
     "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDEtMjciHwoDU0ZPEgoyMDI3LTAxLTI3GgNIS0cqAkNYMgM4NzkiHwoDSEtHEgoyMDI3LTAxLTI4GgNUUEUqAkNYMgM0MDhqBRIDU0ZPcgUSA1RQRUIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:25:11.299Z",
+   "fetched_at": "2026-12-01T21:24:15.815Z",
    "source": "rest"
   },
   {
@@ -207,18 +189,18 @@
    "date": "2027-02-10",
    "status": "ok",
    "fare": {
-    "price": 503,
-    "price_text": "$503",
-    "airline": "China Airlines",
-    "stops": 0,
-    "duration": "14 hr 5 min",
-    "departure_description": "11:40 PM on Wed, Feb 10",
+    "price": 529,
+    "price_text": "$529",
+    "airline": "Cathay Pacific",
+    "stops": 1,
+    "duration": "32 hr 20 min",
+    "departure_description": "11:25 AM on Wed, Feb 10",
     "verdict": "high",
     "band_low": 380,
     "band_high": 430,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjkSCjIwMjctMDItMTAiHQoDU0ZPEgoyMDI3LTAyLTEwGgNUUEUqAkNJMgEzagUSA1NGT3IFEgNUUEVCAQFIAZgBAg&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDItMTAiHwoDU0ZPEgoyMDI3LTAyLTEwGgNIS0cqAkNYMgM4NzkiHwoDSEtHEgoyMDI3LTAyLTEyGgNUUEUqAkNYMgM0NTBqBRIDU0ZPcgUSA1RQRUIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:25:11.299Z",
+   "fetched_at": "2026-12-01T21:24:15.815Z",
    "source": "rest"
   },
   {
@@ -243,18 +225,18 @@
    "date": "2027-02-24",
    "status": "ok",
    "fare": {
-    "price": 410,
-    "price_text": "$410",
+    "price": 411,
+    "price_text": "$411",
     "airline": "Alaska, EVA Air",
     "stops": 2,
-    "duration": "21 hr 10 min",
-    "departure_description": "8:30 AM on Wed, Feb 24",
+    "duration": "23 hr 30 min",
+    "departure_description": "6:10 AM on Wed, Feb 24",
     "verdict": "typical",
     "band_low": 380,
     "band_high": 430,
-    "buy_link": "https://www.google.com/travel/flights?tfs=Gn4SCjIwMjctMDItMjQiIAoDU0ZPEgoyMDI3LTAyLTI0GgNTRUEqAkFTMgQxMzY1Ih8KA1NFQRIKMjAyNy0wMi0yNBoDSUNOKgJBUzIDMTE5Ih8KA0lDThIKMjAyNy0wMi0yNRoDVFBFKgJCUjIDMTU5agUSA1NGT3IFEgNUUEVCAQFIAZgBAg&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=Gn0SCjIwMjctMDItMjQiHwoDU0ZPEgoyMDI3LTAyLTI0GgNTRUEqAkFTMgM0NzEiHwoDU0VBEgoyMDI3LTAyLTI0GgNJQ04qAkFTMgMxMTkiHwoDSUNOEgoyMDI3LTAyLTI1GgNUUEUqAkJSMgMxNTlqBRIDU0ZPcgUSA1RQRUIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:25:11.299Z",
+   "fetched_at": "2026-12-01T21:24:15.815Z",
    "source": "rest"
   },
   {
@@ -279,8 +261,8 @@
    "date": "2027-03-10",
    "status": "ok",
    "fare": {
-    "price": 410,
-    "price_text": "$410",
+    "price": 411,
+    "price_text": "$411",
     "airline": "Alaska, EVA Air",
     "stops": 2,
     "duration": "23 hr 30 min",
@@ -290,7 +272,7 @@
     "band_high": 495,
     "buy_link": "https://www.google.com/travel/flights?tfs=Gn0SCjIwMjctMDMtMTAiHwoDU0ZPEgoyMDI3LTAzLTEwGgNTRUEqAkFTMgM0NzEiHwoDU0VBEgoyMDI3LTAzLTEwGgNJQ04qAkFTMgMxMTkiHwoDSUNOEgoyMDI3LTAzLTExGgNUUEUqAkJSMgMxNTlqBRIDU0ZPcgUSA1RQRUIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:25:11.299Z",
+   "fetched_at": "2026-12-01T21:24:15.815Z",
    "source": "rest"
   },
   {
@@ -326,7 +308,7 @@
     "band_high": 495,
     "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDMtMjQiHwoDU0ZPEgoyMDI3LTAzLTI0GgNIS0cqAkNYMgM4NzkiHwoDSEtHEgoyMDI3LTAzLTI1GgNUUEUqAkNYMgM0MDhqBRIDU0ZPcgUSA1RQRUIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:24:36.977Z",
+   "fetched_at": "2026-12-01T21:24:15.815Z",
    "source": "rest"
   },
   {
@@ -351,18 +333,18 @@
    "date": "2027-04-07",
    "status": "ok",
    "fare": {
-    "price": 475,
-    "price_text": "$475",
-    "airline": "Cathay Pacific",
-    "stops": 1,
-    "duration": "18 hr 30 min",
-    "departure_description": "12:20 AM on Wed, Apr 7",
-    "verdict": "typical",
+    "price": 503,
+    "price_text": "$503",
+    "airline": "China Airlines",
+    "stops": 0,
+    "duration": "13 hr 30 min",
+    "departure_description": "1:05 AM on Wed, Apr 7",
+    "verdict": "high",
     "band_low": 385,
     "band_high": 490,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDQtMDciHwoDU0ZPEgoyMDI3LTA0LTA3GgNIS0cqAkNYMgM4NzMiHwoDSEtHEgoyMDI3LTA0LTA4GgNUUEUqAkNYMgM0ODhqBRIDU0ZPcgUSA1RQRUIBAUgBmAEC&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjkSCjIwMjctMDQtMDciHQoDU0ZPEgoyMDI3LTA0LTA3GgNUUEUqAkNJMgEzagUSA1NGT3IFEgNUUEVCAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:24:36.977Z",
+   "fetched_at": "2026-12-01T21:24:22.721Z",
    "source": "rest"
   },
   {
@@ -398,7 +380,7 @@
     "band_high": 490,
     "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDQtMjEiHwoDU0ZPEgoyMDI3LTA0LTIxGgNIS0cqAkNYMgM4NzMiHwoDSEtHEgoyMDI3LTA0LTIyGgNUUEUqAkNYMgM0ODhqBRIDU0ZPcgUSA1RQRUIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-17T21:24:36.977Z",
+   "fetched_at": "2026-12-01T21:24:22.721Z",
    "source": "rest"
   },
   {
@@ -417,6 +399,24 @@
     "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDQtMjgiHwoDU0ZPEgoyMDI3LTA0LTI4GgNIS0cqAkNYMgM4NzMiHwoDSEtHEgoyMDI3LTA0LTI5GgNUUEUqAkNYMgM1NjRqBRIDU0ZPcgUSA1RQRUIBAUgBmAEC&curr=usd"
    },
    "fetched_at": "2026-11-24T21:23:56.263Z",
+   "source": "rest"
+  },
+  {
+   "date": "2027-05-05",
+   "status": "ok",
+   "fare": {
+    "price": 492,
+    "price_text": "$492",
+    "airline": "Alaska, EVA Air",
+    "stops": 2,
+    "duration": "21 hr 55 min",
+    "departure_description": "8:30 AM on Wed, May 5",
+    "verdict": "typical",
+    "band_low": 445,
+    "band_high": 720,
+    "buy_link": "https://www.google.com/travel/flights?tfs=Gn0SCjIwMjctMDUtMDUiHwoDU0ZPEgoyMDI3LTA1LTA1GgNTRUEqAkFTMgM3MjkiHwoDU0VBEgoyMDI3LTA1LTA1GgNJQ04qAkFTMgMxMTkiHwoDSUNOEgoyMDI3LTA1LTA2GgNUUEUqAkJSMgMxNTlqBRIDU0ZPcgUSA1RQRUIBAUgBmAEC&curr=usd"
+   },
+   "fetched_at": "2026-12-01T21:24:22.721Z",
    "source": "rest"
   }
  ]
