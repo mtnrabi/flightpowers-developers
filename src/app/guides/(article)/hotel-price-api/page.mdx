@@ -1,0 +1,257 @@
+import { withOg } from '@/lib/meta';
+
+export const metadata = {
+  ...withOg({
+    title: 'Hotel price API: live rates, free tiers, cost (2026)',
+    description:
+      'A hotel price API returns live room rates as JSON. Eight options compared with prices read 2026-12-08: free tiers, cost per 1,000, Google Hotels and Booking.com.',
+    alternates: { canonical: '/guides/hotel-price-api' },
+  }),
+  // The layout template appends " · FlightPowers"; the title is 52 chars without it.
+  title: { absolute: 'Hotel price API: live rates, free tiers, cost (2026)' },
+};
+
+export const dynamic = 'force-static';
+
+import { GuideDates, JsonLd } from '@/components/ui';
+import { TwoStepCta } from '@/components/bands';
+import { PlanBox } from '@/components/PlanBox';
+import { AIRBNB_PLANS, GOOGLE_HOTELS_PLANS, HOTEL_PLANS, perThousand } from '@/lib/pricing';
+import { LINKS, SITE } from '@/lib/site';
+
+{/*
+  Competitor facts read 2026-12-08 from each vendor's own page; the quoted lines
+  are kept in the agents repo (sources-hotel-price-api.md). One array feeds the
+  FAQPage markup and the visible block, so they cannot drift.
+*/}
+
+export const FAQ = [
+  {
+    q: 'What is a hotel price API?',
+    a: 'A hotel price API takes a destination or a hotel name plus dates and returns room rates as JSON, usually with a rating, a room type and a booking link. Some read one site live, some compare many sites, and some return a stored table.',
+  },
+  {
+    q: 'Is there a free hotel API?',
+    a: `Yes, but only as a trial tier. Read 2026-12-08: SerpApi gives 250 searches a month, SearchApi and HasData 100, Makcorps 30 calls, StayAPI 50 once, StayingAPI 300 credits for 90 days. Mine gives ${HOTEL_PLANS[0].quota} Booking.com searches a month on RapidAPI, ${GOOGLE_HOTELS_PLANS[0].quota} on the Google Hotels listing, and 50 a day on the free ad-supported MCP server.`,
+  },
+  {
+    q: 'Is there a Hotels.com API?',
+    a: 'Not a public one I could find. Hotels.com is an Expedia Group brand, and Expedia Group publishes its Rapid API developer hub for building booking experiences. The page I read states no price and no access terms, so ask Expedia. To read Hotels.com prices without a contract you need a scraper-based API.',
+  },
+  {
+    q: 'Is there a Google Hotels API?',
+    a: 'Google has no public API for searching hotel prices. Its Travel Partner API manages Hotel Center data for large accounts. To read what Google Hotels shows, use a scraper-based API: SerpApi, HasData, SearchApi, StayingAPI or my Google Hotels Live API.',
+  },
+  {
+    q: 'What does a hotel price API cost?',
+    a: `Read 2026-12-08: HasData prints $2.46 per 1,000 requests on its entry plan (annual billing), SearchApi $4 per 1,000, SerpApi Starter $25 for 1,000 searches, StayAPI $49 for 1,500 requests and Makcorps $350 a month for 10k requests. Mine is ${perThousand(HOTEL_PLANS[1])} per 1,000 on Booking.com PRO and ${perThousand(GOOGLE_HOTELS_PLANS[1])} on Google Hotels PRO. Units differ, so price your own job.`,
+  },
+  {
+    q: 'Should I build hotel rate monitoring in-house or use an API?',
+    a: 'Build in-house when you need a source nobody sells and have an engineer to keep it alive. Use an API when you need prices from a known site by a deadline. The part that costs time is not the first scraper but proxies, blocks, parser drift and empty-versus-failed answers.',
+  },
+];
+
+<JsonLd
+  data={{
+    '@context': 'https://schema.org',
+    '@type': 'TechArticle',
+    headline: 'Hotel price API: live rates, free tiers and cost compared (2026)',
+    description:
+      'Hotel price APIs compared with dated, quoted prices: Makcorps, StayAPI, SearchApi, HasData, SerpApi, StayingAPI, Booking.com Demand API, Expedia Rapid and FlightPowers.',
+    url: `${SITE.url}/guides/hotel-price-api`,
+    datePublished: '2026-12-08',
+    dateModified: '2026-12-08',
+    author: { '@type': 'Person', name: 'Matan Rabi' },
+    publisher: { '@type': 'Organization', name: 'FlightPowers' },
+  }}
+/>
+
+<JsonLd
+  data={{
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: FAQ.map(({ q, a }) => ({
+      '@type': 'Question',
+      name: q,
+      acceptedAnswer: { '@type': 'Answer', text: a },
+    })),
+  }}
+/>
+
+# Hotel price API: the options compared (2026)
+
+<GuideDates published="2026-12-08" updated="2026-12-08" />
+
+**Short answer:** a hotel price API turns a destination or a hotel name plus dates into room
+rates as JSON. If you need live rates from a site you can name, a scraper-based API
+(SearchApi, HasData, SerpApi, StayAPI or mine) is the quickest start, and every one of them has a
+small free tier. If you need one property across 200+ booking sites, Makcorps is built for that
+at a much higher price. The official routes (Booking.com's Demand API, Expedia's Rapid API) are
+for approved partners.
+
+I built FlightPowers, so weigh my bias. Everything about the others below comes from
+their own pages, read **2026-12-08**, with the line I relied on. If their page says something
+different today, believe their page. Where a page does not print a price, I say so.
+
+## The options, side by side
+
+| API | Reads | Free tier | Entry price | Read from |
+|---|---|---|---|---|
+| FlightPowers Booking.com Live API (mine) | Booking.com | {HOTEL_PLANS[0].quota} requests a month | ${HOTEL_PLANS[1].priceMonthly} for {HOTEL_PLANS[1].quota.toLocaleString('en-US')} ({perThousand(HOTEL_PLANS[1])} per 1,000) | RapidAPI listing, via pricing.ts |
+| FlightPowers Google Hotels Live API (mine) | Google Hotels | {GOOGLE_HOTELS_PLANS[0].quota} requests a month | ${GOOGLE_HOTELS_PLANS[1].priceMonthly} for {GOOGLE_HOTELS_PLANS[1].quota.toLocaleString('en-US')} ({perThousand(GOOGLE_HOTELS_PLANS[1])} per 1,000) | RapidAPI listing, via pricing.ts |
+| Makcorps | 200+ OTAs | 30 calls to start | $350 a month for 10k requests | makcorps.com |
+| StayAPI | Booking.com, Airbnb, more (one API per site) | 50 requests once | $49 a month for 1,500 | stayapi.com/apis/booking |
+| SearchApi | Booking.com, Airbnb, Google Hotels | 100 requests | $40 a month, "$4 per 1,000 searches" | searchapi.io/pricing |
+| HasData | Google Hotels, Booking.com, Airbnb | 100 requests a month | $2.46 per 1,000 on the 20,000-request entry plan | hasdata.com/prices |
+| SerpApi | Google Hotels | 250 searches a month | Starter $25 a month for 1,000 searches | serpapi.com/pricing |
+| StayingAPI | Airbnb, Booking.com, Vrbo, Google Hotels | 300 credits, 90 days | $19 a month (Starter) | stayingapi.com/pricing |
+| Booking.com Demand API | Booking.com inventory | none stated | none stated | developers.booking.com/demand |
+| Expedia Rapid API | Expedia Group supply | none stated | none stated | developers.expediagroup.com/rapid |
+
+Units are not the same. A "request" on mine returns a page of properties, a StayAPI request is one
+call to one endpoint, and StayingAPI sells credits rather than requests. Compare on your own workload, not on this table.
+For the longer version with thirteen vendors see the
+[best hotel data APIs guide](/guides/best-hotel-data-apis-2026).
+
+<TwoStepCta medium="guide" />
+
+## Live rate or stored table?
+
+This matters more than the price. A **live** API fetches the page when you ask, so the rate is
+the one a shopper would have seen a few seconds ago. A **cached** or stored API answers from
+data it collected earlier, which is cheaper and faster and can be hours old. Hotel rates move
+within a day, so a rate monitor, a deal alert or an AI agent answering "what does it cost
+tonight" needs live. A research table of average prices does not.
+
+Mine is live: FlightPowers reads the page at the moment of the request and stores no rate table.
+Makcorps describes its output as "real-time" prices from 200+ OTAs. For the others, read how
+their docs describe freshness before you rely on it, and test one property you know the price of.
+
+## 1. FlightPowers: Booking.com, Google Hotels, Airbnb (mine)
+
+Three separate RapidAPI listings, three subscriptions, one key. The
+[Booking.com Live API](/hotels-api) takes a destination or a hotel name and dates; it has{' '}
+{HOTEL_PLANS[0].quota} free requests a month and PRO is ${HOTEL_PLANS[1].priceMonthly} for{' '}
+{HOTEL_PLANS[1].quota.toLocaleString('en-US')}. The
+[Google Hotels Live API](/hotels-api/google-hotels) takes a hotel name and dates and returns
+its rate on each booking site Google lists for it ({GOOGLE_HOTELS_PLANS[0].quota} free a month, PRO{' '}
+${GOOGLE_HOTELS_PLANS[1].priceMonthly} for {GOOGLE_HOTELS_PLANS[1].quota.toLocaleString('en-US')}).
+The [Airbnb Live API](/hotels-api/airbnb) is PRO ${AIRBNB_PLANS[1].priceMonthly} for{' '}
+{AIRBNB_PLANS[1].quota.toLocaleString('en-US')}.
+
+**Per-country rates.** Every Booking.com endpoint takes a `proxy_country` input, so you can price
+a property as a shopper in another country would see it. Gaps are real but usually modest, and
+they need repeat sampling: call each country several times against one fixed property and
+dates, because rates also move between identical calls. See
+[hotel prices by country](/guides/hotel-prices-by-country-api) and
+[monitoring rate parity](/guides/monitor-hotel-rate-parity).
+
+**Where I am not the right pick.** It is one source per listing, so I do not compare many OTAs in
+one answer (Makcorps, StayingAPI). The documented response has no amenity list (SerpApi has). And
+several rivals charge less per request: HasData's $2.46 per 1,000 against my{' '}
+{perThousand(HOTEL_PLANS[1])} on Booking.com PRO. My free tier is small; it proves the key works.
+
+For the free route there is also the MCP server for Claude and Cursor:{' '}
+<a href={LINKS.mcpFree} rel="noopener">free-trial.flightpowers.com/mcp</a>, sign in with Google,
+50 searches a day, with a sponsored card in the results.
+
+## 2. Makcorps
+
+Their page: "Get real-time hotel prices from more than 200 OTAs around the world in a single GET
+request", "OTAs tracked 200+", 30 free calls to start. Plans read today: Basic $350 a month for
+10k requests, Enterprise $4,000 a month for 10M credits. It is the only entry here whose whole
+point is one hotel across many sellers, and the entry price reflects that. **Pick Makcorps if**
+your question is "who sells this room cheapest" and $350 a month is fine.
+
+## 3. StayAPI
+
+Booking.com and Airbnb pages read today: 50 free requests on signup with every endpoint included,
+then flat monthly plans from $49 (1,500 requests), "One request equals one credit, with no
+per-endpoint multipliers". It also covers reviews, photos and calendars per listing, which a pure
+rate API does not. **Pick StayAPI if** you want that listing detail next to rates.
+Their per-request price is above mine at the entry tier: $49 for 1,500 is $32.67 per 1,000.
+
+## 4. SearchApi and HasData
+
+Both sell Google Hotels, Booking.com and Airbnb, and both also sell flights and many other
+engines, so one key can cover a travel product. SearchApi's pricing page prints "$4 per 1,000
+searches" for the $40 Developer plan and offers 100 free requests. HasData prints $2.46 per 1,000
+on the entry plan for its Google Hotels, Booking.com and Airbnb lines, 100 free requests a month
+(that figure is the annual-billing one; their monthly price is higher). **Pick HasData or SearchApi
+if** you want the lowest per-request price here and several sources behind one account.
+
+## 5. SerpApi Google Hotels
+
+Free 250 searches a month, then Starter at $25 for 1,000 searches. Its Google Hotels page notes
+that its `gl` country setting "may differ from what a user in that country sees in the browser" and
+offers a `geo_search` option for that. It returns amenities, which mine does not. **Pick SerpApi if** hotels are one
+of several Google surfaces you need.
+
+## 6. StayingAPI
+
+A cross-site comparator: Airbnb, Booking.com, Vrbo and Google Hotels in one schema. Its pricing
+page says "Free tier with 300 credits and no card. Failed and empty calls are always free", with
+Starter at $19 a month. **Pick StayingAPI if** you want one property compared across those
+four sources in one call.
+
+## 7. Hotels.com, Booking.com and Google: the official routes
+
+- **Hotels.com.** I did not find a public Hotels.com API. It is an Expedia Group brand, and
+  Expedia's Rapid API developer hub describes itself as a way to "build a custom end-to-end
+  booking experience". The page I read states no price and no approval terms, so I cannot tell
+  you what access takes. If you need Hotels.com rates without a contract, a scraper-based API
+  is the only route I know of, and I have not tested any of them on Hotels.com.
+- **Booking.com.** The Demand API page asks "Are you a Managed Affiliate Partner?" and says it is
+  recommended for them. No price is printed. Mine reads Booking.com's public pages instead.
+- **Google.** No public price-search API. The Travel Partner API is, in Google's words, an
+  interface "to manage Google Hotel Center data for large or complex accounts". It is for
+  hotels and partners, not for reading prices.
+
+## Build it in-house, or use an API?
+
+The question behind most searches for "hotel rate monitoring for a travel app". Plainly:
+
+- **Build in-house** if you need a source nobody sells, you have an engineer to keep it running,
+  and volume is high enough that per-request pricing hurts.
+- **Use an API** if you need rates from a known site by next week, or your volume is a few
+  thousand lookups a month; price an engineer's time against the subscription.
+
+The first scraper is easy. What costs time later: proxies and blocks, a parser that breaks when
+the page changes, per-country behaviour, and telling an empty result from a failed one. Test
+that last one on any vendor: break a call on purpose with a past date and see whether you get an
+error or an empty `200`.
+
+## How to choose
+
+- **A rate tracker or alert on one site:** a live API on that site. Booking.com: mine, SearchApi,
+  HasData or StayAPI. Google Hotels: mine, SerpApi, HasData, SearchApi.
+- **Price per room across many sellers:** Makcorps or StayingAPI.
+- **An AI agent that checks hotel prices:** an MCP server. See the
+  [travel MCP servers comparison](/guides/best-travel-mcp-servers-2026).
+- **Booking or selling rooms, not reading prices:** the partner APIs above.
+- **Smallest bill:** HasData or SearchApi per request; check the units first.
+
+## Questions
+
+{FAQ.map(({ q, a }) => (
+  <div key={q}>
+    <p><strong>{q}</strong></p>
+    <p>{a}</p>
+  </div>
+))}
+
+## Related
+
+- [Booking.com Hotels API](/hotels-api) and [Google Hotels API](/hotels-api/google-hotels)
+- [Best hotel data APIs 2026](/guides/best-hotel-data-apis-2026): thirteen vendors, longer
+- [Monitor hotel rate parity](/guides/monitor-hotel-rate-parity)
+- [Hotel rates API benchmark 2026](/guides/hotel-rates-api-benchmark-2026)
+- [Pricing](/pricing)
+
+<PlanBox
+  page="/guides/hotel-price-api"
+  listings={['hotels', 'googleHotels']}
+  medium="guide"
+  title="Test it on a hotel you already know the price of"
+/>

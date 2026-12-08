@@ -28,7 +28,7 @@ import { LINKS, SITE } from '@/lib/site';
       'Kiwi.com, trivago, HasData, Ignav, SerpApi, flight-mcp.com, StayingAPI, fli, flights-mcp (Duffel), FlightPowers, Blue Pillow and Doorfarer MCP servers compared from their own pages and live tools/list reads (2026-10-06; Doorfarer 2026-11-11), with disclosed bias.',
     url: `${SITE.url}/guides/best-travel-mcp-servers-2026`,
     datePublished: '2026-10-06',
-    dateModified: '2026-11-11',
+    dateModified: '2026-12-08',
     author: { '@type': 'Person', name: 'Matan Rabi' },
     publisher: { '@type': 'Organization', name: 'FlightPowers' },
   }}
@@ -79,13 +79,21 @@ import { LINKS, SITE } from '@/lib/site';
           text: 'None of the twelve read here books. They return prices and a link to book on the airline, the agency or the hotel site.',
         },
       },
+      {
+        '@type': 'Question',
+        name: 'What is the best flight booking MCP connector?',
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: 'None of the twelve books a ticket; they return a link to book from. Kiwi.com returns a bookingUrl, Ignav a booking_url, and FlightPowers a buy_link that opens Google Flights on that itinerary with Google\'s low / typical / high verdict on the fare. Buying inside your own app needs a booking API such as Duffel.',
+        },
+      },
     ],
   }}
 />
 
 # Best travel MCP servers in 2026: flights and hotels, compared
 
-<GuideDates published="2026-10-06" updated="2026-11-11" />
+<GuideDates published="2026-10-06" updated="2026-12-08" />
 
 **Short answer:** for a free flights MCP with no key, Kiwi.com's; for free hotel search,
 trivago's; for Google Flights, Booking.com, Google Hotels and Airbnb behind one key,
@@ -112,9 +120,9 @@ I read, not that it cannot exist.
 | 1 | Kiwi.com MCP | flights | Kiwi.com | none asked | free, no key | none published | yes | one call | not documented |
 | 2 | trivago MCP | hotels | trivago's metasearch | none asked | free, no key | none published | one stay per call | n/a | n/a |
 | 3 | HasData | flights, hotels, Airbnb | Google Flights, Booking.com, Google Hotels, Airbnb | key or OAuth | 1,000 credits a month (about 66 flight searches) | $59 a month for 200,000 credits | no, one date | two calls | yes |
-| 4 | Ignav | flights | not named on its pages | OAuth or key | 1,000 requests, once | $2 per 1,000 successful requests | not documented | one call | not documented |
+| 4 | Ignav | flights | not named on its pages | OAuth or key | first 1,000 requests free, no card | $2 per 1,000 successful requests, $1 at scale | not documented | one call | not documented |
 | 5 | SerpApi MCP | flights, hotels and much more | SerpApi's Google Flights and Google Hotels engines | key | a free plan on its pricing page | their cheapest plan is $25 for 1,000 | no, one date | two calls | yes |
-| 6 | flight-mcp.com | flights | providers not named | key | 300 calls a month; cached data with no key | $19 for 10,000 calls | no, one date | one call | not documented |
+| 6 | flight-mcp.com | flights | providers not named | key | $0.10 of credit a month; cached results free | prepaid, billed per byte of fresh data (2026-12-08) | no, one date | one call | not documented |
 | 7 | StayingAPI | stays | Airbnb, Booking.com, Vrbo, Google Hotels | OAuth 2.1 | 300 credits, once, for 90 days | $19 a month for 1,900 credits | availability over a range | n/a | n/a |
 | 8 | fli | flights | Google Flights | you run it | free, MIT | none | yes | one call | not documented |
 | 9 | flights-mcp | flights | Duffel | you run it, Duffel key | code free, MIT | Duffel's own pricing | yes, slower | one call | not documented |
@@ -186,8 +194,9 @@ Ignav runs `https://ignav.com/mcp` with two tools, `search_airports` and `search
 (one-way and round trip), and every itinerary carries a `booking_url` to an airline or
 agency page. Cloud clients sign in with OAuth; local ones send an API key.
 
-Price, from `ignav.com/pricing`: 1,000 free requests once, then $2 per 1,000 successful
-requests, and only successful requests are billed. Its pages do not name where the fares
+Price, from `ignav.com/pricing` (re-read 2026-12-08): the first 1,000 requests free with no
+card, then $2 per 1,000 successful requests, falling to $1.50 past 100,000 and $1.00 past
+1,000,000, and only successful requests are billed. Its pages do not name where the fares
 come from, and I found no price band or date range documented for the MCP tool.
 
 **Best for:** pay-as-you-go flight search with booking links and no monthly plan.
@@ -218,8 +227,11 @@ needs no account and returns only data that is already cached.
 
 A search takes one `departureDate` and an optional `returnDate`, so a round trip is one
 call. Its page names no providers ("every enabled provider"). Price, from
-`flight-mcp.com/pricing`: Free with 300 calls a month, Lite $19 for 10,000, Pro $49 for
-30,000.
+`flight-mcp.com/pricing`: on 2026-10-06 it was Free with 300 calls a month, Lite $19 for
+10,000 and Pro $49 for 30,000. On 2026-12-08 the page read differently: every account gets
+"$0.10 in monthly credit shared by flight and route search", fresh searches are "charged
+from the data they retrieve, at $0.00000003 per byte", and "cached results and unsuccessful
+searches are free". Their own example: about 100 KB a search is about $0.003 each.
 
 **Best for:** an agent that asks the same routes again and again and can live with a cached
 answer.
@@ -345,6 +357,12 @@ calls to anyone else's server. My own run is on [the flights MCP page](/mcp/goog
 with its timestamp. If something here is out of date, the date on each line is the day it
 was true.
 
+**Rechecked 2026-12-08, 08:29 UTC:** Kiwi.com, trivago and Doorfarer still answered
+`initialize` and `tools/list` with no key and the same tools as above. SerpApi's Starter is
+still $25 for 1,000 searches, HasData's Startup still $59 a month for 200,000 credits with
+1,000 free credits a month, StayingAPI's Starter still $19 for 1,900 credits with 300 free,
+Ignav's tiers and flight-mcp.com's new credit model are as written in their entries.
+
 ## Is there an MCP for flights?
 
 Yes, several: Kiwi.com's is free with no key, and so is Doorfarer's, which adds the train
@@ -377,6 +395,21 @@ other).
 
 None of the twelve read here books. They return prices and a link to book on the airline,
 the agency or the hotel site.
+
+## What is the best flight booking MCP connector?
+
+Since none of them books, the useful question is which one hands you the best link to book
+from. Kiwi.com's `search-flight` returns a `bookingUrl` per itinerary and Ignav's a
+`booking_url` to an airline or agency page. Mine returns a `buy_link` that opens Google
+Flights on that exact itinerary, so you pick the airline or agency there, with Google's
+low / typical / high verdict on the fare next to it. If you need the purchase itself inside
+your own app, that is a booking API such as Duffel, not an MCP connector; flights-mcp
+(entry 9) searches Duffel's API but stops before the purchase.
+
+Setup for each client: [Claude](/guides/google-flights-mcp-claude),
+[ChatGPT](/guides/google-flights-mcp-chatgpt), [Cursor](/guides/google-flights-mcp-cursor),
+[VS Code](/guides/google-flights-mcp-vscode). For hotels only, the
+[hotel MCP comparison](/guides/best-hotel-mcp-servers-2026) goes deeper.
 
 ## Related
 

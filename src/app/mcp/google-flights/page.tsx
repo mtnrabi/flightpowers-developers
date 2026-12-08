@@ -23,13 +23,14 @@ import TOOLS from './tools-2026-10-06.json';
 // W2-5: the "google flights mcp" / "flights mcp" / "flight mcp server" page.
 // The H1 is the query; /mcp stays the hub for both servers. title.absolute
 // keeps the " · FlightPowers" suffix off so the tag stays under 60 chars.
-const TITLE = 'Google Flights MCP server: live fares for Claude and Cursor';
+// Retitled 2026-12-08: 'google flights mcp' had 189 impressions at position 8.4 and 1.1% CTR in 28 days.
+const TITLE = 'Google Flights MCP server: free live fares in Claude, Cursor';
 
 export const metadata: Metadata = {
   ...withOg({
     title: TITLE,
     description:
-      "Google Flights MCP server for Claude, Cursor and ChatGPT: live fares with Google's price band, a date range in one call, round trips as one request.",
+      "Add live Google Flights fares to Claude, Cursor or ChatGPT with one URL: 10 free searches a day after Google sign-in, no card. Date ranges and round trips in one call.",
     alternates: { canonical: '/mcp/google-flights' },
   }),
   title: { absolute: TITLE },
@@ -77,7 +78,26 @@ const MORE_FAQ: { q: string; a: string }[] = [
   },
 ];
 
+MORE_FAQ.push(
+  {
+    q: 'How do I add Google Flights to Claude?',
+    a: `In Claude on the web or the desktop app: Customize, Connectors, Add, Add custom connector, paste ${LINKS.mcpFlights}, and sign in with Google when Claude asks. In Claude Code it is one command: claude mcp add --transport http flights ${LINKS.mcpFlights}. Then ask for fares in plain words.`,
+  },
+  {
+    q: 'Which flight MCP server should I use?',
+    a: 'It depends on the job. Free servers such as Kiwi.com need no key; open source ones such as fli run on your own machine; this one adds Google\'s price verdict, date ranges and round trips in one call. The travel MCP comparison on this site reads twelve of them, each dated.',
+  }
+);
+
 const ALL_FAQ = [...SHORT_ANSWERS, ...MORE_FAQ];
+
+/** The connect steps, also the HowTo node. */
+const HOWTO_STEPS = [
+  { name: 'Add the URL', text: `Add ${LINKS.mcpFlights} as a remote MCP server (a custom connector in Claude, mcp.json in Cursor or VS Code).` },
+  { name: 'Sign in with Google', text: 'Your client shows a Sign in button. The first 10 searches each day are free, with nothing to paste and no card.' },
+  { name: 'Ask for fares', text: 'Ask in plain words, for example the cheapest round trip from London to Lisbon in March for 4 to 7 nights. The assistant calls the flight tools and returns live fares with booking links.' },
+  { name: 'Add a key for big scans', text: 'Past the free searches, paste your RapidAPI key once on the connect page; searches then run on your own plan.' },
+];
 
 const CLAUDE_CODE = `claude mcp add --transport http flights ${LINKS.mcpFlights}`;
 
@@ -189,6 +209,14 @@ export default function GoogleFlightsMcpPage() {
               description: `${PRO.quota.toLocaleString('en-US')} searches a month on your own RapidAPI key`,
             },
           ],
+        }}
+      />
+      <JsonLd
+        data={{
+          '@context': 'https://schema.org',
+          '@type': 'HowTo',
+          name: 'How to add a Google Flights MCP server to Claude, Cursor or ChatGPT',
+          step: HOWTO_STEPS.map((st, i) => ({ '@type': 'HowToStep', position: i + 1, name: st.name, text: st.text })),
         }}
       />
       <JsonLd
