@@ -95,6 +95,7 @@ ${DIFFERENTIATORS.map((d) => `- ${d.title}: ${d.short}`).join('\n')}
 - [How to scrape Booking.com prices with Python](${u('/guides/scrape-booking-com-prices')}): why row 1 is a different hotel on every run, and the rest of what bites
 - [How to build a flight price alert](${u('/guides/build-a-flight-price-alert')}): schema, sampling, thresholds, and why Google's own band removes the cold start
 - [How to monitor hotel rate parity](${u('/guides/monitor-hotel-rate-parity')}): the same room priced from several countries, sampled repeatedly, and how to tell a real gap from ordinary movement
+- [Use FlightPowers with travel-hacking-toolkit (Claude Code)](${u('/guides/travel-hacking-toolkit-claude-code')}): the toolkit's rapidapi skill calls our Google Flights and Booking.com APIs; install, key, both subscriptions, two prompts
 - [Using a flight API in n8n](${u('/guides/flight-api-in-n8n')}): a four-node fare watch with exact POST bodies
 - [Google Flights URL parameters, decoded](${u('/guides/google-flights-url-parameters')}): the tfs= protobuf at the wire level
 - [How to get Google Flights prices with Python](${u('/guides/google-flights-prices-python')}): twelve lines with requests, no browser, a real captured response

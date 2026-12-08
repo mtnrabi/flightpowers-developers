@@ -1,0 +1,142 @@
+import { withOg } from '@/lib/meta';
+
+export const metadata = withOg({
+  title: 'Use FlightPowers with travel-hacking-toolkit (Claude Code)',
+  description:
+    'borski/travel-hacking-toolkit adds a rapidapi skill that calls the FlightPowers Google Flights and Booking.com APIs from Claude Code. Install it, set one RapidAPI key, subscribe to both listings, and ask for a live fare or a hotel rate.',
+  alternates: { canonical: '/guides/travel-hacking-toolkit-claude-code' },
+});
+
+export const dynamic = 'force-static';
+
+import { GuideDates, JsonLd } from '@/components/ui';
+import { CtaBand } from '@/components/bands';
+import { rapidApiPricingUrl } from '@/lib/site';
+
+<JsonLd
+  data={{
+    '@context': 'https://schema.org',
+    '@type': 'TechArticle',
+    headline: 'Use FlightPowers with travel-hacking-toolkit (Claude Code)',
+    description:
+      'How the rapidapi skill in borski/travel-hacking-toolkit calls the FlightPowers Google Flights and Booking.com APIs, and the steps to set it up in Claude Code.',
+    url: `https://flightpowers.com/guides/travel-hacking-toolkit-claude-code`,
+    datePublished: '2026-12-08',
+    dateModified: '2026-12-08',
+    author: { '@type': 'Person', name: 'Matan Rabi' },
+    publisher: { '@type': 'Organization', name: 'FlightPowers' },
+  }}
+/>
+
+# Use FlightPowers with travel-hacking-toolkit (Claude Code)
+
+<GuideDates published="2026-12-08" updated="2026-12-08" />
+
+**Short answer:** <a href="https://github.com/borski/travel-hacking-toolkit" rel="noopener">travel-hacking-toolkit</a>
+is a free, open-source pack of skills and MCP servers that turns Claude Code into a
+points-and-miles trip planner. Its `rapidapi` skill calls the FlightPowers Google Flights
+and Booking.com APIs for live cash prices. To switch it on you install the plugin, put one
+RapidAPI key in your shell, and subscribe to both listings, because a key alone returns a 403.
+
+## What the toolkit is
+
+The toolkit is <a href="https://github.com/borski/travel-hacking-toolkit" rel="noopener">borski's repo on GitHub</a>.
+It bundles dozens of skills (award search, loyalty balances, hotel programs and more),
+several MCP servers that need no key, and a `travel-hacker` subagent. It runs in Claude
+Code, and its README also covers Codex, OpenCode, Hermes Agent and Antigravity.
+
+We did not build it. We read its README and its `rapidapi` skill file on 2026-12-08 to
+write this guide, and we have not run the whole toolkit ourselves. The endpoints, field
+names and the 403 note below match how our APIs behave.
+
+## How the toolkit uses FlightPowers
+
+The `rapidapi` skill is a secondary source for cash prices. Its award and cash searches
+start elsewhere (Seats.aero, SerpAPI and others); it reaches for FlightPowers when it wants
+a second price opinion on a flight, or a live Booking.com rate for a hotel it found in
+another source. It sends plain `POST` requests to two RapidAPI hosts:
+
+- **Flights:** `https://google-flights-live-api.p.rapidapi.com/api/google_flights/oneway/v1`
+  and `.../roundtrip/v1`, with `from_airport`, `to_airport`, `departure_date` and, for a
+  round trip, `return_date`. Each fare comes back with Google's own price range
+  (`price_insights_low`, `price_insights_high`), which is how the agent can say whether a
+  fare is cheap for that route and not only the cheapest on the page.
+- **Hotels:** `https://booking-live-api.p.rapidapi.com/search` for a city, and
+  `/hotel_by_name` for one property, with `checkin_date`, `checkout_date`, `adults` and
+  `currency`. The toolkit uses the by-name call to price a chain hotel in cash, so it can
+  work out cents per point against an award rate.
+
+Every request carries `x-rapidapi-key` and an `x-rapidapi-host` header that matches the
+host in the URL.
+
+## Setup in Claude Code
+
+1. **Install the plugin.** Inside Claude Code, run the two commands from the toolkit's README:
+
+   ```text
+   /plugin marketplace add borski/travel-hacking-toolkit
+   /plugin install travel-hacker@borski
+   ```
+
+2. **Get a RapidAPI key.** Sign up free at <a href="https://rapidapi.com/auth/sign-up" rel="noopener">rapidapi.com</a>.
+   The key (`X-RapidAPI-Key`) is shown on the Endpoints tab of any API.
+
+3. **Subscribe to both listings, one by one.** RapidAPI quotas are per API, so subscribing to
+   one does not cover the other. Open the
+   <a href={rapidApiPricingUrl('flights', 'guide')} rel="noopener">Google Flights Live API</a>
+   and the
+   <a href={rapidApiPricingUrl('hotels', 'guide')} rel="noopener">Booking Live API</a>
+   and pick the free BASIC plan on each. Skipping this is the usual reason the skill looks
+   broken: a valid key without a subscription to that listing answers
+   `403 You are not subscribed to this API`.
+
+4. **Put the key where the toolkit reads it.** It reads keys from your shell environment.
+   Either run the toolkit's `setup-keys.sh` script, which asks for each key with masked
+   input and writes it to your shell rc, or add one line by hand and reload the shell:
+
+   ```bash
+   export RAPIDAPI_KEY="your-key-here"
+   ```
+
+5. **Check it loaded.** Start `claude` from that shell and run
+   `/travel-hacker:getting-started`. It lists which keys are set.
+
+The free BASIC plans are for checking that the setup works (50 requests a month on flights,
+10 on hotels). If you use the skill every week, the $10 PRO plan is the realistic floor:
+2,500 flight searches a month, or 2,000 hotel searches on the hotels listing.
+
+## Two prompts to try
+
+**A second opinion on a flight.** "Use the rapidapi skill to price a round trip from SFO to
+NRT leaving on the 15th of next month and coming back two weeks later, in USD. Tell me the
+fare and whether Google marks it low, typical or high for that route." The agent calls the
+round-trip endpoint and reads `price_insights_low` and `price_insights_high` from the answer.
+
+**A live hotel rate for points maths.** "Look up the Park Hyatt Tokyo on Booking.com for
+three nights from the 15th of next month, two adults, in USD. If the same stay costs
+60,000 points, what is that in cents per point?" The agent calls `/hotel_by_name` and does
+the arithmetic on the cash rate it gets back.
+
+Ask for dates in the future: a past date is rejected with a 422.
+
+## If a search comes back empty
+
+An empty list on its own can mean two things. The flights API sets an `X-Search-Status`
+header: `empty` means Google has no itineraries for that route and date, while `degraded`
+means the search did not complete and says nothing about availability. The toolkit's skill
+tells the agent to read the header first and to retry on `degraded`. We cover the pattern in
+<a href="/guides/handle-empty-flight-search-results">Handling empty flight search results</a>.
+
+## Related
+
+- [Google Flights API: what the endpoints return](/guides/google-flights-api)
+- [Using the Google Flights MCP in Claude](/guides/google-flights-mcp-claude): the same data as an MCP connector, with a Google sign-in and 10 free searches a day
+- [Booking.com MCP in Claude](/guides/booking-com-mcp-claude)
+- [Handling empty flight search results](/guides/handle-empty-flight-search-results)
+
+<CtaBand
+  medium="guide"
+  showBoth
+  title="Get your key and try it"
+  body="Subscribe to the free plans on both listings, put the key in your shell, and ask Claude Code for a live fare. PRO is $10 when you outgrow the free tier."
+/>

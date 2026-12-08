@@ -220,6 +220,12 @@ const GUIDES = [
     tag: 'AI agents',
   },
   {
+    href: '/guides/travel-hacking-toolkit-claude-code',
+    title: 'Use FlightPowers with travel-hacking-toolkit (Claude Code)',
+    sub: 'The open-source travel-hacking-toolkit has a rapidapi skill that calls our Google Flights and Booking.com APIs. Install it in Claude Code, set one RapidAPI key, subscribe to both listings, and ask for a live fare or hotel rate.',
+    tag: 'AI agents',
+  },
+  {
     href: '/guides/google-flights-mcp-cline',
     title: 'Using the Google Flights MCP in Cline',
     sub: 'Connect live flight and hotel data to Cline with one block in cline_mcp_settings.json. Real-time flight & hotel prices from Google Flights & Booking.com while the agent codes.',
