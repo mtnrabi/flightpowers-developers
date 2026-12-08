@@ -6,24 +6,6 @@
  "trip": "one-way, 1 adult, economy",
  "points": [
   {
-   "date": "2026-12-02",
-   "status": "ok",
-   "fare": {
-    "price": 293,
-    "price_text": "$293",
-    "airline": "Viva",
-    "stops": 1,
-    "duration": "8 hr 20 min",
-    "departure_description": "9:55 AM on Wed, Dec 2",
-    "verdict": "typical",
-    "band_low": 150,
-    "band_high": 305,
-    "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjYtMTItMDIiHwoDTEFYEgoyMDI2LTEyLTAyGgNHREwqAlZCMgM1MTEiIAoDR0RMEgoyMDI2LTEyLTAyGgNDVU4qAlZCMgQyMTM5agUSA0xBWHIFEgNDVU5CAQFIAZgBAg&curr=usd"
-   },
-   "fetched_at": "2026-11-17T21:24:05.095Z",
-   "source": "rest"
-  },
-  {
    "date": "2026-12-09",
    "status": "ok",
    "fare": {
@@ -63,18 +45,18 @@
    "date": "2026-12-23",
    "status": "ok",
    "fare": {
-    "price": 344,
-    "price_text": "$344",
+    "price": 321,
+    "price_text": "$321",
     "airline": "United",
     "stops": 0,
     "duration": "4 hr 40 min",
     "departure_description": "12:43 PM on Wed, Dec 23",
-    "verdict": "high",
-    "band_low": 165,
-    "band_high": 325,
+    "verdict": "typical",
+    "band_low": 210,
+    "band_high": 340,
     "buy_link": "https://www.google.com/travel/flights?tfs=GjwSCjIwMjYtMTItMjMiIAoDTEFYEgoyMDI2LTEyLTIzGgNDVU4qAlVBMgQxMjc4agUSA0xBWHIFEgNDVU5CAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-11-24T21:23:39.025Z",
+   "fetched_at": "2026-12-08T21:24:30.877Z",
    "source": "rest"
   },
   {
@@ -99,18 +81,18 @@
    "date": "2027-01-06",
    "status": "ok",
    "fare": {
-    "price": 197,
-    "price_text": "$197",
-    "airline": "Viva",
-    "stops": 1,
-    "duration": "7 hr 35 min",
-    "departure_description": "12:10 AM on Wed, Jan 6",
+    "price": 225,
+    "price_text": "$225",
+    "airline": "United",
+    "stops": 0,
+    "duration": "4 hr 40 min",
+    "departure_description": "11:49 PM on Wed, Jan 6",
     "verdict": "high",
     "band_low": 115,
-    "band_high": 170,
-    "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjctMDEtMDYiHwoDTEFYEgoyMDI3LTAxLTA2GgNHREwqAlZCMgM1MTkiIAoDR0RMEgoyMDI3LTAxLTA2GgNDVU4qAlZCMgQyMTQxagUSA0xBWHIFEgNDVU5CAQFIAZgBAg&curr=usd"
+    "band_high": 200,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjwSCjIwMjctMDEtMDYiIAoDTEFYEgoyMDI3LTAxLTA2GgNDVU4qAlVBMgQxMDc1agUSA0xBWHIFEgNDVU5CAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-11-24T21:23:39.025Z",
+   "fetched_at": "2026-12-08T21:24:30.877Z",
    "source": "rest"
   },
   {
@@ -135,18 +117,18 @@
    "date": "2027-01-20",
    "status": "ok",
    "fare": {
-    "price": 120,
-    "price_text": "$120",
+    "price": 121,
+    "price_text": "$121",
     "airline": "Viva",
     "stops": 1,
     "duration": "7 hr",
     "departure_description": "1:55 PM on Wed, Jan 20",
     "verdict": "typical",
     "band_low": 115,
-    "band_high": 170,
+    "band_high": 200,
     "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjctMDEtMjAiHwoDTEFYEgoyMDI3LTAxLTIwGgNNVFkqAlZCMgM2MjMiIAoDTVRZEgoyMDI3LTAxLTIwGgNDVU4qAlZCMgQ3NDA0agUSA0xBWHIFEgNDVU5CAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-11-24T21:23:39.025Z",
+   "fetched_at": "2026-12-08T21:24:30.877Z",
    "source": "rest"
   },
   {
@@ -171,8 +153,8 @@
    "date": "2027-02-03",
    "status": "ok",
    "fare": {
-    "price": 120,
-    "price_text": "$120",
+    "price": 121,
+    "price_text": "$121",
     "airline": "Viva",
     "stops": 1,
     "duration": "6 hr 55 min",
@@ -182,7 +164,7 @@
     "band_high": 155,
     "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjctMDItMDMiHwoDTEFYEgoyMDI3LTAyLTAzGgNNVFkqAlZCMgM2MjMiIAoDTVRZEgoyMDI3LTAyLTAzGgNDVU4qAlZCMgQ3NDA0agUSA0xBWHIFEgNDVU5CAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-11-24T21:23:39.025Z",
+   "fetched_at": "2026-12-08T21:24:30.877Z",
    "source": "rest"
   },
   {
@@ -207,18 +189,18 @@
    "date": "2027-02-17",
    "status": "ok",
    "fare": {
-    "price": 120,
-    "price_text": "$120",
+    "price": 172,
+    "price_text": "$172",
     "airline": "Viva",
     "stops": 1,
     "duration": "6 hr 55 min",
     "departure_description": "2:00 PM on Wed, Feb 17",
-    "verdict": "typical",
+    "verdict": "high",
     "band_low": 90,
     "band_high": 155,
     "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjctMDItMTciHwoDTEFYEgoyMDI3LTAyLTE3GgNNVFkqAlZCMgM2MjMiIAoDTVRZEgoyMDI3LTAyLTE3GgNDVU4qAlZCMgQ3NDA0agUSA0xBWHIFEgNDVU5CAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-11-24T21:23:39.025Z",
+   "fetched_at": "2026-12-08T21:24:30.877Z",
    "source": "rest"
   },
   {
@@ -243,8 +225,8 @@
    "date": "2027-03-03",
    "status": "ok",
    "fare": {
-    "price": 120,
-    "price_text": "$120",
+    "price": 121,
+    "price_text": "$121",
     "airline": "Viva",
     "stops": 1,
     "duration": "7 hr 2 min",
@@ -254,7 +236,7 @@
     "band_high": 180,
     "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjctMDMtMDMiHwoDTEFYEgoyMDI3LTAzLTAzGgNNVFkqAlZCMgM2MjMiIAoDTVRZEgoyMDI3LTAzLTAzGgNDVU4qAlZCMgQ3NDA0agUSA0xBWHIFEgNDVU5CAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-11-24T21:23:39.025Z",
+   "fetched_at": "2026-12-08T21:24:30.877Z",
    "source": "rest"
   },
   {
@@ -279,8 +261,8 @@
    "date": "2027-03-17",
    "status": "ok",
    "fare": {
-    "price": 120,
-    "price_text": "$120",
+    "price": 121,
+    "price_text": "$121",
     "airline": "Viva",
     "stops": 1,
     "duration": "7 hr 2 min",
@@ -290,7 +272,7 @@
     "band_high": 180,
     "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjctMDMtMTciHwoDTEFYEgoyMDI3LTAzLTE3GgNNVFkqAlZCMgM2MjMiIAoDTVRZEgoyMDI3LTAzLTE3GgNDVU4qAlZCMgQ3NDA0agUSA0xBWHIFEgNDVU5CAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-11-24T21:23:39.025Z",
+   "fetched_at": "2026-12-08T21:24:30.877Z",
    "source": "rest"
   },
   {
@@ -315,8 +297,8 @@
    "date": "2027-03-31",
    "status": "ok",
    "fare": {
-    "price": 120,
-    "price_text": "$120",
+    "price": 121,
+    "price_text": "$121",
     "airline": "Viva",
     "stops": 1,
     "duration": "7 hr 2 min",
@@ -326,7 +308,7 @@
     "band_high": 180,
     "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjctMDMtMzEiHwoDTEFYEgoyMDI3LTAzLTMxGgNNVFkqAlZCMgM2MjMiIAoDTVRZEgoyMDI3LTAzLTMxGgNDVU4qAlZCMgQ3NDA0agUSA0xBWHIFEgNDVU5CAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-11-24T21:23:34.370Z",
+   "fetched_at": "2026-12-08T21:24:30.877Z",
    "source": "rest"
   },
   {
@@ -351,18 +333,18 @@
    "date": "2027-04-14",
    "status": "ok",
    "fare": {
-    "price": 130,
-    "price_text": "$130",
+    "price": 154,
+    "price_text": "$154",
     "airline": "Viva",
     "stops": 1,
-    "duration": "8 hr",
+    "duration": "12 hr 10 min",
     "departure_description": "12:40 AM on Wed, Apr 14",
     "verdict": "typical",
     "band_low": 120,
     "band_high": 170,
-    "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjctMDQtMTQiHwoDTEFYEgoyMDI3LTA0LTE0GgNHREwqAlZCMgM1MTkiIAoDR0RMEgoyMDI3LTA0LTE0GgNDVU4qAlZCMgQyMTQxagUSA0xBWHIFEgNDVU5CAQFIAZgBAg&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjctMDQtMTQiHwoDTEFYEgoyMDI3LTA0LTE0GgNHREwqAlZCMgM1MTkiIAoDR0RMEgoyMDI3LTA0LTE0GgNDVU4qAlZCMgQ0ODg5agUSA0xBWHIFEgNDVU5CAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-11-24T21:23:34.370Z",
+   "fetched_at": "2026-12-08T21:23:52.422Z",
    "source": "rest"
   },
   {
@@ -387,18 +369,18 @@
    "date": "2027-04-28",
    "status": "ok",
    "fare": {
-    "price": 130,
-    "price_text": "$130",
+    "price": 131,
+    "price_text": "$131",
     "airline": "Viva",
     "stops": 1,
-    "duration": "8 hr",
+    "duration": "12 hr 10 min",
     "departure_description": "12:40 AM on Wed, Apr 28",
     "verdict": "typical",
     "band_low": 120,
     "band_high": 170,
-    "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjctMDQtMjgiHwoDTEFYEgoyMDI3LTA0LTI4GgNHREwqAlZCMgM1MTkiIAoDR0RMEgoyMDI3LTA0LTI4GgNDVU4qAlZCMgQyMTQxagUSA0xBWHIFEgNDVU5CAQFIAZgBAg&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjctMDQtMjgiHwoDTEFYEgoyMDI3LTA0LTI4GgNHREwqAlZCMgM1MTkiIAoDR0RMEgoyMDI3LTA0LTI4GgNDVU4qAlZCMgQ0ODg5agUSA0xBWHIFEgNDVU5CAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-11-24T21:23:34.370Z",
+   "fetched_at": "2026-12-08T21:23:52.422Z",
    "source": "rest"
   },
   {
@@ -417,6 +399,24 @@
     "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjctMDUtMDUiHwoDTEFYEgoyMDI3LTA1LTA1GgNHREwqAlZCMgM1MTkiIAoDR0RMEgoyMDI3LTA1LTA1GgNDVU4qAlZCMgQyMTQxagUSA0xBWHIFEgNDVU5CAQFIAZgBAg&curr=usd"
    },
    "fetched_at": "2026-12-01T21:23:47.475Z",
+   "source": "rest"
+  },
+  {
+   "date": "2027-05-12",
+   "status": "ok",
+   "fare": {
+    "price": 131,
+    "price_text": "$131",
+    "airline": "Viva",
+    "stops": 1,
+    "duration": "8 hr",
+    "departure_description": "12:40 AM on Wed, May 12",
+    "verdict": "typical",
+    "band_low": 125,
+    "band_high": 195,
+    "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjctMDUtMTIiHwoDTEFYEgoyMDI3LTA1LTEyGgNHREwqAlZCMgM1MTkiIAoDR0RMEgoyMDI3LTA1LTEyGgNDVU4qAlZCMgQyMTQxagUSA0xBWHIFEgNDVU5CAQFIAZgBAg&curr=usd"
+   },
+   "fetched_at": "2026-12-08T21:23:52.422Z",
    "source": "rest"
   }
  ]

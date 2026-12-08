@@ -6,24 +6,6 @@
  "trip": "one-way, 1 adult, economy",
  "points": [
   {
-   "date": "2026-12-02",
-   "status": "ok",
-   "fare": {
-    "price": 261,
-    "price_text": "$261",
-    "airline": "COPA",
-    "stops": 1,
-    "duration": "23 hr 44 min",
-    "departure_description": "5:19 PM on Wed, Dec 2",
-    "verdict": "typical",
-    "band_low": 140,
-    "band_high": 335,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjYtMTItMDIiHwoDTUlBEgoyMDI2LTEyLTAyGgNQVFkqAkNNMgMyMjciHwoDUFRZEgoyMDI2LTEyLTAzGgNCT0cqAkNNMgM0MTNqBRIDTUlBcgUSA0JPR0IBAUgBmAEC&curr=usd"
-   },
-   "fetched_at": "2026-11-17T21:25:49.150Z",
-   "source": "rest"
-  },
-  {
    "date": "2026-12-09",
    "status": "ok",
    "fare": {
@@ -63,18 +45,18 @@
    "date": "2026-12-23",
    "status": "ok",
    "fare": {
-    "price": 316,
-    "price_text": "$316",
-    "airline": "United",
-    "stops": 1,
-    "duration": "13 hr 50 min",
-    "departure_description": "8:45 AM on Wed, Dec 23",
-    "verdict": "typical",
-    "band_low": 170,
+    "price": 514,
+    "price_text": "$514",
+    "airline": "LATAMDelta | Operated by Latam Airlines Colombia",
+    "stops": 0,
+    "duration": "3 hr 45 min",
+    "departure_description": "4:25 PM on Wed, Dec 23",
+    "verdict": "high",
+    "band_low": 205,
     "band_high": 335,
-    "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjYtMTItMjMiIAoDTUlBEgoyMDI2LTEyLTIzGgNJQUgqAlVBMgQyNDE3Ih8KA0lBSBIKMjAyNi0xMi0yMxoDQk9HKgJVQTIDMjA1agUSA01JQXIFEgNCT0dCAQFIAZgBAg&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjwSCjIwMjYtMTItMjMiIAoDTUlBEgoyMDI2LTEyLTIzGgNCT0cqAkxBMgQ0NDAzagUSA01JQXIFEgNCT0dCAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-11-24T21:24:42.514Z",
+   "fetched_at": "2026-12-08T21:25:34.684Z",
    "source": "rest"
   },
   {
@@ -103,14 +85,14 @@
     "price_text": "$316",
     "airline": "COPA",
     "stops": 1,
-    "duration": "6 hr 16 min",
-    "departure_description": "4:39 PM on Wed, Jan 6",
+    "duration": "5 hr 28 min",
+    "departure_description": "4:42 AM on Wed, Jan 6",
     "verdict": "high",
     "band_low": 120,
-    "band_high": 230,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDEtMDYiHwoDTUlBEgoyMDI3LTAxLTA2GgNQVFkqAkNNMgMzMzMiHwoDUFRZEgoyMDI3LTAxLTA2GgNCT0cqAkNNMgM4NzZqBRIDTUlBcgUSA0JPR0IBAUgBmAEC&curr=usd"
+    "band_high": 255,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDEtMDYiHwoDTUlBEgoyMDI3LTAxLTA2GgNQVFkqAkNNMgMxNzMiHwoDUFRZEgoyMDI3LTAxLTA2GgNCT0cqAkNNMgMyNzRqBRIDTUlBcgUSA0JPR0IBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-24T21:24:42.514Z",
+   "fetched_at": "2026-12-08T21:25:34.684Z",
    "source": "rest"
   },
   {
@@ -135,18 +117,18 @@
    "date": "2027-01-20",
    "status": "ok",
    "fare": {
-    "price": 203,
-    "price_text": "$203",
-    "airline": "Arajet",
+    "price": 211,
+    "price_text": "$211",
+    "airline": "Avianca | Operated by Taca International Airlines - Taca, NG Servicios Aereos for Taca",
     "stops": 1,
-    "duration": "7 hr 11 min",
-    "departure_description": "1:09 PM on Wed, Jan 20",
+    "duration": "11 hr 15 min",
+    "departure_description": "2:45 PM on Wed, Jan 20",
     "verdict": "typical",
     "band_low": 120,
-    "band_high": 230,
-    "buy_link": "https://www.google.com/travel/flights?tfs=Gl4SCjIwMjctMDEtMjAiIAoDTUlBEgoyMDI3LTAxLTIwGgNTRFEqAkRNMgQyMTAxIiAKA1NEURIKMjAyNy0wMS0yMBoDQk9HKgJETTIEMTUwNmoFEgNNSUFyBRIDQk9HQgEBSAGYAQI&curr=usd"
+    "band_high": 255,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDEtMjAiHwoDTUlBEgoyMDI3LTAxLTIwGgNTQUwqAkFWMgMzMTEiHwoDU0FMEgoyMDI3LTAxLTIwGgNCT0cqAkFWMgMzNjVqBRIDTUlBcgUSA0JPR0IBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-24T21:24:42.514Z",
+   "fetched_at": "2026-12-08T21:25:34.684Z",
    "source": "rest"
   },
   {
@@ -179,10 +161,10 @@
     "departure_description": "1:09 PM on Wed, Feb 3",
     "verdict": "high",
     "band_low": 110,
-    "band_high": 140,
+    "band_high": 145,
     "buy_link": "https://www.google.com/travel/flights?tfs=Gl4SCjIwMjctMDItMDMiIAoDTUlBEgoyMDI3LTAyLTAzGgNTRFEqAkRNMgQyMTAxIiAKA1NEURIKMjAyNy0wMi0wMxoDQk9HKgJETTIEMTUwNmoFEgNNSUFyBRIDQk9HQgEBSAGYAQI&curr=usd"
    },
-   "fetched_at": "2026-11-24T21:24:42.514Z",
+   "fetched_at": "2026-12-08T21:25:34.684Z",
    "source": "rest"
   },
   {
@@ -215,10 +197,10 @@
     "departure_description": "1:09 PM on Wed, Feb 17",
     "verdict": "high",
     "band_low": 110,
-    "band_high": 140,
+    "band_high": 145,
     "buy_link": "https://www.google.com/travel/flights?tfs=Gl4SCjIwMjctMDItMTciIAoDTUlBEgoyMDI3LTAyLTE3GgNTRFEqAkRNMgQyMTAxIiAKA1NEURIKMjAyNy0wMi0xNxoDQk9HKgJETTIEMTUwNmoFEgNNSUFyBRIDQk9HQgEBSAGYAQI&curr=usd"
    },
-   "fetched_at": "2026-11-24T21:24:42.514Z",
+   "fetched_at": "2026-12-08T21:25:34.684Z",
    "source": "rest"
   },
   {
@@ -254,7 +236,7 @@
     "band_high": 140,
     "buy_link": "https://www.google.com/travel/flights?tfs=Gl4SCjIwMjctMDMtMDMiIAoDTUlBEgoyMDI3LTAzLTAzGgNTRFEqAkRNMgQyMTAxIiAKA1NEURIKMjAyNy0wMy0wMxoDQk9HKgJETTIEMTUwNmoFEgNNSUFyBRIDQk9HQgEBSAGYAQI&curr=usd"
    },
-   "fetched_at": "2026-11-24T21:24:42.514Z",
+   "fetched_at": "2026-12-08T21:25:34.684Z",
    "source": "rest"
   },
   {
@@ -290,7 +272,7 @@
     "band_high": 140,
     "buy_link": "https://www.google.com/travel/flights?tfs=Gl4SCjIwMjctMDMtMTciIAoDTUlBEgoyMDI3LTAzLTE3GgNTRFEqAkRNMgQyMTAxIiAKA1NEURIKMjAyNy0wMy0xNxoDQk9HKgJETTIEMTUwNmoFEgNNSUFyBRIDQk9HQgEBSAGYAQI&curr=usd"
    },
-   "fetched_at": "2026-11-24T21:24:42.514Z",
+   "fetched_at": "2026-12-08T21:25:34.684Z",
    "source": "rest"
   },
   {
@@ -326,7 +308,7 @@
     "band_high": 140,
     "buy_link": "https://www.google.com/travel/flights?tfs=Gl4SCjIwMjctMDMtMzEiIAoDTUlBEgoyMDI3LTAzLTMxGgNTRFEqAkRNMgQyMTAxIiAKA1NEURIKMjAyNy0wMy0zMRoDQk9HKgJETTIEMTUwNmoFEgNNSUFyBRIDQk9HQgEBSAGYAQI&curr=usd"
    },
-   "fetched_at": "2026-11-24T21:24:36.688Z",
+   "fetched_at": "2026-12-08T21:25:34.684Z",
    "source": "rest"
   },
   {
@@ -362,7 +344,7 @@
     "band_high": 170,
     "buy_link": "https://www.google.com/travel/flights?tfs=Gl4SCjIwMjctMDQtMTQiIAoDTUlBEgoyMDI3LTA0LTE0GgNTRFEqAkRNMgQyMTAxIiAKA1NEURIKMjAyNy0wNC0xNBoDQk9HKgJETTIEMTUwNmoFEgNNSUFyBRIDQk9HQgEBSAGYAQI&curr=usd"
    },
-   "fetched_at": "2026-11-24T21:24:36.688Z",
+   "fetched_at": "2026-12-08T21:25:59.733Z",
    "source": "rest"
   },
   {
@@ -387,18 +369,18 @@
    "date": "2027-04-28",
    "status": "ok",
    "fare": {
-    "price": 164,
-    "price_text": "$164",
+    "price": 175,
+    "price_text": "$175",
     "airline": "Arajet",
     "stops": 1,
     "duration": "7 hr 11 min",
     "departure_description": "2:09 PM on Wed, Apr 28",
-    "verdict": "typical",
+    "verdict": "high",
     "band_low": 110,
     "band_high": 170,
     "buy_link": "https://www.google.com/travel/flights?tfs=Gl4SCjIwMjctMDQtMjgiIAoDTUlBEgoyMDI3LTA0LTI4GgNTRFEqAkRNMgQyMTAxIiAKA1NEURIKMjAyNy0wNC0yOBoDQk9HKgJETTIEMTUwNmoFEgNNSUFyBRIDQk9HQgEBSAGYAQI&curr=usd"
    },
-   "fetched_at": "2026-11-24T21:24:36.688Z",
+   "fetched_at": "2026-12-08T21:25:59.733Z",
    "source": "rest"
   },
   {
@@ -417,6 +399,24 @@
     "buy_link": "https://www.google.com/travel/flights?tfs=Gl4SCjIwMjctMDUtMDUiIAoDTUlBEgoyMDI3LTA1LTA1GgNTRFEqAkRNMgQyMTAxIiAKA1NEURIKMjAyNy0wNS0wNRoDQk9HKgJETTIEMTUwNmoFEgNNSUFyBRIDQk9HQgEBSAGYAQI&curr=usd"
    },
    "fetched_at": "2026-12-01T21:24:44.676Z",
+   "source": "rest"
+  },
+  {
+   "date": "2027-05-12",
+   "status": "ok",
+   "fare": {
+    "price": 149,
+    "price_text": "$149",
+    "airline": "Arajet",
+    "stops": 1,
+    "duration": "7 hr 11 min",
+    "departure_description": "2:09 PM on Wed, May 12",
+    "verdict": "typical",
+    "band_low": 115,
+    "band_high": 155,
+    "buy_link": "https://www.google.com/travel/flights?tfs=Gl4SCjIwMjctMDUtMTIiIAoDTUlBEgoyMDI3LTA1LTEyGgNTRFEqAkRNMgQyMTAxIiAKA1NEURIKMjAyNy0wNS0xMhoDQk9HKgJETTIEMTUwNmoFEgNNSUFyBRIDQk9HQgEBSAGYAQI&curr=usd"
+   },
+   "fetched_at": "2026-12-08T21:25:59.733Z",
    "source": "rest"
   }
  ]

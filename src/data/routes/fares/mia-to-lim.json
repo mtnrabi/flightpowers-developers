@@ -6,24 +6,6 @@
  "trip": "one-way, 1 adult, economy",
  "points": [
   {
-   "date": "2026-12-02",
-   "status": "ok",
-   "fare": {
-    "price": 212,
-    "price_text": "$212",
-    "airline": "Arajet",
-    "stops": 1,
-    "duration": "9 hr 15 min",
-    "departure_description": "4:45 PM on Wed, Dec 2",
-    "verdict": "typical",
-    "band_low": 205,
-    "band_high": 520,
-    "buy_link": "https://www.google.com/travel/flights?tfs=Gl4SCjIwMjYtMTItMDIiIAoDTUlBEgoyMDI2LTEyLTAyGgNQVUoqAkRNMgQ1MTAzIiAKA1BVShIKMjAyNi0xMi0wMhoDTElNKgJETTIENjc3MGoFEgNNSUFyBRIDTElNQgEBSAGYAQI&curr=usd"
-   },
-   "fetched_at": "2026-11-17T21:25:49.150Z",
-   "source": "rest"
-  },
-  {
    "date": "2026-12-09",
    "status": "ok",
    "fare": {
@@ -63,18 +45,18 @@
    "date": "2026-12-23",
    "status": "ok",
    "fare": {
-    "price": 603,
-    "price_text": "$603",
-    "airline": "Arajet",
+    "price": 597,
+    "price_text": "$597",
+    "airline": "COPA",
     "stops": 1,
-    "duration": "9 hr 15 min",
-    "departure_description": "4:45 PM on Wed, Dec 23",
+    "duration": "32 hr 1 min",
+    "departure_description": "5:19 PM on Wed, Dec 23",
     "verdict": "high",
-    "band_low": 220,
-    "band_high": 520,
-    "buy_link": "https://www.google.com/travel/flights?tfs=Gl4SCjIwMjYtMTItMjMiIAoDTUlBEgoyMDI2LTEyLTIzGgNQVUoqAkRNMgQ1MTAzIiAKA1BVShIKMjAyNi0xMi0yMxoDTElNKgJETTIENjc3MGoFEgNNSUFyBRIDTElNQgEBSAGYAQI&curr=usd"
+    "band_low": 235,
+    "band_high": 530,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjYtMTItMjMiHwoDTUlBEgoyMDI2LTEyLTIzGgNQVFkqAkNNMgMyMjciHwoDUFRZEgoyMDI2LTEyLTI0GgNMSU0qAkNNMgMyNjNqBRIDTUlBcgUSA0xJTUIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-24T21:24:42.514Z",
+   "fetched_at": "2026-12-08T21:25:34.684Z",
    "source": "rest"
   },
   {
@@ -99,18 +81,18 @@
    "date": "2027-01-06",
    "status": "ok",
    "fare": {
-    "price": 382,
-    "price_text": "$382",
-    "airline": "Arajet",
+    "price": 351,
+    "price_text": "$351",
+    "airline": "CM",
     "stops": 1,
-    "duration": "9 hr 15 min",
-    "departure_description": "4:45 PM on Wed, Jan 6",
-    "verdict": "high",
-    "band_low": 160,
-    "band_high": 340,
-    "buy_link": "https://www.google.com/travel/flights?tfs=Gl4SCjIwMjctMDEtMDYiIAoDTUlBEgoyMDI3LTAxLTA2GgNQVUoqAkRNMgQ1MTAzIiAKA1BVShIKMjAyNy0wMS0wNhoDTElNKgJETTIENjc3MGoFEgNNSUFyBRIDTElNQgEBSAGYAQI&curr=usd"
+    "duration": "9 hr 50 min",
+    "departure_description": "12:55 PM",
+    "verdict": null,
+    "band_low": null,
+    "band_high": null,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDEtMDYiHwoDTUlBEgoyMDI3LTAxLTA2GgNQVFkqAkNNMgM0ODEiHwoDUFRZEgoyMDI3LTAxLTA2GgNMSU0qAkNNMgM0ODlqBRIDTUlBcgUSA0xJTUIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-24T21:24:42.514Z",
+   "fetched_at": "2026-12-08T21:25:34.684Z",
    "source": "rest"
   },
   {
@@ -135,18 +117,18 @@
    "date": "2027-01-20",
    "status": "ok",
    "fare": {
-    "price": 203,
-    "price_text": "$203",
+    "price": 184,
+    "price_text": "$184",
     "airline": "Arajet",
     "stops": 1,
     "duration": "9 hr 15 min",
     "departure_description": "4:45 PM on Wed, Jan 20",
-    "verdict": "typical",
-    "band_low": 160,
-    "band_high": 340,
+    "verdict": "low",
+    "band_low": 205,
+    "band_high": 350,
     "buy_link": "https://www.google.com/travel/flights?tfs=Gl4SCjIwMjctMDEtMjAiIAoDTUlBEgoyMDI3LTAxLTIwGgNQVUoqAkRNMgQ1MTAzIiAKA1BVShIKMjAyNy0wMS0yMBoDTElNKgJETTIENjc3MGoFEgNNSUFyBRIDTElNQgEBSAGYAQI&curr=usd"
    },
-   "fetched_at": "2026-11-24T21:24:42.514Z",
+   "fetched_at": "2026-12-08T21:25:34.684Z",
    "source": "rest"
   },
   {
@@ -171,8 +153,8 @@
    "date": "2027-02-03",
    "status": "ok",
    "fare": {
-    "price": 184,
-    "price_text": "$184",
+    "price": 155,
+    "price_text": "$155",
     "airline": "Arajet",
     "stops": 1,
     "duration": "11 hr 6 min",
@@ -182,7 +164,7 @@
     "band_high": 245,
     "buy_link": "https://www.google.com/travel/flights?tfs=Gl4SCjIwMjctMDItMDMiIAoDTUlBEgoyMDI3LTAyLTAzGgNTRFEqAkRNMgQyMTAxIiAKA1NEURIKMjAyNy0wMi0wMxoDTElNKgJETTIEMzc2MGoFEgNNSUFyBRIDTElNQgEBSAGYAQI&curr=usd"
    },
-   "fetched_at": "2026-11-24T21:24:42.514Z",
+   "fetched_at": "2026-12-08T21:25:34.684Z",
    "source": "rest"
   },
   {
@@ -207,18 +189,18 @@
    "date": "2027-02-17",
    "status": "ok",
    "fare": {
-    "price": 184,
-    "price_text": "$184",
-    "airline": "Arajet",
+    "price": 351,
+    "price_text": "$351",
+    "airline": "COPA",
     "stops": 1,
-    "duration": "11 hr 6 min",
-    "departure_description": "1:09 PM on Wed, Feb 17",
-    "verdict": "low",
+    "duration": "7 hr 35 min",
+    "departure_description": "5:20 PM on Wed, Feb 17",
+    "verdict": "high",
     "band_low": 205,
     "band_high": 245,
-    "buy_link": "https://www.google.com/travel/flights?tfs=Gl4SCjIwMjctMDItMTciIAoDTUlBEgoyMDI3LTAyLTE3GgNTRFEqAkRNMgQyMTAxIiAKA1NEURIKMjAyNy0wMi0xNxoDTElNKgJETTIEMzc2MGoFEgNNSUFyBRIDTElNQgEBSAGYAQI&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDItMTciHwoDTUlBEgoyMDI3LTAyLTE3GgNQVFkqAkNNMgMyMjciHwoDUFRZEgoyMDI3LTAyLTE3GgNMSU0qAkNNMgMzMzdqBRIDTUlBcgUSA0xJTUIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-24T21:24:42.514Z",
+   "fetched_at": "2026-12-08T21:25:34.684Z",
    "source": "rest"
   },
   {
@@ -243,8 +225,8 @@
    "date": "2027-03-03",
    "status": "ok",
    "fare": {
-    "price": 184,
-    "price_text": "$184",
+    "price": 249,
+    "price_text": "$249",
     "airline": "Arajet",
     "stops": 1,
     "duration": "11 hr 6 min",
@@ -254,7 +236,7 @@
     "band_high": 250,
     "buy_link": "https://www.google.com/travel/flights?tfs=Gl4SCjIwMjctMDMtMDMiIAoDTUlBEgoyMDI3LTAzLTAzGgNTRFEqAkRNMgQyMTAxIiAKA1NEURIKMjAyNy0wMy0wMxoDTElNKgJETTIEMzc2MGoFEgNNSUFyBRIDTElNQgEBSAGYAQI&curr=usd"
    },
-   "fetched_at": "2026-11-24T21:24:42.514Z",
+   "fetched_at": "2026-12-08T21:25:34.684Z",
    "source": "rest"
   },
   {
@@ -279,8 +261,8 @@
    "date": "2027-03-17",
    "status": "ok",
    "fare": {
-    "price": 184,
-    "price_text": "$184",
+    "price": 236,
+    "price_text": "$236",
     "airline": "Arajet",
     "stops": 1,
     "duration": "11 hr 6 min",
@@ -290,7 +272,7 @@
     "band_high": 250,
     "buy_link": "https://www.google.com/travel/flights?tfs=Gl4SCjIwMjctMDMtMTciIAoDTUlBEgoyMDI3LTAzLTE3GgNTRFEqAkRNMgQyMTAxIiAKA1NEURIKMjAyNy0wMy0xNxoDTElNKgJETTIEMzc2MGoFEgNNSUFyBRIDTElNQgEBSAGYAQI&curr=usd"
    },
-   "fetched_at": "2026-11-24T21:24:42.514Z",
+   "fetched_at": "2026-12-08T21:25:34.684Z",
    "source": "rest"
   },
   {
@@ -326,7 +308,7 @@
     "band_high": 250,
     "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDMtMzEiHwoDTUlBEgoyMDI3LTAzLTMxGgNQVFkqAkNNMgMyMjciHwoDUFRZEgoyMDI3LTAzLTMxGgNMSU0qAkNNMgMzMzdqBRIDTUlBcgUSA0xJTUIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-24T21:24:36.688Z",
+   "fetched_at": "2026-12-08T21:25:34.684Z",
    "source": "rest"
   },
   {
@@ -362,7 +344,7 @@
     "band_high": 250,
     "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDQtMTQiHwoDTUlBEgoyMDI3LTA0LTE0GgNQVFkqAkNNMgMyMjciHwoDUFRZEgoyMDI3LTA0LTE0GgNMSU0qAkNNMgMzMzdqBRIDTUlBcgUSA0xJTUIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-24T21:24:36.688Z",
+   "fetched_at": "2026-12-08T21:25:59.733Z",
    "source": "rest"
   },
   {
@@ -398,7 +380,7 @@
     "band_high": 250,
     "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDQtMjgiHwoDTUlBEgoyMDI3LTA0LTI4GgNQVFkqAkNNMgMyMjciHwoDUFRZEgoyMDI3LTA0LTI4GgNMSU0qAkNNMgMzMzdqBRIDTUlBcgUSA0xJTUIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-24T21:24:36.688Z",
+   "fetched_at": "2026-12-08T21:25:59.733Z",
    "source": "rest"
   },
   {
@@ -417,6 +399,24 @@
     "buy_link": "https://www.google.com/travel/flights?tfs=Gl4SCjIwMjctMDUtMDUiIAoDTUlBEgoyMDI3LTA1LTA1GgNQVUoqAkRNMgQ1MTAzIiAKA1BVShIKMjAyNy0wNS0wNRoDTElNKgJETTIENjc3NGoFEgNNSUFyBRIDTElNQgEBSAGYAQI&curr=usd"
    },
    "fetched_at": "2026-12-01T21:24:44.676Z",
+   "source": "rest"
+  },
+  {
+   "date": "2027-05-12",
+   "status": "ok",
+   "fare": {
+    "price": 184,
+    "price_text": "$184",
+    "airline": "Arajet",
+    "stops": 1,
+    "duration": "8 hr 47 min",
+    "departure_description": "5:18 PM on Wed, May 12",
+    "verdict": "typical",
+    "band_low": 150,
+    "band_high": 370,
+    "buy_link": "https://www.google.com/travel/flights?tfs=Gl4SCjIwMjctMDUtMTIiIAoDTUlBEgoyMDI3LTA1LTEyGgNQVUoqAkRNMgQ1MTAzIiAKA1BVShIKMjAyNy0wNS0xMhoDTElNKgJETTIENjc3NGoFEgNNSUFyBRIDTElNQgEBSAGYAQI&curr=usd"
+   },
+   "fetched_at": "2026-12-08T21:25:59.733Z",
    "source": "rest"
   }
  ]

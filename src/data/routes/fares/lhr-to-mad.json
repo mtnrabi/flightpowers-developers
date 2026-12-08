@@ -6,24 +6,6 @@
  "trip": "one-way, 1 adult, economy",
  "points": [
   {
-   "date": "2026-12-02",
-   "status": "ok",
-   "fare": {
-    "price": 80,
-    "price_text": "$80",
-    "airline": "Iberia | British Airways",
-    "stops": 0,
-    "duration": "2 hr 30 min",
-    "departure_description": "7:05 PM on Wed, Dec 2",
-    "verdict": "low",
-    "band_low": 85,
-    "band_high": 245,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjYtMTItMDIiHwoDTEhSEgoyMDI2LTEyLTAyGgNNQUQqAklCMgM3MjRqBRIDTEhScgUSA01BREIBAUgBmAEC&curr=usd"
-   },
-   "fetched_at": "2026-11-17T21:26:28.898Z",
-   "source": "rest"
-  },
-  {
    "date": "2026-12-09",
    "status": "ok",
    "fare": {
@@ -63,18 +45,18 @@
    "date": "2026-12-23",
    "status": "ok",
    "fare": {
-    "price": 227,
-    "price_text": "$227",
+    "price": 248,
+    "price_text": "$248",
     "airline": "British Airways | Iberia",
     "stops": 0,
     "duration": "2 hr 30 min",
     "departure_description": "6:15 AM on Wed, Dec 23",
-    "verdict": "typical",
+    "verdict": "high",
     "band_low": 75,
-    "band_high": 240,
+    "band_high": 230,
     "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjYtMTItMjMiHwoDTEhSEgoyMDI2LTEyLTIzGgNNQUQqAkJBMgM0NTZqBRIDTEhScgUSA01BREIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-24T21:25:06.803Z",
+   "fetched_at": "2026-12-08T21:26:58.707Z",
    "source": "rest"
   },
   {
@@ -99,18 +81,18 @@
    "date": "2027-01-06",
    "status": "ok",
    "fare": {
-    "price": 83,
-    "price_text": "$83",
+    "price": 71,
+    "price_text": "$71",
     "airline": "Iberia | British Airways",
     "stops": 0,
     "duration": "2 hr 35 min",
-    "departure_description": "9:15 AM on Wed, Jan 6",
+    "departure_description": "3:45 PM on Wed, Jan 6",
     "verdict": "typical",
     "band_low": 60,
-    "band_high": 90,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDEtMDYiHwoDTEhSEgoyMDI3LTAxLTA2GgNNQUQqAklCMgM3MTJqBRIDTEhScgUSA01BREIBAUgBmAEC&curr=usd"
+    "band_high": 85,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDEtMDYiHwoDTEhSEgoyMDI3LTAxLTA2GgNNQUQqAklCMgM3MThqBRIDTEhScgUSA01BREIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-24T21:25:06.803Z",
+   "fetched_at": "2026-12-08T21:26:58.707Z",
    "source": "rest"
   },
   {
@@ -135,18 +117,18 @@
    "date": "2027-01-20",
    "status": "ok",
    "fare": {
-    "price": 91,
-    "price_text": "$91",
-    "airline": "British Airways | Iberia",
+    "price": 71,
+    "price_text": "$71",
+    "airline": "Iberia | British Airways",
     "stops": 0,
-    "duration": "2 hr 30 min",
-    "departure_description": "6:15 AM on Wed, Jan 20",
-    "verdict": "high",
+    "duration": "2 hr 35 min",
+    "departure_description": "3:45 PM on Wed, Jan 20",
+    "verdict": "typical",
     "band_low": 60,
-    "band_high": 90,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDEtMjAiHwoDTEhSEgoyMDI3LTAxLTIwGgNNQUQqAkJBMgM0NTZqBRIDTEhScgUSA01BREIBAUgBmAEC&curr=usd"
+    "band_high": 85,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDEtMjAiHwoDTEhSEgoyMDI3LTAxLTIwGgNNQUQqAklCMgM3MThqBRIDTEhScgUSA01BREIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-24T21:25:06.803Z",
+   "fetched_at": "2026-12-08T21:26:58.707Z",
    "source": "rest"
   },
   {
@@ -179,10 +161,10 @@
     "departure_description": "9:15 AM on Wed, Feb 3",
     "verdict": "typical",
     "band_low": 60,
-    "band_high": 135,
+    "band_high": 130,
     "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDItMDMiHwoDTEhSEgoyMDI3LTAyLTAzGgNNQUQqAklCMgM3MTJqBRIDTEhScgUSA01BREIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-24T21:25:06.803Z",
+   "fetched_at": "2026-12-08T21:26:58.707Z",
    "source": "rest"
   },
   {
@@ -207,18 +189,18 @@
    "date": "2027-02-17",
    "status": "ok",
    "fare": {
-    "price": 92,
-    "price_text": "$92",
+    "price": 90,
+    "price_text": "$90",
     "airline": "British Airways | Iberia",
     "stops": 0,
     "duration": "2 hr 30 min",
     "departure_description": "7:35 AM on Wed, Feb 17",
     "verdict": "typical",
     "band_low": 60,
-    "band_high": 135,
+    "band_high": 130,
     "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDItMTciHwoDTEhSEgoyMDI3LTAyLTE3GgNNQUQqAkJBMgM0NThqBRIDTEhScgUSA01BREIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-24T21:25:06.803Z",
+   "fetched_at": "2026-12-08T21:26:58.707Z",
    "source": "rest"
   },
   {
@@ -248,13 +230,13 @@
     "airline": "Iberia | British Airways",
     "stops": 0,
     "duration": "2 hr 35 min",
-    "departure_description": "9:15 AM on Wed, Mar 3",
+    "departure_description": "3:45 PM on Wed, Mar 3",
     "verdict": "low",
     "band_low": 75,
     "band_high": 135,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDMtMDMiHwoDTEhSEgoyMDI3LTAzLTAzGgNNQUQqAklCMgM3MTJqBRIDTEhScgUSA01BREIBAUgBmAEC&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDMtMDMiHwoDTEhSEgoyMDI3LTAzLTAzGgNNQUQqAklCMgM3MThqBRIDTEhScgUSA01BREIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-24T21:25:06.803Z",
+   "fetched_at": "2026-12-08T21:26:58.707Z",
    "source": "rest"
   },
   {
@@ -290,7 +272,7 @@
     "band_high": 135,
     "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDMtMTciHwoDTEhSEgoyMDI3LTAzLTE3GgNNQUQqAklCMgM3MTJqBRIDTEhScgUSA01BREIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-24T21:25:06.803Z",
+   "fetched_at": "2026-12-08T21:26:58.707Z",
    "source": "rest"
   },
   {
@@ -320,13 +302,13 @@
     "airline": "Iberia | British Airways",
     "stops": 0,
     "duration": "2 hr 25 min",
-    "departure_description": "6:45 PM on Wed, Mar 31",
+    "departure_description": "8:00 PM on Wed, Mar 31",
     "verdict": "low",
     "band_low": 75,
     "band_high": 135,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDMtMzEiHwoDTEhSEgoyMDI3LTAzLTMxGgNNQUQqAklCMgM3MjJqBRIDTEhScgUSA01BREIBAUgBmAEC&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDMtMzEiHwoDTEhSEgoyMDI3LTAzLTMxGgNNQUQqAklCMgM3MjZqBRIDTEhScgUSA01BREIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-24T21:24:45.903Z",
+   "fetched_at": "2026-12-08T21:26:58.707Z",
    "source": "rest"
   },
   {
@@ -359,10 +341,10 @@
     "departure_description": "9:15 AM on Wed, Apr 14",
     "verdict": "low",
     "band_low": 75,
-    "band_high": 185,
+    "band_high": 180,
     "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDQtMTQiHwoDTEhSEgoyMDI3LTA0LTE0GgNNQUQqAklCMgM3MTJqBRIDTEhScgUSA01BREIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-24T21:24:45.903Z",
+   "fetched_at": "2026-12-08T21:26:14.244Z",
    "source": "rest"
   },
   {
@@ -395,10 +377,10 @@
     "departure_description": "9:15 AM on Wed, Apr 28",
     "verdict": "low",
     "band_low": 75,
-    "band_high": 185,
+    "band_high": 180,
     "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDQtMjgiHwoDTEhSEgoyMDI3LTA0LTI4GgNNQUQqAklCMgM3MTJqBRIDTEhScgUSA01BREIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-24T21:24:45.903Z",
+   "fetched_at": "2026-12-08T21:26:14.244Z",
    "source": "rest"
   },
   {
@@ -417,6 +399,24 @@
     "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDUtMDUiHwoDTEhSEgoyMDI3LTA1LTA1GgNNQUQqAklCMgM3MTZqBRIDTEhScgUSA01BREIBAUgBmAEC&curr=usd"
    },
    "fetched_at": "2026-12-01T21:25:21.581Z",
+   "source": "rest"
+  },
+  {
+   "date": "2027-05-12",
+   "status": "ok",
+   "fare": {
+    "price": 94,
+    "price_text": "$94",
+    "airline": "Iberia | British Airways",
+    "stops": 0,
+    "duration": "2 hr 30 min",
+    "departure_description": "11:30 AM on Wed, May 12",
+    "verdict": "typical",
+    "band_low": 75,
+    "band_high": 165,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDUtMTIiHwoDTEhSEgoyMDI3LTA1LTEyGgNNQUQqAklCMgM3MTZqBRIDTEhScgUSA01BREIBAUgBmAEC&curr=usd"
+   },
+   "fetched_at": "2026-12-08T21:26:14.244Z",
    "source": "rest"
   }
  ]

@@ -6,24 +6,6 @@
  "trip": "one-way, 1 adult, economy",
  "points": [
   {
-   "date": "2026-12-02",
-   "status": "ok",
-   "fare": {
-    "price": 83,
-    "price_text": "$83",
-    "airline": "Vueling | Iberia",
-    "stops": 0,
-    "duration": "2 hr 20 min",
-    "departure_description": "7:00 AM on Wed, Dec 2",
-    "verdict": "low",
-    "band_low": 90,
-    "band_high": 180,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjwSCjIwMjYtMTItMDIiIAoDQU1TEgoyMDI2LTEyLTAyGgNCQ04qAlZZMgQxMDUxagUSA0FNU3IFEgNCQ05CAQFIAZgBAg&curr=usd"
-   },
-   "fetched_at": "2026-11-17T21:27:05.853Z",
-   "source": "rest"
-  },
-  {
    "date": "2026-12-09",
    "status": "ok",
    "fare": {
@@ -63,18 +45,18 @@
    "date": "2026-12-23",
    "status": "ok",
    "fare": {
-    "price": 156,
-    "price_text": "$156",
-    "airline": "Transavia",
+    "price": 185,
+    "price_text": "$185",
+    "airline": "KLM",
     "stops": 0,
     "duration": "2 hr 15 min",
-    "departure_description": "6:25 AM on Wed, Dec 23",
-    "verdict": "typical",
+    "departure_description": "8:50 PM on Wed, Dec 23",
+    "verdict": "high",
     "band_low": 90,
-    "band_high": 180,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjwSCjIwMjYtMTItMjMiIAoDQU1TEgoyMDI2LTEyLTIzGgNCQ04qAkhWMgQ1MTMxagUSA0FNU3IFEgNCQ05CAQFIAZgBAg&curr=usd"
+    "band_high": 175,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjwSCjIwMjYtMTItMjMiIAoDQU1TEgoyMDI2LTEyLTIzGgNCQ04qAktMMgQxNTIxagUSA0FNU3IFEgNCQ05CAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-11-24T21:25:30.069Z",
+   "fetched_at": "2026-12-08T21:27:11.524Z",
    "source": "rest"
   },
   {
@@ -99,18 +81,18 @@
    "date": "2027-01-06",
    "status": "ok",
    "fare": {
-    "price": 82,
-    "price_text": "$82",
+    "price": 90,
+    "price_text": "$90",
     "airline": "Vueling | Iberia",
     "stops": 0,
     "duration": "2 hr 20 min",
-    "departure_description": "7:00 AM on Wed, Jan 6",
+    "departure_description": "1:25 PM on Wed, Jan 6",
     "verdict": "typical",
-    "band_low": 75,
-    "band_high": 110,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjwSCjIwMjctMDEtMDYiIAoDQU1TEgoyMDI3LTAxLTA2GgNCQ04qAlZZMgQxMDUxagUSA0FNU3IFEgNCQ05CAQFIAZgBAg&curr=usd"
+    "band_low": 80,
+    "band_high": 105,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjwSCjIwMjctMDEtMDYiIAoDQU1TEgoyMDI3LTAxLTA2GgNCQ04qAlZZMgQxMDU3agUSA0FNU3IFEgNCQ05CAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-11-24T21:25:30.069Z",
+   "fetched_at": "2026-12-08T21:27:11.524Z",
    "source": "rest"
   },
   {
@@ -135,18 +117,18 @@
    "date": "2027-01-20",
    "status": "ok",
    "fare": {
-    "price": 82,
-    "price_text": "$82",
-    "airline": "Vueling | Iberia",
+    "price": 95,
+    "price_text": "$95",
+    "airline": "Transavia",
     "stops": 0,
-    "duration": "2 hr 20 min",
-    "departure_description": "1:25 PM on Wed, Jan 20",
+    "duration": "2 hr 15 min",
+    "departure_description": "2:40 PM on Wed, Jan 20",
     "verdict": "typical",
-    "band_low": 75,
-    "band_high": 110,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjwSCjIwMjctMDEtMjAiIAoDQU1TEgoyMDI3LTAxLTIwGgNCQ04qAlZZMgQxMDU3agUSA0FNU3IFEgNCQ05CAQFIAZgBAg&curr=usd"
+    "band_low": 80,
+    "band_high": 105,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjwSCjIwMjctMDEtMjAiIAoDQU1TEgoyMDI3LTAxLTIwGgNCQ04qAkhWMgQ1MTMzagUSA0FNU3IFEgNCQ05CAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-11-24T21:25:30.069Z",
+   "fetched_at": "2026-12-08T21:27:11.524Z",
    "source": "rest"
   },
   {
@@ -171,18 +153,18 @@
    "date": "2027-02-03",
    "status": "ok",
    "fare": {
-    "price": 92,
-    "price_text": "$92",
-    "airline": "Transavia",
+    "price": 90,
+    "price_text": "$90",
+    "airline": "Vueling | Iberia",
     "stops": 0,
-    "duration": "2 hr 15 min",
-    "departure_description": "2:40 PM on Wed, Feb 3",
+    "duration": "2 hr 20 min",
+    "departure_description": "10:30 AM on Wed, Feb 3",
     "verdict": "typical",
     "band_low": 80,
     "band_high": 160,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjwSCjIwMjctMDItMDMiIAoDQU1TEgoyMDI3LTAyLTAzGgNCQ04qAkhWMgQ1MTMzagUSA0FNU3IFEgNCQ05CAQFIAZgBAg&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjwSCjIwMjctMDItMDMiIAoDQU1TEgoyMDI3LTAyLTAzGgNCQ04qAlZZMgQxMDUzagUSA0FNU3IFEgNCQ05CAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-11-24T21:25:30.069Z",
+   "fetched_at": "2026-12-08T21:27:11.524Z",
    "source": "rest"
   },
   {
@@ -207,8 +189,8 @@
    "date": "2027-02-17",
    "status": "ok",
    "fare": {
-    "price": 82,
-    "price_text": "$82",
+    "price": 81,
+    "price_text": "$81",
     "airline": "Vueling | Iberia",
     "stops": 0,
     "duration": "2 hr 20 min",
@@ -218,7 +200,7 @@
     "band_high": 160,
     "buy_link": "https://www.google.com/travel/flights?tfs=GjwSCjIwMjctMDItMTciIAoDQU1TEgoyMDI3LTAyLTE3GgNCQ04qAlZZMgQxMDUxagUSA0FNU3IFEgNCQ05CAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-11-24T21:25:30.069Z",
+   "fetched_at": "2026-12-08T21:27:11.524Z",
    "source": "rest"
   },
   {
@@ -243,18 +225,18 @@
    "date": "2027-03-03",
    "status": "ok",
    "fare": {
-    "price": 82,
-    "price_text": "$82",
+    "price": 90,
+    "price_text": "$90",
     "airline": "Vueling | Iberia",
     "stops": 0,
     "duration": "2 hr 20 min",
-    "departure_description": "7:00 AM on Wed, Mar 3",
+    "departure_description": "1:25 PM on Wed, Mar 3",
     "verdict": "typical",
-    "band_low": 75,
-    "band_high": 115,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjwSCjIwMjctMDMtMDMiIAoDQU1TEgoyMDI3LTAzLTAzGgNCQ04qAlZZMgQxMDUxagUSA0FNU3IFEgNCQ05CAQFIAZgBAg&curr=usd"
+    "band_low": 70,
+    "band_high": 110,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjwSCjIwMjctMDMtMDMiIAoDQU1TEgoyMDI3LTAzLTAzGgNCQ04qAlZZMgQxMDU3agUSA0FNU3IFEgNCQ05CAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-11-24T21:25:30.069Z",
+   "fetched_at": "2026-12-08T21:27:11.524Z",
    "source": "rest"
   },
   {
@@ -279,18 +261,18 @@
    "date": "2027-03-17",
    "status": "ok",
    "fare": {
-    "price": 82,
-    "price_text": "$82",
+    "price": 90,
+    "price_text": "$90",
     "airline": "Vueling | Iberia",
     "stops": 0,
     "duration": "2 hr 20 min",
-    "departure_description": "7:00 AM on Wed, Mar 17",
+    "departure_description": "1:25 PM on Wed, Mar 17",
     "verdict": "typical",
-    "band_low": 75,
-    "band_high": 115,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjwSCjIwMjctMDMtMTciIAoDQU1TEgoyMDI3LTAzLTE3GgNCQ04qAlZZMgQxMDUxagUSA0FNU3IFEgNCQ05CAQFIAZgBAg&curr=usd"
+    "band_low": 70,
+    "band_high": 110,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjwSCjIwMjctMDMtMTciIAoDQU1TEgoyMDI3LTAzLTE3GgNCQ04qAlZZMgQxMDU3agUSA0FNU3IFEgNCQ05CAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-11-24T21:25:30.069Z",
+   "fetched_at": "2026-12-08T21:27:11.524Z",
    "source": "rest"
   },
   {
@@ -315,18 +297,18 @@
    "date": "2027-03-31",
    "status": "ok",
    "fare": {
-    "price": 97,
-    "price_text": "$97",
+    "price": 96,
+    "price_text": "$96",
     "airline": "Vueling | Iberia",
     "stops": 0,
     "duration": "2 hr 25 min",
     "departure_description": "7:00 AM on Wed, Mar 31",
     "verdict": "typical",
-    "band_low": 75,
-    "band_high": 115,
+    "band_low": 70,
+    "band_high": 110,
     "buy_link": "https://www.google.com/travel/flights?tfs=GjwSCjIwMjctMDMtMzEiIAoDQU1TEgoyMDI3LTAzLTMxGgNCQ04qAlZZMgQxMDUxagUSA0FNU3IFEgNCQ05CAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-11-24T21:25:13.483Z",
+   "fetched_at": "2026-12-08T21:27:11.524Z",
    "source": "rest"
   },
   {
@@ -351,18 +333,18 @@
    "date": "2027-04-14",
    "status": "ok",
    "fare": {
-    "price": 93,
-    "price_text": "$93",
-    "airline": "Transavia",
+    "price": 99,
+    "price_text": "$99",
+    "airline": "Vueling | Iberia",
     "stops": 0,
-    "duration": "2 hr 10 min",
-    "departure_description": "12:20 PM on Wed, Apr 14",
-    "verdict": "low",
-    "band_low": 95,
+    "duration": "2 hr 20 min",
+    "departure_description": "1:40 PM on Wed, Apr 14",
+    "verdict": "typical",
+    "band_low": 90,
     "band_high": 195,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjwSCjIwMjctMDQtMTQiIAoDQU1TEgoyMDI3LTA0LTE0GgNCQ04qAkhWMgQ1MTM1agUSA0FNU3IFEgNCQ05CAQFIAZgBAg&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjwSCjIwMjctMDQtMTQiIAoDQU1TEgoyMDI3LTA0LTE0GgNCQ04qAlZZMgQxMDU3agUSA0FNU3IFEgNCQ05CAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-11-24T21:25:13.483Z",
+   "fetched_at": "2026-12-08T21:27:22.233Z",
    "source": "rest"
   },
   {
@@ -387,18 +369,18 @@
    "date": "2027-04-28",
    "status": "ok",
    "fare": {
-    "price": 145,
-    "price_text": "$145",
+    "price": 144,
+    "price_text": "$144",
     "airline": "Vueling | Iberia",
     "stops": 0,
     "duration": "2 hr 25 min",
     "departure_description": "7:00 AM on Wed, Apr 28",
     "verdict": "typical",
-    "band_low": 95,
+    "band_low": 90,
     "band_high": 195,
     "buy_link": "https://www.google.com/travel/flights?tfs=GjwSCjIwMjctMDQtMjgiIAoDQU1TEgoyMDI3LTA0LTI4GgNCQ04qAlZZMgQxMDUxagUSA0FNU3IFEgNCQ05CAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-11-24T21:25:13.483Z",
+   "fetched_at": "2026-12-08T21:27:22.233Z",
    "source": "rest"
   },
   {
@@ -417,6 +399,24 @@
     "buy_link": "https://www.google.com/travel/flights?tfs=GjwSCjIwMjctMDUtMDUiIAoDQU1TEgoyMDI3LTA1LTA1GgNCQ04qAlZZMgQxMDU3agUSA0FNU3IFEgNCQ05CAQFIAZgBAg&curr=usd"
    },
    "fetched_at": "2026-12-01T21:25:58.392Z",
+   "source": "rest"
+  },
+  {
+   "date": "2027-05-12",
+   "status": "ok",
+   "fare": {
+    "price": 104,
+    "price_text": "$104",
+    "airline": "Vueling | Iberia",
+    "stops": 0,
+    "duration": "2 hr 25 min",
+    "departure_description": "7:00 AM on Wed, May 12",
+    "verdict": "typical",
+    "band_low": 90,
+    "band_high": 155,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjwSCjIwMjctMDUtMTIiIAoDQU1TEgoyMDI3LTA1LTEyGgNCQ04qAlZZMgQxMDUxagUSA0FNU3IFEgNCQ05CAQFIAZgBAg&curr=usd"
+   },
+   "fetched_at": "2026-12-08T21:27:22.233Z",
    "source": "rest"
   }
  ]

@@ -6,24 +6,6 @@
  "trip": "one-way, 1 adult, economy",
  "points": [
   {
-   "date": "2026-12-02",
-   "status": "ok",
-   "fare": {
-    "price": 369,
-    "price_text": "$369",
-    "airline": "Air Premia",
-    "stops": 0,
-    "duration": "13 hr",
-    "departure_description": "3:20 PM on Wed, Dec 2",
-    "verdict": "low",
-    "band_low": 540,
-    "band_high": 1300,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjYtMTItMDIiHwoDU0ZPEgoyMDI2LTEyLTAyGgNJQ04qAllQMgMxMTJqBRIDU0ZPcgUSA0lDTkIBAUgBmAEC&curr=usd"
-   },
-   "fetched_at": "2026-11-17T21:25:11.299Z",
-   "source": "rest"
-  },
-  {
    "date": "2026-12-09",
    "status": "ok",
    "fare": {
@@ -63,18 +45,18 @@
    "date": "2026-12-23",
    "status": "ok",
    "fare": {
-    "price": 800,
-    "price_text": "$800",
-    "airline": "Asiana Airlines",
-    "stops": 0,
-    "duration": "13 hr 10 min",
-    "departure_description": "11:00 PM on Wed, Dec 23",
+    "price": 1052,
+    "price_text": "$1052",
+    "airline": "United",
+    "stops": 1,
+    "duration": "25 hr 55 min",
+    "departure_description": "9:30 PM on Wed, Dec 23",
     "verdict": "typical",
     "band_low": 540,
     "band_high": 1350,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjYtMTItMjMiHwoDU0ZPEgoyMDI2LTEyLTIzGgNJQ04qAk9aMgMyMTFqBRIDU0ZPcgUSA0lDTkIBAUgBmAEC&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjYtMTItMjMiIAoDU0ZPEgoyMDI2LTEyLTIzGgNFV1IqAlVBMgQyNDgyIh8KA0VXUhIKMjAyNi0xMi0yNBoDSUNOKgJVQTIDMjg1agUSA1NGT3IFEgNJQ05CAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-11-24T21:24:19.590Z",
+   "fetched_at": "2026-12-08T21:24:43.817Z",
    "source": "rest"
   },
   {
@@ -99,18 +81,18 @@
    "date": "2027-01-06",
    "status": "ok",
    "fare": {
-    "price": 353,
-    "price_text": "$353",
-    "airline": "United",
-    "stops": 1,
-    "duration": "24 hr 20 min",
-    "departure_description": "11:05 PM on Wed, Jan 6",
+    "price": 339,
+    "price_text": "$339",
+    "airline": "Air Premia",
+    "stops": 0,
+    "duration": "13 hr",
+    "departure_description": "3:20 PM on Wed, Jan 6",
     "verdict": "low",
-    "band_low": 365,
+    "band_low": 345,
     "band_high": 500,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDEtMDYiHwoDU0ZPEgoyMDI3LTAxLTA2GgNFV1IqAlVBMgM2NDkiHwoDRVdSEgoyMDI3LTAxLTA3GgNJQ04qAlVBMgMyODVqBRIDU0ZPcgUSA0lDTkIBAUgBmAEC&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDEtMDYiHwoDU0ZPEgoyMDI3LTAxLTA2GgNJQ04qAllQMgMxMTJqBRIDU0ZPcgUSA0lDTkIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-24T21:24:19.590Z",
+   "fetched_at": "2026-12-08T21:24:43.817Z",
    "source": "rest"
   },
   {
@@ -135,18 +117,18 @@
    "date": "2027-01-20",
    "status": "ok",
    "fare": {
-    "price": 349,
-    "price_text": "$349",
+    "price": 339,
+    "price_text": "$339",
     "airline": "Air Premia",
     "stops": 0,
     "duration": "13 hr",
     "departure_description": "3:20 PM on Wed, Jan 20",
     "verdict": "low",
-    "band_low": 365,
+    "band_low": 345,
     "band_high": 500,
     "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDEtMjAiHwoDU0ZPEgoyMDI3LTAxLTIwGgNJQ04qAllQMgMxMTJqBRIDU0ZPcgUSA0lDTkIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-24T21:24:19.590Z",
+   "fetched_at": "2026-12-08T21:24:43.817Z",
    "source": "rest"
   },
   {
@@ -171,8 +153,8 @@
    "date": "2027-02-03",
    "status": "ok",
    "fare": {
-    "price": 349,
-    "price_text": "$349",
+    "price": 339,
+    "price_text": "$339",
     "airline": "Air Premia",
     "stops": 0,
     "duration": "13 hr",
@@ -182,7 +164,7 @@
     "band_high": 540,
     "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDItMDMiHwoDU0ZPEgoyMDI3LTAyLTAzGgNJQ04qAllQMgMxMTJqBRIDU0ZPcgUSA0lDTkIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-24T21:24:19.590Z",
+   "fetched_at": "2026-12-08T21:24:43.817Z",
    "source": "rest"
   },
   {
@@ -207,18 +189,18 @@
    "date": "2027-02-17",
    "status": "ok",
    "fare": {
-    "price": 349,
-    "price_text": "$349",
-    "airline": "United",
+    "price": 339,
+    "price_text": "$339",
+    "airline": "Air Premia",
     "stops": 0,
-    "duration": "12 hr 45 min",
-    "departure_description": "10:30 AM on Wed, Feb 17",
+    "duration": "13 hr",
+    "departure_description": "3:20 PM on Wed, Feb 17",
     "verdict": "low",
     "band_low": 365,
     "band_high": 540,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDItMTciHwoDU0ZPEgoyMDI3LTAyLTE3GgNJQ04qAlVBMgM4OTNqBRIDU0ZPcgUSA0lDTkIBAUgBmAEC&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDItMTciHwoDU0ZPEgoyMDI3LTAyLTE3GgNJQ04qAllQMgMxMTJqBRIDU0ZPcgUSA0lDTkIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-24T21:24:19.590Z",
+   "fetched_at": "2026-12-08T21:24:43.817Z",
    "source": "rest"
   },
   {
@@ -243,18 +225,18 @@
    "date": "2027-03-03",
    "status": "ok",
    "fare": {
-    "price": 349,
-    "price_text": "$349",
-    "airline": "United",
+    "price": 339,
+    "price_text": "$339",
+    "airline": "Air Premia",
     "stops": 0,
-    "duration": "12 hr 45 min",
-    "departure_description": "10:30 AM on Wed, Mar 3",
+    "duration": "13 hr",
+    "departure_description": "3:20 PM on Wed, Mar 3",
     "verdict": "low",
     "band_low": 365,
     "band_high": 670,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDMtMDMiHwoDU0ZPEgoyMDI3LTAzLTAzGgNJQ04qAlVBMgM4OTNqBRIDU0ZPcgUSA0lDTkIBAUgBmAEC&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDMtMDMiHwoDU0ZPEgoyMDI3LTAzLTAzGgNJQ04qAllQMgMxMTJqBRIDU0ZPcgUSA0lDTkIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-24T21:24:19.590Z",
+   "fetched_at": "2026-12-08T21:24:43.817Z",
    "source": "rest"
   },
   {
@@ -279,18 +261,18 @@
    "date": "2027-03-17",
    "status": "ok",
    "fare": {
-    "price": 453,
-    "price_text": "$453",
-    "airline": "Alaska",
-    "stops": 1,
-    "duration": "17 hr 5 min",
-    "departure_description": "8:30 AM on Wed, Mar 17",
-    "verdict": "typical",
+    "price": 349,
+    "price_text": "$349",
+    "airline": "United",
+    "stops": 0,
+    "duration": "12 hr 45 min",
+    "departure_description": "11:30 AM on Wed, Mar 17",
+    "verdict": "low",
     "band_low": 365,
     "band_high": 670,
-    "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjctMDMtMTciIAoDU0ZPEgoyMDI3LTAzLTE3GgNTRUEqAkFTMgQxMzY1Ih8KA1NFQRIKMjAyNy0wMy0xNxoDSUNOKgJBUzIDMTE5agUSA1NGT3IFEgNJQ05CAQFIAZgBAg&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDMtMTciHwoDU0ZPEgoyMDI3LTAzLTE3GgNJQ04qAlVBMgM4OTNqBRIDU0ZPcgUSA0lDTkIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-24T21:24:19.590Z",
+   "fetched_at": "2026-12-08T21:24:43.817Z",
    "source": "rest"
   },
   {
@@ -315,8 +297,8 @@
    "date": "2027-03-31",
    "status": "ok",
    "fare": {
-    "price": 349,
-    "price_text": "$349",
+    "price": 339,
+    "price_text": "$339",
     "airline": "Air Premia",
     "stops": 0,
     "duration": "12 hr 40 min",
@@ -326,7 +308,7 @@
     "band_high": 670,
     "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDMtMzEiHwoDU0ZPEgoyMDI3LTAzLTMxGgNJQ04qAllQMgMxMTJqBRIDU0ZPcgUSA0lDTkIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-24T21:23:56.263Z",
+   "fetched_at": "2026-12-08T21:24:43.817Z",
    "source": "rest"
   },
   {
@@ -351,18 +333,18 @@
    "date": "2027-04-14",
    "status": "ok",
    "fare": {
-    "price": 349,
-    "price_text": "$349",
-    "airline": "United",
+    "price": 339,
+    "price_text": "$339",
+    "airline": "Air Premia",
     "stops": 0,
-    "duration": "12 hr 35 min",
-    "departure_description": "10:25 AM on Wed, Apr 14",
+    "duration": "12 hr 40 min",
+    "departure_description": "5:00 PM on Wed, Apr 14",
     "verdict": "low",
     "band_low": 365,
     "band_high": 580,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDQtMTQiHwoDU0ZPEgoyMDI3LTA0LTE0GgNJQ04qAlVBMgM4OTNqBRIDU0ZPcgUSA0lDTkIBAUgBmAEC&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDQtMTQiHwoDU0ZPEgoyMDI3LTA0LTE0GgNJQ04qAllQMgMxMTJqBRIDU0ZPcgUSA0lDTkIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-24T21:23:56.263Z",
+   "fetched_at": "2026-12-08T21:24:42.149Z",
    "source": "rest"
   },
   {
@@ -398,7 +380,7 @@
     "band_high": 580,
     "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDQtMjgiHwoDU0ZPEgoyMDI3LTA0LTI4GgNJQ04qAlVBMgM4OTNqBRIDU0ZPcgUSA0lDTkIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-24T21:23:56.263Z",
+   "fetched_at": "2026-12-08T21:24:42.149Z",
    "source": "rest"
   },
   {
@@ -417,6 +399,24 @@
     "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDUtMDUiHwoDU0ZPEgoyMDI3LTA1LTA1GgNJQ04qAllQMgMxMTJqBRIDU0ZPcgUSA0lDTkIBAUgBmAEC&curr=usd"
    },
    "fetched_at": "2026-12-01T21:24:22.721Z",
+   "source": "rest"
+  },
+  {
+   "date": "2027-05-12",
+   "status": "ok",
+   "fare": {
+    "price": 589,
+    "price_text": "$589",
+    "airline": "Cathay Pacific",
+    "stops": 1,
+    "duration": "30 hr 5 min",
+    "departure_description": "12:20 AM on Wed, May 12",
+    "verdict": "typical",
+    "band_low": 495,
+    "band_high": 940,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDUtMTIiHwoDU0ZPEgoyMDI3LTA1LTEyGgNIS0cqAkNYMgM4NzMiHwoDSEtHEgoyMDI3LTA1LTEzGgNJQ04qAkNYMgM0MzBqBRIDU0ZPcgUSA0lDTkIBAUgBmAEC&curr=usd"
+   },
+   "fetched_at": "2026-12-08T21:24:42.149Z",
    "source": "rest"
   }
  ]

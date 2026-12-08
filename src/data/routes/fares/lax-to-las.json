@@ -6,24 +6,6 @@
  "trip": "one-way, 1 adult, economy",
  "points": [
   {
-   "date": "2026-12-02",
-   "status": "ok",
-   "fare": {
-    "price": 109,
-    "price_text": "$109",
-    "airline": "Frontier",
-    "stops": 0,
-    "duration": "1 hr 16 min",
-    "departure_description": "7:00 AM on Wed, Dec 2",
-    "verdict": "high",
-    "band_low": 20,
-    "band_high": 65,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjwSCjIwMjYtMTItMDIiIAoDTEFYEgoyMDI2LTEyLTAyGgNMQVMqAkY5MgQxMTg0agUSA0xBWHIFEgNMQVNCAQFIAZgBAg&curr=usd"
-   },
-   "fetched_at": "2026-11-17T21:24:05.095Z",
-   "source": "rest"
-  },
-  {
    "date": "2026-12-09",
    "status": "ok",
    "fare": {
@@ -63,18 +45,18 @@
    "date": "2026-12-23",
    "status": "ok",
    "fare": {
-    "price": 33,
-    "price_text": "$33",
+    "price": 47,
+    "price_text": "$47",
     "airline": "Frontier",
     "stops": 0,
-    "duration": "1 hr 16 min",
-    "departure_description": "1:16 PM on Wed, Dec 23",
+    "duration": "1 hr 14 min",
+    "departure_description": "6:42 PM on Wed, Dec 23",
     "verdict": "typical",
     "band_low": 20,
-    "band_high": 80,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjwSCjIwMjYtMTItMjMiIAoDTEFYEgoyMDI2LTEyLTIzGgNMQVMqAkY5MgQzMjkyagUSA0xBWHIFEgNMQVNCAQFIAZgBAg&curr=usd"
+    "band_high": 110,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjwSCjIwMjYtMTItMjMiIAoDTEFYEgoyMDI2LTEyLTIzGgNMQVMqAkY5MgQyMjY0agUSA0xBWHIFEgNMQVNCAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-11-24T21:23:39.025Z",
+   "fetched_at": "2026-12-08T21:24:30.877Z",
    "source": "rest"
   },
   {
@@ -99,18 +81,18 @@
    "date": "2027-01-06",
    "status": "ok",
    "fare": {
-    "price": 24,
-    "price_text": "$24",
+    "price": 28,
+    "price_text": "$28",
     "airline": "Frontier",
     "stops": 0,
     "duration": "1 hr 15 min",
     "departure_description": "9:34 AM on Wed, Jan 6",
-    "verdict": "low",
+    "verdict": "typical",
     "band_low": 25,
-    "band_high": 50,
+    "band_high": 65,
     "buy_link": "https://www.google.com/travel/flights?tfs=GjwSCjIwMjctMDEtMDYiIAoDTEFYEgoyMDI3LTAxLTA2GgNMQVMqAkY5MgQxMTg0agUSA0xBWHIFEgNMQVNCAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-11-24T21:23:39.025Z",
+   "fetched_at": "2026-12-08T21:24:30.877Z",
    "source": "rest"
   },
   {
@@ -135,18 +117,18 @@
    "date": "2027-01-20",
    "status": "ok",
    "fare": {
-    "price": 24,
-    "price_text": "$24",
+    "price": 33,
+    "price_text": "$33",
     "airline": "Frontier",
     "stops": 0,
-    "duration": "1 hr 17 min",
-    "departure_description": "7:00 AM on Wed, Jan 20",
-    "verdict": "low",
+    "duration": "1 hr 16 min",
+    "departure_description": "11:23 AM on Wed, Jan 20",
+    "verdict": "typical",
     "band_low": 25,
-    "band_high": 50,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjwSCjIwMjctMDEtMjAiIAoDTEFYEgoyMDI3LTAxLTIwGgNMQVMqAkY5MgQ0NjQyagUSA0xBWHIFEgNMQVNCAQFIAZgBAg&curr=usd"
+    "band_high": 65,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjwSCjIwMjctMDEtMjAiIAoDTEFYEgoyMDI3LTAxLTIwGgNMQVMqAkY5MgQzMjkyagUSA0xBWHIFEgNMQVNCAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-11-24T21:23:39.025Z",
+   "fetched_at": "2026-12-08T21:24:30.877Z",
    "source": "rest"
   },
   {
@@ -171,18 +153,18 @@
    "date": "2027-02-03",
    "status": "ok",
    "fare": {
-    "price": 24,
-    "price_text": "$24",
+    "price": 33,
+    "price_text": "$33",
     "airline": "Frontier",
     "stops": 0,
-    "duration": "1 hr 17 min",
-    "departure_description": "7:00 AM on Wed, Feb 3",
-    "verdict": "low",
+    "duration": "1 hr 16 min",
+    "departure_description": "11:23 AM on Wed, Feb 3",
+    "verdict": "typical",
     "band_low": 25,
     "band_high": 40,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjwSCjIwMjctMDItMDMiIAoDTEFYEgoyMDI3LTAyLTAzGgNMQVMqAkY5MgQ0NjQyagUSA0xBWHIFEgNMQVNCAQFIAZgBAg&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjwSCjIwMjctMDItMDMiIAoDTEFYEgoyMDI3LTAyLTAzGgNMQVMqAkY5MgQzMjkyagUSA0xBWHIFEgNMQVNCAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-11-24T21:23:39.025Z",
+   "fetched_at": "2026-12-08T21:24:30.877Z",
    "source": "rest"
   },
   {
@@ -211,14 +193,14 @@
     "price_text": "$33",
     "airline": "Frontier",
     "stops": 0,
-    "duration": "1 hr 15 min",
-    "departure_description": "7:00 AM on Wed, Feb 17",
+    "duration": "1 hr 16 min",
+    "departure_description": "11:09 AM on Wed, Feb 17",
     "verdict": "typical",
     "band_low": 25,
     "band_high": 40,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjwSCjIwMjctMDItMTciIAoDTEFYEgoyMDI3LTAyLTE3GgNMQVMqAkY5MgQxMTg0agUSA0xBWHIFEgNMQVNCAQFIAZgBAg&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjwSCjIwMjctMDItMTciIAoDTEFYEgoyMDI3LTAyLTE3GgNMQVMqAkY5MgQzMjkyagUSA0xBWHIFEgNMQVNCAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-11-24T21:23:39.025Z",
+   "fetched_at": "2026-12-08T21:24:30.877Z",
    "source": "rest"
   },
   {
@@ -247,14 +229,14 @@
     "price_text": "$33",
     "airline": "Frontier",
     "stops": 0,
-    "duration": "1 hr 16 min",
-    "departure_description": "11:09 AM on Wed, Mar 3",
+    "duration": "1 hr 15 min",
+    "departure_description": "7:00 AM on Wed, Mar 3",
     "verdict": "typical",
     "band_low": 25,
     "band_high": 45,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjwSCjIwMjctMDMtMDMiIAoDTEFYEgoyMDI3LTAzLTAzGgNMQVMqAkY5MgQzMjkyagUSA0xBWHIFEgNMQVNCAQFIAZgBAg&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjwSCjIwMjctMDMtMDMiIAoDTEFYEgoyMDI3LTAzLTAzGgNMQVMqAkY5MgQxMTg0agUSA0xBWHIFEgNMQVNCAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-11-24T21:23:39.025Z",
+   "fetched_at": "2026-12-08T21:24:30.877Z",
    "source": "rest"
   },
   {
@@ -279,8 +261,8 @@
    "date": "2027-03-17",
    "status": "ok",
    "fare": {
-    "price": 80,
-    "price_text": "$80",
+    "price": 46,
+    "price_text": "$46",
     "airline": "Frontier",
     "stops": 0,
     "duration": "1 hr 16 min",
@@ -290,7 +272,7 @@
     "band_high": 45,
     "buy_link": "https://www.google.com/travel/flights?tfs=GjwSCjIwMjctMDMtMTciIAoDTEFYEgoyMDI3LTAzLTE3GgNMQVMqAkY5MgQzMjkyagUSA0xBWHIFEgNMQVNCAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-11-24T21:23:39.025Z",
+   "fetched_at": "2026-12-08T21:24:30.877Z",
    "source": "rest"
   },
   {
@@ -315,18 +297,18 @@
    "date": "2027-03-31",
    "status": "ok",
    "fare": {
-    "price": 120,
-    "price_text": "$120",
+    "price": 46,
+    "price_text": "$46",
     "airline": "Frontier",
     "stops": 0,
-    "duration": "1 hr 16 min",
-    "departure_description": "11:09 AM on Wed, Mar 31",
+    "duration": "1 hr 15 min",
+    "departure_description": "3:25 PM on Wed, Mar 31",
     "verdict": "high",
     "band_low": 25,
     "band_high": 45,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjwSCjIwMjctMDMtMzEiIAoDTEFYEgoyMDI3LTAzLTMxGgNMQVMqAkY5MgQzMjkyagUSA0xBWHIFEgNMQVNCAQFIAZgBAg&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjwSCjIwMjctMDMtMzEiIAoDTEFYEgoyMDI3LTAzLTMxGgNMQVMqAkY5MgQxNjMwagUSA0xBWHIFEgNMQVNCAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-11-24T21:23:34.370Z",
+   "fetched_at": "2026-12-08T21:24:30.877Z",
    "source": "rest"
   },
   {
@@ -355,14 +337,14 @@
     "price_text": "$120",
     "airline": "Frontier",
     "stops": 0,
-    "duration": "1 hr 19 min",
-    "departure_description": "10:13 AM on Wed, Apr 14",
+    "duration": "1 hr 21 min",
+    "departure_description": "2:05 PM on Wed, Apr 14",
     "verdict": "high",
     "band_low": 25,
     "band_high": 55,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjwSCjIwMjctMDQtMTQiIAoDTEFYEgoyMDI3LTA0LTE0GgNMQVMqAkY5MgQzMjkyagUSA0xBWHIFEgNMQVNCAQFIAZgBAg&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjwSCjIwMjctMDQtMTQiIAoDTEFYEgoyMDI3LTA0LTE0GgNMQVMqAkY5MgQxNjMwagUSA0xBWHIFEgNMQVNCAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-11-24T21:23:34.370Z",
+   "fetched_at": "2026-12-08T21:23:52.422Z",
    "source": "rest"
   },
   {
@@ -387,18 +369,18 @@
    "date": "2027-04-28",
    "status": "ok",
    "fare": {
-    "price": 107,
-    "price_text": "$107",
+    "price": 120,
+    "price_text": "$120",
     "airline": "Frontier",
     "stops": 0,
-    "duration": "1 hr 19 min",
-    "departure_description": "10:13 AM on Wed, Apr 28",
+    "duration": "1 hr 21 min",
+    "departure_description": "2:05 PM on Wed, Apr 28",
     "verdict": "high",
     "band_low": 25,
     "band_high": 55,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjwSCjIwMjctMDQtMjgiIAoDTEFYEgoyMDI3LTA0LTI4GgNMQVMqAkY5MgQzMjkyagUSA0xBWHIFEgNMQVNCAQFIAZgBAg&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjwSCjIwMjctMDQtMjgiIAoDTEFYEgoyMDI3LTA0LTI4GgNMQVMqAkY5MgQxNjMwagUSA0xBWHIFEgNMQVNCAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-11-24T21:23:34.370Z",
+   "fetched_at": "2026-12-08T21:23:52.422Z",
    "source": "rest"
   },
   {
@@ -417,6 +399,24 @@
     "buy_link": "https://www.google.com/travel/flights?tfs=GjwSCjIwMjctMDUtMDUiIAoDTEFYEgoyMDI3LTA1LTA1GgNMQVMqAkY5MgQzMjkyagUSA0xBWHIFEgNMQVNCAQFIAZgBAg&curr=usd"
    },
    "fetched_at": "2026-12-01T21:23:47.475Z",
+   "source": "rest"
+  },
+  {
+   "date": "2027-05-12",
+   "status": "ok",
+   "fare": {
+    "price": 62,
+    "price_text": "$62",
+    "airline": "Frontier",
+    "stops": 0,
+    "duration": "1 hr 21 min",
+    "departure_description": "2:05 PM on Wed, May 12",
+    "verdict": "typical",
+    "band_low": 25,
+    "band_high": 110,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjwSCjIwMjctMDUtMTIiIAoDTEFYEgoyMDI3LTA1LTEyGgNMQVMqAkY5MgQxNjMwagUSA0xBWHIFEgNMQVNCAQFIAZgBAg&curr=usd"
+   },
+   "fetched_at": "2026-12-08T21:23:52.422Z",
    "source": "rest"
   }
  ]

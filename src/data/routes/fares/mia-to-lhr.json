@@ -6,24 +6,6 @@
  "trip": "one-way, 1 adult, economy",
  "points": [
   {
-   "date": "2026-12-02",
-   "status": "ok",
-   "fare": {
-    "price": 306,
-    "price_text": "$306",
-    "airline": "Tap Air Portugal",
-    "stops": 1,
-    "duration": "12 hr 40 min",
-    "departure_description": "11:50 PM on Wed, Dec 2",
-    "verdict": "low",
-    "band_low": 340,
-    "band_high": 770,
-    "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjYtMTItMDIiHwoDTUlBEgoyMDI2LTEyLTAyGgNMSVMqAlRQMgMyMjYiIAoDTElTEgoyMDI2LTEyLTAzGgNMSFIqAlRQMgQxMzU2agUSA01JQXIFEgNMSFJCAQFIAZgBAg&curr=usd"
-   },
-   "fetched_at": "2026-11-17T21:25:49.150Z",
-   "source": "rest"
-  },
-  {
    "date": "2026-12-09",
    "status": "ok",
    "fare": {
@@ -63,18 +45,18 @@
    "date": "2026-12-23",
    "status": "ok",
    "fare": {
-    "price": 516,
-    "price_text": "$516",
-    "airline": "Tap Air Portugal",
+    "price": 675,
+    "price_text": "$675",
+    "airline": "American, British Airways",
     "stops": 1,
-    "duration": "12 hr 40 min",
-    "departure_description": "11:50 PM on Wed, Dec 23",
+    "duration": "28 hr 38 min",
+    "departure_description": "8:12 PM on Wed, Dec 23",
     "verdict": "typical",
     "band_low": 340,
     "band_high": 790,
-    "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjYtMTItMjMiHwoDTUlBEgoyMDI2LTEyLTIzGgNMSVMqAlRQMgMyMjYiIAoDTElTEgoyMDI2LTEyLTI0GgNMSFIqAlRQMgQxMzU2agUSA01JQXIFEgNMSFJCAQFIAZgBAg&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjYtMTItMjMiIAoDTUlBEgoyMDI2LTEyLTIzGgNZWVoqAkFBMgQxMjQ2Ih4KA1lZWhIKMjAyNi0xMi0yNBoDTEhSKgJCQTICOTJqBRIDTUlBcgUSA0xIUkIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-24T21:24:42.514Z",
+   "fetched_at": "2026-12-08T21:25:34.684Z",
    "source": "rest"
   },
   {
@@ -99,18 +81,18 @@
    "date": "2027-01-06",
    "status": "ok",
    "fare": {
-    "price": 457,
-    "price_text": "$457",
+    "price": 581,
+    "price_text": "$581",
     "airline": "Tap Air Portugal",
     "stops": 1,
-    "duration": "12 hr 40 min",
+    "duration": "14 hr 5 min",
     "departure_description": "11:50 PM on Wed, Jan 6",
     "verdict": "typical",
     "band_low": 335,
     "band_high": 640,
-    "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjctMDEtMDYiHwoDTUlBEgoyMDI3LTAxLTA2GgNMSVMqAlRQMgMyMjYiIAoDTElTEgoyMDI3LTAxLTA3GgNMSFIqAlRQMgQxMzU2agUSA01JQXIFEgNMSFJCAQFIAZgBAg&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjctMDEtMDYiHwoDTUlBEgoyMDI3LTAxLTA2GgNMSVMqAlRQMgMyMjYiIAoDTElTEgoyMDI3LTAxLTA3GgNMSFIqAlRQMgQxMzY0agUSA01JQXIFEgNMSFJCAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-11-24T21:24:42.514Z",
+   "fetched_at": "2026-12-08T21:25:34.684Z",
    "source": "rest"
   },
   {
@@ -146,7 +128,7 @@
     "band_high": 640,
     "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjctMDEtMjAiHwoDTUlBEgoyMDI3LTAxLTIwGgNMSVMqAlRQMgMyMjQiIAoDTElTEgoyMDI3LTAxLTIxGgNMSFIqAlRQMgQxMzU0agUSA01JQXIFEgNMSFJCAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-11-24T21:24:42.514Z",
+   "fetched_at": "2026-12-08T21:25:34.684Z",
    "source": "rest"
   },
   {
@@ -182,7 +164,7 @@
     "band_high": 405,
     "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjctMDItMDMiHwoDTUlBEgoyMDI3LTAyLTAzGgNMSVMqAlRQMgMyMjQiIAoDTElTEgoyMDI3LTAyLTA0GgNMSFIqAlRQMgQxMzU0agUSA01JQXIFEgNMSFJCAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-11-24T21:24:42.514Z",
+   "fetched_at": "2026-12-08T21:25:34.684Z",
    "source": "rest"
   },
   {
@@ -218,7 +200,7 @@
     "band_high": 405,
     "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjctMDItMTciHwoDTUlBEgoyMDI3LTAyLTE3GgNMSVMqAlRQMgMyMjQiIAoDTElTEgoyMDI3LTAyLTE4GgNMSFIqAlRQMgQxMzU0agUSA01JQXIFEgNMSFJCAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-11-24T21:24:42.514Z",
+   "fetched_at": "2026-12-08T21:25:34.684Z",
    "source": "rest"
   },
   {
@@ -243,18 +225,18 @@
    "date": "2027-03-03",
    "status": "ok",
    "fare": {
-    "price": 297,
-    "price_text": "$297",
-    "airline": "American, British Airways",
+    "price": 342,
+    "price_text": "$342",
+    "airline": "Tap Air Portugal",
     "stops": 1,
-    "duration": "28 hr 45 min",
-    "departure_description": "8:05 PM on Wed, Mar 3",
-    "verdict": "low",
+    "duration": "13 hr 40 min",
+    "departure_description": "4:45 PM on Wed, Mar 3",
+    "verdict": "typical",
     "band_low": 340,
     "band_high": 500,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDMtMDMiIAoDTUlBEgoyMDI3LTAzLTAzGgNZWVoqAkFBMgQxMjQ2Ih4KA1lZWhIKMjAyNy0wMy0wNBoDTEhSKgJCQTICOTJqBRIDTUlBcgUSA0xIUkIBAUgBmAEC&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjctMDMtMDMiHwoDTUlBEgoyMDI3LTAzLTAzGgNMSVMqAlRQMgMyMjQiIAoDTElTEgoyMDI3LTAzLTA0GgNMSFIqAlRQMgQxMzU0agUSA01JQXIFEgNMSFJCAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-11-24T21:24:42.514Z",
+   "fetched_at": "2026-12-08T21:25:34.684Z",
    "source": "rest"
   },
   {
@@ -290,7 +272,7 @@
     "band_high": 500,
     "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDMtMTciIAoDTUlBEgoyMDI3LTAzLTE3GgNZWVoqAkFBMgQxMjQ2Ih4KA1lZWhIKMjAyNy0wMy0xOBoDTEhSKgJCQTICOTJqBRIDTUlBcgUSA0xIUkIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-24T21:24:42.514Z",
+   "fetched_at": "2026-12-08T21:25:34.684Z",
    "source": "rest"
   },
   {
@@ -315,18 +297,18 @@
    "date": "2027-03-31",
    "status": "ok",
    "fare": {
-    "price": 324,
-    "price_text": "$324",
-    "airline": "Icelandair",
-    "stops": 1,
-    "duration": "12 hr 40 min",
-    "departure_description": "6:15 PM on Wed, Mar 31",
+    "price": 330,
+    "price_text": "$330",
+    "airline": "Virgin Atlantic | Air France, Delta, KLM",
+    "stops": 0,
+    "duration": "8 hr 40 min",
+    "departure_description": "6:20 PM on Wed, Mar 31",
     "verdict": "low",
     "band_low": 340,
     "band_high": 500,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDMtMzEiHwoDTUlBEgoyMDI3LTAzLTMxGgNLRUYqAkZJMgM2OTAiHwoDS0VGEgoyMDI3LTA0LTAxGgNMSFIqAkZJMgM0NTBqBRIDTUlBcgUSA0xIUkIBAUgBmAEC&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjkSCjIwMjctMDMtMzEiHQoDTUlBEgoyMDI3LTAzLTMxGgNMSFIqAlZTMgE2agUSA01JQXIFEgNMSFJCAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-11-24T21:24:36.688Z",
+   "fetched_at": "2026-12-08T21:25:34.684Z",
    "source": "rest"
   },
   {
@@ -362,7 +344,7 @@
     "band_high": 560,
     "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDQtMTQiIAoDTUlBEgoyMDI3LTA0LTE0GgNZWVoqAkFBMgQxMjQ2Ih4KA1lZWhIKMjAyNy0wNC0xNRoDTEhSKgJCQTICOTJqBRIDTUlBcgUSA0xIUkIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-24T21:24:36.688Z",
+   "fetched_at": "2026-12-08T21:25:59.733Z",
    "source": "rest"
   },
   {
@@ -387,8 +369,8 @@
    "date": "2027-04-28",
    "status": "ok",
    "fare": {
-    "price": 297,
-    "price_text": "$297",
+    "price": 312,
+    "price_text": "$312",
     "airline": "American, British Airways",
     "stops": 1,
     "duration": "29 hr 25 min",
@@ -398,7 +380,7 @@
     "band_high": 560,
     "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDQtMjgiIAoDTUlBEgoyMDI3LTA0LTI4GgNZWVoqAkFBMgQxMjQ2Ih4KA1lZWhIKMjAyNy0wNC0yORoDTEhSKgJCQTICOTJqBRIDTUlBcgUSA0xIUkIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-24T21:24:36.688Z",
+   "fetched_at": "2026-12-08T21:25:59.733Z",
    "source": "rest"
   },
   {
@@ -417,6 +399,24 @@
     "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjctMDUtMDUiHwoDTUlBEgoyMDI3LTA1LTA1GgNMSVMqAlRQMgMyMjQiIAoDTElTEgoyMDI3LTA1LTA2GgNMSFIqAlRQMgQxMzU2agUSA01JQXIFEgNMSFJCAQFIAZgBAg&curr=usd"
    },
    "fetched_at": "2026-12-01T21:24:44.676Z",
+   "source": "rest"
+  },
+  {
+   "date": "2027-05-12",
+   "status": "ok",
+   "fare": {
+    "price": 330,
+    "price_text": "$330",
+    "airline": "Virgin Atlantic | Air France, Delta, KLM",
+    "stops": 0,
+    "duration": "8 hr 40 min",
+    "departure_description": "6:20 PM on Wed, May 12",
+    "verdict": "low",
+    "band_low": 495,
+    "band_high": 730,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjkSCjIwMjctMDUtMTIiHQoDTUlBEgoyMDI3LTA1LTEyGgNMSFIqAlZTMgE2agUSA01JQXIFEgNMSFJCAQFIAZgBAg&curr=usd"
+   },
+   "fetched_at": "2026-12-08T21:25:59.733Z",
    "source": "rest"
   }
  ]

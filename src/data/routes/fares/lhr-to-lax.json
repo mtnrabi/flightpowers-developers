@@ -6,24 +6,6 @@
  "trip": "one-way, 1 adult, economy",
  "points": [
   {
-   "date": "2026-12-02",
-   "status": "ok",
-   "fare": {
-    "price": 388,
-    "price_text": "$388",
-    "airline": "Tap Air Portugal",
-    "stops": 1,
-    "duration": "41 hr 15 min",
-    "departure_description": "6:00 AM on Wed, Dec 2",
-    "verdict": "low",
-    "band_low": 465,
-    "band_high": 950,
-    "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjYtMTItMDIiIAoDTEhSEgoyMDI2LTEyLTAyGgNMSVMqAlRQMgQxMzYzIh8KA0xJUxIKMjAyNi0xMi0wMxoDTEFYKgJUUDIDMjQ3agUSA0xIUnIFEgNMQVhCAQFIAZgBAg&curr=usd"
-   },
-   "fetched_at": "2026-11-17T21:26:28.898Z",
-   "source": "rest"
-  },
-  {
    "date": "2026-12-09",
    "status": "ok",
    "fare": {
@@ -63,18 +45,18 @@
    "date": "2026-12-23",
    "status": "ok",
    "fare": {
-    "price": 605,
-    "price_text": "$605",
+    "price": 694,
+    "price_text": "$694",
     "airline": "Tap Air Portugal",
     "stops": 1,
     "duration": "28 hr 45 min",
     "departure_description": "6:30 PM on Wed, Dec 23",
     "verdict": "typical",
-    "band_low": 450,
-    "band_high": 960,
+    "band_low": 440,
+    "band_high": 980,
     "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjYtMTItMjMiIAoDTEhSEgoyMDI2LTEyLTIzGgNMSVMqAlRQMgQxMzU3Ih8KA0xJUxIKMjAyNi0xMi0yNBoDTEFYKgJUUDIDMjQ3agUSA0xIUnIFEgNMQVhCAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-11-24T21:25:06.803Z",
+   "fetched_at": "2026-12-08T21:26:58.707Z",
    "source": "rest"
   },
   {
@@ -99,18 +81,18 @@
    "date": "2027-01-06",
    "status": "ok",
    "fare": {
-    "price": 590,
-    "price_text": "$590",
-    "airline": "United",
+    "price": 850,
+    "price_text": "$850",
+    "airline": "Tap Air Portugal",
     "stops": 1,
-    "duration": "26 hr 12 min",
-    "departure_description": "4:20 PM on Wed, Jan 6",
+    "duration": "41 hr 15 min",
+    "departure_description": "6:00 AM on Wed, Jan 6",
     "verdict": "typical",
-    "band_low": 435,
-    "band_high": 1050,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDEtMDYiHwoDTEhSEgoyMDI3LTAxLTA2GgNJQUQqAlVBMgM5MjUiHwoDSUFEEgoyMDI3LTAxLTA3GgNMQVgqAlVBMgM0MTVqBRIDTEhScgUSA0xBWEIBAUgBmAEC&curr=usd"
+    "band_low": 445,
+    "band_high": 1000,
+    "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjctMDEtMDYiIAoDTEhSEgoyMDI3LTAxLTA2GgNMSVMqAlRQMgQxMzYzIh8KA0xJUxIKMjAyNy0wMS0wNxoDTEFYKgJUUDIDMjQ3agUSA0xIUnIFEgNMQVhCAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-11-24T21:25:06.803Z",
+   "fetched_at": "2026-12-08T21:26:58.707Z",
    "source": "rest"
   },
   {
@@ -135,18 +117,18 @@
    "date": "2027-01-20",
    "status": "ok",
    "fare": {
-    "price": 344,
-    "price_text": "$344",
+    "price": 342,
+    "price_text": "$342",
     "airline": "Tap Air Portugal",
     "stops": 1,
     "duration": "41 hr 15 min",
     "departure_description": "6:00 AM on Wed, Jan 20",
     "verdict": "low",
-    "band_low": 435,
-    "band_high": 1050,
+    "band_low": 445,
+    "band_high": 1000,
     "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjctMDEtMjAiIAoDTEhSEgoyMDI3LTAxLTIwGgNMSVMqAlRQMgQxMzYzIh8KA0xJUxIKMjAyNy0wMS0yMRoDTEFYKgJUUDIDMjQ3agUSA0xIUnIFEgNMQVhCAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-11-24T21:25:06.803Z",
+   "fetched_at": "2026-12-08T21:26:58.707Z",
    "source": "rest"
   },
   {
@@ -171,18 +153,18 @@
    "date": "2027-02-03",
    "status": "ok",
    "fare": {
-    "price": 339,
-    "price_text": "$339",
+    "price": 342,
+    "price_text": "$342",
     "airline": "Tap Air Portugal",
     "stops": 1,
     "duration": "41 hr 15 min",
     "departure_description": "6:00 AM on Wed, Feb 3",
     "verdict": "low",
-    "band_low": 400,
-    "band_high": 600,
+    "band_low": 395,
+    "band_high": 590,
     "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjctMDItMDMiIAoDTEhSEgoyMDI3LTAyLTAzGgNMSVMqAlRQMgQxMzYzIh8KA0xJUxIKMjAyNy0wMi0wNBoDTEFYKgJUUDIDMjQ3agUSA0xIUnIFEgNMQVhCAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-11-24T21:25:06.803Z",
+   "fetched_at": "2026-12-08T21:26:58.707Z",
    "source": "rest"
   },
   {
@@ -207,18 +189,18 @@
    "date": "2027-02-17",
    "status": "ok",
    "fare": {
-    "price": 486,
-    "price_text": "$486",
-    "airline": "SWISSUnited",
+    "price": 500,
+    "price_text": "$500",
+    "airline": "SWISS",
     "stops": 1,
-    "duration": "15 hr 35 min",
-    "departure_description": "9:00 AM on Wed, Feb 17",
+    "duration": "18 hr 35 min",
+    "departure_description": "6:00 AM on Wed, Feb 17",
     "verdict": "typical",
-    "band_low": 400,
-    "band_high": 600,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlsSCjIwMjctMDItMTciHwoDTEhSEgoyMDI3LTAyLTE3GgNaUkgqAkxYMgMzMTciHgoDWlJIEgoyMDI3LTAyLTE3GgNMQVgqAkxYMgI0MGoFEgNMSFJyBRIDTEFYQgEBSAGYAQI&curr=usd"
+    "band_low": 395,
+    "band_high": 590,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlsSCjIwMjctMDItMTciHwoDTEhSEgoyMDI3LTAyLTE3GgNaUkgqAkxYMgMzNDUiHgoDWlJIEgoyMDI3LTAyLTE3GgNMQVgqAkxYMgI0MGoFEgNMSFJyBRIDTEFYQgEBSAGYAQI&curr=usd"
    },
-   "fetched_at": "2026-11-24T21:25:06.803Z",
+   "fetched_at": "2026-12-08T21:26:58.707Z",
    "source": "rest"
   },
   {
@@ -243,18 +225,18 @@
    "date": "2027-03-03",
    "status": "ok",
    "fare": {
-    "price": 344,
-    "price_text": "$344",
+    "price": 342,
+    "price_text": "$342",
     "airline": "Tap Air Portugal",
     "stops": 1,
     "duration": "41 hr 15 min",
     "departure_description": "6:00 AM on Wed, Mar 3",
     "verdict": "low",
-    "band_low": 385,
+    "band_low": 380,
     "band_high": 870,
     "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjctMDMtMDMiIAoDTEhSEgoyMDI3LTAzLTAzGgNMSVMqAlRQMgQxMzYzIh8KA0xJUxIKMjAyNy0wMy0wNBoDTEFYKgJUUDIDMjQ3agUSA0xIUnIFEgNMQVhCAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-11-24T21:25:06.803Z",
+   "fetched_at": "2026-12-08T21:26:58.707Z",
    "source": "rest"
   },
   {
@@ -279,18 +261,18 @@
    "date": "2027-03-17",
    "status": "ok",
    "fare": {
-    "price": 344,
-    "price_text": "$344",
+    "price": 342,
+    "price_text": "$342",
     "airline": "Tap Air Portugal",
     "stops": 1,
     "duration": "41 hr 15 min",
     "departure_description": "6:00 AM on Wed, Mar 17",
     "verdict": "low",
-    "band_low": 385,
+    "band_low": 380,
     "band_high": 870,
     "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjctMDMtMTciIAoDTEhSEgoyMDI3LTAzLTE3GgNMSVMqAlRQMgQxMzYzIh8KA0xJUxIKMjAyNy0wMy0xOBoDTEFYKgJUUDIDMjQ3agUSA0xIUnIFEgNMQVhCAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-11-24T21:25:06.803Z",
+   "fetched_at": "2026-12-08T21:26:58.707Z",
    "source": "rest"
   },
   {
@@ -315,18 +297,18 @@
    "date": "2027-03-31",
    "status": "ok",
    "fare": {
-    "price": 520,
-    "price_text": "$520",
+    "price": 515,
+    "price_text": "$515",
     "airline": "Finnair | British Airways, Iberia, American",
     "stops": 1,
     "duration": "17 hr 40 min",
     "departure_description": "7:30 AM on Wed, Mar 31",
     "verdict": "typical",
-    "band_low": 385,
+    "band_low": 380,
     "band_high": 870,
     "buy_link": "https://www.google.com/travel/flights?tfs=GlsSCjIwMjctMDMtMzEiIAoDTEhSEgoyMDI3LTAzLTMxGgNIRUwqAkFZMgQxMzQwIh0KA0hFTBIKMjAyNy0wMy0zMRoDTEFYKgJBWTIBMWoFEgNMSFJyBRIDTEFYQgEBSAGYAQI&curr=usd"
    },
-   "fetched_at": "2026-11-24T21:24:45.903Z",
+   "fetched_at": "2026-12-08T21:26:58.707Z",
    "source": "rest"
   },
   {
@@ -351,18 +333,18 @@
    "date": "2027-04-14",
    "status": "ok",
    "fare": {
-    "price": 498,
-    "price_text": "$498",
-    "airline": "Finnair | British Airways, Iberia",
+    "price": 494,
+    "price_text": "$494",
+    "airline": "Finnair | British Airways, Iberia, American",
     "stops": 1,
     "duration": "17 hr 40 min",
     "departure_description": "7:30 AM on Wed, Apr 14",
     "verdict": "typical",
-    "band_low": 425,
+    "band_low": 420,
     "band_high": 770,
     "buy_link": "https://www.google.com/travel/flights?tfs=GlsSCjIwMjctMDQtMTQiIAoDTEhSEgoyMDI3LTA0LTE0GgNIRUwqAkFZMgQxMzQwIh0KA0hFTBIKMjAyNy0wNC0xNBoDTEFYKgJBWTIBMWoFEgNMSFJyBRIDTEFYQgEBSAGYAQI&curr=usd"
    },
-   "fetched_at": "2026-11-24T21:24:45.903Z",
+   "fetched_at": "2026-12-08T21:26:14.244Z",
    "source": "rest"
   },
   {
@@ -387,18 +369,18 @@
    "date": "2027-04-28",
    "status": "ok",
    "fare": {
-    "price": 490,
-    "price_text": "$490",
-    "airline": "SWISSUnited",
+    "price": 494,
+    "price_text": "$494",
+    "airline": "Finnair | British Airways, Iberia",
     "stops": 1,
-    "duration": "15 hr 45 min",
-    "departure_description": "8:45 AM on Wed, Apr 28",
+    "duration": "17 hr 40 min",
+    "departure_description": "7:30 AM on Wed, Apr 28",
     "verdict": "typical",
-    "band_low": 425,
+    "band_low": 420,
     "band_high": 770,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlsSCjIwMjctMDQtMjgiHwoDTEhSEgoyMDI3LTA0LTI4GgNaUkgqAkxYMgMzMTciHgoDWlJIEgoyMDI3LTA0LTI4GgNMQVgqAkxYMgI0MGoFEgNMSFJyBRIDTEFYQgEBSAGYAQI&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlsSCjIwMjctMDQtMjgiIAoDTEhSEgoyMDI3LTA0LTI4GgNIRUwqAkFZMgQxMzQwIh0KA0hFTBIKMjAyNy0wNC0yOBoDTEFYKgJBWTIBMWoFEgNMSFJyBRIDTEFYQgEBSAGYAQI&curr=usd"
    },
-   "fetched_at": "2026-11-24T21:24:45.903Z",
+   "fetched_at": "2026-12-08T21:26:14.244Z",
    "source": "rest"
   },
   {
@@ -417,6 +399,24 @@
     "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjctMDUtMDUiIAoDTEhSEgoyMDI3LTA1LTA1GgNMSVMqAlRQMgQxMzY5Ih8KA0xJUxIKMjAyNy0wNS0wNxoDTEFYKgJUUDIDMjQ3agUSA0xIUnIFEgNMQVhCAQFIAZgBAg&curr=usd"
    },
    "fetched_at": "2026-12-01T21:25:21.581Z",
+   "source": "rest"
+  },
+  {
+   "date": "2027-05-12",
+   "status": "ok",
+   "fare": {
+    "price": 505,
+    "price_text": "$505",
+    "airline": "SWISS",
+    "stops": 1,
+    "duration": "18 hr 30 min",
+    "departure_description": "6:00 AM on Wed, May 12",
+    "verdict": "typical",
+    "band_low": 465,
+    "band_high": 700,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlsSCjIwMjctMDUtMTIiHwoDTEhSEgoyMDI3LTA1LTEyGgNaUkgqAkxYMgMzNDUiHgoDWlJIEgoyMDI3LTA1LTEyGgNMQVgqAkxYMgI0MGoFEgNMSFJyBRIDTEFYQgEBSAGYAQI&curr=usd"
+   },
+   "fetched_at": "2026-12-08T21:26:14.244Z",
    "source": "rest"
   }
  ]

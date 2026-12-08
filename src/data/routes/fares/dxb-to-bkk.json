@@ -6,24 +6,6 @@
  "trip": "one-way, 1 adult, economy",
  "points": [
   {
-   "date": "2026-12-02",
-   "status": "ok",
-   "fare": {
-    "price": 326,
-    "price_text": "$326",
-    "airline": "US-Bangla Airlines",
-    "stops": 1,
-    "duration": "12 hr 25 min",
-    "departure_description": "9:45 PM on Wed, Dec 2",
-    "verdict": "typical",
-    "band_low": 260,
-    "band_high": 415,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjYtMTItMDIiHwoDRFhCEgoyMDI2LTEyLTAyGgNEQUMqAkJTMgMzNDIiHwoDREFDEgoyMDI2LTEyLTAzGgNCS0sqAkJTMgMyMTdqBRIDRFhCcgUSA0JLS0IBAUgBmAEC&curr=usd"
-   },
-   "fetched_at": "2026-11-17T21:27:56.684Z",
-   "source": "rest"
-  },
-  {
    "date": "2026-12-09",
    "status": "ok",
    "fare": {
@@ -63,18 +45,18 @@
    "date": "2026-12-23",
    "status": "ok",
    "fare": {
-    "price": 350,
-    "price_text": "$350",
-    "airline": "Gulf Air",
+    "price": 326,
+    "price_text": "$326",
+    "airline": "US-Bangla Airlines",
     "stops": 1,
-    "duration": "19 hr 40 min",
-    "departure_description": "9:20 PM on Wed, Dec 23",
+    "duration": "12 hr 25 min",
+    "departure_description": "9:45 PM on Wed, Dec 23",
     "verdict": "typical",
-    "band_low": 265,
-    "band_high": 415,
-    "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjYtMTItMjMiHwoDRFhCEgoyMDI2LTEyLTIzGgNCQUgqAkdGMgM1MTEiIAoDQkFIEgoyMDI2LTEyLTI0GgNCS0sqAkdGMgQyMTUyagUSA0RYQnIFEgNCS0tCAQFIAZgBAg&curr=usd"
+    "band_low": 295,
+    "band_high": 420,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjYtMTItMjMiHwoDRFhCEgoyMDI2LTEyLTIzGgNEQUMqAkJTMgMzNDIiHwoDREFDEgoyMDI2LTEyLTI0GgNCS0sqAkJTMgMyMTdqBRIDRFhCcgUSA0JLS0IBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-24T21:25:56.065Z",
+   "fetched_at": "2026-12-08T21:28:40.125Z",
    "source": "rest"
   },
   {
@@ -99,18 +81,18 @@
    "date": "2027-01-06",
    "status": "ok",
    "fare": {
-    "price": 375,
-    "price_text": "$375",
-    "airline": "Gulf Air",
+    "price": 378,
+    "price_text": "$378",
+    "airline": "Oman Air",
     "stops": 1,
-    "duration": "19 hr 40 min",
-    "departure_description": "9:20 PM on Wed, Jan 6",
+    "duration": "8 hr 55 min",
+    "departure_description": "8:05 PM on Wed, Jan 6",
     "verdict": "high",
     "band_low": 180,
-    "band_high": 345,
-    "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjctMDEtMDYiHwoDRFhCEgoyMDI3LTAxLTA2GgNCQUgqAkdGMgM1MTEiIAoDQkFIEgoyMDI3LTAxLTA3GgNCS0sqAkdGMgQyMTUyagUSA0RYQnIFEgNCS0tCAQFIAZgBAg&curr=usd"
+    "band_high": 375,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDEtMDYiHwoDRFhCEgoyMDI3LTAxLTA2GgNNQ1QqAldZMgM2MjQiHwoDTUNUEgoyMDI3LTAxLTA2GgNCS0sqAldZMgM4MTdqBRIDRFhCcgUSA0JLS0IBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-24T21:25:56.065Z",
+   "fetched_at": "2026-12-08T21:28:40.125Z",
    "source": "rest"
   },
   {
@@ -135,18 +117,18 @@
    "date": "2027-01-20",
    "status": "ok",
    "fare": {
-    "price": 326,
-    "price_text": "$326",
-    "airline": "US-Bangla Airlines",
+    "price": 310,
+    "price_text": "$310",
+    "airline": "Cebu Pacific",
     "stops": 1,
-    "duration": "12 hr 25 min",
-    "departure_description": "9:45 PM on Wed, Jan 20",
+    "duration": "25 hr 20 min",
+    "departure_description": "7:40 PM on Wed, Jan 20",
     "verdict": "typical",
     "band_low": 180,
-    "band_high": 345,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDEtMjAiHwoDRFhCEgoyMDI3LTAxLTIwGgNEQUMqAkJTMgMzNDIiHwoDREFDEgoyMDI3LTAxLTIxGgNCS0sqAkJTMgMyMTdqBRIDRFhCcgUSA0JLS0IBAUgBmAEC&curr=usd"
+    "band_high": 375,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlsSCjIwMjctMDEtMjAiHgoDRFhCEgoyMDI3LTAxLTIwGgNNTkwqAjVKMgIxOSIfCgNNTkwSCjIwMjctMDEtMjEaA0JLSyoCNUoyAzkzMWoFEgNEWEJyBRIDQktLQgEBSAGYAQI&curr=usd"
    },
-   "fetched_at": "2026-11-24T21:25:56.065Z",
+   "fetched_at": "2026-12-08T21:28:40.125Z",
    "source": "rest"
   },
   {
@@ -171,18 +153,18 @@
    "date": "2027-02-03",
    "status": "ok",
    "fare": {
-    "price": 317,
-    "price_text": "$317",
+    "price": 303,
+    "price_text": "$303",
     "airline": "Cebu Pacific",
     "stops": 1,
-    "duration": "25 hr 20 min",
-    "departure_description": "7:40 PM on Wed, Feb 3",
+    "duration": "23 hr",
+    "departure_description": "10:00 PM on Wed, Feb 3",
     "verdict": "high",
     "band_low": 175,
     "band_high": 215,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlsSCjIwMjctMDItMDMiHgoDRFhCEgoyMDI3LTAyLTAzGgNNTkwqAjVKMgIxOSIfCgNNTkwSCjIwMjctMDItMDQaA0JLSyoCNUoyAzkzMWoFEgNEWEJyBRIDQktLQgEBSAGYAQI&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlsSCjIwMjctMDItMDMiHgoDRFhCEgoyMDI3LTAyLTAzGgNNTkwqAjVKMgIxNSIfCgNNTkwSCjIwMjctMDItMDQaA0JLSyoCNUoyAzkzMWoFEgNEWEJyBRIDQktLQgEBSAGYAQI&curr=usd"
    },
-   "fetched_at": "2026-11-24T21:25:56.065Z",
+   "fetched_at": "2026-12-08T21:28:40.125Z",
    "source": "rest"
   },
   {
@@ -207,18 +189,18 @@
    "date": "2027-02-17",
    "status": "ok",
    "fare": {
-    "price": 317,
-    "price_text": "$317",
-    "airline": "Cebu Pacific",
+    "price": 318,
+    "price_text": "$318",
+    "airline": "Oman Air",
     "stops": 1,
-    "duration": "25 hr 20 min",
-    "departure_description": "7:40 PM on Wed, Feb 17",
+    "duration": "10 hr 45 min",
+    "departure_description": "5:00 PM on Wed, Feb 17",
     "verdict": "high",
     "band_low": 175,
     "band_high": 215,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlsSCjIwMjctMDItMTciHgoDRFhCEgoyMDI3LTAyLTE3GgNNTkwqAjVKMgIxOSIfCgNNTkwSCjIwMjctMDItMTgaA0JLSyoCNUoyAzkzMWoFEgNEWEJyBRIDQktLQgEBSAGYAQI&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDItMTciHwoDRFhCEgoyMDI3LTAyLTE3GgNNQ1QqAldZMgM2MTAiHwoDTUNUEgoyMDI3LTAyLTE3GgNCS0sqAldZMgM4MTdqBRIDRFhCcgUSA0JLS0IBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-24T21:25:56.065Z",
+   "fetched_at": "2026-12-08T21:28:40.125Z",
    "source": "rest"
   },
   {
@@ -245,16 +227,16 @@
    "fare": {
     "price": 318,
     "price_text": "$318",
-    "airline": "Cebu Pacific",
+    "airline": "Oman Air",
     "stops": 1,
-    "duration": "25 hr 20 min",
-    "departure_description": "7:40 PM on Wed, Mar 3",
+    "duration": "10 hr 45 min",
+    "departure_description": "5:00 PM on Wed, Mar 3",
     "verdict": "high",
     "band_low": 190,
     "band_high": 270,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlsSCjIwMjctMDMtMDMiHgoDRFhCEgoyMDI3LTAzLTAzGgNNTkwqAjVKMgIxOSIfCgNNTkwSCjIwMjctMDMtMDQaA0JLSyoCNUoyAzkzMWoFEgNEWEJyBRIDQktLQgEBSAGYAQI&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDMtMDMiHwoDRFhCEgoyMDI3LTAzLTAzGgNNQ1QqAldZMgM2MTAiHwoDTUNUEgoyMDI3LTAzLTAzGgNCS0sqAldZMgM4MTdqBRIDRFhCcgUSA0JLS0IBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-24T21:25:56.065Z",
+   "fetched_at": "2026-12-08T21:28:40.125Z",
    "source": "rest"
   },
   {
@@ -279,18 +261,18 @@
    "date": "2027-03-17",
    "status": "ok",
    "fare": {
-    "price": 339,
-    "price_text": "$339",
-    "airline": "Cebu Pacific",
+    "price": 318,
+    "price_text": "$318",
+    "airline": "Oman Air",
     "stops": 1,
-    "duration": "25 hr 20 min",
-    "departure_description": "7:40 PM on Wed, Mar 17",
+    "duration": "8 hr 55 min",
+    "departure_description": "8:05 PM on Wed, Mar 17",
     "verdict": "high",
     "band_low": 190,
     "band_high": 270,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlsSCjIwMjctMDMtMTciHgoDRFhCEgoyMDI3LTAzLTE3GgNNTkwqAjVKMgIxOSIfCgNNTkwSCjIwMjctMDMtMTgaA0JLSyoCNUoyAzkzMWoFEgNEWEJyBRIDQktLQgEBSAGYAQI&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDMtMTciHwoDRFhCEgoyMDI3LTAzLTE3GgNNQ1QqAldZMgM2MjQiHwoDTUNUEgoyMDI3LTAzLTE3GgNCS0sqAldZMgM4MTdqBRIDRFhCcgUSA0JLS0IBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-24T21:25:56.065Z",
+   "fetched_at": "2026-12-08T21:28:40.125Z",
    "source": "rest"
   },
   {
@@ -315,18 +297,18 @@
    "date": "2027-03-31",
    "status": "ok",
    "fare": {
-    "price": 326,
-    "price_text": "$326",
-    "airline": "US-Bangla Airlines",
-    "stops": 2,
-    "duration": "22 hr 10 min",
-    "departure_description": "12:30 PM on Wed, Mar 31",
+    "price": 318,
+    "price_text": "$318",
+    "airline": "Oman Air",
+    "stops": 1,
+    "duration": "10 hr 45 min",
+    "departure_description": "5:10 PM on Wed, Mar 31",
     "verdict": "high",
     "band_low": 190,
     "band_high": 270,
-    "buy_link": "https://www.google.com/travel/flights?tfs=Gn0SCjIwMjctMDMtMzEiHwoDRFhCEgoyMDI3LTAzLTMxGgNDR1AqAkJTMgMzNDQiHwoDQ0dQEgoyMDI3LTAzLTMxGgNEQUMqAkJTMgMzNDQiHwoDREFDEgoyMDI3LTA0LTAxGgNCS0sqAkJTMgMyMTdqBRIDRFhCcgUSA0JLS0IBAUgBmAEC&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDMtMzEiHwoDRFhCEgoyMDI3LTAzLTMxGgNNQ1QqAldZMgM2MTAiHwoDTUNUEgoyMDI3LTAzLTMxGgNCS0sqAldZMgM4MTdqBRIDRFhCcgUSA0JLS0IBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-24T21:25:56.496Z",
+   "fetched_at": "2026-12-08T21:28:40.125Z",
    "source": "rest"
   },
   {
@@ -351,18 +333,18 @@
    "date": "2027-04-14",
    "status": "ok",
    "fare": {
-    "price": 334,
-    "price_text": "$334",
-    "airline": "Gulf Air",
+    "price": 318,
+    "price_text": "$318",
+    "airline": "Oman Air",
     "stops": 1,
-    "duration": "9 hr 45 min",
-    "departure_description": "9:00 PM on Wed, Apr 14",
+    "duration": "10 hr 45 min",
+    "departure_description": "5:10 PM on Wed, Apr 14",
     "verdict": "typical",
     "band_low": 185,
     "band_high": 355,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDQtMTQiHwoDRFhCEgoyMDI3LTA0LTE0GgNCQUgqAkdGMgM1MTEiHwoDQkFIEgoyMDI3LTA0LTE0GgNCS0sqAkdGMgMxNTJqBRIDRFhCcgUSA0JLS0IBAUgBmAEC&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDQtMTQiHwoDRFhCEgoyMDI3LTA0LTE0GgNNQ1QqAldZMgM2MTAiHwoDTUNUEgoyMDI3LTA0LTE0GgNCS0sqAldZMgM4MTdqBRIDRFhCcgUSA0JLS0IBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-24T21:25:56.496Z",
+   "fetched_at": "2026-12-08T21:28:20.090Z",
    "source": "rest"
   },
   {
@@ -387,18 +369,18 @@
    "date": "2027-04-28",
    "status": "ok",
    "fare": {
-    "price": 334,
-    "price_text": "$334",
-    "airline": "Gulf Air",
+    "price": 318,
+    "price_text": "$318",
+    "airline": "Oman Air",
     "stops": 1,
-    "duration": "9 hr 45 min",
-    "departure_description": "9:00 PM on Wed, Apr 28",
+    "duration": "10 hr 45 min",
+    "departure_description": "5:10 PM on Wed, Apr 28",
     "verdict": "typical",
     "band_low": 185,
     "band_high": 355,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDQtMjgiHwoDRFhCEgoyMDI3LTA0LTI4GgNCQUgqAkdGMgM1MTEiHwoDQkFIEgoyMDI3LTA0LTI4GgNCS0sqAkdGMgMxNTJqBRIDRFhCcgUSA0JLS0IBAUgBmAEC&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDQtMjgiHwoDRFhCEgoyMDI3LTA0LTI4GgNNQ1QqAldZMgM2MTAiHwoDTUNUEgoyMDI3LTA0LTI4GgNCS0sqAldZMgM4MTdqBRIDRFhCcgUSA0JLS0IBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-24T21:25:56.496Z",
+   "fetched_at": "2026-12-08T21:28:20.090Z",
    "source": "rest"
   },
   {
@@ -417,6 +399,24 @@
     "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDUtMDUiHwoDRFhCEgoyMDI3LTA1LTA1GgNCQUgqAkdGMgM1MTEiHwoDQkFIEgoyMDI3LTA1LTA1GgNCS0sqAkdGMgMxNTJqBRIDRFhCcgUSA0JLS0IBAUgBmAEC&curr=usd"
    },
    "fetched_at": "2026-12-01T21:26:52.571Z",
+   "source": "rest"
+  },
+  {
+   "date": "2027-05-12",
+   "status": "ok",
+   "fare": {
+    "price": 318,
+    "price_text": "$318",
+    "airline": "Oman Air",
+    "stops": 1,
+    "duration": "10 hr 45 min",
+    "departure_description": "5:10 PM on Wed, May 12",
+    "verdict": "typical",
+    "band_low": 260,
+    "band_high": 385,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDUtMTIiHwoDRFhCEgoyMDI3LTA1LTEyGgNNQ1QqAldZMgM2MTAiHwoDTUNUEgoyMDI3LTA1LTEyGgNCS0sqAldZMgM4MTdqBRIDRFhCcgUSA0JLS0IBAUgBmAEC&curr=usd"
+   },
+   "fetched_at": "2026-12-08T21:28:20.090Z",
    "source": "rest"
   }
  ]

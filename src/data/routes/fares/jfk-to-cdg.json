@@ -6,24 +6,6 @@
  "trip": "one-way, 1 adult, economy",
  "points": [
   {
-   "date": "2026-12-02",
-   "status": "ok",
-   "fare": {
-    "price": 310,
-    "price_text": "$310",
-    "airline": "Air France | Delta",
-    "stops": 0,
-    "duration": "7 hr 5 min",
-    "departure_description": "1:00 AM on Wed, Dec 2",
-    "verdict": "typical",
-    "band_low": 280,
-    "band_high": 640,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjoSCjIwMjYtMTItMDIiHgoDSkZLEgoyMDI2LTEyLTAyGgNDREcqAkFGMgIxMWoFEgNKRktyBRIDQ0RHQgEBSAGYAQI&curr=usd"
-   },
-   "fetched_at": "2026-11-17T21:23:53.435Z",
-   "source": "rest"
-  },
-  {
    "date": "2026-12-09",
    "status": "ok",
    "fare": {
@@ -63,18 +45,18 @@
    "date": "2026-12-23",
    "status": "ok",
    "fare": {
-    "price": 574,
-    "price_text": "$574",
-    "airline": "Delta, Air France | Operated by Endeavor Air DBA Delta Connection",
-    "stops": 1,
-    "duration": "33 hr 16 min",
-    "departure_description": "4:54 PM on Wed, Dec 23",
+    "price": 646,
+    "price_text": "$646",
+    "airline": "American | Iberia",
+    "stops": 0,
+    "duration": "7 hr 15 min",
+    "departure_description": "5:20 PM on Wed, Dec 23",
     "verdict": "typical",
     "band_low": 290,
-    "band_high": 650,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjYtMTItMjMiIAoDSkZLEgoyMDI2LTEyLTIzGgNSRFUqAkRMMgQ1MTUwIh4KA1JEVRIKMjAyNi0xMi0yNBoDQ0RHKgJBRjICNzVqBRIDSkZLcgUSA0NER0IBAUgBmAEC&curr=usd"
+    "band_high": 670,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjoSCjIwMjYtMTItMjMiHgoDSkZLEgoyMDI2LTEyLTIzGgNDREcqAkFBMgI0MmoFEgNKRktyBRIDQ0RHQgEBSAGYAQI&curr=usd"
    },
-   "fetched_at": "2026-11-24T21:23:51.497Z",
+   "fetched_at": "2026-12-08T21:24:54.592Z",
    "source": "rest"
   },
   {
@@ -99,18 +81,18 @@
    "date": "2027-01-06",
    "status": "ok",
    "fare": {
-    "price": 310,
-    "price_text": "$310",
-    "airline": "Air France | Delta",
-    "stops": 0,
-    "duration": "7 hr 5 min",
-    "departure_description": "1:00 AM on Wed, Jan 6",
+    "price": 309,
+    "price_text": "$309",
+    "airline": "American, British Airways | Finnair",
+    "stops": 1,
+    "duration": "14 hr 25 min",
+    "departure_description": "9:00 PM on Wed, Jan 6",
     "verdict": "typical",
     "band_low": 210,
-    "band_high": 375,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjoSCjIwMjctMDEtMDYiHgoDSkZLEgoyMDI3LTAxLTA2GgNDREcqAkFGMgIxMWoFEgNKRktyBRIDQ0RHQgEBSAGYAQI&curr=usd"
+    "band_high": 340,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDEtMDYiHwoDSkZLEgoyMDI3LTAxLTA2GgNMSFIqAkFBMgMxMDQiHwoDTEhSEgoyMDI3LTAxLTA3GgNDREcqAkJBMgMzMTRqBRIDSkZLcgUSA0NER0IBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-24T21:23:51.497Z",
+   "fetched_at": "2026-12-08T21:24:54.592Z",
    "source": "rest"
   },
   {
@@ -143,10 +125,10 @@
     "departure_description": "5:00 PM on Wed, Jan 20",
     "verdict": "typical",
     "band_low": 210,
-    "band_high": 375,
+    "band_high": 340,
     "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDEtMjAiHwoDSkZLEgoyMDI3LTAxLTIwGgNEVUIqAkVJMgMxMDQiHwoDRFVCEgoyMDI3LTAxLTIxGgNDREcqAkVJMgM1MjZqBRIDSkZLcgUSA0NER0IBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-24T21:23:51.497Z",
+   "fetched_at": "2026-12-08T21:24:54.592Z",
    "source": "rest"
   },
   {
@@ -171,18 +153,18 @@
    "date": "2027-02-03",
    "status": "ok",
    "fare": {
-    "price": 269,
-    "price_text": "$269",
-    "airline": "Icelandair",
+    "price": 308,
+    "price_text": "$308",
+    "airline": "Aer Lingus",
     "stops": 1,
-    "duration": "10 hr 35 min",
-    "departure_description": "7:25 PM on Wed, Feb 3",
-    "verdict": "typical",
+    "duration": "17 hr 5 min",
+    "departure_description": "5:00 PM on Wed, Feb 3",
+    "verdict": "high",
     "band_low": 195,
     "band_high": 290,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDItMDMiHwoDSkZLEgoyMDI3LTAyLTAzGgNLRUYqAkZJMgM2MTQiHwoDS0VGEgoyMDI3LTAyLTA0GgNDREcqAkZJMgM1NDJqBRIDSkZLcgUSA0NER0IBAUgBmAEC&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDItMDMiHwoDSkZLEgoyMDI3LTAyLTAzGgNEVUIqAkVJMgMxMDQiHwoDRFVCEgoyMDI3LTAyLTA0GgNDREcqAkVJMgM1MjZqBRIDSkZLcgUSA0NER0IBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-24T21:23:51.497Z",
+   "fetched_at": "2026-12-08T21:24:54.592Z",
    "source": "rest"
   },
   {
@@ -207,18 +189,18 @@
    "date": "2027-02-17",
    "status": "ok",
    "fare": {
-    "price": 308,
-    "price_text": "$308",
-    "airline": "Aer Lingus",
+    "price": 309,
+    "price_text": "$309",
+    "airline": "American, British Airways",
     "stops": 1,
-    "duration": "17 hr 5 min",
-    "departure_description": "5:00 PM on Wed, Feb 17",
+    "duration": "25 hr 15 min",
+    "departure_description": "10:10 AM on Wed, Feb 17",
     "verdict": "high",
     "band_low": 195,
     "band_high": 290,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDItMTciHwoDSkZLEgoyMDI3LTAyLTE3GgNEVUIqAkVJMgMxMDQiHwoDRFVCEgoyMDI3LTAyLTE4GgNDREcqAkVJMgM1MjZqBRIDSkZLcgUSA0NER0IBAUgBmAEC&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDItMTciHwoDSkZLEgoyMDI3LTAyLTE3GgNMSFIqAkFBMgMxNDIiHwoDTEhSEgoyMDI3LTAyLTE4GgNDREcqAkJBMgMzMTRqBRIDSkZLcgUSA0NER0IBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-24T21:23:51.497Z",
+   "fetched_at": "2026-12-08T21:24:54.592Z",
    "source": "rest"
   },
   {
@@ -254,7 +236,7 @@
     "band_high": 375,
     "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDMtMDMiHwoDSkZLEgoyMDI3LTAzLTAzGgNEVUIqAkVJMgMxMDgiHwoDRFVCEgoyMDI3LTAzLTA0GgNDREcqAkVJMgM1MjZqBRIDSkZLcgUSA0NER0IBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-24T21:23:51.497Z",
+   "fetched_at": "2026-12-08T21:24:54.592Z",
    "source": "rest"
   },
   {
@@ -279,18 +261,18 @@
    "date": "2027-03-17",
    "status": "ok",
    "fare": {
-    "price": 323,
-    "price_text": "$323",
-    "airline": "Icelandair",
+    "price": 344,
+    "price_text": "$344",
+    "airline": "British Airways | Iberia, Finnair",
     "stops": 1,
-    "duration": "10 hr 35 min",
-    "departure_description": "8:25 PM on Wed, Mar 17",
+    "duration": "9 hr 55 min",
+    "departure_description": "12:20 AM on Wed, Mar 17",
     "verdict": "typical",
     "band_low": 245,
     "band_high": 375,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDMtMTciHwoDSkZLEgoyMDI3LTAzLTE3GgNLRUYqAkZJMgM2MTQiHwoDS0VGEgoyMDI3LTAzLTE4GgNDREcqAkZJMgM1NDJqBRIDSkZLcgUSA0NER0IBAUgBmAEC&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDMtMTciHwoDSkZLEgoyMDI3LTAzLTE3GgNMSFIqAkJBMgMxODIiHwoDTEhSEgoyMDI3LTAzLTE3GgNDREcqAkJBMgMzMTBqBRIDSkZLcgUSA0NER0IBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-24T21:23:51.497Z",
+   "fetched_at": "2026-12-08T21:24:54.592Z",
    "source": "rest"
   },
   {
@@ -315,18 +297,18 @@
    "date": "2027-03-31",
    "status": "ok",
    "fare": {
-    "price": 360,
-    "price_text": "$360",
-    "airline": "Icelandair",
+    "price": 361,
+    "price_text": "$361",
+    "airline": "British Airways",
     "stops": 1,
-    "duration": "10 hr 30 min",
-    "departure_description": "8:30 PM on Wed, Mar 31",
+    "duration": "10 hr 10 min",
+    "departure_description": "6:30 PM on Wed, Mar 31",
     "verdict": "typical",
     "band_low": 245,
     "band_high": 375,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDMtMzEiHwoDSkZLEgoyMDI3LTAzLTMxGgNLRUYqAkZJMgM2MTQiHwoDS0VGEgoyMDI3LTA0LTAxGgNDREcqAkZJMgM1NDJqBRIDSkZLcgUSA0NER0IBAUgBmAEC&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDMtMzEiHwoDSkZLEgoyMDI3LTAzLTMxGgNMSFIqAkJBMgMxNzQiHwoDTEhSEgoyMDI3LTA0LTAxGgNDREcqAkJBMgMzMDJqBRIDSkZLcgUSA0NER0IBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-24T21:23:24.462Z",
+   "fetched_at": "2026-12-08T21:24:54.592Z",
    "source": "rest"
   },
   {
@@ -351,8 +333,8 @@
    "date": "2027-04-14",
    "status": "ok",
    "fare": {
-    "price": 269,
-    "price_text": "$269",
+    "price": 282,
+    "price_text": "$282",
     "airline": "Icelandair",
     "stops": 1,
     "duration": "10 hr 30 min",
@@ -362,7 +344,7 @@
     "band_high": 405,
     "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDQtMTQiHwoDSkZLEgoyMDI3LTA0LTE0GgNLRUYqAkZJMgM2MTQiHwoDS0VGEgoyMDI3LTA0LTE1GgNDREcqAkZJMgM1NDJqBRIDSkZLcgUSA0NER0IBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-24T21:23:24.462Z",
+   "fetched_at": "2026-12-08T21:23:27.360Z",
    "source": "rest"
   },
   {
@@ -387,8 +369,8 @@
    "date": "2027-04-28",
    "status": "ok",
    "fare": {
-    "price": 269,
-    "price_text": "$269",
+    "price": 282,
+    "price_text": "$282",
     "airline": "Icelandair",
     "stops": 1,
     "duration": "10 hr 30 min",
@@ -398,7 +380,7 @@
     "band_high": 405,
     "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDQtMjgiHwoDSkZLEgoyMDI3LTA0LTI4GgNLRUYqAkZJMgM2MTQiHwoDS0VGEgoyMDI3LTA0LTI5GgNDREcqAkZJMgM1NDJqBRIDSkZLcgUSA0NER0IBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-11-24T21:23:24.462Z",
+   "fetched_at": "2026-12-08T21:23:27.360Z",
    "source": "rest"
   },
   {
@@ -417,6 +399,24 @@
     "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDUtMDUiHwoDSkZLEgoyMDI3LTA1LTA1GgNMSFIqAkFBMgMxMDAiHwoDTEhSEgoyMDI3LTA1LTA2GgNDREcqAkJBMgMzMDJqBRIDSkZLcgUSA0NER0IBAUgBmAEC&curr=usd"
    },
    "fetched_at": "2026-12-01T21:23:33.987Z",
+   "source": "rest"
+  },
+  {
+   "date": "2027-05-12",
+   "status": "ok",
+   "fare": {
+    "price": 315,
+    "price_text": "$315",
+    "airline": "ITA",
+    "stops": 1,
+    "duration": "17 hr 45 min",
+    "departure_description": "5:35 PM on Wed, May 12",
+    "verdict": "low",
+    "band_low": 370,
+    "band_high": 490,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDUtMTIiHwoDSkZLEgoyMDI3LTA1LTEyGgNGQ08qAkFaMgM2MDMiHwoDRkNPEgoyMDI3LTA1LTEzGgNDREcqAkFaMgMzMjRqBRIDSkZLcgUSA0NER0IBAUgBmAEC&curr=usd"
+   },
+   "fetched_at": "2026-12-08T21:23:27.360Z",
    "source": "rest"
   }
  ]
