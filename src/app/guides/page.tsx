@@ -113,7 +113,7 @@ const GUIDES = [
   },
   {
     href: '/guides/google-flights-url-parameters',
-    title: 'Google Flights URL parameters: search URL format, tfs, dates',
+    title: 'Google Flights URL parameters: tfs decoded, with examples',
     sub: 'What is inside a Google Flights URL: the tfs= base64url protobuf, the q= natural-language form, curr=. How to decode tfs at the wire level, and why you should never encode it yourself.',
     tag: 'deep dive',
   },
@@ -295,6 +295,30 @@ const GUIDES = [
     href: '/guides/best-travel-data-apis-2026',
     title: 'Best travel APIs in 2026, sorted by what you need them for',
     sub: '\u201cTravel data API\u201d is four different products. A category map that sends you to the right shortlist before you call a vendor.',
+    tag: 'comparison',
+  },
+  {
+    href: '/guides/best-travel-mcp-servers-2026',
+    title: 'Best travel MCP servers in 2026: flights, hotels, compared',
+    sub: 'Twelve flight and hotel MCP servers for Claude, Cursor and ChatGPT, each read from its own page or a live tools/list and dated, mine included and disclosed.',
+    tag: 'comparison',
+  },
+  {
+    href: '/guides/best-hotel-mcp-servers-2026',
+    title: 'Best hotel MCP servers in 2026',
+    sub: 'The hotel and stay MCP servers side by side: what each returns, how it signs you in, what it costs.',
+    tag: 'comparison',
+  },
+  {
+    href: '/guides/flight-price-api',
+    title: 'Flight price API: the options compared',
+    sub: 'Live fares, cached fare data and booking APIs are three different things. Free tiers and entry prices quoted from each vendor, dated.',
+    tag: 'comparison',
+  },
+  {
+    href: '/guides/hotel-price-api',
+    title: 'Hotel price API: the options compared',
+    sub: 'Live room rates as JSON: free tiers, cost per 1,000, Makcorps and StayAPI alternatives, and when building rate monitoring in house makes sense.',
     tag: 'comparison',
   },
 ];

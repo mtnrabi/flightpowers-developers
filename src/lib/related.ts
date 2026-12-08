@@ -160,6 +160,49 @@ export const RELATED: Record<string, RelatedLink[]> = {
     { href: '/use-cases/fare-alerts', label: 'Fare alerts that need no price history' },
     { href: '/guides/hotel-rates-api-benchmark-2026', label: 'Hotel price APIs side by side: speed, rows, tax' },
   ],
+  // 2026-12-08 SEO pass: links into the two fastest-growing pages and the new comparison guides.
+  '/guides/ai-travel-agent': [
+    { href: '/guides/best-travel-mcp-servers-2026', label: 'Twelve travel MCP servers compared, each read and dated' },
+    { href: '/mcp/google-flights', label: 'The Google Flights MCP server: setup and one real run' },
+    { href: '/guides/best-hotel-mcp-servers-2026', label: 'Hotel MCP servers compared: Booking.com, Airbnb, trivago and more' },
+    { href: '/guides/best-hotel-data-apis-2026', label: 'The hotel data APIs an agent can call, compared' },
+  ],
+  '/guides/best-flight-data-apis-2026': [
+    { href: '/guides/flight-price-api', label: 'Flight price APIs: live fares, cached data and booking APIs compared' },
+    { href: '/guides/best-travel-mcp-servers-2026', label: 'The MCP side: travel MCP servers for AI assistants, compared' },
+    { href: '/mcp/google-flights', label: 'A hosted Google Flights MCP server for Claude and Cursor' },
+  ],
+  '/guides/best-hotel-data-apis-2026': [
+    { href: '/guides/hotel-price-api', label: 'Hotel price APIs: live room rates, free tiers and cost per 1,000' },
+    { href: '/guides/best-hotel-mcp-servers-2026', label: 'Best hotel MCP servers in 2026' },
+    { href: '/mcp/booking-hotels', label: 'The hotel MCP server for Claude, Cursor and ChatGPT' },
+  ],
+  '/guides/google-flights-api': [
+    { href: '/mcp/google-flights', label: 'Google Flights MCP server for Claude, Cursor and ChatGPT' },
+    { href: '/guides/flight-price-api', label: 'Flight price API: 8 options compared (2026)' },
+    { href: '/guides/best-travel-mcp-servers-2026', label: 'Best travel MCP servers in 2026: flights, hotels, compared' },
+  ],
+  '/guides/flight-price-api': [
+    { href: '/use-cases/fare-alerts', label: 'Fare alerts built on live Google Flights fares' },
+    { href: '/guides/google-flights-api', label: 'What exists since Google closed its flights API' },
+    { href: '/mcp/google-flights', label: 'The same fares inside an AI assistant, over MCP' },
+  ],
+  '/guides/hotel-price-api': [
+    { href: '/guides/best-hotel-mcp-servers-2026', label: 'Hotel MCP servers for AI assistants, compared' },
+    { href: '/guides/hotel-prices-python', label: 'Live hotel rates in Python, a worked example' },
+    { href: '/use-cases/rate-parity-monitoring', label: 'Rate parity monitoring as a use case' },
+    { href: '/guides/best-flight-data-apis-2026', label: 'The same comparison for flight data APIs' },
+  ],
+  '/guides/best-hotel-mcp-servers-2026': [
+    { href: '/guides/hotel-price-api', label: 'The REST side: hotel price APIs compared' },
+    { href: '/guides/hotel-prices-by-country-api', label: 'Do hotel prices change by country? A repeat-sampled test' },
+    { href: '/guides/airbnb-api', label: 'Airbnb API in 2026: is there a public one' },
+  ],
+  '/guides/best-travel-mcp-servers-2026': [
+    { href: '/guides/ai-travel-agent', label: 'Build an AI travel agent on live fares and rates' },
+    { href: '/guides/flight-price-api', label: 'Flight price APIs for code, not chat' },
+    { href: '/guides/five-minute-travel-agent', label: 'A travel agent in five minutes' },
+  ],
 };
 
 /** The links for one path; trailing slash and query are ignored. */

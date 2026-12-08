@@ -1,0 +1,212 @@
+import { withOg } from '@/lib/meta';
+
+export const metadata = {
+  ...withOg({
+    title: 'Flight price API: 8 options compared (2026)',
+    description:
+      'Flight price APIs compared on 2026-12-08: live fares vs cached data vs booking APIs, with free tiers and entry prices quoted from each vendor’s own page.',
+    alternates: { canonical: '/guides/flight-price-api' },
+  }),
+  // The layout template appends " · FlightPowers"; the title is 43 chars without it.
+  title: { absolute: 'Flight price API: 8 options compared (2026)' },
+};
+
+export const dynamic = 'force-static';
+
+import { GuideDates, JsonLd } from '@/components/ui';
+import { PlanBox } from '@/components/PlanBox';
+import { FLIGHT_PLANS } from '@/lib/pricing';
+import { LINKS, SITE, rapidApiPricingUrl } from '@/lib/site';
+
+export const faq = [
+  {
+    q: 'What is the best flight price API?',
+    a: 'It depends on what you do with the price. For a live Google Flights fare in one request, SerpApi, SearchApi, HasData and FlightPowers all work; for selling a ticket you need a booking API such as Duffel; for cheap cached prices on a content site, the Travelpayouts data API fits.',
+  },
+  {
+    q: 'Is there a free flight price API?',
+    a: `Yes, with small limits. Read on 2026-12-08: SerpApi gives 250 searches a month, SearchApi 100 searches at sign-up, HasData 1,000 credits a month, FlightAPI.io 20 calls at sign-up, and FlightPowers ${FLIGHT_PLANS[0].quota} searches a month on RapidAPI, plus a free ad-supported MCP server.`,
+  },
+  {
+    q: 'What is a flight price tracker API?',
+    a: 'It is an API you call on a schedule to get the current fare for a route and date, so your code can store it, compare it with earlier prices and alert on a drop. It needs a live price at request time, and ideally a price range to judge the fare against.',
+  },
+  {
+    q: 'Is the Amadeus flight price API still available?',
+    a: 'Not for new self-service sign-ups. Amadeus’s own developer-guides repository says "The Amadeus for Developers Self-Service offer has been deprecated" (read 2026-12-08).',
+  },
+  {
+    q: 'What is an airfare monitoring API?',
+    a: 'An airfare monitoring API returns the current price of a flight so a scheduled job can watch it over time. Pick a live-price API rather than a cached one if the alert has to match what a traveler would see when they click.',
+  },
+];
+
+<JsonLd
+  data={{
+    '@context': 'https://schema.org',
+    '@type': 'TechArticle',
+    headline: 'Flight price API: 8 options compared (2026)',
+    description:
+      'Eight flight price APIs compared by data type (live, cached, booking) with dated, quoted prices and disclosed bias.',
+    url: `${SITE.url}/guides/flight-price-api`,
+    datePublished: '2026-12-08',
+    dateModified: '2026-12-08',
+    author: { '@type': 'Person', name: 'Matan Rabi' },
+    publisher: { '@type': 'Organization', name: 'FlightPowers' },
+  }}
+/>
+
+<JsonLd
+  data={{
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: faq.map((f) => ({
+      '@type': 'Question',
+      name: f.q,
+      acceptedAnswer: { '@type': 'Answer', text: f.a },
+    })),
+  }}
+/>
+
+# Flight price API: 8 options compared (2026)
+
+<GuideDates published="2026-12-08" updated="2026-12-08" />
+
+**Short answer:** a flight price API returns the fare for a route and date, and the first thing to
+check is where that fare comes from. It is either a live price fetched at request time (SerpApi,
+SearchApi, HasData, FlightAPI.io, FlightPowers), a cached or affiliate price (Travelpayouts), or a price
+from an airline-inventory booking API that is built for selling a ticket (Duffel, Skyscanner's partner
+APIs). For a price tracker or an airfare alert you want the first kind.
+
+I built FlightPowers, so weigh my bias. Every competitor fact below comes from that vendor's own
+page, read on **2026-12-08**, and where a rival is the better pick I say so.
+
+## Three kinds of flight price data
+
+- **Live price at request.** The API fetches the fare when you ask. Right for alerts and "what does
+  it cost now" features. The price matches what a traveler sees, but each call costs real money.
+- **Cached or affiliate data.** Prices collected earlier, served cheaply. Good for a content page
+  that says "from $X". Not good for an alert that must match the booking page.
+- **Booking APIs.** Built to create an order, with airline inventory behind them. They price flights
+  because they sell them. Search is a side effect, and the access and fee model reflect that.
+
+## The comparison
+
+| Option | Kind of data | Free tier | Entry price (read 2026-12-08) |
+| --- | --- | --- | --- |
+| FlightPowers (mine) | Live Google Flights fare | {FLIGHT_PLANS[0].quota} searches a month on RapidAPI; free MCP server with ads | PRO ${FLIGHT_PLANS[1].priceMonthly} for {FLIGHT_PLANS[1].quota.toLocaleString('en-US')} searches |
+| SerpApi | Live Google Flights | 250 searches a month | Starter $25 for 1,000 searches |
+| SearchApi | Live Google Flights | 100 searches at sign-up | Developer $40 for 10,000 searches |
+| HasData | Live Google Flights | 1,000 credits a month | Startup $59 a month ($49 a month billed yearly), 13,333 Google Flights requests |
+| FlightAPI.io | Live multi-vendor fares | 20 calls at sign-up | Lite $49 a month, 30,000 credits |
+| Travelpayouts | Cached affiliate data | Free for registered affiliates | No price: affiliate network |
+| Duffel | Airline booking API | No search quota, see below | $3.00 per order |
+| Skyscanner | Partner API | None: application only | Not public |
+
+Sources: [SerpApi](https://serpapi.com/pricing), [SearchApi](https://www.searchapi.io/pricing),
+[HasData](https://hasdata.com/pricing), [FlightAPI.io](https://www.flightapi.io/pricing),
+[Duffel](https://duffel.com/pricing), [Travelpayouts docs](https://travelpayouts.github.io/slate/),
+[Skyscanner docs](https://developers.skyscanner.net/docs/getting-started/authentication).
+
+## FlightPowers: live Google Flights fares
+
+My own API returns the fare Google Flights shows, with Google's price range and its low / typical /
+high verdict, and prices a round trip as one request. The free plan is {FLIGHT_PLANS[0].quota}
+searches a month, then PRO is ${FLIGHT_PLANS[1].priceMonthly} for
+{FLIGHT_PLANS[1].quota.toLocaleString('en-US')} searches (${((FLIGHT_PLANS[1].priceMonthly / FLIGHT_PLANS[1].quota) * 1000).toFixed(2)} per 1,000),
+ULTRA ${FLIGHT_PLANS[2].priceMonthly} for {FLIGHT_PLANS[2].quota.toLocaleString('en-US')}. Trade-offs: the REST
+API takes one date pair per request, so a calendar scan is many parallel calls (date ranges exist
+only in the [MCP servers](/guides/best-travel-mcp-servers-2026)); no multi-city; it prices flights
+and does not book them. Details on the [flights API page](/flights-api) and [pricing](/pricing).
+
+## SerpApi
+
+A Google scraping platform where Google Flights is one engine. Free is 250 searches a month, then
+Starter is $25 for 1,000 searches, Developer $75 for 5,000. Its docs say that to get the returning
+flights of a round trip "you need to make another request using a departure_token", so a priced
+round trip with both legs is two searches. Its flights response carries `price_level` and
+`typical_price_range`. Pick it if you also need Google Search, Maps or other engines on one key.
+More in [FlightPowers vs SerpApi](/compare/serpapi).
+
+## SearchApi
+
+The same family of product. 100 free searches at sign-up, then Developer is $40 for 10,000
+($4.00 per 1,000), Production $100 for 35,000. Round trips use a departure token and a second
+request, as at SerpApi, and its response has `price_level`, `typical_price_range` and
+`price_history`. It also supports multi-city, which mine does not. Compare in detail at [FlightPowers vs SearchApi](/compare/searchapi).
+
+## HasData
+
+A scraping platform with a Google Flights API. Its free plan is 1,000 credits a month, and its
+pricing page shows Google Flights at $3.69 per 1,000 requests on the Startup plan ($49 a month,
+13,333 requests; the page has a "billed annually" switch, so check your billing view). That is a
+little under my $4.00 per 1,000 at PRO, with a $49 entry instead of $10. Side-by-side:
+[FlightPowers vs HasData](/compare/hasdata).
+
+## FlightAPI.io
+
+A multi-vendor flight API whose home page promises "Real-time price updates". Plans start at Lite,
+$49 a month for 30,000 credits, and its pricing page says a one-way or round-trip request uses 2
+credits, which is about 15,000 searches, or $3.27 per 1,000. 20 free calls at sign-up. Compare at
+[FlightPowers vs FlightAPI.io](/compare/flightapi-io).
+
+## Travelpayouts (cached data)
+
+The Travelpayouts data API is open to members of its affiliate network, and its docs warn: "the
+data is transferred from the cache, so it is recommended to use them to generate static pages."
+That fits a "cheapest fares from Berlin" content page. It does not fit an alert that has to match
+the live booking price.
+
+## Duffel (booking API)
+
+Duffel is not a price data API. It charges "$3.00 per order" and allows a 1,500-to-1 search-to-order
+ratio, with excess searches at $0.005 each. If your product sells the ticket, it is the right tool
+and mine is not. For monitoring only, every search is billable. See
+[FlightPowers vs Duffel](/compare/duffel).
+
+## Skyscanner
+
+Skyscanner's APIs are partner-only: "you're required to submit an application with our Partnerships
+team for reviewal". There is no public price and no instant key. See
+[Skyscanner API alternatives](/guides/skyscanner-api-alternatives).
+
+## Amadeus
+
+Not an option for new sign-ups. The Amadeus developer-guides repository says "The Amadeus for
+Developers Self-Service offer has been deprecated." Alternatives are in
+[Amadeus Self-Service alternatives](/guides/amadeus-self-service-alternatives).
+
+## How to choose
+
+- **Price tracker or alert, a few routes:** a live Google Flights API on a free tier. Run one search
+  per route per day, store the price, alert on a drop. Setup in
+  [run it daily](/docs/run-daily) and [build a flight price alert](/guides/build-a-flight-price-alert).
+- **Alert that should fire on its own:** use an API that returns Google's price range and verdict
+  with the fare, so you can flag a cheap fare with no history of your own. SerpApi, SearchApi and
+  FlightPowers return a range and level; check HasData's own response for yours.
+- **Large volume at the lowest per-request price:** compare HasData, FlightAPI.io and SearchApi
+  at your monthly count, not at the entry plan.
+- **Selling tickets:** Duffel.
+- **A content site with static "from" prices:** cached affiliate data.
+- **Several date pairs at once:** each REST API here prices one date pair per request, so budget
+  the number of requests, not the number of routes.
+
+Test on your three hardest routes before paying anyone, mine included, and count requests per
+completed search. The [flight data API ranking](/guides/best-flight-data-apis-2026) and the
+[full comparison list](/compare) go deeper.
+
+## FAQ
+
+{faq.map((f) => (
+  <div key={f.q}>
+    <h3>{f.q}</h3>
+    <p>{f.a}</p>
+  </div>
+))}
+
+<PlanBox
+  page="/guides/flight-price-api"
+  listings={['flights']}
+  medium="guide"
+  title="Try a live flight price API on your routes"
+/>

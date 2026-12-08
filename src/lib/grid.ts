@@ -432,7 +432,7 @@ export function roundTripPlannerDescription(r: GridRoute): string {
 }
 
 export function hotelPriceCheckDescription(c: GridCity): string {
-  return `What hotels in ${c.name} quote for your dates: property names, the total for the stay, review scores and a link that opens the room. Free, no signup.`;
+  return `What a hotel booking in ${c.name} costs for your dates: live Booking.com totals, review scores and a link to the room. Free, no signup.`;
 }
 
 /**
@@ -460,7 +460,7 @@ export function roundTripPlannerTitle(r: GridRoute): string {
 export function hotelPriceCheckTitle(c: GridCity): string {
   // The page prints one live search (totals for the stay, cheapest first) and
   // computes no average, so the title promises live rates and nothing else.
-  return `${c.name} hotel prices (2026), live from Booking.com`;
+  return `${c.name} hotel prices (2026): what a booking costs, live`;
 }
 
 /** Every title the grid puts on a page, for the share-card prerender. */

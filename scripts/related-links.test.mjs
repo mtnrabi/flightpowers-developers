@@ -23,33 +23,8 @@ function pageFile(p) {
  * post-merge reads on 2026-11-02 (#106-#108) and 2026-11-06 (#116). After
  * those reads this set can be emptied and the pages added to the map.
  */
-const HOLD_PATHS = new Set([
-  '/compare/duffel',
-  '/guides/best-hotel-data-apis-2026',
-  '/guides/booking-com-api-key',
-  '/hotels-api',
-  '/integrations/claude',
-  '/guides/ai-travel-agent',
-  '/guides/best-travel-mcp-servers-2026',
-  '/guides/five-minute-travel-agent',
-  '/guides/google-flights-mcp-cursor',
-  '/mcp',
-  '/skills',
-  '/tools/hotel-price-check',
-  '/compare/amadeus',
-  '/flights-api',
-  '/guides/amadeus-self-service-alternatives',
-  '/guides/best-flight-data-apis-2026',
-  '/guides/booking-com-api-alternative',
-  '/guides/google-flights-api-key',
-  '/guides/google-flights-api',
-  '/guides/hotel-prices-by-country-api',
-  '/guides/monitor-hotel-rate-parity',
-  '/guides/serpapi-google-flights-alternative',
-  '/compare/kiwi-tequila',
-  '/guides/flight-api-benchmark-2026',
-  '/guides',
-]);
+// Emptied 2026-12-08: the post-merge reads of #106-#108 and #116 were due 2026-11-02 / 11-06.
+const HOLD_PATHS = new Set([]);
 
 test('every page in the map and every target exists', () => {
   for (const [from, links] of Object.entries(RELATED)) {

@@ -73,6 +73,8 @@ ${DIFFERENTIATORS.map((d) => `- ${d.title}: ${d.short}`).join('\n')}
 - [Run it every day](${u('/docs/run-daily')}): from a new key to a fare check that runs by itself once a day, four ways (GitHub Actions template, n8n workflow, cron script at ${u('/daily_fare.py')}, Claude or Cursor over MCP), with steps, real output and the requests each uses against PRO's ${FLIGHT_PLANS.find((p) => p.name === 'PRO')!.quota.toLocaleString('en-US')} a month (one route, a month of dates every day: ${perMonth(job('template-one').perRun)})
 - [Example apps](${u('/docs/examples')}): four MIT repos on GitHub that run on a free RapidAPI key: fare-watcher (https://github.com/mtnrabi/fare-watcher: scans a window of dates x airports x trip lengths once a day on GitHub Actions and opens an issue when Google marks the fare low), flight-price-alert-bot (Telegram / Discord fare-drop alerts), cheapest-week-to-fly (rank a date range of round trips, CSV), n8n-flight-fare-watch (daily fare watch as an n8n workflow or GitHub Action)
 - [MCP setup](${u('/mcp')}): connect Claude, ChatGPT, Cursor, or any MCP client
+- [Google Flights MCP server](${u('/mcp/google-flights')}): live Google Flights fares in Claude, Cursor or ChatGPT; 10 free searches a day after Google sign-in, date ranges and round trips in one call
+- [Hotel MCP server](${u('/mcp/booking-hotels')}): live Booking.com rates for the same clients, a property by name or a destination
 - [AI agent recipes](${u('/ai-agents')}): agent patterns on top of the API
 
 ## Guides
@@ -84,6 +86,10 @@ ${DIFFERENTIATORS.map((d) => `- ${d.title}: ${d.short}`).join('\n')}
 - [Flight API benchmark 2026](${u('/guides/flight-api-benchmark-2026')}): FlightPowers, SerpApi, SearchApi and HasData on the same three searches, same hour: identical fares, different round-trip requests, times and prices
 - [The best hotel data APIs in 2026](${u('/guides/best-hotel-data-apis-2026')}): thirteen hotel data APIs with every competitor price quoted from their own live page and dated
 - [The best travel data APIs in 2026](${u('/guides/best-travel-data-apis-2026')}): a category map, because "travel data API" means four different products
+- [Best travel MCP servers in 2026](${u('/guides/best-travel-mcp-servers-2026')}): twelve flight and hotel MCP servers for Claude, Cursor and ChatGPT, each read from its own page or a live tools/list and dated, rechecked 2026-12-08
+- [Best hotel MCP servers in 2026](${u('/guides/best-hotel-mcp-servers-2026')}): the hotel and stay MCP servers compared, auth, cost and what each returns, read 2026-12-08
+- [Flight price API: options compared](${u('/guides/flight-price-api')}): live fares vs cached data vs booking APIs, free tiers and entry prices quoted from each vendor's own page, read 2026-12-08
+- [Hotel price API: options compared](${u('/guides/hotel-price-api')}): live room rates as JSON, free tiers and cost, Makcorps and StayAPI alternatives, and build vs buy for rate monitoring, read 2026-12-08
 - [How to scrape Google Flights with Python](${u('/guides/scrape-google-flights-python')}): the honest DIY route with Playwright, and where it stops paying for itself
 - [How to scrape Google Flights with Puppeteer](${u('/guides/scrape-google-flights-puppeteer')}): the Node version, including the browser-pool maths behind a 30-date scan
 - [How to scrape Booking.com prices with Python](${u('/guides/scrape-booking-com-prices')}): why row 1 is a different hotel on every run, and the rest of what bites
