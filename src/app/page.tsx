@@ -200,31 +200,20 @@ export default function HomePage() {
                 <Cta href="#demo" variant="primary">
                   Try the live demo ↓
                 </Cta>
-                {/* Growth push 2026-11-07: home -> RapidAPI clicks fell from ~15-20 to 7 a
-                    week after the 10-18 hero lost its key buttons; /pricing turns 42% of its
-                    visitors into a RapidAPI click. A test: roll back if home clicks are not
-                    back near 15 a week by 2026-11-21. */}
+                {/* The two key buttons are back as buttons (2026-12-09): home -> RapidAPI clicks
+                    fell each time the hero lost them (10-18 and the 12-09 declutter). */}
+                <Cta href={rapidApiPricingUrl('flights', 'hero')} external variant="accent">
+                  Flights key →
+                </Cta>
+                <Cta href={rapidApiPricingUrl('hotels', 'hero')} external variant="accent">
+                  Hotels key →
+                </Cta>
+                {/* Growth push 2026-11-07: /pricing turns 42% of its visitors into a RapidAPI click. */}
                 <Cta href="/pricing" variant="ghost">
                   See plans
                 </Cta>
                 <AddToClientButtons server="flights" clients={['claude']} claudeLabel="Add to Claude" claudeVariant="ghost" claudeHint={false} />
               </div>
-              {/* The two key buttons became one text line (declutter 2026-12-09): the direct
-                  RapidAPI doors stay in the hero, at a lighter weight. */}
-              <p className="mt-4 text-[14px] text-ink-300 leading-relaxed">
-                Free tier, no card:{' '}
-                <a href={rapidApiPricingUrl('flights', 'hero')} rel="noopener" className="font-semibold text-signal-400 underline underline-offset-4 hover:text-signal-500">
-                  flights key
-                </a>{' '}
-                ·{' '}
-                <a href={rapidApiPricingUrl('hotels', 'hero')} rel="noopener" className="font-semibold text-signal-400 underline underline-offset-4 hover:text-signal-500">
-                  hotels key
-                </a>{' '}
-                ·{' '}
-                <Link href="/mcp" className="text-signal-400 underline underline-offset-4 hover:text-signal-500">
-                  MCP for Claude, Cursor, ChatGPT
-                </Link>
-              </p>
               <p className="mt-1.5 text-[14px] text-ink-400 leading-relaxed">{PAID_TRIAL_LINE}</p>
               <p className="mt-1.5 text-[12.5px] text-ink-500 leading-relaxed">{CLAUDE_AUTH_HINT_LABELLED}</p>
             </div>
