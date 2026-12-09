@@ -245,49 +245,36 @@ export default function FlightsApiHubPage() {
       <div className="relative overflow-hidden">
         <div className="absolute inset-0 hero-glow" aria-hidden="true" />
         <Container className="relative pt-8 sm:pt-12 pb-16">
-          <div className="grid grid-cols-1 gap-10 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] lg:items-start">
+          <div className="grid grid-cols-1 gap-10 lg:grid-cols-[minmax(0,6fr)_minmax(0,5fr)] lg:items-start lg:gap-12">
             <div>
-              <p className="eyebrow">Google Flights API</p>
-              <h1 className="mt-4 text-[2.25rem] sm:text-[3.25rem] leading-[1.05] font-semibold">
+              {/* Declutter v3 (2026-12-09): H1, one line, three short bullets, two buttons.
+                  The plan prices live in the plans section below. */}
+              <h1 className="text-[2.25rem] sm:text-[3rem] lg:text-[2.75rem] xl:text-[3.1rem] leading-[1.06] tracking-[-0.02em] font-semibold">
                 Google Flights API for live <span className="text-signal-500">flight prices</span>
               </h1>
-              {/* The citation chunk: name, what it returns, the price, best for. Every
-                  number is from lib/pricing.ts; the SerpApi line is the sanctioned one. */}
               <p className="lede mt-5">
-                A flights API for developers and AI agents: live Google Flights fares with Google&apos;s price band, and a
-                round trip priced as one request. Free tier of {FLIGHT_PLANS[0]!.quota} searches, PRO $
-                {FLIGHT_PLANS[1]!.priceMonthly} for {FLIGHT_PLANS[1]!.quota.toLocaleString('en-US')}.
+                Live Google Flights fares with Google&apos;s price band, for developers and AI agents.
               </p>
-              <div className="mt-7">
-                <CheckBullets
-                  items={[
-                    <>
-                      <code className="font-mono text-[13px] text-signal-400">POST /oneway</code> and{' '}
-                      <code className="font-mono text-[13px] text-signal-400">POST /roundtrip</code>: round-trips come back as
-                      paired itineraries, not stapled legs
-                    </>,
-                    <>
-                      <code className="font-mono text-[13px] text-signal-400">price_insights_low / high</code> + Google&apos;s
-                      verdict when Google shows one, on every plan
-                    </>,
-                    <>
-                      <code className="font-mono text-[13px] text-signal-400">X-Search-Status</code> separates &quot;no
-                      flights&quot; from &quot;the search failed&quot;
-                    </>,
-                  ]}
-                />
-              </div>
+              <ul className="mt-6 space-y-2.5 text-[15px] leading-snug text-ink-300">
+                {[
+                  'Round trips priced as one request',
+                  'Google\u2019s low / typical / high verdict when Google shows one',
+                  'X-Search-Status tells \u201cno flights\u201d from \u201csearch failed\u201d',
+                ].map((t) => (
+                  <li key={t} className="flex gap-2.5">
+                    <span className="mt-[0.45em] h-1.5 w-1.5 shrink-0 rounded-full bg-signal-500" aria-hidden="true" />
+                    <span>{t}</span>
+                  </li>
+                ))}
+              </ul>
               <div className="mt-8 flex flex-wrap gap-3">
-                <Cta href={rapidApiPricingUrl('flights', 'endpoint')} external variant="primary">
-                  Get a key on RapidAPI →
+                <Cta href={rapidApiPricingUrl('flights', 'endpoint')} external variant="accent">
+                  Get a flights key →
                 </Cta>
                 <Cta href="/tools/flight-price-checker" variant="ghost">
                   Try it for free
                 </Cta>
               </div>
-              <p className="mt-4 font-mono text-[12px] text-ink-500">
-                Free tier on RapidAPI. No card to try.
-              </p>
             </div>
 
             <ExecuteWidget

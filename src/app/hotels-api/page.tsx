@@ -234,49 +234,37 @@ export default function HotelsApiHubPage() {
       <div className="relative overflow-hidden">
         <div className="absolute inset-0 hero-glow" aria-hidden="true" />
         <Container className="relative pt-8 sm:pt-12 pb-16">
-          <div className="grid grid-cols-1 gap-10 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] lg:items-start">
+          <div className="grid grid-cols-1 gap-10 lg:grid-cols-[minmax(0,6fr)_minmax(0,5fr)] lg:items-start lg:gap-12">
             <div>
-              <p className="eyebrow">Booking.com Hotels API</p>
-              <h1 className="mt-4 text-[2.25rem] sm:text-[3.25rem] leading-[1.05] font-semibold">
+              {/* Declutter v3 (2026-12-09): H1, one line, three short bullets, two buttons.
+                  A data API, not a booking engine: the "booking api" query mostly means
+                  reservations, and the line says so. Prices live in the plans section. */}
+              <h1 className="text-[2.25rem] sm:text-[3rem] lg:text-[2.75rem] xl:text-[3.1rem] leading-[1.06] tracking-[-0.02em] font-semibold">
                 Hotel price API for live <span className="text-signal-500">Booking.com rates</span>
               </h1>
-              {/* The citation chunk: name, what it returns, the price, best for. Every
-                  number is from lib/pricing.ts. A data API, not a booking engine: the
-                  "booking api" query mostly means reservations, and this says so. */}
               <p className="lede mt-5">
-                Live Booking.com room rates by destination or hotel name, for developers and AI agents, over REST and MCP on
-                one RapidAPI key. Hotel data, not a booking engine.
+                Live Booking.com room rates by destination or hotel name. Hotel data, not a booking engine.
               </p>
-              <div className="mt-7">
-                <CheckBullets
-                  items={[
-                    <>Live at request time: nothing is served from a cache</>,
-                    <>
-                      <code className="font-mono text-[13px] text-signal-400">proxy_country</code>: price the same room as seen
-                      from another country
-                    </>,
-                    <>
-                      <code className="font-mono text-[13px] text-signal-400">/hotel_by_name</code> takes the name a human would
-                      type, no property IDs first
-                    </>,
-                  ]}
-                />
-              </div>
+              <ul className="mt-6 space-y-2.5 text-[15px] leading-snug text-ink-300">
+                {[
+                  'Live at request time, nothing served from a cache',
+                  'proxy_country prices the room as seen from another country',
+                  'Search by hotel name, no property IDs first',
+                ].map((t) => (
+                  <li key={t} className="flex gap-2.5">
+                    <span className="mt-[0.45em] h-1.5 w-1.5 shrink-0 rounded-full bg-signal-500" aria-hidden="true" />
+                    <span>{t}</span>
+                  </li>
+                ))}
+              </ul>
               <div className="mt-8 flex flex-wrap gap-3">
-                <Cta href={rapidApiPricingUrl('hotels', 'endpoint')} external variant="primary">
-                  Get a key on RapidAPI →
+                <Cta href={rapidApiPricingUrl('hotels', 'endpoint')} external variant="accent">
+                  Get a hotels key →
                 </Cta>
                 <Cta href="/hotels-api/geo-pricing" variant="ghost">
                   See geo-pricing
                 </Cta>
               </div>
-              <p className="mt-4 font-mono text-[12px] text-ink-500">
-                PRO ${HOTELS_PRO.priceMonthly} a month for {HOTELS_PRO.quota.toLocaleString('en-US')} searches. {HOTEL_PLANS[0]!.quota} free
-                searches a month on RapidAPI, no card to try.{' '}
-                <Link href="/pricing" className="text-signal-400 underline underline-offset-4 hover:text-signal-500">
-                  See every plan
-                </Link>
-              </p>
             </div>
 
             <ExecuteWidget

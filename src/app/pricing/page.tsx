@@ -296,8 +296,8 @@ export default function PricingPage() {
       />
 
       <Container className="pt-8 sm:pt-10 pb-4">
-        <p className="eyebrow">Pricing</p>
-        <h1 className="mt-4 text-[2rem] sm:text-[2.75rem] leading-[1.08] font-semibold max-w-4xl">
+        {/* Declutter v3 (2026-12-09): H1, one line, the plan cards, one quiet link row. */}
+        <h1 className="text-[2rem] sm:text-[2.6rem] xl:text-[2.75rem] leading-[1.08] tracking-[-0.02em] font-semibold max-w-5xl">
           Flight and hotel API pricing: free to start.{' '}
           {OPENER_PRO_PRICES.length === 1 ? (
             <span className="text-signal-500">PRO is ${OPENER_PRO_PRICES[0]} a month on each of the four APIs.</span>
@@ -308,41 +308,34 @@ export default function PricingPage() {
         <p className="lede mt-4 max-w-3xl">
           On flights, PRO is about a sixth of SerpApi&apos;s price per search (their cheapest plan is $25 for 1,000).
         </p>
-        <div className="mt-6">
+        <div className="mt-8">
           <PlanCards api="flights" label="Google Flights Live API" plans={FLIGHT_PLANS} />
         </div>
-        <p className="mt-6 text-[14px] text-ink-300">
+        <p className="mt-6 text-[13.5px] text-ink-500">
           Other APIs:{' '}
-          <a href="#booking" className="text-signal-400 underline underline-offset-4">
-            Booking.com hotels
+          <a href="#booking" className="text-ink-300 underline underline-offset-4 hover:text-signal-400">
+            Booking.com
           </a>
-          ,{' '}
-          <a href="#airbnb" className="text-signal-400 underline underline-offset-4">
+          {' · '}
+          <a href="#airbnb" className="text-ink-300 underline underline-offset-4 hover:text-signal-400">
             Airbnb
           </a>
-          ,{' '}
-          <a href="#google-hotels" className="text-signal-400 underline underline-offset-4">
+          {' · '}
+          <a href="#google-hotels" className="text-ink-300 underline underline-offset-4 hover:text-signal-400">
             Google Hotels
           </a>
-          . Or{' '}
-          <Link href="/#demo" className="text-signal-400 underline underline-offset-4">
-            try the live demo
+          <span className="mx-2 text-ink-700">|</span>
+          <Link href="/#demo" className="text-ink-300 underline underline-offset-4 hover:text-signal-400">
+            Live demo
           </Link>
-          .
-        </p>
-        <p className="mt-3 text-[14px] text-ink-300">
-          Try before you pick: add <code className="field">flights.flightpowers.com/mcp</code> in Claude, Cursor or
-          ChatGPT and sign in with Google. First 10 searches a day are free, nothing to paste.{' '}
-          <Link href="/mcp" className="text-signal-400 underline underline-offset-4">
-            How it works
+          {' · '}
+          <Link href="/mcp" className="text-ink-300 underline underline-offset-4 hover:text-signal-400">
+            Try it free in Claude
           </Link>
-        </p>
-        <p className="mt-3 text-[13.5px] text-ink-500">
-          Are you an AI agent?{' '}
-          <a href="/pricing.md" className="text-signal-400 underline underline-offset-4">
-            Machine-readable pricing →
-          </a>{' '}
-          <span className="text-ink-600">(same file at /pricing.txt)</span>
+          {' · '}
+          <a href="/pricing.md" className="text-ink-300 underline underline-offset-4 hover:text-signal-400">
+            Machine-readable pricing
+          </a>
         </p>
       </Container>
 
