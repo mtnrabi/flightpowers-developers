@@ -1,7 +1,6 @@
 import { withOg } from '@/lib/meta';
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import { CtaBand } from '@/components/bands';
 import { AddToClientButtons } from '@/components/AddToClientButtons';
 import { PlanBox } from '@/components/PlanBox';
 import {
@@ -14,6 +13,7 @@ import {
   JsonLd,
   KeyPoints,
   Section,
+  MoreSection,
   SectionHead,
   VerdictBadge,
 } from '@/components/ui';
@@ -308,7 +308,6 @@ export default function GoogleFlightsMcpPage() {
       <Section>
         <div className="flex flex-wrap items-center justify-between gap-3">
           <SectionHead
-            eyebrow="One real search"
             title="Six round trips priced in one tool call"
             lede={`New York to Lisbon or Barcelona, leaving any day from November 10 to 12, five nights. I sent this call to ${HOST} on ${RUN_DATE} at ${RUN_TIME} UTC; it is the call an assistant makes for that question. It came back in about ${RUN_SECONDS} seconds and billed ${RUN.result.api_usage.requests_used_by_this_call} requests.`}
           />
@@ -374,7 +373,6 @@ export default function GoogleFlightsMcpPage() {
       {/* ============================== CONNECT ============================== */}
       <Section id="connect">
         <SectionHead
-          eyebrow="Connect it"
           title="One URL, any MCP client"
           lede="The same address works for every client. A client with a sign-in button gets a Google sign-in; a script sends your key in a header instead."
         />
@@ -442,50 +440,7 @@ export default function GoogleFlightsMcpPage() {
 
       {/* ============================== TOOLS, RAW ============================== */}
       <Section>
-        <SectionHead
-          eyebrow="The tools, printed raw"
-          title={`${TOOLS.tools.length} tools, read from a live tools/list`}
-          lede={`Names, titles, hints and every parameter as ${HOST} returned them on ${TOOLS.read_at.slice(0, 10)}. Each parameter line is the first sentence of the server's own description.`}
-        />
-        <div className="mt-8">
-          <Details summary="Show every tool and parameter" hint="read from a live tools/list">
-        <div className="space-y-12">
-          {TOOLS.tools.map((t) => (
-            <div key={t.name}>
-              <p className="font-mono text-[15px] text-signal-400">{t.name}</p>
-              <p className="mt-1 text-[14px] text-ink-500">
-                {t.title} · required: {t.required.join(', ')} · readOnlyHint {String(t.annotations.readOnlyHint)} ·
-                idempotentHint {String(t.annotations.idempotentHint)}
-              </p>
-              <p className="mt-3 max-w-3xl text-[15px] text-ink-300 leading-relaxed">{t.summary}</p>
-              <div className="mt-4 scroll-x rounded-2xl border rule">
-                <div className="overflow-x-auto rounded-2xl">
-                  <table className="w-full text-[13.5px]">
-                    <tbody>
-                      {t.parameters.map((p) => (
-                        <tr key={p.name} className="border-t rule first:border-t-0">
-                          <td className="px-4 py-2.5 align-top font-mono text-[12.5px] text-ink-100 whitespace-nowrap">{p.name}</td>
-                          <td className="px-4 py-2.5 text-ink-400 leading-relaxed">{p.about}</td>
-                        </tr>
-                      ))}
-                    </tbody>
-                  </table>
-                </div>
-              </div>
-            </div>
-          ))}
-        </div>
-        <p className="mt-8 max-w-3xl text-[14px] text-ink-400 leading-relaxed">
-          idempotentHint is false on purpose: a fare search is a live lookup, and a client that caches it would hand you an old
-          price.
-        </p>
-          </Details>
-        </div>
-      </Section>
-
-      {/* ============================== PRICE ============================== */}
-      <Section>
-        <SectionHead eyebrow="What it costs" title="Free to try, $10 for the big scans" />
+        <SectionHead title="Free to try, $10 for the big scans" />
         <div className="mt-8 grid grid-cols-1 gap-6 lg:grid-cols-3">
           <div className="rounded-2xl border rule bg-ink-900/60 p-6">
             <h3 className="text-[16px] font-semibold text-ink-100">Try it free</h3>
@@ -520,8 +475,42 @@ export default function GoogleFlightsMcpPage() {
       </Container>
 
       {/* ============================== MORE QUESTIONS ============================== */}
-      <Section>
-        <SectionHead title="More questions" />
+      {/* Declutter v4 (2026-12-09): reference sections fold here, one per <details>; the text stays in the HTML. */}
+      <MoreSection>
+        <Details h2 summary={`${TOOLS.tools.length} tools, read from a live tools/list`} hint="Names, titles, hints and every parameter, from the server itself">
+
+        <div className="space-y-12">
+          {TOOLS.tools.map((t) => (
+            <div key={t.name}>
+              <p className="font-mono text-[15px] text-signal-400">{t.name}</p>
+              <p className="mt-1 text-[14px] text-ink-500">
+                {t.title} · required: {t.required.join(', ')} · readOnlyHint {String(t.annotations.readOnlyHint)} ·
+                idempotentHint {String(t.annotations.idempotentHint)}
+              </p>
+              <p className="mt-3 max-w-3xl text-[15px] text-ink-300 leading-relaxed">{t.summary}</p>
+              <div className="mt-4 scroll-x rounded-2xl border rule">
+                <div className="overflow-x-auto rounded-2xl">
+                  <table className="w-full text-[13.5px]">
+                    <tbody>
+                      {t.parameters.map((p) => (
+                        <tr key={p.name} className="border-t rule first:border-t-0">
+                          <td className="px-4 py-2.5 align-top font-mono text-[12.5px] text-ink-100 whitespace-nowrap">{p.name}</td>
+                          <td className="px-4 py-2.5 text-ink-400 leading-relaxed">{p.about}</td>
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            </div>
+          ))}
+        </div>
+        <p className="mt-8 max-w-3xl text-[14px] text-ink-400 leading-relaxed">
+          idempotentHint is false on purpose: a fare search is a live lookup, and a client that caches it would hand you an old
+          price.
+        </p>
+        </Details>
+        <Details h2 summary="More questions">
         <dl className="mt-8 max-w-3xl">
           {MORE_FAQ.map((f) => (
             <div key={f.q} className="border-t rule py-6">
@@ -530,11 +519,8 @@ export default function GoogleFlightsMcpPage() {
             </div>
           ))}
         </dl>
-      </Section>
-
-      {/* ============================== RELATED ============================== */}
-      <Section>
-        <SectionHead eyebrow="Keep going" title="Where to next" />
+        </Details>
+        <Details h2 summary="Where to next">
         <div className="mt-8 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {RELATED.map((l) => (
             <Link key={l.href} href={l.href} className="rounded-2xl border rule bg-ink-900/50 p-5 hover:border-ink-500 transition-colors">
@@ -550,15 +536,9 @@ export default function GoogleFlightsMcpPage() {
           </a>
           .
         </p>
-      </Section>
+        </Details>
+      </MoreSection>
 
-      <Section bordered={false} className="!pt-4">
-        <CtaBand
-          medium="mcp"
-          title="Ask your assistant for a fare"
-          body="Add the URL, sign in with Google, and ask for a month of fares to two cities. Google's verdict on the price comes back with the fares."
-        />
-      </Section>
     </>
   );
 }

@@ -1,7 +1,6 @@
 import { withOg } from '@/lib/meta';
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import { CtaBand } from '@/components/bands';
 import { KeyVerifyBox } from '@/components/KeyVerifyBox';
 import { PlanCards } from '@/components/PlanCards';
 import { PricingTable } from '@/components/PricingTable';
@@ -15,6 +14,7 @@ import {
   PriceBand,
   Section,
   Details,
+  MoreSection,
   SectionHead,
   VerdictBadge,
   type Faq,
@@ -341,9 +341,8 @@ export default function PricingPage() {
 
       <Section>
         <SectionHead
-          eyebrow="The plans"
           title="Pay for volume, nothing else"
-          lede="Four separate APIs, each with its own plans. One RapidAPI key works for all four. No card for the free tier, no approval step, no feature gates."
+          lede="One RapidAPI key works for all four APIs. No card for the free tier, no feature gates."
         />
         <div className="mt-10 space-y-12">
           <div>
@@ -413,7 +412,6 @@ export default function PricingPage() {
 
       <Section>
         <SectionHead
-          eyebrow="Which flights plan for which job"
           title="Price the job, not the tier"
           lede="Flight plans shown; the same logic sizes a hotels plan."
         />
@@ -446,10 +444,47 @@ export default function PricingPage() {
       </Section>
       <Section>
         <SectionHead
-          eyebrow="What a call returns"
-          title="One real response"
-          lede="One one-way search, as it came back, with the price range and the status headers explained."
+          title="Six steps, honestly counted"
+          lede={
+            <>
+              No approval, and the free tier needs no card. Guides:{' '}
+              <Link href="/guides/google-flights-api-key" className="text-signal-400 underline underline-offset-4">
+                How to get a Google Flights API key
+              </Link>{' '}
+              ·{' '}
+              <Link href="/guides/booking-com-api-key" className="text-signal-400 underline underline-offset-4">
+                How to get a Booking.com API key
+              </Link>
+            </>
+          }
         />
+        <div className="mt-8 max-w-3xl">
+          <KeyVerifyBox />
+        </div>
+        <Details className="mt-4 max-w-3xl" summary="The six steps" hint="Two of them are RapidAPI's walls, not ours">
+        <ol className="space-y-3">
+          {[
+            ['Open the pricing tab', 'The buttons on this site land you there directly.'],
+            ['Create a RapidAPI account (or log in)', 'The wall. Standard signup; RapidAPI runs accounts and billing.'],
+            ['Pick a plan', 'BASIC is free, no card, no approval. Access is immediate.'],
+            ['Hit "Test Endpoint" on the Endpoints tab', 'Your key is bound automatically; the response renders in the browser.'],
+            ['Copy a code snippet', 'The Code Snippets tab emits your language with the key in place.'],
+            ['Verify the key below', 'Confirm it authenticates against the live API, the step RapidAPI leaves out.'],
+          ].map(([title, body], i) => (
+            <li key={title} className="flex gap-3">
+              <span className="font-mono text-[14px] text-signal-500 tabular-nums">{i + 1}</span>
+              <p className="text-[14.5px] text-ink-400 leading-relaxed">
+                <span className="font-semibold text-ink-100">{title}.</span> {body}
+              </p>
+            </li>
+          ))}
+        </ol>
+        </Details>
+      </Section>
+
+      {/* Declutter v4 (2026-12-09): the reference sections fold here, one per <details>; the text stays in the HTML. */}
+      <MoreSection>
+        <Details h2 summary="One real response" hint="One one-way search, as it came back, with the price range and the status headers explained.">
         <div className="grid grid-cols-1 gap-8 lg:grid-cols-[minmax(0,1.15fr)_minmax(0,1fr)] lg:gap-12">
           <div>
             <Code label="one-way, London to Barcelona">{LIVE_ONEWAY.json}</Code>
@@ -511,13 +546,8 @@ export default function PricingPage() {
             </Details>
           </div>
         </div>
-      </Section>
-      <Section>
-        <SectionHead
-          eyebrow="Two questions people ask before they subscribe"
-          title="Answers, up front"
-        />
-        <div className="mt-8 grid grid-cols-1 gap-4 lg:grid-cols-2 lg:items-start">
+        </Details>
+        <div className="space-y-3">
           <Details summary="How fast can I go?" hint="if you scan dates">
             <p className="font-mono text-[12px] text-signal-400">If you scan dates</p>
             <h3 className="mt-2 text-[17px] font-semibold text-ink-100">
@@ -580,14 +610,7 @@ export default function PricingPage() {
             </p>
                     </Details>
         </div>
-      </Section>
-      <Section>
-        <SectionHead
-          eyebrow="The obvious objection"
-          title="Why not a $0.32 per 1,000 listing"
-          lede="It is a fair question and the cheap listings are real. Here is what we found when we read their pages, and what we did not check."
-        />
-        <Details className="mt-8 max-w-4xl" summary="See the comparison" hint="three cheaper listings, what their pages say, what we did not check">
+        <Details h2 summary="Why not a $0.32 per 1,000 listing" hint="Three cheaper listings, what their pages say, what we did not check">
 
         <div className="max-w-4xl overflow-x-auto">
           <table className="w-full min-w-[42rem] text-left text-[14px]">
@@ -652,56 +675,8 @@ export default function PricingPage() {
           </div>
         </div>
         </Details>
-      </Section>
-
-      <Section>
-        <SectionHead
-          eyebrow="From click to working key"
-          title="Six steps, honestly counted"
-          lede={
-            <>
-              Two of them are RapidAPI&apos;s walls, not ours, but none needs approval and the free tier needs no card.
-              Full guides:{' '}
-              <Link href="/guides/google-flights-api-key" className="text-signal-400 underline underline-offset-4">
-                How to get a Google Flights API key
-              </Link>{' '}
-              and{' '}
-              <Link href="/guides/booking-com-api-key" className="text-signal-400 underline underline-offset-4">
-                How to get a Booking.com API key
-              </Link>
-              .
-            </>
-          }
-        />
-        <ol className="mt-8 max-w-3xl space-y-3">
-          {[
-            ['Open the pricing tab', 'The buttons on this site land you there directly.'],
-            ['Create a RapidAPI account (or log in)', 'The wall. Standard signup; RapidAPI runs accounts and billing.'],
-            ['Pick a plan', 'BASIC is free, no card, no approval. Access is immediate.'],
-            ['Hit "Test Endpoint" on the Endpoints tab', 'Your key is bound automatically; the response renders in the browser.'],
-            ['Copy a code snippet', 'The Code Snippets tab emits your language with the key in place.'],
-            ['Verify the key below', 'Confirm it authenticates against the live API, the step RapidAPI leaves out.'],
-          ].map(([title, body], i) => (
-            <li key={title} className="flex gap-3">
-              <span className="font-mono text-[14px] text-signal-500 tabular-nums">{i + 1}</span>
-              <p className="text-[14.5px] text-ink-400 leading-relaxed">
-                <span className="font-semibold text-ink-100">{title}.</span> {body}
-              </p>
-            </li>
-          ))}
-        </ol>
-        <div className="mt-10 max-w-3xl">
-          <KeyVerifyBox />
-        </div>
-      </Section>
-
-      <Section>
-        <SectionHead
-          eyebrow="Prefer pay-per-use?"
-          title="The same data as Apify actors"
-          lede="No subscription: you pay per event, metered by Apify. One click adds the actor to your Apify console."
-        />
-        <div className="mt-10 grid grid-cols-1 gap-6 md:grid-cols-2 max-w-4xl">
+        <Details h2 summary="The same data as Apify actors" hint="Prefer pay-per-use? No subscription: you pay per event, metered by Apify.">
+        <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
           <div className="rounded-2xl border rule bg-ink-900/60 p-6">
             <h3 className="text-[16px] font-semibold text-ink-100">Google Flights Scraper</h3>
             <p className="mt-2 text-[14.5px] text-ink-400 leading-relaxed">
@@ -739,19 +714,13 @@ export default function PricingPage() {
           Rule of thumb: the actors fit pipelines that already live in Apify. Calling regularly or on a schedule from your own
           code? RapidAPI is one HTTP request per search on a fixed monthly bill ({COUNTS.flightsRateLimits} req/min).
         </p>
-      </Section>
+        </Details>
+      </MoreSection>
 
       <Section>
         <FaqSection collapsible items={faq} />
       </Section>
 
-      <Section bordered={false} className="!pt-4">
-        <CtaBand
-          medium="pricing"
-          title="Pick a plan, get a key, make your first call"
-          body="The free tier verifies your key in a minute. The Pro tier is $10, less than the hour you'd spend fighting a scraper."
-        />
-      </Section>
     </>
   );
 }

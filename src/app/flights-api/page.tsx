@@ -1,7 +1,6 @@
 import { withOg } from '@/lib/meta';
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import { CtaBand } from '@/components/bands';
 import { ExecuteWidget } from '@/components/ExecuteWidget';
 import { Mono, ResponseChunk } from '@/components/ResponseChunk';
 import { PricingTable } from '@/components/PricingTable';
@@ -15,6 +14,7 @@ import {
   FieldRow,
   JsonLd,
   Section,
+  MoreSection,
   SectionHead,
   VerdictBadge,
   type Faq,
@@ -364,34 +364,7 @@ export default function FlightsApiHubPage() {
       />
 
       <Section>
-        <Details summary="Is there a free API for flights?" hint="Free tiers, and whether Google has an official one" className="max-w-3xl">
-        <div className="space-y-8">
-          <div>
-            <h2 className="text-[1.5rem] sm:text-3xl font-semibold">Is there a free API for flights?</h2>
-            <p className="mt-3 text-[15px] text-ink-300 leading-relaxed">
-              Yes, with limits: the BASIC plan on RapidAPI is {FLIGHT_PLANS[0]!.quota} searches a month at $0 with no card,
-              and the free, ad-supported{' '}
-              <Link href="/mcp" className="text-signal-400 underline underline-offset-4 hover:text-signal-500">
-                MCP server
-              </Link>{' '}
-              gives 50 searches a day (250 a month) with a Google sign-in; PRO is ${FLIGHT_PLANS[1]!.priceMonthly} for{' '}
-              {FLIGHT_PLANS[1]!.quota.toLocaleString('en-US')}.
-            </p>
-          </div>
-          <div>
-            <h2 className="text-[1.5rem] sm:text-3xl font-semibold">Is Google Flights API free?</h2>
-            <p className="mt-3 text-[15px] text-ink-300 leading-relaxed">
-              Google has no public flights API (QPX Express closed in 2018); this is an independent API that reads Google
-              Flights live at request time, and its free tier is {FLIGHT_PLANS[0]!.quota} searches a month.
-            </p>
-          </div>
-        </div>
-        </Details>
-      </Section>
-
-      <Section>
         <SectionHead
-          eyebrow="The endpoints"
           title="Two endpoints, five things worth a page each"
           lede="Every plan gets all of it. You only ever choose volume and rate limit."
         />
@@ -431,12 +404,22 @@ export default function FlightsApiHubPage() {
       </Section>
 
       <Section>
-        <SectionHead
-          eyebrow="Request reference"
-          title="Every request field"
-          lede="Three required fields on one-way, four on round-trip; everything else narrows the search."
-        />
-        <div className="mt-8 max-w-3xl space-y-4">
+        <SectionHead title="Every plan gets every endpoint" />
+        <div className="mt-8">
+          <PricingTable api="flights" plans={FLIGHT_PLANS} medium="endpoint" />
+        </div>
+        <p className="mt-6 text-[14.5px] text-ink-400">
+          Need hotels too? The{' '}
+          <Link href="/pricing" className="text-signal-400 underline underline-offset-4 hover:text-signal-500">
+            pricing page
+          </Link>{' '}
+          puts the flights, Booking.com, Airbnb and Google Hotels plans side by side.
+        </p>
+      </Section>
+
+      {/* Declutter v4 (2026-12-09): request reference, free-tier answers, gaps and related pages fold here; the text stays in the HTML. */}
+      <MoreSection>
+        <div className="space-y-3">
         <Details summary="One-way: the full request surface" hint="POST /api/google_flights/oneway/v1">
         <div>
           <p className="font-mono text-[11px] uppercase tracking-wider text-signal-500">Required</p>
@@ -586,29 +569,31 @@ export default function FlightsApiHubPage() {
         </div>
         </Details>
         </div>
-      </Section>
-
-      <Section>
-        <SectionHead eyebrow="Pricing" title="Every plan gets every endpoint" />
-        <div className="mt-8">
-          <PricingTable api="flights" plans={FLIGHT_PLANS} medium="endpoint" />
+        <Details summary="Is there a free API for flights?" hint="Free tiers, and whether Google has an official one">
+        <div className="space-y-8">
+          <div>
+            <h2 className="text-[1.5rem] sm:text-3xl font-semibold">Is there a free API for flights?</h2>
+            <p className="mt-3 text-[15px] text-ink-300 leading-relaxed">
+              Yes, with limits: the BASIC plan on RapidAPI is {FLIGHT_PLANS[0]!.quota} searches a month at $0 with no card,
+              and the free, ad-supported{' '}
+              <Link href="/mcp" className="text-signal-400 underline underline-offset-4 hover:text-signal-500">
+                MCP server
+              </Link>{' '}
+              gives 50 searches a day (250 a month) with a Google sign-in; PRO is ${FLIGHT_PLANS[1]!.priceMonthly} for{' '}
+              {FLIGHT_PLANS[1]!.quota.toLocaleString('en-US')}.
+            </p>
+          </div>
+          <div>
+            <h2 className="text-[1.5rem] sm:text-3xl font-semibold">Is Google Flights API free?</h2>
+            <p className="mt-3 text-[15px] text-ink-300 leading-relaxed">
+              Google has no public flights API (QPX Express closed in 2018); this is an independent API that reads Google
+              Flights live at request time, and its free tier is {FLIGHT_PLANS[0]!.quota} searches a month.
+            </p>
+          </div>
         </div>
-        <p className="mt-6 text-[14.5px] text-ink-400">
-          Need hotels too? The{' '}
-          <Link href="/pricing" className="text-signal-400 underline underline-offset-4 hover:text-signal-500">
-            pricing page
-          </Link>{' '}
-          puts the flights, Booking.com, Airbnb and Google Hotels plans side by side.
-        </p>
-      </Section>
-
-      <Section>
-        <FaqSection collapsible items={faq} />
-      </Section>
-
-      <Section>
-        <SectionHead eyebrow="Keep going" title="Related" />
-        <div className="mt-8 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        </Details>
+        <Details summary="Related pages and guides" hint="Hotels API, price checker, MCP servers, compare, Amadeus alternatives, Python">
+        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
           {[
             { href: '/hotels-api', label: 'Hotels API', sub: 'Booking.com rates, with per-country pricing' },
             { href: '/tools/flight-price-checker', label: 'Flight price checker', sub: 'Try the API free, no signup' },
@@ -621,7 +606,7 @@ export default function FlightsApiHubPage() {
             </Link>
           ))}
         </div>
-        <Details className="mt-6" summary="Guides" hint="Amadeus alternatives and Python how-tos">
+        <div className="mt-5">
         <p className="text-[14px] text-ink-400 leading-relaxed">
           Moving off Amadeus Self-Service (closed July 17, 2026)? The options you can still get a key for are in{' '}
           <Link href="/guides/amadeus-self-service-alternatives" className="text-signal-400 underline underline-offset-4 hover:text-signal-500">
@@ -637,16 +622,14 @@ export default function FlightsApiHubPage() {
           </Link>
           .
         </p>
+        </div>
         </Details>
+      </MoreSection>
+
+      <Section>
+        <FaqSection collapsible items={faq} />
       </Section>
 
-      <Section bordered={false} className="!pt-4">
-        <CtaBand
-          medium="endpoint"
-          title="Fares with Google's verdict, from one subscription"
-          body="Live Google Flights data: a booking link on every result, plus the price band and verdict when Google shows one."
-        />
-      </Section>
     </>
   );
 }

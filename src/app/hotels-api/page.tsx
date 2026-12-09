@@ -1,7 +1,6 @@
 import { withOg } from '@/lib/meta';
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import { CtaBand } from '@/components/bands';
 import { ExecuteWidget } from '@/components/ExecuteWidget';
 import { Mono, ResponseChunk } from '@/components/ResponseChunk';
 import { PricingTable } from '@/components/PricingTable';
@@ -15,6 +14,7 @@ import {
   FieldRow,
   JsonLd,
   Section,
+  MoreSection,
   SectionHead,
   type Faq,
 } from '@/components/ui';
@@ -280,7 +280,78 @@ export default function HotelsApiHubPage() {
       </div>
 
       <Section>
-        <Details summary="What the API returns" hint="response fields with captured values, and notes on caching and proxy_country">
+        <SectionHead
+          title="Four ways in, one subscription"
+          lede="Every hotels plan includes every hotels endpoint: you only choose volume and rate limit."
+        />
+        <div className="mt-10 grid grid-cols-1 gap-4 sm:grid-cols-2">
+          {ENDPOINTS.map((e) => (
+            <Link key={e.href} href={e.href} className="rounded-2xl border rule bg-ink-900/50 p-6 hover:border-ink-500 transition-colors">
+              <p className="font-mono text-[11px] text-signal-400">{e.method}</p>
+              <p className="mt-2 text-[17px] font-semibold text-ink-100">{e.label}</p>
+              <p className="mt-1.5 text-[14px] text-ink-400 leading-relaxed">{e.sub}</p>
+            </Link>
+          ))}
+        </div>
+        {/* Airbnb is its own listing and subscription, so it sits outside the
+            "one subscription" grid above. Numbers from lib/pricing.ts. */}
+        <Link
+          href="/hotels-api/airbnb"
+          className="mt-4 block rounded-2xl border rule bg-ink-900/50 p-6 hover:border-ink-500 transition-colors"
+        >
+          <p className="font-mono text-[11px] text-signal-400">POST /search · its own listing</p>
+          <p className="mt-2 text-[17px] font-semibold text-ink-100">Airbnb Live API</p>
+          <p className="mt-1.5 text-[14px] text-ink-400 leading-relaxed">
+            Live Airbnb listings for a place and dates, with the stay total and the price per night as numbers. A separate
+            RapidAPI subscription: free for {AIRBNB_BASIC.quota} requests a month, PRO ${AIRBNB_PRO.priceMonthly} for{' '}
+            {AIRBNB_PRO.quota.toLocaleString('en-US')}.
+          </p>
+        </Link>
+        <div className="mt-6">
+        <Details summary="More: Booking.com alternatives, flights, SDKs">
+        <p className="text-[14px] text-ink-400 leading-relaxed">
+          Not a Booking.com partner?{' '}
+          <Link href="/guides/booking-com-api-alternative" className="text-signal-400 underline underline-offset-4 hover:text-signal-500">
+            The Booking.com API alternative
+          </Link>{' '}
+          covers what the Demand API needs and what this API does instead. How it measures against six other hotel price APIs,
+          slow parts included:{' '}
+          <Link href="/guides/hotel-rates-api-benchmark-2026" className="text-signal-400 underline underline-offset-4 hover:text-signal-500">
+            the 2026 benchmark
+          </Link>
+          .
+        </p>
+        <p className="mt-3 text-[14.5px] text-ink-400">
+          After flight data instead? The{' '}
+          <Link href="/flights-api" className="text-signal-400 underline underline-offset-4 hover:text-signal-500">
+            Google Flights API docs
+          </Link>{' '}
+          are documented to the same depth: one-way, round-trip, price insights and search status.
+        </p>
+        <p className="mt-3 text-[14.5px] text-ink-400">
+          Calling it from code? The official clients wrap every endpoint here:{' '}
+          <code className="field">npm install flightpowers</code> or <code className="field">pip install flightpowers</code>,
+          documented on the{' '}
+          <Link href="/docs/sdks" className="text-signal-400 underline underline-offset-4 hover:text-signal-500">
+            SDKs page
+          </Link>
+          .
+        </p>
+        </Details>
+        </div>
+      </Section>
+
+      <Section>
+        <SectionHead title="Every plan carries every endpoint" />
+        <div className="mt-8">
+          <PricingTable api="hotels" plans={HOTEL_PLANS} medium="endpoint" />
+        </div>
+      </Section>
+
+      {/* Declutter v4 (2026-12-09): reference sections fold here, one per <details>; the text stays in the HTML. */}
+      <MoreSection>
+        <Details summary="What the API returns" hint="Response fields with captured values, and notes on caching and proxy_country">
+
       <ResponseChunk
         title="What the FlightPowers Booking.com Hotels API returns"
         answer={
@@ -370,10 +441,8 @@ export default function HotelsApiHubPage() {
         ]}
       />
         </Details>
-      </Section>
+        <Details summary="Quick answers" hint="Finding hotel prices by API, and which hotel APIs are free">
 
-      <Section>
-        <Details summary="Quick answers" hint="finding hotel prices by API, and which hotel APIs are free">
         <div className="max-w-3xl space-y-8">
           <div>
             <h2 className="text-[1.5rem] sm:text-3xl font-semibold">Is there an API that can find hotel prices?</h2>
@@ -399,79 +468,8 @@ export default function HotelsApiHubPage() {
           </div>
         </div>
         </Details>
-      </Section>
+        <Details h2 summary="The request surface, endpoint by endpoint" hint="Dates are always YYYY-MM-DD, and every endpoint accepts proxy_country.">
 
-      <Section>
-        <SectionHead
-          eyebrow="Endpoints"
-          title="Four ways in, one subscription"
-          lede="Every hotels plan includes every hotels endpoint: you only choose volume and rate limit."
-        />
-        <div className="mt-10 grid grid-cols-1 gap-4 sm:grid-cols-2">
-          {ENDPOINTS.map((e) => (
-            <Link key={e.href} href={e.href} className="rounded-2xl border rule bg-ink-900/50 p-6 hover:border-ink-500 transition-colors">
-              <p className="font-mono text-[11px] text-signal-400">{e.method}</p>
-              <p className="mt-2 text-[17px] font-semibold text-ink-100">{e.label}</p>
-              <p className="mt-1.5 text-[14px] text-ink-400 leading-relaxed">{e.sub}</p>
-            </Link>
-          ))}
-        </div>
-        {/* Airbnb is its own listing and subscription, so it sits outside the
-            "one subscription" grid above. Numbers from lib/pricing.ts. */}
-        <Link
-          href="/hotels-api/airbnb"
-          className="mt-4 block rounded-2xl border rule bg-ink-900/50 p-6 hover:border-ink-500 transition-colors"
-        >
-          <p className="font-mono text-[11px] text-signal-400">POST /search · its own listing</p>
-          <p className="mt-2 text-[17px] font-semibold text-ink-100">Airbnb Live API</p>
-          <p className="mt-1.5 text-[14px] text-ink-400 leading-relaxed">
-            Live Airbnb listings for a place and dates, with the stay total and the price per night as numbers. A separate
-            RapidAPI subscription: free for {AIRBNB_BASIC.quota} requests a month, PRO ${AIRBNB_PRO.priceMonthly} for{' '}
-            {AIRBNB_PRO.quota.toLocaleString('en-US')}.
-          </p>
-        </Link>
-        <div className="mt-6">
-        <Details summary="More: Booking.com alternatives, flights, SDKs">
-        <p className="text-[14px] text-ink-400 leading-relaxed">
-          Not a Booking.com partner?{' '}
-          <Link href="/guides/booking-com-api-alternative" className="text-signal-400 underline underline-offset-4 hover:text-signal-500">
-            The Booking.com API alternative
-          </Link>{' '}
-          covers what the Demand API needs and what this API does instead. How it measures against six other hotel price APIs,
-          slow parts included:{' '}
-          <Link href="/guides/hotel-rates-api-benchmark-2026" className="text-signal-400 underline underline-offset-4 hover:text-signal-500">
-            the 2026 benchmark
-          </Link>
-          .
-        </p>
-        <p className="mt-3 text-[14.5px] text-ink-400">
-          After flight data instead? The{' '}
-          <Link href="/flights-api" className="text-signal-400 underline underline-offset-4 hover:text-signal-500">
-            Google Flights API docs
-          </Link>{' '}
-          are documented to the same depth: one-way, round-trip, price insights and search status.
-        </p>
-        <p className="mt-3 text-[14.5px] text-ink-400">
-          Calling it from code? The official clients wrap every endpoint here:{' '}
-          <code className="field">npm install flightpowers</code> or <code className="field">pip install flightpowers</code>,
-          documented on the{' '}
-          <Link href="/docs/sdks" className="text-signal-400 underline underline-offset-4 hover:text-signal-500">
-            SDKs page
-          </Link>
-          .
-        </p>
-        </Details>
-        </div>
-      </Section>
-
-      <Section>
-        <SectionHead
-          eyebrow="Request fields"
-          title="The request surface, endpoint by endpoint"
-          lede="Dates are always YYYY-MM-DD, and every endpoint accepts proxy_country."
-        />
-        <div className="mt-8">
-        <Details summary="Request fields" hint="required and optional fields for every endpoint">
         <div className="max-w-3xl">
           <p className="font-mono text-[11px] uppercase tracking-wider text-signal-500">POST /search · required</p>
           <div className="mt-2">
@@ -526,17 +524,8 @@ export default function HotelsApiHubPage() {
           </div>
         </div>
         </Details>
-        </div>
-      </Section>
+        <Details h2 summary={`${COUNTS.hotelFilters} filters, matching the Booking.com UI`} hint="Pass any of these as a filters array on /search, plus budget_per_night in whatever currency you set.">
 
-      <Section>
-        <SectionHead
-          eyebrow="filters"
-          title={`${COUNTS.hotelFilters} filters, matching the Booking.com UI`}
-          lede="Pass any of these as a filters array on /search, plus budget_per_night in whatever currency you set."
-        />
-        <div className="mt-8">
-        <Details summary="All filters" hint="grouped by category">
         <div className="scroll-x rounded-2xl border rule">
           <div className="overflow-x-auto rounded-2xl">
           <table className="w-full text-[14px]">
@@ -566,17 +555,8 @@ export default function HotelsApiHubPage() {
           </div>
         </div>
         </Details>
-        </div>
-      </Section>
+        <Details h2 summary="Common gaps in other hotel APIs" hint="The problems developers hit with general-purpose hotel data sources, and what this API does about each.">
 
-      <Section>
-        <SectionHead
-          eyebrow="Why this one"
-          title="Common gaps in other hotel APIs"
-          lede="The problems developers hit with general-purpose hotel data sources, and what this API does about each."
-        />
-        <div className="mt-8">
-        <Details summary="Common gaps and how this API handles them">
         <div className="scroll-x rounded-2xl border rule">
           <div className="overflow-x-auto rounded-2xl">
           <table className="w-full text-[14px]">
@@ -598,22 +578,14 @@ export default function HotelsApiHubPage() {
           </div>
         </div>
         </Details>
-        </div>
-      </Section>
-
-      <Section>
-        <SectionHead eyebrow="Pricing" title="Every plan carries every endpoint" />
-        <div className="mt-8">
-          <PricingTable api="hotels" plans={HOTEL_PLANS} medium="endpoint" />
-        </div>
-      </Section>
+      </MoreSection>
 
       <Section>
         <FaqSection collapsible items={faq} />
       </Section>
 
       <Section>
-        <SectionHead eyebrow="Explore more" title="Where to next" />
+        <SectionHead title="Where to next" />
         <div className="mt-8 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {[
             { href: '/flights-api', label: 'Flights API', sub: 'Google Flights fares with a price verdict' },
@@ -629,14 +601,6 @@ export default function HotelsApiHubPage() {
         </div>
       </Section>
 
-      <Section bordered={false} className="!pt-4">
-        <CtaBand
-          medium="endpoint"
-          api="hotels"
-          title="Live Booking.com rates, one key away"
-          body="Destination search, name lookup, room-level pricing and per-market rates. One subscription covers every endpoint."
-        />
-      </Section>
     </>
   );
 }
