@@ -249,19 +249,29 @@ export default function GoogleFlightsMcpPage() {
         <Container className="relative pt-8 sm:pt-12 pb-16">
           <div className="grid grid-cols-1 gap-10 lg:grid-cols-[minmax(0,6fr)_minmax(0,6fr)] lg:items-start">
             <div>
-              <p className="eyebrow">Flights MCP</p>
-              <h1 className="mt-4 text-[2.25rem] sm:text-[3.25rem] leading-[1.05] font-semibold">
+              {/* Declutter v3 (2026-12-09): H1, one line, two buttons. Price and free-search
+                  facts sit under the URL box; "What it does" folds there too. */}
+              <h1 className="text-[2.25rem] sm:text-[3rem] lg:text-[2.75rem] xl:text-[3.1rem] leading-[1.06] tracking-[-0.02em] font-semibold">
                 Google Flights MCP server for <span className="text-signal-500">Claude, Cursor and ChatGPT</span>
               </h1>
               {/* The MCP citation sentence, flights variant (plan "The one citation sentence").
                   Numbers from lib/pricing.ts and the free server's published caps. The date
                   range claim is an MCP claim and this is an MCP page. */}
-              <p className="lede mt-5">
-                Live Google Flights fares in Claude, Cursor and ChatGPT with one URL. Sign in with Google for 10 free searches a
-                day, no card; past that PRO is ${PRO.priceMonthly} for {PRO.quota.toLocaleString('en-US')} searches on your own
-                RapidAPI key.
+              <p className="lede mt-5">Live Google Flights fares in Claude, Cursor and ChatGPT with one URL.</p>
+              <div className="mt-8 flex flex-wrap gap-3">
+                <Cta href={rapidApiPricingUrl('flights', 'mcp')} external variant="accent">
+                  Get a flights key →
+                </Cta>
+                <AddToClientButtons server="flights" clients={['claude']} claudeLabel="Add to Claude" claudeVariant="ghost" claudeHint={false} />
+              </div>
+            </div>
+            <div>
+              <Code label="add this URL to your MCP client">{LINKS.mcpFlights}</Code>
+              <p className="mt-3 text-[15px] text-ink-300 leading-relaxed">
+                Sign in with Google: 10 free searches a day, no card. Past that PRO is ${PRO.priceMonthly} for{' '}
+                {PRO.quota.toLocaleString('en-US')} searches on your own RapidAPI key.
               </p>
-              <div className="mt-5">
+              <div className="mt-4">
                 <Details summary="What it does" hint="price band, date ranges, round trips">
                   <div className="space-y-3 text-[15px] text-ink-400 leading-relaxed">
                     <p>
@@ -276,25 +286,6 @@ export default function GoogleFlightsMcpPage() {
                     </p>
                   </div>
                 </Details>
-              </div>
-              <div className="mt-8 flex flex-wrap gap-3">
-                <Cta href={rapidApiPricingUrl('flights', 'mcp')} external variant="primary">
-                  Get a flights key →
-                </Cta>
-                <Cta href="#connect" variant="ghost">
-                  Connect it
-                </Cta>
-              </div>
-            </div>
-            <div>
-              <Code label="add this URL to your MCP client">{LINKS.mcpFlights}</Code>
-              <p className="mt-3 text-[15px] text-ink-300 leading-relaxed">
-                Your client shows a <strong className="text-ink-100">Sign in</strong> button. Sign in with Google; your first
-                10 searches each day run free and ad-free with nothing pasted, and you paste your RapidAPI key once on the page
-                that opens when you want more.
-              </p>
-              <div className="mt-5">
-                <AddToClientButtons server="flights" clients={['claude', 'cursor', 'vscode', 'claude-code']} />
               </div>
             </div>
           </div>
@@ -387,6 +378,9 @@ export default function GoogleFlightsMcpPage() {
           title="One URL, any MCP client"
           lede="The same address works for every client. A client with a sign-in button gets a Google sign-in; a script sends your key in a header instead."
         />
+        <div className="mt-6">
+          <AddToClientButtons server="flights" clients={['claude', 'cursor', 'vscode', 'claude-code']} />
+        </div>
         <KeyPoints
           className="mt-8"
           items={HOWTO_STEPS.map((st, i) => ({ title: `${i + 1}. ${st.name}`, line: st.text }))}

@@ -2,8 +2,8 @@
 
 import { useEffect, useRef, useState } from 'react';
 import { CodeTabs } from './CodeTabs';
-import { HotelMarketsTable, SearchHeaderChips } from './results';
-import { CapturedBadge } from './ui';
+import { AirlineLabel, HotelMarketsTable, SearchHeaderChips } from './results';
+import { CapturedBadge, VerdictBadge } from './ui';
 import type { HotelByName, OnewayFlight } from '@/lib/fixtures';
 import { playgroundDates } from '@/lib/format';
 import { hotelGeoSnippets, onewaySnippets } from '@/lib/snippets';
@@ -63,6 +63,52 @@ function HighlightedJson({ value, maxH = 'max-h-[260px]' }: { value: unknown; ma
         )}
       </code>
     </pre>
+  );
+}
+
+/** "7:03 PM on Wed, Oct 21" -> "7:03 PM" */
+function clock(s: string | undefined) {
+  return s ? s.split(' on ')[0] : '';
+}
+
+/**
+ * The answer as people read it: up to three fare cards (price, airline, times,
+ * Google's low / typical / high tag). Declutter v3 (2026-12-09): the raw JSON,
+ * the response headers and the code sample sit behind "Show JSON / code".
+ */
+function FareCards({ flights }: { flights: OnewayFlight[] }) {
+  return (
+    <ul className="grid grid-cols-1 gap-2.5 p-3 sm:grid-cols-3 sm:p-4">
+      {flights.slice(0, 3).map((f, i) => (
+        <li key={i} className="flex flex-col gap-2 rounded-xl border rule bg-ink-950/60 px-3.5 py-3">
+          <div className="flex items-center justify-between gap-2">
+            <span className="font-display text-[21px] font-semibold tabular-nums text-ink-100">{f.price}</span>
+            <VerdictBadge verdict={f.price_range_in_relation_to_other_periods} />
+          </div>
+          <AirlineLabel airline={f.airline} className="text-[13.5px] text-ink-200" />
+          <span className="whitespace-nowrap text-[12.5px] text-ink-400 tabular-nums">
+            {clock(f.departure_description)}
+            {f.arrival_description ? ` – ${clock(f.arrival_description)}` : ''}
+          </span>
+          <span className="text-[12.5px] text-ink-500">
+            {f.duration} · {f.stops === 0 ? 'nonstop' : `${f.stops} stop${f.stops > 1 ? 's' : ''}`}
+          </span>
+        </li>
+      ))}
+    </ul>
+  );
+}
+
+/** Raw response + headers + the same request with your key, folded (native <details>, stays in the HTML). */
+function RawToggle({ children }: { children: React.ReactNode }) {
+  return (
+    <details className="group border-t rule">
+      <summary className="flex cursor-pointer list-none items-center justify-between px-3 py-2.5 font-mono text-[11.5px] text-ink-400 hover:text-ink-100 sm:px-4 [&::-webkit-details-marker]:hidden">
+        <span>Show JSON / code</span>
+        <span aria-hidden="true" className="text-signal-400 transition-transform group-open:rotate-45">+</span>
+      </summary>
+      <div className="space-y-3 pb-3">{children}</div>
+    </details>
   );
 }
 
@@ -207,9 +253,6 @@ export function Playground({ initial }: { initial: PlaygroundInitial }) {
               {label}
             </button>
           ))}
-          <span className="ml-auto hidden sm:inline font-mono text-[11px] text-ink-500">
-            {api === 'flights' ? 'POST /v1/flights/oneway' : 'POST /v1/hotels/by-name'}
-          </span>
         </div>
 
         {/* Editable request */}
@@ -322,8 +365,7 @@ export function Playground({ initial }: { initial: PlaygroundInitial }) {
             {running ? 'Sending…' : 'Send'}
           </button>
           <p className="font-mono text-[11px] text-ink-500">
-            Runs live on our demo key, capped per visitor and per day.
-            {api === 'hotels' ? ' Residential proxies are slow; expect 10–40s.' : ' Hard routes can take ~30s.'}
+            Live on our demo key{api === 'hotels' ? ', 10–40s' : ''}.
           </p>
         </div>
       </form>
@@ -381,25 +423,14 @@ export function Playground({ initial }: { initial: PlaygroundInitial }) {
               <SearchHeaderChips headers={state.headers} />
             </div>
           ) : (
-            <>
-              <div className="px-3 pt-2 sm:px-4">
-                <SearchHeaderChips headers={state.headers} />
-              </div>
-              <HighlightedJson value={state.flights.slice(0, 3)} />
-            </>
+            <FareCards flights={state.flights} />
           )
         ) : state.phase === 'hotels' ? (
-          <div className="p-3 sm:p-4 pt-2 space-y-3">
+          <div className="p-3 sm:p-4 pt-2">
             <HotelMarketsTable markets={state.markets} />
-            <HighlightedJson value={state.markets} maxH="max-h-[240px]" />
           </div>
         ) : api === 'flights' ? (
-          <>
-            <div className="px-3 pt-2 sm:px-4">
-              <SearchHeaderChips headers={initial.flights.headers} />
-            </div>
-            <HighlightedJson value={initial.flights.flights.slice(0, 2)} />
-          </>
+          <FareCards flights={initial.flights.flights} />
         ) : (
           <div className="p-3 sm:p-4 pt-2">
             <HotelMarketsTable markets={initial.hotels.markets} />
@@ -407,17 +438,29 @@ export function Playground({ initial }: { initial: PlaygroundInitial }) {
         )}
       </div>
 
-      {/* The same request, your key. */}
-      <div className="border-t rule p-3 sm:p-4">
-        <p className="mb-2 font-mono text-[10.5px] uppercase tracking-[0.14em] text-ink-500">the same request with your key</p>
-        <CodeTabs snippets={snippets} tool="playground" />
-        <p className="mt-3 font-mono text-[11px] text-ink-500">
-          Free tier on RapidAPI verifies your key.{' '}
-          <a href={rapidApiPricingUrl(api, 'demo-upsell')} rel="noopener" className="text-signal-400 hover:text-signal-500">
-            Get a key →
-          </a>
-        </p>
-      </div>
+      {/* Raw response, headers and the same request with your key: one toggle. */}
+      <RawToggle>
+        {api === 'flights' ? (
+          <>
+            <div className="px-3 sm:px-4">
+              <SearchHeaderChips headers={state.phase === 'flights' ? state.headers : initial.flights.headers} />
+            </div>
+            <HighlightedJson value={(state.phase === 'flights' ? state.flights : initial.flights.flights).slice(0, 3)} />
+          </>
+        ) : (
+          <HighlightedJson value={state.phase === 'hotels' ? state.markets : initial.hotels.markets} maxH="max-h-[240px]" />
+        )}
+        <div className="px-3 sm:px-4">
+          <p className="mb-2 font-mono text-[10.5px] uppercase tracking-[0.14em] text-ink-500">the same request with your key</p>
+          <CodeTabs snippets={snippets} tool="playground" />
+          <p className="mt-3 font-mono text-[11px] text-ink-500">
+            Free tier on RapidAPI verifies your key.{' '}
+            <a href={rapidApiPricingUrl(api, 'demo-upsell')} rel="noopener" className="text-signal-400 hover:text-signal-500">
+              Get a key →
+            </a>
+          </p>
+        </div>
+      </RawToggle>
     </div>
   );
 }

@@ -206,18 +206,30 @@ export default function BookingHotelsMcpPage() {
         <Container className="relative pt-8 sm:pt-12 pb-16">
           <div className="grid grid-cols-1 gap-10 lg:grid-cols-[minmax(0,6fr)_minmax(0,6fr)] lg:items-start">
             <div>
-              <p className="eyebrow">Hotel MCP</p>
-              <h1 className="mt-4 text-[2.25rem] sm:text-[3.25rem] leading-[1.05] font-semibold">
+              {/* Declutter v3 (2026-12-09): H1, one line, two buttons. Price and free-search
+                  facts sit under the URL box; "What it does" folds there too. */}
+              <h1 className="text-[2.25rem] sm:text-[3rem] lg:text-[2.75rem] xl:text-[3.1rem] leading-[1.06] tracking-[-0.02em] font-semibold">
                 Hotel MCP server: live Booking.com and Airbnb rates in <span className="text-signal-500">Claude, Cursor and ChatGPT</span>
               </h1>
               {/* The citation sentence, hotels-MCP variant (plan "The one citation sentence").
                   Numbers from lib/pricing.ts and the free server's published caps. */}
-              <p className="lede mt-5">
-                Live Booking.com room rates in Claude, Cursor and ChatGPT with one URL, by destination or hotel name. Sign in with
-                Google for 10 free searches a day; past that PRO is ${PRO.priceMonthly} for{' '}
+              <p className="lede mt-5">Live Booking.com room rates in Claude, Cursor and ChatGPT with one URL, by destination or hotel name.</p>
+              <div className="mt-8 flex flex-wrap gap-3">
+                <Cta href={rapidApiPricingUrl('hotels', 'mcp')} external variant="accent">
+                  Get a hotels key →
+                </Cta>
+                <Cta href="#connect" variant="ghost">
+                  Connect it
+                </Cta>
+              </div>
+            </div>
+            <div>
+              <Code label="add this URL to your MCP client">{LINKS.mcpHotels}</Code>
+              <p className="mt-3 text-[15px] text-ink-300 leading-relaxed">
+                Sign in with Google: 10 free searches a day, no card. Past that PRO is ${PRO.priceMonthly} for{' '}
                 {PRO.quota.toLocaleString('en-US')} searches on your own RapidAPI key.
               </p>
-              <div className="mt-5">
+              <div className="mt-4">
                 <Details summary="What it does" hint="price_as_seen_from, Airbnb, free server">
                   <div className="space-y-3 text-[15px] text-ink-400 leading-relaxed">
                     <p>
@@ -233,22 +245,6 @@ export default function BookingHotelsMcpPage() {
                   </div>
                 </Details>
               </div>
-              <div className="mt-8 flex flex-wrap gap-3">
-                <Cta href={rapidApiPricingUrl('hotels', 'mcp')} external variant="primary">
-                  Get a hotels key →
-                </Cta>
-                <Cta href="#connect" variant="ghost">
-                  Connect it
-                </Cta>
-              </div>
-            </div>
-            <div>
-              <Code label="add this URL to your MCP client">{LINKS.mcpHotels}</Code>
-              <p className="mt-3 text-[15px] text-ink-300 leading-relaxed">
-                Your client shows a <strong className="text-ink-100">Sign in</strong> button. Sign in with Google; your first
-                10 searches each day run free and ad-free with nothing pasted, and you paste your RapidAPI key once on the page
-                that opens when you want more.
-              </p>
             </div>
           </div>
         </Container>

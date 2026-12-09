@@ -163,17 +163,15 @@ export default function McpPage() {
       <div className="relative overflow-hidden">
         <div className="absolute inset-0 hero-glow" aria-hidden="true" />
         <Container className="relative pt-14 sm:pt-20 pb-16">
-          <div className="grid grid-cols-1 gap-10 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] lg:items-start">
+          <div className="grid grid-cols-1 gap-10 lg:grid-cols-[minmax(0,6fr)_minmax(0,5fr)] lg:items-start lg:gap-12">
             <div>
-              <p className="eyebrow">Hosted MCP servers</p>
-              <h1 className="mt-4 text-[2.25rem] sm:text-[3.25rem] leading-[1.05] font-semibold">
+              {/* Declutter v3 (2026-12-09): H1, one line, two buttons; the free-searches note
+                  and "What the servers do" moved to the right column. */}
+              <h1 className="text-[2.25rem] sm:text-[3rem] lg:text-[2.75rem] xl:text-[3.1rem] leading-[1.06] tracking-[-0.02em] font-semibold">
                 Travel MCP servers for Claude, Cursor and <span className="text-signal-500">any MCP client</span>
               </h1>
-              {/* The citation chunk, MCP variant: the paid servers first (Matan
-                  2026-10-22); the trial line comes from lib/install-copy.ts, prices
-                  from lib/pricing.ts. */}
               <p className="lede mt-5">
-                One hosted URL for the{' '}
+                Live fares and room rates inside Claude, Cursor, ChatGPT or any MCP client: the{' '}
                 <Link href="/mcp/google-flights" className="text-signal-400 underline underline-offset-4 hover:text-signal-500">
                   Google Flights MCP
                 </Link>{' '}
@@ -181,24 +179,46 @@ export default function McpPage() {
                 <Link href="/mcp/booking-hotels" className="text-signal-400 underline underline-offset-4 hover:text-signal-500">
                   hotel MCP
                 </Link>
-                : live fares and room rates inside Claude, Cursor, ChatGPT or any MCP client.
+                .
               </p>
-              <div className="mt-7 flex flex-wrap items-center gap-3">
+              <div className="mt-8 flex flex-wrap items-center gap-3">
                 <AddToClientButtons server="flights" clients={['claude']} claudeLabel="Add to Claude" claudeHint={false} />
-                <Cta href={rapidApiPricingUrl('flights', 'mcp')} external variant="ghost">
+                <Cta href={rapidApiPricingUrl('flights', 'mcp')} external variant="accent">
                   Flights key →
                 </Cta>
-                <Link href="/ai-agents" className="text-sm text-signal-400 underline underline-offset-4 hover:text-signal-500">
-                  Agent use cases
-                </Link>
               </div>
-              <div className="mt-4 flex items-center gap-2 font-mono text-[11px]">
-                <svg className="w-3.5 h-3.5 text-signal-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
-                </svg>
-                <span className="text-ink-300">No key to start: <strong className="text-ink-100">10 free ad-free searches a day</strong>, sign in with Google</span>
+            </div>
+
+            <div>
+              <Code label="add this URL · flights and hotels">{SIGN_IN_URLS}</Code>
+              <p className="mt-3 text-[15px] text-ink-300">
+                Add the URL and sign in with Google: your first 10 searches each day are free and ad-free, nothing to paste.
+              </p>
+              <div className="mt-5">
+                <Details summary="Other ways to connect" hint="mcp.json, key in a header, key on the URL">
+                  <div className="space-y-5">
+                    <Code label="same thing in an mcp.json client">{SIGN_IN_CONFIG}</Code>
+                    <div>
+                      <Code label="same URL, key in a header · scripts, CI, clients without a sign-in button">{KEY_CONFIG}</Code>
+                      <p className="mt-2 text-[13px] text-ink-500">
+                        A headless run cannot open a browser to sign in, so cron jobs, CI and{' '}
+                        <code className="field">claude -p</code> send the key instead. Same address, no sign-in step. Clients that
+                        take only a URL and no headers can put the key on the URL:
+                      </p>
+                      <div className="mt-3">
+                        <Code label="key on the URL">{KEY_URLS}</Code>
+                      </div>
+                    </div>
+                    <p className="text-[14px] text-ink-400">
+                      Need a key for hotels?{' '}
+                      <a href={rapidApiPricingUrl('hotels', 'mcp')} rel="noopener" className="text-signal-400 underline underline-offset-4">
+                        Hotels key →
+                      </a>
+                    </p>
+                  </div>
+                </Details>
               </div>
-              <div className="mt-6">
+              <div className="mt-3">
                 <Details summary="What the servers do" hint="fares, price band, date ranges, hotels">
                   <div className="space-y-3 text-[15px] text-ink-400 leading-relaxed">
                     <p>
@@ -208,6 +228,14 @@ export default function McpPage() {
                       hotel server returns live Booking.com rates, and Airbnb stays on an Airbnb subscription, at{' '}
                       <code className="font-mono text-[0.85em] text-signal-400">{LINKS.mcpHotels.replace('https://', '')}</code>.{' '}
                       {PAID_TRIAL_LINE}
+                    </p>
+                    <p>
+                      Paste your own RapidAPI key on the page that opens when you want the cap gone. One URL per server,
+                      whichever way you connect. Use cases:{' '}
+                      <Link href="/ai-agents" className="text-signal-400 underline underline-offset-4 hover:text-signal-500">
+                        Agent use cases
+                      </Link>
+                      .
                     </p>
                     <p>
                       Best for price tracking, date scans and AI agents; they do not book. ChatGPT and any other client that takes a
@@ -236,41 +264,7 @@ export default function McpPage() {
                 </Details>
               </div>
             </div>
-
-            <div>
-              <Code label="add this URL · flights and hotels">{SIGN_IN_URLS}</Code>
-              <p className="mt-3 text-[15px] text-ink-300">
-                Add the URL, click <strong className="text-ink-100">Sign in</strong>, sign in with Google, and your first
-                10 searches each day are free and ad-free on our key. There is nothing to paste. Paste your own RapidAPI key
-                on the page that opens when you want the cap gone. One URL per server, whichever way you connect.
-              </p>
-              <div className="mt-5">
-                <Details summary="Other ways to connect" hint="mcp.json, key in a header, key on the URL">
-                  <div className="space-y-5">
-                    <Code label="same thing in an mcp.json client">{SIGN_IN_CONFIG}</Code>
-                    <div>
-                      <Code label="same URL, key in a header · scripts, CI, clients without a sign-in button">{KEY_CONFIG}</Code>
-                      <p className="mt-2 text-[13px] text-ink-500">
-                        A headless run cannot open a browser to sign in, so cron jobs, CI and{' '}
-                        <code className="field">claude -p</code> send the key instead. Same address, no sign-in step. Clients that
-                        take only a URL and no headers can put the key on the URL:
-                      </p>
-                      <div className="mt-3">
-                        <Code label="key on the URL">{KEY_URLS}</Code>
-                      </div>
-                    </div>
-                    <p className="text-[14px] text-ink-400">
-                      Need a key for hotels?{' '}
-                      <a href={rapidApiPricingUrl('hotels', 'mcp')} rel="noopener" className="text-signal-400 underline underline-offset-4">
-                        Hotels key →
-                      </a>
-                    </p>
-                  </div>
-                </Details>
-              </div>
-            </div>
           </div>
-        
         </Container>
       </div>
 
