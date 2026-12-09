@@ -296,3 +296,74 @@ export function CapturedBadge({ date }: { date: string }) {
     </span>
   );
 }
+
+/**
+ * Collapsible block for long reference text (declutter pass 2026-12-09). Native
+ * <details>: no JS, and the text stays in the server-rendered HTML, so search engines
+ * and llms readers still see it. Use it to fold reference tables, long field lists and
+ * secondary explanations under a short visible summary.
+ */
+export function Details({
+  summary,
+  hint,
+  children,
+  className = '',
+}: {
+  summary: ReactNode;
+  /** a short grey line after the summary, e.g. "every field, with types" */
+  hint?: string;
+  children: ReactNode;
+  className?: string;
+}) {
+  return (
+    <details className={`group rounded-2xl border rule bg-ink-900/40 ${className}`}>
+      <summary className="flex cursor-pointer list-none items-center justify-between gap-4 px-5 py-4 sm:px-6 [&::-webkit-details-marker]:hidden">
+        <span className="min-w-0">
+          <span className="text-[15px] sm:text-[16px] font-semibold text-ink-100 group-hover:text-signal-400">{summary}</span>
+          {hint ? <span className="mt-0.5 block text-[13px] text-ink-500">{hint}</span> : null}
+        </span>
+        <span
+          aria-hidden="true"
+          className="shrink-0 font-mono text-[18px] leading-none text-signal-400 transition-transform group-open:rotate-45"
+        >
+          +
+        </span>
+      </summary>
+      <div className="border-t rule px-5 pb-6 pt-5 sm:px-6">{children}</div>
+    </details>
+  );
+}
+
+/**
+ * Three or four short facts as cards: a bold lead and one line each. The scanning
+ * replacement for a paragraph wall (declutter pass 2026-12-09).
+ */
+export function KeyPoints({ items, className = '' }: { items: { title: ReactNode; line: ReactNode; href?: string }[]; className?: string }) {
+  const cols = items.length >= 4 ? 'sm:grid-cols-2 lg:grid-cols-4' : items.length === 3 ? 'sm:grid-cols-3' : 'sm:grid-cols-2';
+  return (
+    <ul className={`grid grid-cols-1 gap-3 sm:gap-4 ${cols} ${className}`}>
+      {items.map((it, i) => {
+        const body = (
+          <>
+            <span className="block text-[15px] font-semibold text-ink-100">{it.title}</span>
+            <span className="mt-1 block text-[14px] leading-relaxed text-ink-400">{it.line}</span>
+          </>
+        );
+        return (
+          <li key={i}>
+            {it.href ? (
+              <Link
+                href={it.href}
+                className="block h-full rounded-xl border rule bg-ink-900/50 px-4 py-4 transition-colors hover:border-signal-600/50"
+              >
+                {body}
+              </Link>
+            ) : (
+              <div className="h-full rounded-xl border rule bg-ink-900/50 px-4 py-4">{body}</div>
+            )}
+          </li>
+        );
+      })}
+    </ul>
+  );
+}
