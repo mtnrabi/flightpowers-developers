@@ -80,15 +80,21 @@ function FareCards({ flights }: { flights: OnewayFlight[] }) {
   return (
     <ul className="grid grid-cols-1 gap-2.5 p-3 sm:grid-cols-3 sm:p-4">
       {flights.slice(0, 3).map((f, i) => (
-        <li key={i} className="flex flex-col gap-2 rounded-xl border rule bg-ink-950/60 px-3.5 py-3">
-          <div className="flex items-center justify-between gap-2">
+        <li key={i} className="flex min-w-0 flex-col gap-2 rounded-xl border rule bg-ink-950/60 px-3.5 py-3">
+          {/* Price on its own line, the low / typical / high tag under it: side by side the tag ran past the card edge at 1440 px. */}
+          <div className="flex flex-col items-start gap-1.5">
             <span className="font-display text-[21px] font-semibold tabular-nums text-ink-100">{f.price}</span>
             <VerdictBadge verdict={f.price_range_in_relation_to_other_periods} />
           </div>
           <AirlineLabel airline={f.airline} className="text-[13.5px] text-ink-200" />
-          <span className="whitespace-nowrap text-[12.5px] text-ink-400 tabular-nums">
-            {clock(f.departure_description)}
-            {f.arrival_description ? ` – ${clock(f.arrival_description)}` : ''}
+          <span className="text-[12.5px] text-ink-400 tabular-nums">
+            <span className="whitespace-nowrap">{clock(f.departure_description)}</span>
+            {f.arrival_description ? (
+              <>
+                {' – '}
+                <span className="whitespace-nowrap">{clock(f.arrival_description)}</span>
+              </>
+            ) : null}
           </span>
           <span className="text-[12.5px] text-ink-500">
             {f.duration} · {f.stops === 0 ? 'nonstop' : `${f.stops} stop${f.stops > 1 ? 's' : ''}`}

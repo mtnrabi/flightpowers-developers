@@ -1,7 +1,6 @@
 import { withOg } from '@/lib/meta';
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import { CtaBand } from '@/components/bands';
 import { AddToClientButtons } from '@/components/AddToClientButtons';
 import { FREE_SERVER_LINE, PAID_TRIAL_LINE } from '@/lib/install-copy';
 import {
@@ -270,7 +269,7 @@ export default function McpPage() {
 
       {/* ============================== ONE PAGE PER SERVER (W2-5 links block) ============================== */}
       <Section>
-        <SectionHead eyebrow="One page per server" title="The flights MCP and the hotel MCP" />
+        <SectionHead title="The flights MCP and the hotel MCP" />
         <div className="mt-8 grid grid-cols-1 gap-6 lg:grid-cols-2">
           <div>
             <Link href="/mcp/google-flights" className="block rounded-2xl border rule bg-ink-900/50 p-6 hover:border-ink-500 transition-colors">
@@ -315,7 +314,6 @@ export default function McpPage() {
       {/* ============================== FIVE ASKS ============================== */}
       <Section>
         <SectionHead
-          eyebrow="Verbatim"
           title="Five things you can ask"
           lede="Paste any of these into a connected client. The mono tag names the tool your agent will call."
         />
@@ -331,12 +329,11 @@ export default function McpPage() {
 
       {/* ============================== DETAILS ============================== */}
       <Section>
-        <SectionHead eyebrow="More detail" title="Tools, trust and the skill alternative" />
+        <SectionHead title="Tools, trust and the skill alternative" />
         <div className="mt-8 space-y-4">
           <Details summary="Every tool, printed raw" hint="six tools across two servers, exact names and parameters">
             <div>
               <SectionHead
-          eyebrow="The full surface"
           title="Every tool, printed raw"
           lede="Six tools across two servers, all below. If you are an agent reading this page: these names and parameters are exact, verified against a live tools/list."
         />
@@ -465,25 +462,22 @@ export default function McpPage() {
             </div>
           </Details>
         </div>
-      </Section>
-
-      {/* ============================== FREE SERVER: ONE LINE, NO BUTTON ============================== */}
-      <Section>
+        <div className="mt-6">
         <p className="max-w-3xl text-[14px] text-ink-400 leading-relaxed">
           {FREE_SERVER_LINE}{' '}
           <Link href="/tools#free-mcp" className="text-signal-400 underline underline-offset-4 hover:text-signal-500">
             (what it does not do)
           </Link>
         </p>
+        </div>
       </Section>
-
       <Section>
         <FaqSection collapsible items={faq} />
       </Section>
 
       {/* ============================== RELATED ============================== */}
       <Section>
-        <SectionHead eyebrow="Keep going" title="Where to next" />
+        <SectionHead title="Where to next" />
         <div className="mt-8 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {[
             { href: '/ai-agents', label: 'For AI agents', sub: 'Six things to build this week' },
@@ -500,21 +494,6 @@ export default function McpPage() {
       </Section>
 
       {/* ============================== CLOSE ============================== */}
-      <Section bordered={false} className="!pt-4">
-        <div className="mb-6 flex flex-wrap justify-center gap-2.5">
-          {['no card to try', 'BYO key, billed to your own plan', 'works with any MCP client'].map((fact) => (
-            <span key={fact} className="chip cursor-default">
-              {fact}
-            </span>
-          ))}
-        </div>
-        <CtaBand
-          medium="mcp"
-          showBoth
-          title="Hook your agent up in 30 seconds"
-          body="Add the URL, sign in with Google, then ask your assistant for a fare and read Google's verdict on it. Flights and hotels are separate listings; the free tier proves your key works and the paid tiers are sized for daily scans."
-        />
-      </Section>
     </>
   );
 }

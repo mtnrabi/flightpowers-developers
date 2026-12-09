@@ -333,18 +333,24 @@ export function Details({
   hint,
   children,
   className = '',
+  id,
+  h2 = false,
 }: {
   summary: ReactNode;
   /** a short grey line after the summary, e.g. "every field, with types" */
   hint?: string;
   children: ReactNode;
   className?: string;
+  id?: string;
+  /** render the summary as an <h2> (same look): a section folded into "Details" keeps its heading in the outline */
+  h2?: boolean;
 }) {
+  const label = 'text-[15px] sm:text-[16px] font-semibold text-ink-100 group-hover:text-signal-400';
   return (
-    <details className={`group rounded-2xl border rule bg-ink-900/40 ${className}`}>
+    <details id={id} className={`group rounded-2xl border rule bg-ink-900/40 ${id ? 'scroll-mt-24' : ''} ${className}`}>
       <summary className="flex cursor-pointer list-none items-center justify-between gap-4 px-5 py-4 sm:px-6 [&::-webkit-details-marker]:hidden">
         <span className="min-w-0">
-          <span className="text-[15px] sm:text-[16px] font-semibold text-ink-100 group-hover:text-signal-400">{summary}</span>
+          {h2 ? <h2 className={`${label} leading-snug tracking-normal`}>{summary}</h2> : <span className={label}>{summary}</span>}
           {hint ? <span className="mt-0.5 block text-[13px] text-ink-500">{hint}</span> : null}
         </span>
         <span
@@ -356,6 +362,20 @@ export function Details({
       </summary>
       <div className="border-t rule px-5 pb-6 pt-5 sm:px-6">{children}</div>
     </details>
+  );
+}
+
+/**
+ * The closing "Details" block of a page (declutter v4, 2026-12-09): one quiet section
+ * title, then a stack of folds. Long reference text lives here so the visible page is
+ * at most five sections of title + one line + cards.
+ */
+export function MoreSection({ title = 'Details', lede, children }: { title?: string; lede?: string; children: ReactNode }) {
+  return (
+    <Section>
+      <SectionHead title={title} lede={lede} />
+      <div className="mt-8 max-w-4xl space-y-3">{children}</div>
+    </Section>
   );
 }
 

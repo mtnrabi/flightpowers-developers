@@ -1,8 +1,7 @@
 import { withOg } from '@/lib/meta';
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import { CtaBand } from '@/components/bands';
-import { Breadcrumbs, CapturedBadge, Code, Container, Cta, Details, JsonLd, Section, SectionHead } from '@/components/ui';
+import { Breadcrumbs, CapturedBadge, Code, Container, Cta, Details, JsonLd, Section, MoreSection, SectionHead } from '@/components/ui';
 import { AIRBNB_PLANS, HOTEL_PLANS } from '@/lib/pricing';
 import { LINKS, SITE, rapidApiPricingUrl } from '@/lib/site';
 import RUN from './run-2026-10-06.json';
@@ -273,7 +272,6 @@ export default function BookingHotelsMcpPage() {
       <Section>
         <div className="flex flex-wrap items-center justify-between gap-3">
           <SectionHead
-            eyebrow="One real search"
             title={`${RUN.result.result_count} Lisbon hotels in one tool call`}
             lede={`Two adults, November 11 to 16. I sent this call to ${HOST} on ${RUN_DATE} at ${RUN_TIME} UTC; it is the call an assistant makes for that question. It came back in about ${RUN_SECONDS} seconds and billed ${RUN.result.api_usage.requests_used_by_this_call} request.`}
           />
@@ -324,7 +322,6 @@ export default function BookingHotelsMcpPage() {
       {/* ============================== CONNECT ============================== */}
       <Section id="connect">
         <SectionHead
-          eyebrow="Connect it"
           title="One URL, any MCP client"
           lede="The same address works for every client. A client with a sign-in button gets a Google sign-in; a script sends your key in a header instead."
         />
@@ -370,13 +367,40 @@ export default function BookingHotelsMcpPage() {
 
       {/* ============================== TOOLS, RAW ============================== */}
       <Section>
-        <SectionHead
-          eyebrow="The tools, printed raw"
-          title={`${TOOLS.tools.length} tools, read from a live tools/list`}
-          lede={`Names, titles, hints and every parameter as ${HOST} returned them on ${TOOLS.read_at.slice(0, 10)}. Each parameter line is the first sentence of the server's own description.`}
-        />
-        <div className="mt-8">
-          <Details summary="Show every tool and parameter" hint="read from a live tools/list">
+        <SectionHead title="Free to try, $10 on your own key" />
+        <div className="mt-8 grid grid-cols-1 gap-6 lg:grid-cols-3">
+          <div className="rounded-2xl border rule bg-ink-900/60 p-6">
+            <h3 className="text-[16px] font-semibold text-ink-100">Try it free</h3>
+            <p className="mt-2 text-[15px] text-ink-400 leading-relaxed">
+              <code className="field">{FREE_HOST}</code>: Google sign-in, no key, 50 searches a day and 250 a month, one
+              sponsored card per result.
+            </p>
+          </div>
+          <div className="rounded-2xl border rule bg-ink-900/60 p-6">
+            <h3 className="text-[16px] font-semibold text-ink-100">PRO on your key</h3>
+            <p className="mt-2 text-[15px] text-ink-400 leading-relaxed">
+              ${PRO.priceMonthly} a month for {PRO.quota.toLocaleString('en-US')} hotel searches, {PRO.ratePerMinute} a minute,
+              no ads.
+            </p>
+          </div>
+          <div className="rounded-2xl border rule bg-ink-900/60 p-6">
+            <h3 className="text-[16px] font-semibold text-ink-100">Bigger plans</h3>
+            <p className="mt-2 text-[15px] text-ink-400 leading-relaxed">
+              {HOTEL_PLANS.slice(2)
+                .map((p) => `${p.name} $${p.priceMonthly} for ${p.quota.toLocaleString('en-US')}`)
+                .join(', ')}
+              . Billing runs on RapidAPI, month to month. <Link href="/pricing" className="text-signal-400 underline underline-offset-4">All plans</Link>
+              .
+            </p>
+          </div>
+        </div>
+      </Section>
+
+      {/* ============================== MORE QUESTIONS ============================== */}
+      {/* Declutter v4 (2026-12-09): reference sections fold here, one per <details>; the text stays in the HTML. */}
+      <MoreSection>
+        <Details h2 summary={`${TOOLS.tools.length} tools, read from a live tools/list`} hint="Names, titles, hints and every parameter, from the server itself">
+
         <div className="space-y-12">
           {TOOLS.tools.map((t) => (
             <div key={t.name}>
@@ -416,44 +440,8 @@ export default function BookingHotelsMcpPage() {
           own; <code className="field">min_rating</code> and <code className="field">sort</code> are applied by FlightPowers to
           the page of stays Airbnb returned.
         </p>
-          </Details>
-        </div>
-      </Section>
-
-      {/* ============================== PRICE ============================== */}
-      <Section>
-        <SectionHead eyebrow="What it costs" title="Free to try, $10 on your own key" />
-        <div className="mt-8 grid grid-cols-1 gap-6 lg:grid-cols-3">
-          <div className="rounded-2xl border rule bg-ink-900/60 p-6">
-            <h3 className="text-[16px] font-semibold text-ink-100">Try it free</h3>
-            <p className="mt-2 text-[15px] text-ink-400 leading-relaxed">
-              <code className="field">{FREE_HOST}</code>: Google sign-in, no key, 50 searches a day and 250 a month, one
-              sponsored card per result.
-            </p>
-          </div>
-          <div className="rounded-2xl border rule bg-ink-900/60 p-6">
-            <h3 className="text-[16px] font-semibold text-ink-100">PRO on your key</h3>
-            <p className="mt-2 text-[15px] text-ink-400 leading-relaxed">
-              ${PRO.priceMonthly} a month for {PRO.quota.toLocaleString('en-US')} hotel searches, {PRO.ratePerMinute} a minute,
-              no ads.
-            </p>
-          </div>
-          <div className="rounded-2xl border rule bg-ink-900/60 p-6">
-            <h3 className="text-[16px] font-semibold text-ink-100">Bigger plans</h3>
-            <p className="mt-2 text-[15px] text-ink-400 leading-relaxed">
-              {HOTEL_PLANS.slice(2)
-                .map((p) => `${p.name} $${p.priceMonthly} for ${p.quota.toLocaleString('en-US')}`)
-                .join(', ')}
-              . Billing runs on RapidAPI, month to month. <Link href="/pricing" className="text-signal-400 underline underline-offset-4">All plans</Link>
-              .
-            </p>
-          </div>
-        </div>
-      </Section>
-
-      {/* ============================== MORE QUESTIONS ============================== */}
-      <Section>
-        <SectionHead title="More questions" />
+        </Details>
+        <Details h2 summary="More questions">
         <dl className="mt-8 max-w-3xl">
           {MORE_FAQ.map((f) => (
             <div key={f.q} className="border-t rule py-6">
@@ -462,11 +450,8 @@ export default function BookingHotelsMcpPage() {
             </div>
           ))}
         </dl>
-      </Section>
-
-      {/* ============================== RELATED ============================== */}
-      <Section>
-        <SectionHead eyebrow="Keep going" title="Where to next" />
+        </Details>
+        <Details h2 summary="Where to next">
         <div className="mt-8 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {RELATED.map((l) => (
             <Link key={l.href} href={l.href} className="rounded-2xl border rule bg-ink-900/50 p-5 hover:border-ink-500 transition-colors">
@@ -475,16 +460,9 @@ export default function BookingHotelsMcpPage() {
             </Link>
           ))}
         </div>
-      </Section>
+        </Details>
+      </MoreSection>
 
-      <Section bordered={false} className="!pt-4">
-        <CtaBand
-          medium="mcp"
-          api="hotels"
-          title="Ask your assistant for a hotel rate"
-          body="Add the URL, sign in with Google, and ask for hotels in any city on your dates. Every row comes back with the room, the score and a booking link."
-        />
-      </Section>
     </>
   );
 }
