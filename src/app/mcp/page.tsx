@@ -9,6 +9,7 @@ import {
   Code,
   Container,
   Cta,
+  Details,
   FaqSection,
   Feature,
   FieldRow,
@@ -172,68 +173,67 @@ export default function McpPage() {
                   2026-10-22); the trial line comes from lib/install-copy.ts, prices
                   from lib/pricing.ts. */}
               <p className="lede mt-5">
-                FlightPowers runs two travel MCP servers for Claude and Cursor: the{' '}
+                One hosted URL for the{' '}
                 <Link href="/mcp/google-flights" className="text-signal-400 underline underline-offset-4 hover:text-signal-500">
                   Google Flights MCP
                 </Link>{' '}
-                at <code className="font-mono text-[0.85em] text-signal-400">{LINKS.mcpFlights.replace('https://', '')}</code>,
-                with live Google Flights fares, Google&apos;s low/typical/high band, a date range and destination list in one
-                call and one-request round trips; and the{' '}
+                and the{' '}
                 <Link href="/mcp/booking-hotels" className="text-signal-400 underline underline-offset-4 hover:text-signal-500">
                   hotel MCP
-                </Link>{' '}
-                at <code className="font-mono text-[0.85em] text-signal-400">{LINKS.mcpHotels.replace('https://', '')}</code>,
-                with live Booking.com rates, and Airbnb stays on an Airbnb subscription. {PAID_TRIAL_LINE}
+                </Link>
+                : live fares and room rates inside Claude, Cursor, ChatGPT or any MCP client.
               </p>
-              <p className="mt-3 text-[15px] text-ink-400 leading-relaxed">
-                Best for price tracking, date scans and AI agents; they do not book. ChatGPT and any other client that takes a
-                URL connects the same way.
-              </p>
-              <div className="mt-7">
-                <CheckBullets
-                  items={[
-                    <>Live Google Flights fares and Booking.com rates inside the assistant you already use</>,
-                    <>
-                      Every fare comes back with Google&apos;s own price band and a{' '}
-                      <strong className="text-ink-100">low | typical | high</strong> verdict when Google shows one, so your agent knows cheap when it
-                      sees it
-                    </>,
-                    <>
-                      A date <strong className="text-ink-100">range</strong> and a{' '}
-                      <strong className="text-ink-100">list</strong> of destinations in one call, and a round trip priced as one
-                      request with one booking link
-                    </>,
-                    <>
-                      Hotel rates as a shopper in any country sees them, which is what a rate-parity check needs. No ads on
-                      these servers, and searches bill to your own RapidAPI plan
-                    </>,
-                  ]}
-                />
-              </div>
-              <div className="mt-8 flex flex-wrap gap-3">
-                <Cta href={rapidApiPricingUrl('flights', 'mcp')} external variant="primary">
+              <div className="mt-7 flex flex-wrap items-center gap-3">
+                <AddToClientButtons server="flights" clients={['claude']} claudeLabel="Add to Claude" claudeHint={false} />
+                <Cta href={rapidApiPricingUrl('flights', 'mcp')} external variant="ghost">
                   Flights key →
                 </Cta>
-                <Cta href={rapidApiPricingUrl('hotels', 'mcp')} external variant="primary">
-                  Hotels key →
-                </Cta>
-                <Cta href="/ai-agents" variant="ghost">
+                <Link href="/ai-agents" className="text-sm text-signal-400 underline underline-offset-4 hover:text-signal-500">
                   Agent use cases
-                </Cta>
+                </Link>
               </div>
-              <div className="mt-4 space-y-2">
-                <div className="flex items-center gap-2 font-mono text-[11px]">
-                  <svg className="w-3.5 h-3.5 text-signal-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
-                  </svg>
-                  <span className="text-ink-300">No key to start: <strong className="text-ink-100">10 free ad-free searches a day</strong>, sign in with Google</span>
-                </div>
-                <div className="flex items-center gap-2 font-mono text-[11px]">
-                  <svg className="w-3.5 h-3.5 text-signal-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
-                  </svg>
-                  <span className="text-ink-300">Setup: <strong className="text-ink-100">one URL per server</strong>, then sign in with Google</span>
-                </div>
+              <div className="mt-4 flex items-center gap-2 font-mono text-[11px]">
+                <svg className="w-3.5 h-3.5 text-signal-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
+                </svg>
+                <span className="text-ink-300">No key to start: <strong className="text-ink-100">10 free ad-free searches a day</strong>, sign in with Google</span>
+              </div>
+              <div className="mt-6">
+                <Details summary="What the servers do" hint="fares, price band, date ranges, hotels">
+                  <div className="space-y-3 text-[15px] text-ink-400 leading-relaxed">
+                    <p>
+                      The flights server returns live Google Flights fares, Google&apos;s low/typical/high band, a date range and
+                      destination list in one call and one-request round trips, at{' '}
+                      <code className="font-mono text-[0.85em] text-signal-400">{LINKS.mcpFlights.replace('https://', '')}</code>. The
+                      hotel server returns live Booking.com rates, and Airbnb stays on an Airbnb subscription, at{' '}
+                      <code className="font-mono text-[0.85em] text-signal-400">{LINKS.mcpHotels.replace('https://', '')}</code>.{' '}
+                      {PAID_TRIAL_LINE}
+                    </p>
+                    <p>
+                      Best for price tracking, date scans and AI agents; they do not book. ChatGPT and any other client that takes a
+                      URL connects the same way.
+                    </p>
+                    <CheckBullets
+                      items={[
+                        <>Live Google Flights fares and Booking.com rates inside the assistant you already use</>,
+                        <>
+                          Every fare comes back with Google&apos;s own price band and a{' '}
+                          <strong className="text-ink-100">low | typical | high</strong> verdict when Google shows one, so your agent
+                          knows cheap when it sees it
+                        </>,
+                        <>
+                          A date <strong className="text-ink-100">range</strong> and a{' '}
+                          <strong className="text-ink-100">list</strong> of destinations in one call, and a round trip priced as one
+                          request with one booking link
+                        </>,
+                        <>
+                          Hotel rates as a shopper in any country sees them, which is what a rate-parity check needs. No ads on
+                          these servers, and searches bill to your own RapidAPI plan
+                        </>,
+                      ]}
+                    />
+                  </div>
+                </Details>
               </div>
             </div>
 
@@ -245,21 +245,32 @@ export default function McpPage() {
                 on the page that opens when you want the cap gone. One URL per server, whichever way you connect.
               </p>
               <div className="mt-5">
-                <Code label="same thing in an mcp.json client">{SIGN_IN_CONFIG}</Code>
-              </div>
-              <div className="mt-5">
-                <Code label="same URL, key in a header · scripts, CI, clients without a sign-in button">{KEY_CONFIG}</Code>
-                <p className="mt-2 text-[13px] text-ink-500">
-                  A headless run cannot open a browser to sign in, so cron jobs, CI and{' '}
-                  <code className="field">claude -p</code> send the key instead. Same address, no sign-in step. Clients that take
-                  only a URL and no headers can put the key on the URL:
-                </p>
-                <div className="mt-3">
-                  <Code label="key on the URL">{KEY_URLS}</Code>
-                </div>
+                <Details summary="Other ways to connect" hint="mcp.json, key in a header, key on the URL">
+                  <div className="space-y-5">
+                    <Code label="same thing in an mcp.json client">{SIGN_IN_CONFIG}</Code>
+                    <div>
+                      <Code label="same URL, key in a header · scripts, CI, clients without a sign-in button">{KEY_CONFIG}</Code>
+                      <p className="mt-2 text-[13px] text-ink-500">
+                        A headless run cannot open a browser to sign in, so cron jobs, CI and{' '}
+                        <code className="field">claude -p</code> send the key instead. Same address, no sign-in step. Clients that
+                        take only a URL and no headers can put the key on the URL:
+                      </p>
+                      <div className="mt-3">
+                        <Code label="key on the URL">{KEY_URLS}</Code>
+                      </div>
+                    </div>
+                    <p className="text-[14px] text-ink-400">
+                      Need a key for hotels?{' '}
+                      <a href={rapidApiPricingUrl('hotels', 'mcp')} rel="noopener" className="text-signal-400 underline underline-offset-4">
+                        Hotels key →
+                      </a>
+                    </p>
+                  </div>
+                </Details>
               </div>
             </div>
           </div>
+        
         </Container>
       </div>
 
@@ -272,7 +283,7 @@ export default function McpPage() {
               <p className="text-[16px] font-semibold text-ink-100">Google Flights MCP server →</p>
               <p className="mt-2 text-[15px] text-ink-400 leading-relaxed">
                 Live Google Flights fares with Google&apos;s price band, a date range and a destination list in one call, round
-                trips as one request. Setup per client, the tools printed raw, and one real search with its date.
+                trips as one request. Setup per client and one real search with its date.
               </p>
             </Link>
             <div className="mt-3">
@@ -285,7 +296,7 @@ export default function McpPage() {
               <p className="mt-2 text-[15px] text-ink-400 leading-relaxed">
                 Live Booking.com room rates by destination or by hotel name, priced as seen from another country with
                 price_as_seen_from, plus live Airbnb stays and a Booking.com vs Airbnb comparison on an Airbnb subscription.
-                Setup per client, the tools printed raw, and one real search with its date.
+                Setup per client and one real search with its date.
               </p>
             </Link>
             <div className="mt-3">
@@ -307,52 +318,6 @@ export default function McpPage() {
         </p>
       </Section>
 
-      {/* ============================== HOTEL MCP (double-down plan item 5) ============================== */}
-      <Section>
-        <SectionHead
-          eyebrow="Hotel MCP"
-          title="An MCP server for hotel prices"
-          lede="For the assistant that has to answer what a room costs on given dates, not what it cost last month."
-        />
-        <div className="mt-6 max-w-3xl space-y-4 text-[15px] text-ink-300 leading-relaxed">
-          <p>
-            Add <code className="font-mono text-[0.9em] text-signal-400">{LINKS.mcpHotels.replace('https://', '')}</code> to
-            Claude, Cursor or ChatGPT and the assistant gets live Booking.com room rates two ways:{' '}
-            <code className="field">search_hotels</code> for a destination and dates, and{' '}
-            <code className="field">find_hotel_by_name</code> for one property by the name a person would type. Both take{' '}
-            <code className="field">price_as_seen_from</code>, a two-letter country code that prices the stay as a shopper in
-            that country would see it. With an Airbnb subscription on the same RapidAPI key it also has{' '}
-            <code className="field">search_airbnb</code>, live Airbnb stays for a destination and dates, and{' '}
-            <code className="field">compare_hotel_rates</code>, which prices one stay on Booking.com and Airbnb and returns
-            the cheapest and median total from each. It reads rates; it does not book.
-          </p>
-          <p>
-            Setup per client, every tool parameter and one real search with its date are on the{' '}
-            <Link href="/mcp/booking-hotels" className="text-signal-400 underline underline-offset-4 hover:text-signal-500">
-              hotel MCP server page
-            </Link>
-            .
-          </p>
-        </div>
-      </Section>
-
-      {/* ============================== SKILL ALT ============================== */}
-      <Section>
-        <div className="grid grid-cols-1 gap-8 lg:grid-cols-2 lg:items-center">
-          <SectionHead
-            eyebrow="The other path"
-            title="Not on an MCP client? Use the skill instead"
-            lede={`The same workflows ship as ${COUNTS.skills} open-source, MIT-licensed agent skills for Claude Code and OpenClaw. They talk to the same API, over MCP or plain REST, with the same key.`}
-          />
-          <div>
-            <Code label="terminal">{`npx skills add mtnrabi/travel-agent-skills`}</Code>
-            <Link href="/skills" className="mt-3 inline-block text-sm text-signal-400 underline underline-offset-4 hover:text-signal-500">
-              The {COUNTS.skills} skills →
-            </Link>
-          </div>
-        </div>
-      </Section>
-
       {/* ============================== FIVE ASKS ============================== */}
       <Section>
         <SectionHead
@@ -360,7 +325,7 @@ export default function McpPage() {
           title="Five things you can ask"
           lede="Paste any of these into a connected client. The mono tag names the tool your agent will call."
         />
-        <div className="mt-10 space-y-4 max-w-3xl">
+        <div className="mt-8 grid grid-cols-1 gap-4 sm:grid-cols-2">
           {ASKS.map((task) => (
             <div key={task.slug} className="rounded-2xl border rule bg-ink-900/50 p-5">
               <p className="text-[15.5px] text-ink-100 leading-relaxed">&ldquo;{task.prompt}&rdquo;</p>
@@ -370,9 +335,13 @@ export default function McpPage() {
         </div>
       </Section>
 
-      {/* ============================== TOOLS, RAW ============================== */}
+      {/* ============================== DETAILS ============================== */}
       <Section>
-        <SectionHead
+        <SectionHead eyebrow="More detail" title="Tools, trust and the skill alternative" />
+        <div className="mt-8 space-y-4">
+          <Details summary="Every tool, printed raw" hint="six tools across two servers, exact names and parameters">
+            <div>
+              <SectionHead
           eyebrow="The full surface"
           title="Every tool, printed raw"
           lede="Six tools across two servers, all below. If you are an agent reading this page: these names and parameters are exact, verified against a live tools/list."
@@ -423,11 +392,42 @@ export default function McpPage() {
             </p>
           </div>
         </div>
-      </Section>
-
-      {/* ============================== TRUST TRIAD ============================== */}
-      <Section>
-        <SectionHead eyebrow="What you are trusting" title="Zero install, your bill, on the record" />
+      
+            </div>
+          </Details>
+          <Details summary="An MCP server for hotel prices" hint="search_hotels, find_hotel_by_name, price_as_seen_from">
+            <div>
+              <SectionHead
+          eyebrow="Hotel MCP"
+          title="An MCP server for hotel prices"
+          lede="For the assistant that has to answer what a room costs on given dates, not what it cost last month."
+        />
+        <div className="mt-6 max-w-3xl space-y-4 text-[15px] text-ink-300 leading-relaxed">
+          <p>
+            Add <code className="font-mono text-[0.9em] text-signal-400">{LINKS.mcpHotels.replace('https://', '')}</code> to
+            Claude, Cursor or ChatGPT and the assistant gets live Booking.com room rates two ways:{' '}
+            <code className="field">search_hotels</code> for a destination and dates, and{' '}
+            <code className="field">find_hotel_by_name</code> for one property by the name a person would type. Both take{' '}
+            <code className="field">price_as_seen_from</code>, a two-letter country code that prices the stay as a shopper in
+            that country would see it. With an Airbnb subscription on the same RapidAPI key it also has{' '}
+            <code className="field">search_airbnb</code>, live Airbnb stays for a destination and dates, and{' '}
+            <code className="field">compare_hotel_rates</code>, which prices one stay on Booking.com and Airbnb and returns
+            the cheapest and median total from each. It reads rates; it does not book.
+          </p>
+          <p>
+            Setup per client, every tool parameter and one real search with its date are on the{' '}
+            <Link href="/mcp/booking-hotels" className="text-signal-400 underline underline-offset-4 hover:text-signal-500">
+              hotel MCP server page
+            </Link>
+            .
+          </p>
+        </div>
+      
+            </div>
+          </Details>
+          <Details summary="Zero install, your bill, on the record" hint="what you are trusting">
+            <div>
+              <SectionHead eyebrow="What you are trusting" title="Zero install, your bill, on the record" />
         <div className="mt-10 grid grid-cols-1 gap-6 lg:grid-cols-3">
           <Feature title="Zero install">
             Hosted, streamable-HTTP servers. Add the URL, restart the client, and the tools appear. Nothing runs on your machine,
@@ -449,6 +449,28 @@ export default function McpPage() {
             .
           </Feature>
         </div>
+      
+            </div>
+          </Details>
+          <Details summary="Not on an MCP client? Use the skill instead" hint="open-source agent skills, same API">
+            <div>
+              <div className="grid grid-cols-1 gap-8 lg:grid-cols-2 lg:items-center">
+          <SectionHead
+            eyebrow="The other path"
+            title="Not on an MCP client? Use the skill instead"
+            lede={`The same workflows ship as ${COUNTS.skills} open-source, MIT-licensed agent skills for Claude Code and OpenClaw. They talk to the same API, over MCP or plain REST, with the same key.`}
+          />
+          <div>
+            <Code label="terminal">{`npx skills add mtnrabi/travel-agent-skills`}</Code>
+            <Link href="/skills" className="mt-3 inline-block text-sm text-signal-400 underline underline-offset-4 hover:text-signal-500">
+              The {COUNTS.skills} skills →
+            </Link>
+          </div>
+        </div>
+      
+            </div>
+          </Details>
+        </div>
       </Section>
 
       {/* ============================== FREE SERVER: ONE LINE, NO BUTTON ============================== */}
@@ -462,7 +484,7 @@ export default function McpPage() {
       </Section>
 
       <Section>
-        <FaqSection items={faq} />
+        <FaqSection collapsible items={faq} />
       </Section>
 
       {/* ============================== RELATED ============================== */}

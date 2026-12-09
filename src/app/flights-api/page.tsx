@@ -10,6 +10,7 @@ import {
   CheckBullets,
   Container,
   Cta,
+  Details,
   FaqSection,
   FieldRow,
   JsonLd,
@@ -253,15 +254,9 @@ export default function FlightsApiHubPage() {
               {/* The citation chunk: name, what it returns, the price, best for. Every
                   number is from lib/pricing.ts; the SerpApi line is the sanctioned one. */}
               <p className="lede mt-5">
-                FlightPowers is a flights API for developers and AI agents: live Google Flights fares with Google&apos;s
-                low/typical/high price band and a round trip priced as one request, over REST, MCP and n8n on one RapidAPI
-                key. Free tier of {FLIGHT_PLANS[0]!.quota} searches, PRO ${FLIGHT_PLANS[1]!.priceMonthly} for{' '}
-                {FLIGHT_PLANS[1]!.quota.toLocaleString('en-US')}. Best for price tracking, date scans and AI agents; no
-                booking.
-              </p>
-              <p className="mt-3 text-[15px] text-ink-400 leading-relaxed">
-                Also called a flight price API, airfare API or flight search API. PRO is about a sixth of SerpApi&apos;s price
-                per search (their cheapest plan is $25 for 1,000).
+                A flights API for developers and AI agents: live Google Flights fares with Google&apos;s price band, and a
+                round trip priced as one request. Free tier of {FLIGHT_PLANS[0]!.quota} searches, PRO $
+                {FLIGHT_PLANS[1]!.priceMonthly} for {FLIGHT_PLANS[1]!.quota.toLocaleString('en-US')}.
               </p>
               <div className="mt-7">
                 <CheckBullets
@@ -291,10 +286,7 @@ export default function FlightsApiHubPage() {
                 </Cta>
               </div>
               <p className="mt-4 font-mono text-[12px] text-ink-500">
-                Free tier on RapidAPI. No card to try.{' '}
-                <Link href="/pricing" className="text-signal-400 underline underline-offset-4 hover:text-signal-500">
-                  See every plan
-                </Link>
+                Free tier on RapidAPI. No card to try.
               </p>
             </div>
 
@@ -385,7 +377,8 @@ export default function FlightsApiHubPage() {
       />
 
       <Section>
-        <div className="max-w-3xl space-y-8">
+        <Details summary="Is there a free API for flights?" hint="Free tiers, and whether Google has an official one" className="max-w-3xl">
+        <div className="space-y-8">
           <div>
             <h2 className="text-[1.5rem] sm:text-3xl font-semibold">Is there a free API for flights?</h2>
             <p className="mt-3 text-[15px] text-ink-300 leading-relaxed">
@@ -406,6 +399,7 @@ export default function FlightsApiHubPage() {
             </p>
           </div>
         </div>
+        </Details>
       </Section>
 
       <Section>
@@ -423,31 +417,41 @@ export default function FlightsApiHubPage() {
             </Link>
           ))}
         </div>
-        <p className="mt-6 text-[14.5px] text-ink-400">
-          After hotel data instead? The{' '}
-          <Link href="/hotels-api" className="text-signal-400 underline underline-offset-4 hover:text-signal-500">
-            Booking.com Hotels API docs
-          </Link>{' '}
-          are documented to the same depth: destination search, name lookup, room-level pricing and geo-pricing.
-        </p>
-        <p className="mt-3 text-[14.5px] text-ink-400">
-          Calling it from code? The official clients wrap every endpoint here:{' '}
-          <code className="field">npm install flightpowers</code> or <code className="field">pip install flightpowers</code>,
-          documented on the{' '}
-          <Link href="/docs/sdks" className="text-signal-400 underline underline-offset-4 hover:text-signal-500">
-            SDKs page
-          </Link>
-          .
-        </p>
+        <div className="mt-8">
+          <Details summary="Hotels, SDKs and more" hint="Other docs, and the official clients">
+            <p className="text-[14.5px] text-ink-400">
+              After hotel data instead? The{' '}
+              <Link href="/hotels-api" className="text-signal-400 underline underline-offset-4 hover:text-signal-500">
+                Booking.com Hotels API docs
+              </Link>{' '}
+              are documented to the same depth: destination search, name lookup, room-level pricing and geo-pricing.
+            </p>
+            <p className="mt-3 text-[14.5px] text-ink-400">
+              Calling it from code? The official clients wrap every endpoint here:{' '}
+              <code className="field">npm install flightpowers</code> or <code className="field">pip install flightpowers</code>,
+              documented on the{' '}
+              <Link href="/docs/sdks" className="text-signal-400 underline underline-offset-4 hover:text-signal-500">
+                SDKs page
+              </Link>
+              .
+            </p>
+            <p className="mt-3 text-[14.5px] text-ink-400">
+              Also called a flight price API, airfare API or flight search API. Best for price tracking, date scans and AI
+              agents; no booking. Works over REST, MCP and n8n on one RapidAPI key.
+            </p>
+          </Details>
+        </div>
       </Section>
 
       <Section>
         <SectionHead
-          eyebrow="POST /api/google_flights/oneway/v1"
-          title="One-way: the full request surface"
-          lede="Three required fields; everything else narrows the search. The dedicated one-way page covers each response field too."
+          eyebrow="Request reference"
+          title="Every request field"
+          lede="Three required fields on one-way, four on round-trip; everything else narrows the search."
         />
-        <div className="mt-8 max-w-3xl">
+        <div className="mt-8 max-w-3xl space-y-4">
+        <Details summary="One-way: the full request surface" hint="POST /api/google_flights/oneway/v1">
+        <div>
           <p className="font-mono text-[11px] uppercase tracking-wider text-signal-500">Required</p>
           <div className="mt-2">
             <FieldRow name="departure_date" type="string">
@@ -509,15 +513,10 @@ export default function FlightsApiHubPage() {
             </FieldRow>
           </div>
         </div>
-      </Section>
+        </Details>
 
-      <Section>
-        <SectionHead
-          eyebrow="POST /api/google_flights/roundtrip/v1"
-          title="Round-trip: same controls, split per leg"
-          lede="Four required fields, and every one-way filter exists twice: once for the outbound, once for the return."
-        />
-        <div className="mt-8 max-w-3xl">
+        <Details summary="Round-trip: same controls, split per leg" hint="POST /api/google_flights/roundtrip/v1">
+        <div>
           <p className="font-mono text-[11px] uppercase tracking-wider text-signal-500">Required</p>
           <div className="mt-2">
             <FieldRow name="departure_date / return_date" type="string">
@@ -575,15 +574,10 @@ export default function FlightsApiHubPage() {
             </Cta>
           </div>
         </div>
-      </Section>
+        </Details>
 
-      <Section>
-        <SectionHead
-          eyebrow="Why this one"
-          title="Common gaps in other Google Flights APIs"
-          lede="Each row is a failure mode this API was designed against, and every right-hand answer is provable on the pages above, not adjectives."
-        />
-        <div className="mt-8 scroll-x rounded-2xl border rule">
+        <Details summary="Common gaps in other Google Flights APIs" hint="The failure modes this API was designed against">
+        <div className="scroll-x rounded-2xl border rule">
           <div className="overflow-x-auto rounded-2xl">
           <table className="w-full text-[14px]">
             <thead>
@@ -603,6 +597,8 @@ export default function FlightsApiHubPage() {
           </table>
           </div>
         </div>
+        </Details>
+        </div>
       </Section>
 
       <Section>
@@ -620,7 +616,7 @@ export default function FlightsApiHubPage() {
       </Section>
 
       <Section>
-        <FaqSection items={faq} />
+        <FaqSection collapsible items={faq} />
       </Section>
 
       <Section>
@@ -638,7 +634,8 @@ export default function FlightsApiHubPage() {
             </Link>
           ))}
         </div>
-        <p className="mt-6 text-[14px] text-ink-400 leading-relaxed">
+        <Details className="mt-6" summary="Guides" hint="Amadeus alternatives and Python how-tos">
+        <p className="text-[14px] text-ink-400 leading-relaxed">
           Moving off Amadeus Self-Service (closed July 17, 2026)? The options you can still get a key for are in{' '}
           <Link href="/guides/amadeus-self-service-alternatives" className="text-signal-400 underline underline-offset-4 hover:text-signal-500">
             Amadeus Self-Service alternatives
@@ -653,6 +650,7 @@ export default function FlightsApiHubPage() {
           </Link>
           .
         </p>
+        </Details>
       </Section>
 
       <Section bordered={false} className="!pt-4">

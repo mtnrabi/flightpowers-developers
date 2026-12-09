@@ -1,7 +1,7 @@
 import { withOg } from '@/lib/meta';
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import { Cta, Container, FaqSection, JsonLd, Section, SectionHead, type Faq } from '@/components/ui';
+import { Cta, Container, FaqSection, JsonLd, KeyPoints, Section, SectionHead, type Faq } from '@/components/ui';
 import { CtaBand } from '@/components/bands';
 import { Playground, type PlaygroundInitial } from '@/components/Playground';
 import { IntegrationGrid } from '@/components/IntegrationLogos';
@@ -209,72 +209,24 @@ export default function HomePage() {
                 </Cta>
                 <AddToClientButtons server="flights" clients={['claude']} claudeLabel="Add to Claude" claudeVariant="ghost" claudeHint={false} />
               </div>
-              <p className="mt-3 text-[14px] text-ink-300 leading-relaxed">{PAID_TRIAL_LINE}</p>
-              <p className="mt-1.5 text-[12.5px] text-ink-400 leading-relaxed">{CLAUDE_AUTH_HINT_LABELLED}</p>
-              <div className="mt-8 flex items-baseline justify-between gap-3">
-                <p className="eyebrow">Three ways to use it</p>
-                <Link href="/guides" className="shrink-0 whitespace-nowrap font-mono text-[12px] text-signal-400 hover:text-signal-500">
-                  All guides →
-                </Link>
-              </div>
-              <div className="mt-3">
-                <PlayList />
-              </div>
-              {/* Rate parity and geo-pricing: of every hotel and flight data vendor read in
-                  competitor passes 1-8, none sells a country-of-residence price. It sat in a
-                  13.5px grey tail under the plays; promoted here to the weight of a play.
-                  gtmskills pass 10. */}
-              <Link
-                href="/hotels-api/geo-pricing"
-                className="mt-4 group flex items-start gap-3 rounded-xl border rule bg-ink-900/40 px-4 py-3 hover:border-signal-600/50 transition-colors"
-              >
-                <span className="mt-0.5 shrink-0 font-mono text-[12px] text-signal-400">+</span>
-                <span className="min-w-0">
-                  <span className="text-[15px] font-semibold text-ink-100 group-hover:text-signal-400">
-                    Watch rate parity
-                  </span>
-                  <span className="mt-0.5 block text-[14px] text-ink-400 leading-relaxed">
-                    <code className="font-mono text-[13px] text-signal-400">proxy_country</code> prices the same hotel
-                    room as a guest booking from another market, so you can sample one property across countries on a
-                    schedule.
-                  </span>
-                </span>
-              </Link>
-              <div className="mt-7 flex flex-wrap gap-3">
-                <Cta href={rapidApiPricingUrl('flights', 'hero')} external variant="primary">
-                  Flights key (free tier) →
-                </Cta>
-                <Cta href={rapidApiPricingUrl('hotels', 'hero')} external variant="primary">
-                  Hotels key (free tier) →
-                </Cta>
-              </div>
-              <div className="mt-5 space-y-2">
-                <div className="flex items-center gap-2 font-mono text-[12px]">
-                  <svg className="w-4 h-4 text-signal-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
-                  </svg>
-                  <span className="text-ink-300">Free tier: <strong className="text-ink-100">50 requests/month on flights, 10 on hotels</strong>, no credit card required</span>
-                </div>
-                <div className="flex items-center gap-2 font-mono text-[12px]">
-                  <svg className="w-4 h-4 text-signal-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
-                  </svg>
-                  <span className="text-ink-300">Paid plans from <strong className="text-ink-100">$10/month</strong> for 2,000+ requests</span>
-                </div>
-                <div className="flex items-center gap-2 font-mono text-[12px]">
-                  <svg className="w-4 h-4 text-signal-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
-                  </svg>
-                  <span className="text-ink-300">MCP servers for <Link href="/mcp" className="text-signal-400 hover:text-signal-500 underline underline-offset-2">Claude, Cursor, ChatGPT →</Link></span>
-                </div>
-              </div>
-              {/* The sanctioned SerpApi line (their cheapest plan re-read 2026-09-26). */}
-              <p className="mt-4 text-[14px] text-ink-400 leading-relaxed">
-                PRO is about a sixth of SerpApi&apos;s price per search (their cheapest plan is $25 for 1,000).{' '}
-                <Link href="/compare" className="text-signal-400 underline underline-offset-4 hover:text-signal-500">
-                  Compare
+              {/* The two key buttons became one text line (declutter 2026-12-09): the direct
+                  RapidAPI doors stay in the hero, at a lighter weight. */}
+              <p className="mt-4 text-[14px] text-ink-300 leading-relaxed">
+                Free tier, no card:{' '}
+                <a href={rapidApiPricingUrl('flights', 'hero')} rel="noopener" className="font-semibold text-signal-400 underline underline-offset-4 hover:text-signal-500">
+                  flights key
+                </a>{' '}
+                ·{' '}
+                <a href={rapidApiPricingUrl('hotels', 'hero')} rel="noopener" className="font-semibold text-signal-400 underline underline-offset-4 hover:text-signal-500">
+                  hotels key
+                </a>{' '}
+                ·{' '}
+                <Link href="/mcp" className="text-signal-400 underline underline-offset-4 hover:text-signal-500">
+                  MCP for Claude, Cursor, ChatGPT
                 </Link>
               </p>
+              <p className="mt-1.5 text-[14px] text-ink-400 leading-relaxed">{PAID_TRIAL_LINE}</p>
+              <p className="mt-1.5 text-[12.5px] text-ink-500 leading-relaxed">{CLAUDE_AUTH_HINT_LABELLED}</p>
             </div>
             <div className="scroll-mt-24">
               <Playground initial={playgroundInitial} />
@@ -283,11 +235,35 @@ export default function HomePage() {
         </Container>
       </div>
 
-      {/* ========================= DATA SOURCES ========================= */}
-      <Section className="!py-8">
+      {/* ======================= WAYS TO USE IT ======================== */}
+      {/* Declutter pass 2026-12-09: the plays and the rate-parity card moved out of the
+          hero into one scannable row; the hero keeps the H1, bullets and three buttons. */}
+      <Section>
+        <div className="flex flex-wrap items-end justify-between gap-4">
+          <SectionHead eyebrow="Three ways to use it" title="Scan, build, or let an agent run it" />
+          <Cta href="/guides" variant="ghost">
+            All guides →
+          </Cta>
+        </div>
+        <KeyPoints
+          className="mt-8"
+          items={[
+            ...PLAYS.map((pl) => ({ title: pl.label, line: pl.line, href: pl.href })),
+            {
+              title: 'Watch rate parity',
+              href: '/hotels-api/geo-pricing',
+              line: (
+                <>
+                  <code className="font-mono text-[13px] text-signal-400">proxy_country</code> prices the same hotel room as
+                  a guest booking from another market.
+                </>
+              ),
+            },
+          ]}
+        />
         {/* Wordmarks are deliberately plain text: neither mark is licensed for third-party
             logo use without permission. See public/logos/SOURCES.md. */}
-        <div className="flex flex-wrap items-center gap-x-4 gap-y-2.5">
+        <div className="mt-10 flex flex-wrap items-center gap-x-4 gap-y-2.5">
           <p className="w-full sm:w-auto font-mono text-[11px] uppercase tracking-[0.18em] text-ink-500">Live data from</p>
           <span className="rounded-lg border rule bg-ink-900/60 px-3.5 py-1.5 font-display text-[17px] font-semibold text-ink-100">
             Google Flights
@@ -297,44 +273,22 @@ export default function HomePage() {
           </span>
           <span className="w-full sm:w-auto text-[13px] text-ink-500">queried in real time on every request.</span>
         </div>
-        <p className="mt-4 max-w-3xl text-[14.5px] text-ink-400 leading-relaxed">
-          Also live: the{' '}
+        <p className="mt-4 max-w-3xl text-[14px] text-ink-400 leading-relaxed">
+          Also live:{' '}
           <Link href="/hotels-api/airbnb" className="text-signal-400 underline underline-offset-4 hover:text-signal-500">
             Airbnb Live API
           </Link>
-          , the{' '}
+          {' · '}
           <Link href="/hotels-api/google-hotels" className="text-signal-400 underline underline-offset-4 hover:text-signal-500">
             Google Hotels Live API
-          </Link>{' '}
-          (one hotel&apos;s rate on each site Google lists for it), and{' '}
+          </Link>
+          {' · '}
           <Link href="/mcp/booking-hotels" className="text-signal-400 underline underline-offset-4 hover:text-signal-500">
             our hotels server for Claude and Cursor
-          </Link>
-          , which adds Airbnb on an Airbnb Live API subscription; its{' '}
-          <code className="font-mono text-[13px] text-signal-400">compare_hotel_rates</code> prices the same stay on
-          Booking.com and Airbnb in one call.
+          </Link>{' '}
+          (<code className="font-mono text-[13px] text-signal-400">compare_hotel_rates</code> prices the same stay on
+          Booking.com and Airbnb in one call).
         </p>
-      </Section>
-
-      {/* ====================== GETTING STARTED ======================= */}
-      <Section className="!py-12">
-        <div className="max-w-4xl rounded-2xl border rule bg-gradient-to-br from-signal-600/10 to-ink-900/50 p-6 sm:p-8">
-          <p className="font-mono text-[11px] uppercase tracking-[0.16em] text-signal-400">Getting Started</p>
-          <h2 className="mt-3 text-xl sm:text-2xl font-semibold text-ink-100">
-            Get your API key in under 2 minutes
-          </h2>
-          <p className="mt-3 text-[15px] text-ink-300 leading-relaxed">
-            Step-by-step guides to getting your RapidAPI key and making your first request. Free tier available, no credit card required.
-          </p>
-          <div className="mt-5 flex flex-wrap gap-3">
-            <Cta href="/guides/google-flights-api-key" variant="ghost">
-              Google Flights API Key →
-            </Cta>
-            <Cta href="/guides/booking-com-api-key" variant="ghost">
-              Booking.com API Key →
-            </Cta>
-          </div>
-        </div>
       </Section>
 
       {/* ========================= INTEGRATIONS ========================= */}
@@ -429,26 +383,35 @@ export default function HomePage() {
           </Cta>
           <p className="font-mono text-[11px] text-ink-500">Plans read from the live listings; the listing is authoritative.</p>
         </div>
-        <div className="mt-6 max-w-4xl rounded-xl border border-signal-600/20 bg-gradient-to-br from-signal-600/5 to-ink-900/40 px-5 py-4">
-          <div className="flex items-start gap-3">
-            <svg className="w-5 h-5 text-signal-400 shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
-            </svg>
-            <div>
-              <p className="text-[14px] font-semibold text-ink-100">Production-ready performance</p>
-              <p className="mt-1 text-[13px] text-ink-300 leading-relaxed">
-                Google Flights Live API: <strong className="text-ink-100">9.9/10 popularity</strong> · Booking Live API:{' '}
-                <strong className="text-ink-100">9.7/10 popularity</strong>
-              </p>
-              <p className="mt-1.5 font-mono text-[10px] text-ink-500">RapidAPI marketplace popularity score, read 2026-10-27</p>
-            </div>
-          </div>
-        </div>
+        <ul className="mt-6 max-w-3xl space-y-2 text-[14px] text-ink-400 leading-relaxed">
+          <li>
+            New to RapidAPI? Step by step:{' '}
+            <Link href="/guides/google-flights-api-key" className="text-signal-400 underline underline-offset-4 hover:text-signal-500">
+              Google Flights API key
+            </Link>{' '}
+            ·{' '}
+            <Link href="/guides/booking-com-api-key" className="text-signal-400 underline underline-offset-4 hover:text-signal-500">
+              Booking.com API key
+            </Link>
+          </li>
+          {/* The sanctioned SerpApi line (their cheapest plan re-read 2026-09-26). */}
+          <li>
+            PRO is about a sixth of SerpApi&apos;s price per search (their cheapest plan is $25 for 1,000).{' '}
+            <Link href="/compare" className="text-signal-400 underline underline-offset-4 hover:text-signal-500">
+              Compare
+            </Link>
+          </li>
+          <li>
+            RapidAPI popularity: Google Flights Live API <strong className="text-ink-200">9.9/10</strong> · Booking Live API{' '}
+            <strong className="text-ink-200">9.7/10</strong>{' '}
+            <span className="font-mono text-[11px] text-ink-500">(read 2026-10-27)</span>
+          </li>
+        </ul>
       </Section>
 
       {/* ============================== FAQ ============================== */}
       <Section>
-        <FaqSection items={faq} />
+        <FaqSection collapsible items={faq} />
       </Section>
 
       {/* =========================== CLOSING CTA ========================= */}

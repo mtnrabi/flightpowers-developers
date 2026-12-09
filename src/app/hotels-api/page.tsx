@@ -10,6 +10,7 @@ import {
   CheckBullets,
   Container,
   Cta,
+  Details,
   FaqSection,
   FieldRow,
   JsonLd,
@@ -243,23 +244,20 @@ export default function HotelsApiHubPage() {
                   number is from lib/pricing.ts. A data API, not a booking engine: the
                   "booking api" query mostly means reservations, and this says so. */}
               <p className="lede mt-5">
-                FlightPowers is a hotels API for developers and AI agents: live Booking.com room rates by destination or by
-                hotel name, and <code className="font-mono text-[0.85em] text-signal-400">proxy_country</code> to price a stay as
-                seen from another country, over REST and MCP on one RapidAPI key. Free tier: {HOTEL_PLANS[0]!.quota} searches;
-                PRO ${HOTEL_PLANS[1]!.priceMonthly} for {HOTEL_PLANS[1]!.quota.toLocaleString('en-US')}. Best for rate tracking
-                and AI agents; hotel data, not a booking engine.
+                Live Booking.com room rates by destination or hotel name, for developers and AI agents, over REST and MCP on
+                one RapidAPI key. Hotel data, not a booking engine.
               </p>
               <div className="mt-7">
                 <CheckBullets
                   items={[
-                    <>Live at request time: nothing is served from a cache, so the rate returned is the rate the guest would be quoted</>,
+                    <>Live at request time: nothing is served from a cache</>,
                     <>
-                      <code className="font-mono text-[13px] text-signal-400">proxy_country</code>: price the same room from any
-                      market through a residential proxy
+                      <code className="font-mono text-[13px] text-signal-400">proxy_country</code>: price the same room as seen
+                      from another country
                     </>,
                     <>
-                      Name-based lookup: <code className="font-mono text-[13px] text-signal-400">/hotel_by_name</code> takes the name
-                      a human would type, no property IDs first
+                      <code className="font-mono text-[13px] text-signal-400">/hotel_by_name</code> takes the name a human would
+                      type, no property IDs first
                     </>,
                   ]}
                 />
@@ -279,18 +277,6 @@ export default function HotelsApiHubPage() {
                   See every plan
                 </Link>
               </p>
-              <p className="mt-3 text-[14px] text-ink-400 leading-relaxed">
-                Not a Booking.com partner?{' '}
-                <Link href="/guides/booking-com-api-alternative" className="text-signal-400 underline underline-offset-4 hover:text-signal-500">
-                  The Booking.com API alternative
-                </Link>{' '}
-                covers what the Demand API needs and what this API does instead.
-                How it measures against six other hotel price APIs, slow parts included:{' '}
-                <Link href="/guides/hotel-rates-api-benchmark-2026" className="text-signal-400 underline underline-offset-4 hover:text-signal-500">
-                  the 2026 benchmark
-                </Link>
-                .
-              </p>
             </div>
 
             <ExecuteWidget
@@ -305,6 +291,8 @@ export default function HotelsApiHubPage() {
         </Container>
       </div>
 
+      <Section>
+        <Details summary="What the API returns" hint="response fields with captured values, and notes on caching and proxy_country">
       <ResponseChunk
         title="What the FlightPowers Booking.com Hotels API returns"
         answer={
@@ -393,8 +381,11 @@ export default function HotelsApiHubPage() {
           </>,
         ]}
       />
+        </Details>
+      </Section>
 
       <Section>
+        <Details summary="Quick answers" hint="finding hotel prices by API, and which hotel APIs are free">
         <div className="max-w-3xl space-y-8">
           <div>
             <h2 className="text-[1.5rem] sm:text-3xl font-semibold">Is there an API that can find hotel prices?</h2>
@@ -419,13 +410,14 @@ export default function HotelsApiHubPage() {
             </p>
           </div>
         </div>
+        </Details>
       </Section>
 
       <Section>
         <SectionHead
           eyebrow="Endpoints"
           title="Four ways in, one subscription"
-          lede="Every hotels plan includes every hotels endpoint: you only choose volume and rate limit. Each page below shows a real captured request and what came back."
+          lede="Every hotels plan includes every hotels endpoint: you only choose volume and rate limit."
         />
         <div className="mt-10 grid grid-cols-1 gap-4 sm:grid-cols-2">
           {ENDPOINTS.map((e) => (
@@ -450,7 +442,21 @@ export default function HotelsApiHubPage() {
             {AIRBNB_PRO.quota.toLocaleString('en-US')}.
           </p>
         </Link>
-        <p className="mt-6 text-[14.5px] text-ink-400">
+        <div className="mt-6">
+        <Details summary="More: Booking.com alternatives, flights, SDKs">
+        <p className="text-[14px] text-ink-400 leading-relaxed">
+          Not a Booking.com partner?{' '}
+          <Link href="/guides/booking-com-api-alternative" className="text-signal-400 underline underline-offset-4 hover:text-signal-500">
+            The Booking.com API alternative
+          </Link>{' '}
+          covers what the Demand API needs and what this API does instead. How it measures against six other hotel price APIs,
+          slow parts included:{' '}
+          <Link href="/guides/hotel-rates-api-benchmark-2026" className="text-signal-400 underline underline-offset-4 hover:text-signal-500">
+            the 2026 benchmark
+          </Link>
+          .
+        </p>
+        <p className="mt-3 text-[14.5px] text-ink-400">
           After flight data instead? The{' '}
           <Link href="/flights-api" className="text-signal-400 underline underline-offset-4 hover:text-signal-500">
             Google Flights API docs
@@ -466,15 +472,19 @@ export default function HotelsApiHubPage() {
           </Link>
           .
         </p>
+        </Details>
+        </div>
       </Section>
 
       <Section>
         <SectionHead
           eyebrow="Request fields"
           title="The request surface, endpoint by endpoint"
-          lede="Dates are always YYYY-MM-DD, and every endpoint accepts proxy_country. Each dedicated page documents the response fields with captured values."
+          lede="Dates are always YYYY-MM-DD, and every endpoint accepts proxy_country."
         />
-        <div className="mt-8 max-w-3xl">
+        <div className="mt-8">
+        <Details summary="Request fields" hint="required and optional fields for every endpoint">
+        <div className="max-w-3xl">
           <p className="font-mono text-[11px] uppercase tracking-wider text-signal-500">POST /search · required</p>
           <div className="mt-2">
             <FieldRow name="destination" type="string">
@@ -527,15 +537,19 @@ export default function HotelsApiHubPage() {
             </FieldRow>
           </div>
         </div>
+        </Details>
+        </div>
       </Section>
 
       <Section>
         <SectionHead
           eyebrow="filters"
           title={`${COUNTS.hotelFilters} filters, matching the Booking.com UI`}
-          lede="Pass any of these as a filters array on /search (the same facets Booking.com shows its own users), plus budget_per_night in whatever currency you set."
+          lede="Pass any of these as a filters array on /search, plus budget_per_night in whatever currency you set."
         />
-        <div className="mt-8 scroll-x rounded-2xl border rule">
+        <div className="mt-8">
+        <Details summary="All filters" hint="grouped by category">
+        <div className="scroll-x rounded-2xl border rule">
           <div className="overflow-x-auto rounded-2xl">
           <table className="w-full text-[14px]">
             <thead>
@@ -563,6 +577,8 @@ export default function HotelsApiHubPage() {
           </table>
           </div>
         </div>
+        </Details>
+        </div>
       </Section>
 
       <Section>
@@ -571,7 +587,9 @@ export default function HotelsApiHubPage() {
           title="Common gaps in other hotel APIs"
           lede="The problems developers hit with general-purpose hotel data sources, and what this API does about each."
         />
-        <div className="mt-8 scroll-x rounded-2xl border rule">
+        <div className="mt-8">
+        <Details summary="Common gaps and how this API handles them">
+        <div className="scroll-x rounded-2xl border rule">
           <div className="overflow-x-auto rounded-2xl">
           <table className="w-full text-[14px]">
             <thead>
@@ -591,6 +609,8 @@ export default function HotelsApiHubPage() {
           </table>
           </div>
         </div>
+        </Details>
+        </div>
       </Section>
 
       <Section>
@@ -601,7 +621,7 @@ export default function HotelsApiHubPage() {
       </Section>
 
       <Section>
-        <FaqSection items={faq} />
+        <FaqSection collapsible items={faq} />
       </Section>
 
       <Section>

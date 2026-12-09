@@ -14,6 +14,7 @@ import {
   JsonLd,
   PriceBand,
   Section,
+  Details,
   SectionHead,
   VerdictBadge,
   type Faq,
@@ -60,11 +61,6 @@ const OPENER_APIS: { label: string; plans: Plan[] }[] = [
   { label: 'Google Hotels', plans: GOOGLE_HOTELS_PLANS },
 ];
 const OPENER_PRO_PRICES = [...new Set(OPENER_APIS.map((a) => planNamed(a.plans, 'PRO').priceMonthly))];
-const OPENER_LINE = OPENER_APIS.map(({ label, plans }) => {
-  const free = planNamed(plans, 'BASIC');
-  const pro = planNamed(plans, 'PRO');
-  return `${label} ${free.quota.toLocaleString('en-US')} free requests a month, then ${pro.quota.toLocaleString('en-US')} for $${pro.priceMonthly}`;
-}).join('; ');
 
 export const dynamic = 'force-static';
 
@@ -315,10 +311,7 @@ export default function PricingPage() {
         <div className="mt-6">
           <PlanCards api="flights" label="Google Flights Live API" plans={FLIGHT_PLANS} />
         </div>
-        <p className="mt-6 max-w-3xl text-[14.5px] text-ink-300 leading-relaxed">
-          Each of the four RapidAPI listings has a free BASIC plan and a PRO plan: {OPENER_LINE}.
-        </p>
-        <p className="mt-4 text-[14px] text-ink-300">
+        <p className="mt-6 text-[14px] text-ink-300">
           Other APIs:{' '}
           <a href="#booking" className="text-signal-400 underline underline-offset-4">
             Booking.com hotels
@@ -337,15 +330,14 @@ export default function PricingPage() {
           </Link>
           .
         </p>
-        <p className="mt-5 text-[14px] text-ink-300">
-          Want to try it before you pick a plan? Add{' '}
-          <code className="field">flights.flightpowers.com/mcp</code> in Claude, Cursor or ChatGPT, sign in with Google,
-          and your first 10 searches each day are free and ad-free on our key. No key, nothing to paste.{' '}
+        <p className="mt-3 text-[14px] text-ink-300">
+          Try before you pick: add <code className="field">flights.flightpowers.com/mcp</code> in Claude, Cursor or
+          ChatGPT and sign in with Google. First 10 searches a day are free, nothing to paste.{' '}
           <Link href="/mcp" className="text-signal-400 underline underline-offset-4">
             How it works
           </Link>
         </p>
-        <p className="mt-5 text-[13.5px] text-ink-500">
+        <p className="mt-3 text-[13.5px] text-ink-500">
           Are you an AI agent?{' '}
           <a href="/pricing.md" className="text-signal-400 underline underline-offset-4">
             Machine-readable pricing →
@@ -358,7 +350,7 @@ export default function PricingPage() {
         <SectionHead
           eyebrow="The plans"
           title="Pay for volume, nothing else"
-          lede="Flights, Booking.com hotels, Airbnb and Google Hotels are separate APIs with separate plans. One RapidAPI account key works for all four once you subscribe to each. No card for the free tier, no approval step, no feature gates."
+          lede="Four separate APIs, each with its own plans. One RapidAPI key works for all four. No card for the free tier, no approval step, no feature gates."
         />
         <div className="mt-10 space-y-12">
           <div>
@@ -380,6 +372,7 @@ export default function PricingPage() {
             <PricingTable api="hotels" plans={HOTEL_PLANS} medium="pricing" />
           </div>
           <div id="airbnb" className="scroll-mt-24">
+            <Details summary="Airbnb Live API" hint="plans, overage and what one search is">
             <div className="flex flex-wrap items-baseline justify-between gap-3 mb-4">
               <h3 className="text-2xl font-semibold">Airbnb Live API</h3>
               <a href={rapidApiPricingUrl('airbnb', 'pricing')} rel="noopener" className="text-sm text-signal-400 underline underline-offset-4">
@@ -395,8 +388,10 @@ export default function PricingPage() {
                 Airbnb API reference
               </Link>
             </p>
+            </Details>
           </div>
           <div id="google-hotels" className="scroll-mt-24">
+            <Details summary="Google Hotels Live API" hint="plans, overage and what one request covers">
             <div className="flex flex-wrap items-baseline justify-between gap-3 mb-4">
               <h3 className="text-2xl font-semibold">Google Hotels Live API</h3>
               <a href={rapidApiPricingUrl('googleHotels', 'pricing')} rel="noopener" className="text-sm text-signal-400 underline underline-offset-4">
@@ -411,6 +406,7 @@ export default function PricingPage() {
                 Google Hotels API reference
               </Link>
             </p>
+            </Details>
           </div>
         </div>
         <div className="mt-8 max-w-4xl rounded-xl border rule bg-ink-900/40 px-5 py-3.5">
@@ -424,11 +420,43 @@ export default function PricingPage() {
 
       <Section>
         <SectionHead
+          eyebrow="Which flights plan for which job"
+          title="Price the job, not the tier"
+          lede="Flight plans shown; the same logic sizes a hotels plan."
+        />
+        <div className="mt-10 grid grid-cols-1 gap-6 md:grid-cols-3">
+          <div className="rounded-2xl border rule bg-ink-900/60 p-6">
+            <p className="font-mono text-[12px] text-signal-400">PRO · $10</p>
+            <h3 className="mt-2 text-[16px] font-semibold text-ink-100">Alerts &amp; agents</h3>
+            <p className="mt-2 text-[14.5px] text-ink-400 leading-relaxed">
+              2,500 requests is a fare-watch checking 5 routes every morning with room to spare, or an MCP-connected
+              agent used daily. At 150 req/min even a month-long scan is a single burst.
+            </p>
+          </div>
+          <div className="rounded-2xl border rule bg-ink-900/60 p-6">
+            <p className="font-mono text-[12px] text-signal-400">ULTRA · $25 · recommended</p>
+            <h3 className="mt-2 text-[16px] font-semibold text-ink-100">Products &amp; dashboards</h3>
+            <p className="mt-2 text-[14.5px] text-ink-400 leading-relaxed">
+              10,000 requests is 300+ searches a day: a fare-calendar feature, a route-monitoring dashboard, a bot with
+              real users. $2.50 per 1k requests, 250 req/min.
+            </p>
+          </div>
+          <div className="rounded-2xl border rule bg-ink-900/60 p-6">
+            <p className="font-mono text-[12px] text-signal-400">MEGA · $50</p>
+            <h3 className="mt-2 text-[16px] font-semibold text-ink-100">Scans at scale</h3>
+            <p className="mt-2 text-[14.5px] text-ink-400 leading-relaxed">
+              25,000 requests at $2.00 per 1k, the flights API&apos;s cheapest unit price, with 500 req/min and the lowest overage
+              ($0.0015). Built for heatmaps over many routes and market analysis.
+            </p>
+          </div>
+        </div>
+      </Section>
+      <Section>
+        <SectionHead
           eyebrow="What a call returns"
           title="One real response"
           lede="One one-way search, as it came back, with the price range and the status headers explained."
         />
-        <div className="mt-10" />
         <div className="grid grid-cols-1 gap-8 lg:grid-cols-[minmax(0,1.15fr)_minmax(0,1fr)] lg:gap-12">
           <div>
             <Code label="one-way, London to Barcelona">{LIVE_ONEWAY.json}</Code>
@@ -462,6 +490,8 @@ export default function PricingPage() {
               </p>
             </div>
 
+            <Details summary="Status headers, buy_link and the rest" hint="what else every response carries">
+              <div className="space-y-5">
             <div className="rounded-2xl border rule bg-ink-900/60 p-6">
               <p className="font-mono text-[12px] text-signal-400">x-search-status</p>
               <p className="mt-3 text-[14.5px] text-ink-400 leading-relaxed">
@@ -484,18 +514,89 @@ export default function PricingPage() {
               <code className="field">price_as_number</code> next to the display string so you are not parsing currency
               out of text.
             </p>
+              </div>
+            </Details>
           </div>
         </div>
       </Section>
-
+      <Section>
+        <SectionHead
+          eyebrow="Two questions people ask before they subscribe"
+          title="Answers, up front"
+        />
+        <div className="mt-8 grid grid-cols-1 gap-4 lg:grid-cols-2 lg:items-start">
+          <Details summary="How fast can I go?" hint="if you scan dates">
+            <p className="font-mono text-[12px] text-signal-400">If you scan dates</p>
+            <h3 className="mt-2 text-[17px] font-semibold text-ink-100">
+              &ldquo;How fast can I go?&rdquo;
+            </h3>
+            <p className="mt-3 text-[14.5px] text-ink-400 leading-relaxed">
+              One search is one request, so a 30-date scan costs 30 requests. Every paid tier fits that whole scan inside
+              a single minute&apos;s allowance with room to spare, which is the point: you fire the dates in parallel and
+              wait once, instead of pacing a queue.
+            </p>
+            <dl className="mt-5 divide-y rule border-t">
+              {FLIGHT_PLANS.filter((p) => p.ratePerMinute !== null).map((p) => (
+                <div key={p.name} className="flex items-baseline justify-between gap-4 py-2.5">
+                  <dt className="font-mono text-[12.5px] text-ink-300">
+                    {p.name} · ${p.priceMonthly}
+                  </dt>
+                  <dd className="font-mono text-[12.5px] tabular-nums text-ink-100">
+                    {p.ratePerMinute} req/min
+                  </dd>
+                </div>
+              ))}
+              <div className="flex items-baseline justify-between gap-4 py-2.5">
+                <dt className="font-mono text-[12.5px] text-ink-300">BASIC · $0</dt>
+                <dd className="font-mono text-[12.5px] text-ink-500">no per-minute limit set; the {FLIGHT_PLANS[0]!.quota}/mo cap binds first</dd>
+              </div>
+            </dl>
+            <p className="mt-4 text-[13.5px] text-ink-500 leading-relaxed">
+              Rate limits read off the live listing by{' '}
+              <code className="field">npm run check-pricing</code>, the same script that fills the table above.{' '}
+              <Link href="/flights-api/parallel-date-scan" className="text-signal-400 underline underline-offset-4">
+                How the parallel scan works
+              </Link>
+              .
+            </p>
+                    </Details>
+          <Details summary="Do I have to staple two one-ways together?" hint="if you price round trips">
+            <p className="font-mono text-[12px] text-signal-400">If you price round trips</p>
+            <h3 className="mt-2 text-[17px] font-semibold text-ink-100">
+              &ldquo;Do I have to staple two one-ways together?&rdquo;
+            </h3>
+            <p className="mt-3 text-[14.5px] text-ink-400 leading-relaxed">
+              No. A round trip is one request and comes back as one priced itinerary: a real{' '}
+              <code className="field">total_price</code> for the pair, with both legs described in the same object. Two
+              one-way searches added up give you a number no airline will sell you.
+            </p>
+            <div className="mt-5">
+              <Code label="round trip, JFK to LAX, trimmed to the paired fields">{LIVE_ROUNDTRIP}</Code>
+              <div className="mt-3">
+                <CapturedBadge date="2026-09-04" />
+                <p className="mt-2 font-mono text-[10.5px] text-ink-500 leading-relaxed">
+                  Same run window, 2026-09-04 at 17:49 UTC. First itinerary of the set, cut to the paired-leg fields.
+                  Response headers on this one: <code>x-search-status: ok</code>.
+                </p>
+              </div>
+            </div>
+            <p className="mt-4 text-[13.5px] text-ink-500 leading-relaxed">
+              <Link href="/flights-api/round-trip" className="text-signal-400 underline underline-offset-4">
+                Round-trip endpoint reference
+              </Link>
+            </p>
+                    </Details>
+        </div>
+      </Section>
       <Section>
         <SectionHead
           eyebrow="The obvious objection"
           title="Why not a $0.32 per 1,000 listing"
           lede="It is a fair question and the cheap listings are real. Here is what we found when we read their pages, and what we did not check."
         />
+        <Details className="mt-8 max-w-4xl" summary="See the comparison" hint="three cheaper listings, what their pages say, what we did not check">
 
-        <div className="mt-10 max-w-4xl overflow-x-auto">
+        <div className="max-w-4xl overflow-x-auto">
           <table className="w-full min-w-[42rem] text-left text-[14px]">
             <thead>
               <tr className="border-b rule text-[11px] uppercase tracking-wider text-ink-500">
@@ -557,111 +658,7 @@ export default function PricingPage() {
             </p>
           </div>
         </div>
-      </Section>
-
-      <Section>
-        <SectionHead
-          eyebrow="Two questions people ask before they subscribe"
-          title="Answers, up front"
-        />
-        <div className="mt-10 grid grid-cols-1 gap-8 lg:grid-cols-2">
-          <div className="rounded-2xl border rule bg-ink-900/60 p-6">
-            <p className="font-mono text-[12px] text-signal-400">If you scan dates</p>
-            <h3 className="mt-2 text-[17px] font-semibold text-ink-100">
-              &ldquo;How fast can I go?&rdquo;
-            </h3>
-            <p className="mt-3 text-[14.5px] text-ink-400 leading-relaxed">
-              One search is one request, so a 30-date scan costs 30 requests. Every paid tier fits that whole scan inside
-              a single minute&apos;s allowance with room to spare, which is the point: you fire the dates in parallel and
-              wait once, instead of pacing a queue.
-            </p>
-            <dl className="mt-5 divide-y rule border-t">
-              {FLIGHT_PLANS.filter((p) => p.ratePerMinute !== null).map((p) => (
-                <div key={p.name} className="flex items-baseline justify-between gap-4 py-2.5">
-                  <dt className="font-mono text-[12.5px] text-ink-300">
-                    {p.name} · ${p.priceMonthly}
-                  </dt>
-                  <dd className="font-mono text-[12.5px] tabular-nums text-ink-100">
-                    {p.ratePerMinute} req/min
-                  </dd>
-                </div>
-              ))}
-              <div className="flex items-baseline justify-between gap-4 py-2.5">
-                <dt className="font-mono text-[12.5px] text-ink-300">BASIC · $0</dt>
-                <dd className="font-mono text-[12.5px] text-ink-500">no per-minute limit set; the {FLIGHT_PLANS[0]!.quota}/mo cap binds first</dd>
-              </div>
-            </dl>
-            <p className="mt-4 text-[13.5px] text-ink-500 leading-relaxed">
-              Rate limits read off the live listing by{' '}
-              <code className="field">npm run check-pricing</code>, the same script that fills the table above.{' '}
-              <Link href="/flights-api/parallel-date-scan" className="text-signal-400 underline underline-offset-4">
-                How the parallel scan works
-              </Link>
-              .
-            </p>
-          </div>
-
-          <div className="rounded-2xl border rule bg-ink-900/60 p-6">
-            <p className="font-mono text-[12px] text-signal-400">If you price round trips</p>
-            <h3 className="mt-2 text-[17px] font-semibold text-ink-100">
-              &ldquo;Do I have to staple two one-ways together?&rdquo;
-            </h3>
-            <p className="mt-3 text-[14.5px] text-ink-400 leading-relaxed">
-              No. A round trip is one request and comes back as one priced itinerary: a real{' '}
-              <code className="field">total_price</code> for the pair, with both legs described in the same object. Two
-              one-way searches added up give you a number no airline will sell you.
-            </p>
-            <div className="mt-5">
-              <Code label="round trip, JFK to LAX, trimmed to the paired fields">{LIVE_ROUNDTRIP}</Code>
-              <div className="mt-3">
-                <CapturedBadge date="2026-09-04" />
-                <p className="mt-2 font-mono text-[10.5px] text-ink-500 leading-relaxed">
-                  Same run window, 2026-09-04 at 17:49 UTC. First itinerary of the set, cut to the paired-leg fields.
-                  Response headers on this one: <code>x-search-status: ok</code>.
-                </p>
-              </div>
-            </div>
-            <p className="mt-4 text-[13.5px] text-ink-500 leading-relaxed">
-              <Link href="/flights-api/round-trip" className="text-signal-400 underline underline-offset-4">
-                Round-trip endpoint reference
-              </Link>
-            </p>
-          </div>
-        </div>
-      </Section>
-
-      <Section>
-        <SectionHead
-          eyebrow="Which flights plan for which job"
-          title="Price the job, not the tier"
-          lede="Flight plans shown; the same logic sizes a hotels plan."
-        />
-        <div className="mt-10 grid grid-cols-1 gap-6 md:grid-cols-3">
-          <div className="rounded-2xl border rule bg-ink-900/60 p-6">
-            <p className="font-mono text-[12px] text-signal-400">PRO · $10</p>
-            <h3 className="mt-2 text-[16px] font-semibold text-ink-100">Alerts &amp; agents</h3>
-            <p className="mt-2 text-[14.5px] text-ink-400 leading-relaxed">
-              2,500 requests is a fare-watch checking 5 routes every morning with room to spare, or an MCP-connected
-              agent used daily. At 150 req/min even a month-long scan is a single burst.
-            </p>
-          </div>
-          <div className="rounded-2xl border rule bg-ink-900/60 p-6">
-            <p className="font-mono text-[12px] text-signal-400">ULTRA · $25 · recommended</p>
-            <h3 className="mt-2 text-[16px] font-semibold text-ink-100">Products &amp; dashboards</h3>
-            <p className="mt-2 text-[14.5px] text-ink-400 leading-relaxed">
-              10,000 requests is 300+ searches a day: a fare-calendar feature, a route-monitoring dashboard, a bot with
-              real users. $2.50 per 1k requests, 250 req/min.
-            </p>
-          </div>
-          <div className="rounded-2xl border rule bg-ink-900/60 p-6">
-            <p className="font-mono text-[12px] text-signal-400">MEGA · $50</p>
-            <h3 className="mt-2 text-[16px] font-semibold text-ink-100">Scans at scale</h3>
-            <p className="mt-2 text-[14.5px] text-ink-400 leading-relaxed">
-              25,000 requests at $2.00 per 1k, the flights API&apos;s cheapest unit price, with 500 req/min and the lowest overage
-              ($0.0015). Built for heatmaps over many routes and market analysis.
-            </p>
-          </div>
-        </div>
+        </Details>
       </Section>
 
       <Section>
@@ -683,7 +680,7 @@ export default function PricingPage() {
             </>
           }
         />
-        <ol className="mt-10 max-w-3xl space-y-4">
+        <ol className="mt-8 max-w-3xl space-y-3">
           {[
             ['Open the pricing tab', 'The buttons on this site land you there directly.'],
             ['Create a RapidAPI account (or log in)', 'The wall. Standard signup; RapidAPI runs accounts and billing.'],
@@ -692,12 +689,11 @@ export default function PricingPage() {
             ['Copy a code snippet', 'The Code Snippets tab emits your language with the key in place.'],
             ['Verify the key below', 'Confirm it authenticates against the live API, the step RapidAPI leaves out.'],
           ].map(([title, body], i) => (
-            <li key={title} className="flex gap-4 rounded-2xl border rule bg-ink-900/50 p-5">
-              <span className="font-mono text-[15px] text-signal-500 tabular-nums">{i + 1}</span>
-              <div>
-                <p className="text-[15.5px] font-semibold text-ink-100">{title}</p>
-                <p className="mt-1 text-[14px] text-ink-400 leading-relaxed">{body}</p>
-              </div>
+            <li key={title} className="flex gap-3">
+              <span className="font-mono text-[14px] text-signal-500 tabular-nums">{i + 1}</span>
+              <p className="text-[14.5px] text-ink-400 leading-relaxed">
+                <span className="font-semibold text-ink-100">{title}.</span> {body}
+              </p>
             </li>
           ))}
         </ol>
@@ -753,7 +749,7 @@ export default function PricingPage() {
       </Section>
 
       <Section>
-        <FaqSection items={faq} />
+        <FaqSection collapsible items={faq} />
       </Section>
 
       <Section bordered={false} className="!pt-4">
