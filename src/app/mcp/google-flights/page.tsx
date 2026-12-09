@@ -10,7 +10,9 @@ import {
   Code,
   Container,
   Cta,
+  Details,
   JsonLd,
+  KeyPoints,
   Section,
   SectionHead,
   VerdictBadge,
@@ -255,16 +257,26 @@ export default function GoogleFlightsMcpPage() {
                   Numbers from lib/pricing.ts and the free server's published caps. The date
                   range claim is an MCP claim and this is an MCP page. */}
               <p className="lede mt-5">
-                FlightPowers&apos; Google Flights MCP server gives Claude, Cursor and ChatGPT live Google Flights fares with
-                Google&apos;s own low / typical / high price band, a date range and a list of destinations in one call, and a
-                round trip priced as one request with one booking link. Sign in with Google for 10 free searches a day, no
-                card; past that it runs on your own RapidAPI key, where PRO is ${PRO.priceMonthly} for{' '}
-                {PRO.quota.toLocaleString('en-US')} searches. Best for fare tracking, date scans and AI agents; it does not book.
+                Live Google Flights fares in Claude, Cursor and ChatGPT with one URL. Sign in with Google for 10 free searches a
+                day, no card; past that PRO is ${PRO.priceMonthly} for {PRO.quota.toLocaleString('en-US')} searches on your own
+                RapidAPI key.
               </p>
-              <p className="mt-3 text-[15px] text-ink-400 leading-relaxed">
-                Also called a flights MCP, a flight search MCP or a flight MCP server. It is hosted: you add a URL, nothing runs
-                on your machine.
-              </p>
+              <div className="mt-5">
+                <Details summary="What it does" hint="price band, date ranges, round trips">
+                  <div className="space-y-3 text-[15px] text-ink-400 leading-relaxed">
+                    <p>
+                      FlightPowers&apos; Google Flights MCP server gives Claude, Cursor and ChatGPT live Google Flights fares with
+                      Google&apos;s own low / typical / high price band, a date range and a list of destinations in one call, and a
+                      round trip priced as one request with one booking link. Best for fare tracking, date scans and AI agents; it
+                      does not book.
+                    </p>
+                    <p>
+                      Also called a flights MCP, a flight search MCP or a flight MCP server. It is hosted: you add a URL, nothing
+                      runs on your machine.
+                    </p>
+                  </div>
+                </Details>
+              </div>
               <div className="mt-8 flex flex-wrap gap-3">
                 <Cta href={rapidApiPricingUrl('flights', 'mcp')} external variant="primary">
                   Get a flights key →
@@ -291,11 +303,11 @@ export default function GoogleFlightsMcpPage() {
 
       {/* ============================== SHORT ANSWERS ============================== */}
       <Section>
-        <div className="max-w-3xl space-y-10">
+        <div className="grid grid-cols-1 gap-4 lg:grid-cols-3">
           {SHORT_ANSWERS.map((f) => (
-            <div key={f.q}>
-              <h2 className="text-[1.5rem] sm:text-3xl font-semibold">{f.q}</h2>
-              <p className="mt-3 text-[15.5px] text-ink-300 leading-relaxed">{f.a}</p>
+            <div key={f.q} className="rounded-2xl border rule bg-ink-900/50 p-5">
+              <h2 className="text-[1.15rem] sm:text-[1.25rem] font-semibold">{f.q}</h2>
+              <p className="mt-3 text-[15px] text-ink-300 leading-relaxed">{f.a}</p>
             </div>
           ))}
         </div>
@@ -310,10 +322,6 @@ export default function GoogleFlightsMcpPage() {
             lede={`New York to Lisbon or Barcelona, leaving any day from November 10 to 12, five nights. I sent this call to ${HOST} on ${RUN_DATE} at ${RUN_TIME} UTC; it is the call an assistant makes for that question. It came back in about ${RUN_SECONDS} seconds and billed ${RUN.result.api_usage.requests_used_by_this_call} requests.`}
           />
           <CapturedBadge date={RUN_DATE} />
-        </div>
-        <div className="mt-10 grid grid-cols-1 gap-8 lg:grid-cols-2 lg:items-start">
-          <Code label="tools/call · the request">{CALL}</Code>
-          <Code label="the response · trimmed to 2 of 6 rows">{EXCERPT}</Code>
         </div>
         <div className="mt-8 scroll-x rounded-2xl border rule">
           <div className="overflow-x-auto rounded-2xl">
@@ -354,7 +362,13 @@ export default function GoogleFlightsMcpPage() {
             </table>
           </div>
         </div>
-        <p className="mt-4 max-w-3xl text-[14px] text-ink-400 leading-relaxed">
+        <div className="mt-6">
+          <Details summary="The request and the response" hint="the exact call, and how to read the rows">
+        <div className="grid grid-cols-1 gap-8 lg:grid-cols-2 lg:items-start">
+          <Code label="tools/call · the request">{CALL}</Code>
+          <Code label="the response · trimmed to 2 of 6 rows">{EXCERPT}</Code>
+        </div>
+        <p className="mt-6 max-w-3xl text-[14px] text-ink-400 leading-relaxed">
           Each row is a whole round trip: both legs, one total, one <code className="field">buy_link</code>. The cheapest was{' '}
           {CHEAPEST.to_airport} at {CHEAPEST.total_price}, which Google marks {CHEAPEST.price_range_in_relation_to_other_periods}{' '}
           for that route (its range ${CHEAPEST.price_insights_low} to ${CHEAPEST.price_insights_high}). I asked for 5 rows; the
@@ -362,6 +376,8 @@ export default function GoogleFlightsMcpPage() {
           gets a row, and says so in <code className="field">search_coverage</code>. Fares move by the minute, so read this as a
           captured run, not a price you can book today.
         </p>
+          </Details>
+        </div>
       </Section>
 
       {/* ============================== CONNECT ============================== */}
@@ -371,7 +387,13 @@ export default function GoogleFlightsMcpPage() {
           title="One URL, any MCP client"
           lede="The same address works for every client. A client with a sign-in button gets a Google sign-in; a script sends your key in a header instead."
         />
-        <div className="mt-10 grid grid-cols-1 gap-8 lg:grid-cols-2 lg:items-start">
+        <KeyPoints
+          className="mt-8"
+          items={HOWTO_STEPS.map((st, i) => ({ title: `${i + 1}. ${st.name}`, line: st.text }))}
+        />
+        <div className="mt-8">
+          <Details summary="Setup for each client" hint="Claude, Claude Code, ChatGPT, Cursor, VS Code, scripts">
+        <div className="grid grid-cols-1 gap-8 lg:grid-cols-2 lg:items-start">
           <div>
             <h3 className="text-[16px] font-semibold text-ink-100">Claude (claude.ai and Desktop)</h3>
             <p className="mt-2 text-[15px] text-ink-400 leading-relaxed">
@@ -420,6 +442,8 @@ export default function GoogleFlightsMcpPage() {
             </p>
           </div>
         </div>
+          </Details>
+        </div>
       </Section>
 
       {/* ============================== TOOLS, RAW ============================== */}
@@ -429,7 +453,9 @@ export default function GoogleFlightsMcpPage() {
           title={`${TOOLS.tools.length} tools, read from a live tools/list`}
           lede={`Names, titles, hints and every parameter as ${HOST} returned them on ${TOOLS.read_at.slice(0, 10)}. Each parameter line is the first sentence of the server's own description.`}
         />
-        <div className="mt-10 space-y-12">
+        <div className="mt-8">
+          <Details summary="Show every tool and parameter" hint="read from a live tools/list">
+        <div className="space-y-12">
           {TOOLS.tools.map((t) => (
             <div key={t.name}>
               <p className="font-mono text-[15px] text-signal-400">{t.name}</p>
@@ -459,6 +485,8 @@ export default function GoogleFlightsMcpPage() {
           idempotentHint is false on purpose: a fare search is a live lookup, and a client that caches it would hand you an old
           price.
         </p>
+          </Details>
+        </div>
       </Section>
 
       {/* ============================== PRICE ============================== */}
