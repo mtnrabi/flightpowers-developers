@@ -77,7 +77,24 @@ export function ResponseChunk({
         </div>
 
         <div>
-          <div className="scroll-x rounded-2xl border rule">
+          {/* Phones: one stacked card per field (the 4-column table squashed into tall,
+              mostly empty rows at 390 px). Same text as the table. */}
+          <dl className="sm:hidden rounded-2xl border rule divide-y divide-ink-800">
+            {fields.map((f) => (
+              <div key={f.name} className="px-4 py-3.5">
+                <dt className="flex flex-wrap items-baseline gap-x-2">
+                  <code className="field">{f.name}</code>
+                  <span className="font-mono text-[11px] text-ink-500">{f.type}</span>
+                </dt>
+                <dd className="mt-1.5 text-[14px] text-ink-300 leading-relaxed">{f.meaning}</dd>
+                <dd className="mt-1 font-mono text-[12.5px] tabular-nums text-ink-100">
+                  <span className="text-ink-500">{valueHeading}: </span>
+                  {f.value}
+                </dd>
+              </div>
+            ))}
+          </dl>
+          <div className="hidden sm:block scroll-x rounded-2xl border rule">
             <div className="overflow-x-auto rounded-2xl">
               <table className="w-full text-[14px]">
                 <thead>

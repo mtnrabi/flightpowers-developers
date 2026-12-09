@@ -411,7 +411,7 @@ export default function HomePage() {
 
       {/* ============================== FAQ ============================== */}
       <Section>
-        <FaqSection items={faq} />
+        <FaqSection collapsible items={faq} />
       </Section>
 
       {/* =========================== CLOSING CTA ========================= */}

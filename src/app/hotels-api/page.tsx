@@ -621,7 +621,7 @@ export default function HotelsApiHubPage() {
       </Section>
 
       <Section>
-        <FaqSection items={faq} />
+        <FaqSection collapsible items={faq} />
       </Section>
 
       <Section>

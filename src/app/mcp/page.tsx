@@ -183,13 +183,14 @@ export default function McpPage() {
                 </Link>
                 : live fares and room rates inside Claude, Cursor, ChatGPT or any MCP client.
               </p>
-              <div className="mt-7 flex flex-wrap gap-3">
-                <Cta href={rapidApiPricingUrl('flights', 'mcp')} external variant="primary">
+              <div className="mt-7 flex flex-wrap items-center gap-3">
+                <AddToClientButtons server="flights" clients={['claude']} claudeLabel="Add to Claude" claudeHint={false} />
+                <Cta href={rapidApiPricingUrl('flights', 'mcp')} external variant="ghost">
                   Flights key →
                 </Cta>
-                <Cta href="/ai-agents" variant="ghost">
+                <Link href="/ai-agents" className="text-sm text-signal-400 underline underline-offset-4 hover:text-signal-500">
                   Agent use cases
-                </Cta>
+                </Link>
               </div>
               <div className="mt-4 flex items-center gap-2 font-mono text-[11px]">
                 <svg className="w-3.5 h-3.5 text-signal-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
@@ -483,7 +484,7 @@ export default function McpPage() {
       </Section>
 
       <Section>
-        <FaqSection items={faq} />
+        <FaqSection collapsible items={faq} />
       </Section>
 
       {/* ============================== RELATED ============================== */}

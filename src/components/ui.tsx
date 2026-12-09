@@ -163,7 +163,16 @@ export function Breadcrumbs({ trail }: { trail: { href: string; label: string }[
 export type Faq = { q: string; a: string | ReactNode };
 
 /** Renders the FAQ as real HTML *and* emits FAQPage JSON-LD from the same array. */
-export function FaqSection({ items, heading = 'Questions, answered plainly' }: { items: Faq[]; heading?: string }) {
+export function FaqSection({
+  items,
+  heading = 'Questions, answered plainly',
+  collapsible = false,
+}: {
+  items: Faq[];
+  heading?: string;
+  /** product pages (declutter 2026-12-09): each answer folds under its question; the text stays in the HTML. */
+  collapsible?: boolean;
+}) {
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'FAQPage',
@@ -178,14 +187,30 @@ export function FaqSection({ items, heading = 'Questions, answered plainly' }: {
   return (
     <>
       <SectionHead title={heading} />
-      <dl className="mt-8 max-w-3xl">
-        {items.map((item) => (
-          <div key={item.q} className="border-t rule py-6">
-            <dt className="text-[16px] font-semibold text-ink-100">{item.q}</dt>
-            <dd className="mt-2 text-[15px] text-ink-400 leading-relaxed">{item.a}</dd>
-          </div>
-        ))}
-      </dl>
+      {collapsible ? (
+        <div className="mt-8 max-w-3xl border-b rule">
+          {items.map((item) => (
+            <details key={item.q} className="group border-t rule">
+              <summary className="flex cursor-pointer list-none items-start justify-between gap-4 py-5 [&::-webkit-details-marker]:hidden">
+                <h3 className="text-[16px] font-semibold text-ink-100 group-hover:text-signal-400">{item.q}</h3>
+                <span aria-hidden="true" className="mt-0.5 shrink-0 font-mono text-[18px] leading-none text-signal-400 transition-transform group-open:rotate-45">
+                  +
+                </span>
+              </summary>
+              <div className="pb-6 -mt-1 text-[15px] text-ink-400 leading-relaxed">{item.a}</div>
+            </details>
+          ))}
+        </div>
+      ) : (
+        <dl className="mt-8 max-w-3xl">
+          {items.map((item) => (
+            <div key={item.q} className="border-t rule py-6">
+              <dt className="text-[16px] font-semibold text-ink-100">{item.q}</dt>
+              <dd className="mt-2 text-[15px] text-ink-400 leading-relaxed">{item.a}</dd>
+            </div>
+          ))}
+        </dl>
+      )}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
     </>
   );

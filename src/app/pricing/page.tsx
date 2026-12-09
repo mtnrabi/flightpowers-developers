@@ -372,6 +372,7 @@ export default function PricingPage() {
             <PricingTable api="hotels" plans={HOTEL_PLANS} medium="pricing" />
           </div>
           <div id="airbnb" className="scroll-mt-24">
+            <Details summary="Airbnb Live API" hint="plans, overage and what one search is">
             <div className="flex flex-wrap items-baseline justify-between gap-3 mb-4">
               <h3 className="text-2xl font-semibold">Airbnb Live API</h3>
               <a href={rapidApiPricingUrl('airbnb', 'pricing')} rel="noopener" className="text-sm text-signal-400 underline underline-offset-4">
@@ -387,8 +388,10 @@ export default function PricingPage() {
                 Airbnb API reference
               </Link>
             </p>
+            </Details>
           </div>
           <div id="google-hotels" className="scroll-mt-24">
+            <Details summary="Google Hotels Live API" hint="plans, overage and what one request covers">
             <div className="flex flex-wrap items-baseline justify-between gap-3 mb-4">
               <h3 className="text-2xl font-semibold">Google Hotels Live API</h3>
               <a href={rapidApiPricingUrl('googleHotels', 'pricing')} rel="noopener" className="text-sm text-signal-400 underline underline-offset-4">
@@ -403,6 +406,7 @@ export default function PricingPage() {
                 Google Hotels API reference
               </Link>
             </p>
+            </Details>
           </div>
         </div>
         <div className="mt-8 max-w-4xl rounded-xl border rule bg-ink-900/40 px-5 py-3.5">
@@ -676,7 +680,7 @@ export default function PricingPage() {
             </>
           }
         />
-        <ol className="mt-10 max-w-3xl space-y-4">
+        <ol className="mt-8 max-w-3xl space-y-3">
           {[
             ['Open the pricing tab', 'The buttons on this site land you there directly.'],
             ['Create a RapidAPI account (or log in)', 'The wall. Standard signup; RapidAPI runs accounts and billing.'],
@@ -685,12 +689,11 @@ export default function PricingPage() {
             ['Copy a code snippet', 'The Code Snippets tab emits your language with the key in place.'],
             ['Verify the key below', 'Confirm it authenticates against the live API, the step RapidAPI leaves out.'],
           ].map(([title, body], i) => (
-            <li key={title} className="flex gap-4 rounded-2xl border rule bg-ink-900/50 p-5">
-              <span className="font-mono text-[15px] text-signal-500 tabular-nums">{i + 1}</span>
-              <div>
-                <p className="text-[15.5px] font-semibold text-ink-100">{title}</p>
-                <p className="mt-1 text-[14px] text-ink-400 leading-relaxed">{body}</p>
-              </div>
+            <li key={title} className="flex gap-3">
+              <span className="font-mono text-[14px] text-signal-500 tabular-nums">{i + 1}</span>
+              <p className="text-[14.5px] text-ink-400 leading-relaxed">
+                <span className="font-semibold text-ink-100">{title}.</span> {body}
+              </p>
             </li>
           ))}
         </ol>
@@ -746,7 +749,7 @@ export default function PricingPage() {
       </Section>
 
       <Section>
-        <FaqSection items={faq} />
+        <FaqSection collapsible items={faq} />
       </Section>
 
       <Section bordered={false} className="!pt-4">

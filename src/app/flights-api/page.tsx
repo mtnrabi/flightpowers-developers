@@ -616,7 +616,7 @@ export default function FlightsApiHubPage() {
       </Section>
 
       <Section>
-        <FaqSection items={faq} />
+        <FaqSection collapsible items={faq} />
       </Section>
 
       <Section>
