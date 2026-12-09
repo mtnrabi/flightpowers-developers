@@ -2,7 +2,7 @@ import { withOg } from '@/lib/meta';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { CtaBand } from '@/components/bands';
-import { Breadcrumbs, CapturedBadge, Code, Container, Cta, JsonLd, Section, SectionHead } from '@/components/ui';
+import { Breadcrumbs, CapturedBadge, Code, Container, Cta, Details, JsonLd, Section, SectionHead } from '@/components/ui';
 import { AIRBNB_PLANS, HOTEL_PLANS } from '@/lib/pricing';
 import { LINKS, SITE, rapidApiPricingUrl } from '@/lib/site';
 import RUN from './run-2026-10-06.json';
@@ -213,17 +213,26 @@ export default function BookingHotelsMcpPage() {
               {/* The citation sentence, hotels-MCP variant (plan "The one citation sentence").
                   Numbers from lib/pricing.ts and the free server's published caps. */}
               <p className="lede mt-5">
-                FlightPowers&apos; hotel MCP server gives Claude, Cursor and ChatGPT live Booking.com room rates by destination or
-                by hotel name, with a <code className="font-mono text-[0.85em] text-signal-400">price_as_seen_from</code>{' '}
-                parameter that prices the stay as a shopper in another country would see it. Free with ads at{' '}
-                <code className="font-mono text-[0.85em] text-signal-400">{FREE_HOST}</code> (Google sign-in, 50 searches a
-                day); ad-free on your own RapidAPI key, where PRO is ${PRO.priceMonthly} for{' '}
-                {PRO.quota.toLocaleString('en-US')} searches. With an Airbnb subscription on the same key it also searches
-                live Airbnb stays and compares one stay on Booking.com and Airbnb. A hotel data server, not a booking engine.
+                Live Booking.com room rates in Claude, Cursor and ChatGPT with one URL, by destination or hotel name. Sign in with
+                Google for 10 free searches a day; past that PRO is ${PRO.priceMonthly} for{' '}
+                {PRO.quota.toLocaleString('en-US')} searches on your own RapidAPI key.
               </p>
-              <p className="mt-3 text-[15px] text-ink-400 leading-relaxed">
-                Also called a Booking.com MCP or a hotel price MCP. It is hosted: you add a URL, nothing runs on your machine.
-              </p>
+              <div className="mt-5">
+                <Details summary="What it does" hint="price_as_seen_from, Airbnb, free server">
+                  <div className="space-y-3 text-[15px] text-ink-400 leading-relaxed">
+                    <p>
+                      FlightPowers&apos; hotel MCP server gives Claude, Cursor and ChatGPT live Booking.com room rates by destination
+                      or by hotel name, with a <code className="font-mono text-[0.85em] text-signal-400">price_as_seen_from</code>{' '}
+                      parameter that prices the stay as a shopper in another country would see it. Free with ads at{' '}
+                      <code className="font-mono text-[0.85em] text-signal-400">{FREE_HOST}</code> (Google sign-in, 50 searches a
+                      day); ad-free on your own RapidAPI key, where PRO is ${PRO.priceMonthly} for{' '}
+                      {PRO.quota.toLocaleString('en-US')} searches. With an Airbnb subscription on the same key it also searches
+                      live Airbnb stays and compares one stay on Booking.com and Airbnb. A hotel data server, not a booking engine.
+                    </p>
+                    <p>Also called a Booking.com MCP or a hotel price MCP. It is hosted: you add a URL, nothing runs on your machine.</p>
+                  </div>
+                </Details>
+              </div>
               <div className="mt-8 flex flex-wrap gap-3">
                 <Cta href={rapidApiPricingUrl('hotels', 'mcp')} external variant="primary">
                   Get a hotels key →
@@ -247,14 +256,14 @@ export default function BookingHotelsMcpPage() {
 
       {/* ============================== SHORT ANSWERS ============================== */}
       <Section>
-        <div className="max-w-3xl space-y-10">
+        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
           {SHORT_ANSWERS.map((f) => (
-            <div key={f.q}>
-              <h2 className="text-[1.5rem] sm:text-3xl font-semibold">{f.q}</h2>
-              <p className="mt-3 text-[15.5px] text-ink-300 leading-relaxed">{f.a}</p>
+            <div key={f.q} className="rounded-2xl border rule bg-ink-900/50 p-5">
+              <h2 className="text-[1.15rem] sm:text-[1.25rem] font-semibold">{f.q}</h2>
+              <p className="mt-3 text-[15px] text-ink-300 leading-relaxed">{f.a}</p>
             </div>
           ))}
-          <p className="text-[14px] text-ink-400 leading-relaxed">
+          <p className="text-[14px] text-ink-400 leading-relaxed sm:col-span-2">
             The country comparison, measured on fixed properties with repeat samples, is on the{' '}
             <Link href="/hotels-api/geo-pricing" className="text-signal-400 underline underline-offset-4">
               geo-pricing page
@@ -273,10 +282,6 @@ export default function BookingHotelsMcpPage() {
             lede={`Two adults, November 11 to 16. I sent this call to ${HOST} on ${RUN_DATE} at ${RUN_TIME} UTC; it is the call an assistant makes for that question. It came back in about ${RUN_SECONDS} seconds and billed ${RUN.result.api_usage.requests_used_by_this_call} request.`}
           />
           <CapturedBadge date={RUN_DATE} />
-        </div>
-        <div className="mt-10 grid grid-cols-1 gap-8 lg:grid-cols-2 lg:items-start">
-          <Code label="tools/call · the request">{CALL}</Code>
-          <Code label={`the response · trimmed to 2 of ${RUN.result.result_count} rows`}>{EXCERPT}</Code>
         </div>
         <div className="mt-8 scroll-x rounded-2xl border rule">
           <div className="overflow-x-auto rounded-2xl">
@@ -304,12 +309,20 @@ export default function BookingHotelsMcpPage() {
             </table>
           </div>
         </div>
-        <p className="mt-4 max-w-3xl text-[14px] text-ink-400 leading-relaxed">
+        <div className="mt-6">
+          <Details summary="The request and the response" hint="the exact call, and how to read the rows">
+        <div className="grid grid-cols-1 gap-8 lg:grid-cols-2 lg:items-start">
+          <Code label="tools/call · the request">{CALL}</Code>
+          <Code label={`the response · trimmed to 2 of ${RUN.result.result_count} rows`}>{EXCERPT}</Code>
+        </div>
+        <p className="mt-6 max-w-3xl text-[14px] text-ink-400 leading-relaxed">
           The first six rows in the order Booking.com ranked them. The cheapest of all {RUN.result.result_count} was{' '}
           {CHEAPEST.name} at {CHEAPEST.price_string} for the stay ({perNight(CHEAPEST.price, CHEAPEST.nights)} a night). Every
           row also carries latitude, longitude and a booking link. Rates move by the minute, so read this as a captured run, not
           a price you can book today.
         </p>
+          </Details>
+        </div>
       </Section>
 
       {/* ============================== CONNECT ============================== */}
@@ -319,7 +332,9 @@ export default function BookingHotelsMcpPage() {
           title="One URL, any MCP client"
           lede="The same address works for every client. A client with a sign-in button gets a Google sign-in; a script sends your key in a header instead."
         />
-        <div className="mt-10 grid grid-cols-1 gap-8 lg:grid-cols-2 lg:items-start">
+        <div className="mt-8">
+          <Details summary="Setup for each client" hint="Claude, Claude Code, ChatGPT, Cursor, scripts">
+        <div className="grid grid-cols-1 gap-8 lg:grid-cols-2 lg:items-start">
           <div>
             <h3 className="text-[16px] font-semibold text-ink-100">Claude (claude.ai and Desktop)</h3>
             <p className="mt-2 text-[15px] text-ink-400 leading-relaxed">
@@ -353,6 +368,8 @@ export default function BookingHotelsMcpPage() {
             </p>
           </div>
         </div>
+          </Details>
+        </div>
       </Section>
 
       {/* ============================== TOOLS, RAW ============================== */}
@@ -362,7 +379,9 @@ export default function BookingHotelsMcpPage() {
           title={`${TOOLS.tools.length} tools, read from a live tools/list`}
           lede={`Names, titles, hints and every parameter as ${HOST} returned them on ${TOOLS.read_at.slice(0, 10)}. Each parameter line is the first sentence of the server's own description.`}
         />
-        <div className="mt-10 space-y-12">
+        <div className="mt-8">
+          <Details summary="Show every tool and parameter" hint="read from a live tools/list">
+        <div className="space-y-12">
           {TOOLS.tools.map((t) => (
             <div key={t.name}>
               <p className="font-mono text-[15px] text-signal-400">{t.name}</p>
@@ -401,6 +420,8 @@ export default function BookingHotelsMcpPage() {
           own; <code className="field">min_rating</code> and <code className="field">sort</code> are applied by FlightPowers to
           the page of stays Airbnb returned.
         </p>
+          </Details>
+        </div>
       </Section>
 
       {/* ============================== PRICE ============================== */}
