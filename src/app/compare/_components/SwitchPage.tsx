@@ -98,7 +98,7 @@ export function SwitchPage(p: SwitchPageProps) {
           ))}
         </ul>
         <div className="mt-7 flex flex-wrap items-center gap-3">
-          <TrackedLink href={heroHref} target={`${heroUrl.host}${heroUrl.pathname}`} medium="switch-hero" className="btn btn-primary">
+          <TrackedLink href={heroHref} target={`${heroUrl.host}${heroUrl.pathname}`} medium="switch-hero" className="btn btn-accent">
             Get PRO, ${PRO.priceMonthly} a month →
           </TrackedLink>
           <Link href="/#demo" className="btn btn-ghost">
