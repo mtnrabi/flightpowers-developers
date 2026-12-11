@@ -117,6 +117,9 @@ ${DIFFERENTIATORS.map((d) => `- ${d.title}: ${d.short}`).join('\n')}
 
 ## Comparisons
 
+- [Switching from Amadeus Self-Service](${u('/compare/amadeus-self-service-alternative')}): Self-Service closed on July 17, 2026; a flight price API you can sign up for today, with Flight Offers Search rewritten as one call
+- [Switching from Duffel, prices only](${u('/compare/duffel-alternative')}): for apps that show fares but rarely book; no orders or search-to-book ratio, an offer request rewritten as one call
+- [Switching from SerpApi for Google Flights](${u('/compare/serpapi-alternative')}): same fares and price range, the return leg in the same request, PRO at about a sixth of SerpApi's price per search
 - [FlightPowers vs SerpApi](${u('/compare/serpapi')}): platform vs specialist, prices side by side
 - [FlightPowers vs Duffel](${u('/compare/duffel')}): booking rails vs price data
 - [FlightPowers vs Amadeus](${u('/compare/amadeus')}): GDS data vs live Google Flights results
