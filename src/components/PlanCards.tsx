@@ -42,7 +42,7 @@ export function PlanCards({ api, label, plans }: { api: RapidApiListing; label: 
                   medium="pricing-top"
                   className="btn btn-primary w-full"
                 >
-                  {free ? 'Start free →' : `Get ${plan.name} →`}
+                  {free ? 'Start free' : `Get ${plan.name}`}
                 </TrackedLink>
                 <p className="mt-2 text-center text-[12px] text-ink-500">
                   {free ? 'Subscribe on RapidAPI, no card' : 'Subscribe on RapidAPI'}
