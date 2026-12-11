@@ -380,6 +380,20 @@ export default function HomePage() {
             </Link>
           </p>
         </div>
+        <p className="mt-4 text-[13.5px] text-ink-500">
+          Switching from another API?{' '}
+          <Link href="/compare/amadeus-self-service-alternative" className="text-ink-300 underline underline-offset-4 hover:text-signal-400">
+            Amadeus Self-Service
+          </Link>
+          {' · '}
+          <Link href="/compare/duffel-alternative" className="text-ink-300 underline underline-offset-4 hover:text-signal-400">
+            Duffel
+          </Link>
+          {' · '}
+          <Link href="/compare/serpapi-alternative" className="text-ink-300 underline underline-offset-4 hover:text-signal-400">
+            SerpApi
+          </Link>
+        </p>
       </Section>
 
       {/* ============================== FAQ ============================== */}

@@ -40,18 +40,39 @@ export function PlanCards({ api, label, plans }: { api: RapidApiListing; label: 
                   href={href}
                   target={`${u.host}${u.pathname}`}
                   medium="pricing-top"
-                  className={`btn w-full ${plan.recommended || plan.name === 'PRO' ? 'btn-primary' : 'btn-ghost'}`}
+                  className="btn btn-primary w-full"
                 >
-                  {free ? 'Start free' : `Get ${plan.name}`}
+                  {free ? 'Start free →' : `Get ${plan.name} →`}
                 </TrackedLink>
+                <p className="mt-2 text-center text-[12px] text-ink-500">
+                  {free ? 'Subscribe on RapidAPI, no card' : 'Subscribe on RapidAPI'}
+                </p>
               </div>
             </li>
           );
         })}
       </ul>
-      {/* Declutter v3 (2026-12-09): the two fine-print paragraphs became one line. */}
+      {/* p100-seo (2026-12-11): one button per plan, and what happens after the click, in three steps. */}
+      <ol className="mt-5 grid grid-cols-1 gap-3 sm:grid-cols-3">
+        {[
+          ['Click a plan', 'Its RapidAPI pricing page opens.'],
+          ['Log in and press Subscribe', 'Free plan: no card. Paid plans: RapidAPI takes the payment, we never see your card.'],
+          ['Copy your key', 'It is on the Endpoints tab (X-RapidAPI-Key). Send it as x-api-key, or press Test Endpoint.'],
+        ].map(([title, body], i) => (
+          <li key={title} className="flex gap-3 rounded-xl border rule bg-ink-900/40 px-4 py-3">
+            <span className="font-mono text-[14px] text-signal-500 tabular-nums">{i + 1}</span>
+            <p className="text-[13.5px] leading-relaxed text-ink-400">
+              <span className="font-semibold text-ink-100">{title}.</span> {body}
+            </p>
+          </li>
+        ))}
+      </ol>
       <p className="mt-3 text-[13px] text-ink-500 leading-relaxed">
-        Opens the plans on RapidAPI; your key is on the Endpoints tab. RapidAPI takes the payment, we never see your card.
+        Already subscribed?{' '}
+        <a href="#key-check" className="text-ink-300 underline underline-offset-4 hover:text-signal-400">
+          Check that your key works
+        </a>
+        .
         {api === 'flights' ? (
           <>
             {' '}

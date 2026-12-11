@@ -458,7 +458,7 @@ export default function PricingPage() {
             </>
           }
         />
-        <div className="mt-8 max-w-3xl">
+        <div id="key-check" className="mt-8 max-w-3xl scroll-mt-24">
           <KeyVerifyBox />
         </div>
         <Details className="mt-4 max-w-3xl" summary="The six steps" hint="Two of them are RapidAPI's walls, not ours">

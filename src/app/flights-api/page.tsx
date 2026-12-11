@@ -612,7 +612,19 @@ export default function FlightsApiHubPage() {
           <Link href="/guides/amadeus-self-service-alternatives" className="text-signal-400 underline underline-offset-4 hover:text-signal-500">
             Amadeus Self-Service alternatives
           </Link>
-          . Writing Python? The requests version is{' '}
+          , and the call rewritten is on{' '}
+          <Link href="/compare/amadeus-self-service-alternative" className="text-signal-400 underline underline-offset-4 hover:text-signal-500">
+            switching from Amadeus Self-Service
+          </Link>
+          . Switching from{' '}
+          <Link href="/compare/duffel-alternative" className="text-signal-400 underline underline-offset-4 hover:text-signal-500">
+            Duffel
+          </Link>{' '}
+          or{' '}
+          <Link href="/compare/serpapi-alternative" className="text-signal-400 underline underline-offset-4 hover:text-signal-500">
+            SerpApi
+          </Link>
+          ? Their call next to ours is on each page. Writing Python? The requests version is{' '}
           <Link href="/guides/google-flights-prices-python" className="text-signal-400 underline underline-offset-4 hover:text-signal-500">
             How to get Google Flights prices with Python
           </Link>

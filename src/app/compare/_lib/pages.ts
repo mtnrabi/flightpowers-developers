@@ -18,6 +18,13 @@ export type ComparePage = {
 
 export const COMPARE_PAGES: ComparePage[] = [
   {
+    href: '/compare/serpapi-alternative',
+    title: 'Switching from SerpApi (Google Flights)',
+    sub: 'The short switch page: same fares and price range, the return leg in the same request, their call next to ours.',
+    read: '2026-12-11',
+    group: 'google-flights',
+  },
+  {
     href: '/guides/serpapi-google-flights-alternative',
     title: 'SerpApi alternative for Google Flights',
     sub: 'The move-a-workload guide: what changes in your code, one round trip instead of two calls, and when to stay on SerpApi.',
@@ -81,11 +88,25 @@ export const COMPARE_PAGES: ComparePage[] = [
     group: 'gated',
   },
   {
+    href: '/compare/amadeus-self-service-alternative',
+    title: 'Switching from Amadeus Self-Service',
+    sub: 'Self-Service closed on July 17, 2026. A flight price API you can sign up for today, and the Flight Offers Search call rewritten.',
+    read: '2026-12-11',
+    group: 'gated',
+  },
+  {
     href: '/compare/amadeus',
     title: 'vs Amadeus Self-Service',
     sub: 'Self-Service closed on July 17, 2026; the sandbox host has no DNS record. What we replace, the parameter mapping, and what we do not replace.',
     read: '2026-10-06',
     group: 'gated',
+  },
+  {
+    href: '/compare/duffel-alternative',
+    title: 'Switching from Duffel (prices only)',
+    sub: 'For apps that show fares but rarely book: no orders, no search-to-book ratio, and an offer request rewritten as one call.',
+    read: '2026-12-11',
+    group: 'booking',
   },
   {
     href: '/compare/duffel',
