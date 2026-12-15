@@ -6,24 +6,6 @@
  "trip": "one-way, 1 adult, economy",
  "points": [
   {
-   "date": "2026-12-09",
-   "status": "ok",
-   "fare": {
-    "price": 437,
-    "price_text": "$437",
-    "airline": "Aegean",
-    "stops": 1,
-    "duration": "18 hr 50 min",
-    "departure_description": "7:10 PM on Wed, Dec 9",
-    "verdict": "high",
-    "band_low": 195,
-    "band_high": 435,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjYtMTItMDkiHwoDVExWEgoyMDI2LTEyLTA5GgNBVEgqAkEzMgM5MjciHwoDQVRIEgoyMDI2LTEyLTEwGgNEWEIqAkEzMgM5NThqBRIDVExWcgUSA0RYQkIBAUgBmAEC&curr=usd"
-   },
-   "fetched_at": "2026-11-24T21:25:55.553Z",
-   "source": "rest"
-  },
-  {
    "date": "2026-12-16",
    "status": "ok",
    "fare": {
@@ -67,14 +49,14 @@
     "price_text": "$444",
     "airline": "flydubai | Emirates",
     "stops": 0,
-    "duration": "3 hr 50 min",
-    "departure_description": "12:55 PM on Wed, Dec 30",
+    "duration": "3 hr 45 min",
+    "departure_description": "6:10 PM on Wed, Dec 30",
     "verdict": "typical",
-    "band_low": 200,
+    "band_low": 220,
     "band_high": 445,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjwSCjIwMjYtMTItMzAiIAoDVExWEgoyMDI2LTEyLTMwGgNEWEIqAkZaMgQxMjEyagUSA1RMVnIFEgNEWEJCAQFIAZgBAg&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjwSCjIwMjYtMTItMzAiIAoDVExWEgoyMDI2LTEyLTMwGgNEWEIqAkZaMgQxMTI2agUSA1RMVnIFEgNEWEJCAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-12-01T21:26:43.109Z",
+   "fetched_at": "2026-12-15T21:30:17.808Z",
    "source": "rest"
   },
   {
@@ -99,18 +81,18 @@
    "date": "2027-01-13",
    "status": "ok",
    "fare": {
-    "price": 229,
-    "price_text": "$229",
-    "airline": "El Al",
+    "price": 448,
+    "price_text": "$448",
+    "airline": "flydubai | Emirates",
     "stops": 0,
-    "duration": "3 hr 15 min",
-    "departure_description": "2:00 PM on Wed, Jan 13",
-    "verdict": "typical",
+    "duration": "3 hr 50 min",
+    "departure_description": "10:25 PM on Wed, Jan 13",
+    "verdict": "high",
     "band_low": 150,
-    "band_high": 265,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDEtMTMiHwoDVExWEgoyMDI3LTAxLTEzGgNEWEIqAkxZMgM5NzNqBRIDVExWcgUSA0RYQkIBAUgBmAEC&curr=usd"
+    "band_high": 370,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjwSCjIwMjctMDEtMTMiIAoDVExWEgoyMDI3LTAxLTEzGgNEWEIqAkZaMgQxMDE2agUSA1RMVnIFEgNEWEJCAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-12-01T21:26:43.109Z",
+   "fetched_at": "2026-12-15T21:30:17.808Z",
    "source": "rest"
   },
   {
@@ -135,18 +117,18 @@
    "date": "2027-01-27",
    "status": "ok",
    "fare": {
-    "price": 170,
-    "price_text": "$170",
-    "airline": "Israir Airlines",
-    "stops": 0,
-    "duration": "3 hr 25 min",
-    "departure_description": "10:15 AM on Wed, Jan 27",
-    "verdict": "typical",
+    "price": 371,
+    "price_text": "$371",
+    "airline": "Aegean",
+    "stops": 1,
+    "duration": "8 hr 40 min",
+    "departure_description": "5:20 AM on Wed, Jan 27",
+    "verdict": "high",
     "band_low": 150,
-    "band_high": 265,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDEtMjciHwoDVExWEgoyMDI3LTAxLTI3GgNEWEIqAjZIMgM2NjNqBRIDVExWcgUSA0RYQkIBAUgBmAEC&curr=usd"
+    "band_high": 370,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDEtMjciHwoDVExWEgoyMDI3LTAxLTI3GgNBVEgqAkEzMgM5MjkiHwoDQVRIEgoyMDI3LTAxLTI3GgNEWEIqAkEzMgM5NThqBRIDVExWcgUSA0RYQkIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-01T21:26:43.109Z",
+   "fetched_at": "2026-12-15T21:30:17.808Z",
    "source": "rest"
   },
   {
@@ -171,18 +153,18 @@
    "date": "2027-02-10",
    "status": "ok",
    "fare": {
-    "price": 194,
-    "price_text": "$194",
-    "airline": "El Al",
+    "price": 193,
+    "price_text": "$193",
+    "airline": "Israir Airlines",
     "stops": 0,
-    "duration": "3 hr 15 min",
-    "departure_description": "2:00 PM on Wed, Feb 10",
+    "duration": "3 hr 25 min",
+    "departure_description": "7:20 AM on Wed, Feb 10",
     "verdict": "typical",
     "band_low": 150,
     "band_high": 235,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDItMTAiHwoDVExWEgoyMDI3LTAyLTEwGgNEWEIqAkxZMgM5NzNqBRIDVExWcgUSA0RYQkIBAUgBmAEC&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDItMTAiHwoDVExWEgoyMDI3LTAyLTEwGgNEWEIqAjZIMgM2NjFqBRIDVExWcgUSA0RYQkIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-01T21:26:43.109Z",
+   "fetched_at": "2026-12-15T21:30:17.808Z",
    "source": "rest"
   },
   {
@@ -207,18 +189,18 @@
    "date": "2027-02-24",
    "status": "ok",
    "fare": {
-    "price": 171,
-    "price_text": "$171",
+    "price": 170,
+    "price_text": "$170",
     "airline": "Israir Airlines",
     "stops": 0,
     "duration": "3 hr 25 min",
-    "departure_description": "7:20 AM on Wed, Feb 24",
+    "departure_description": "10:15 AM on Wed, Feb 24",
     "verdict": "typical",
     "band_low": 150,
     "band_high": 235,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDItMjQiHwoDVExWEgoyMDI3LTAyLTI0GgNEWEIqAjZIMgM2NjFqBRIDVExWcgUSA0RYQkIBAUgBmAEC&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDItMjQiHwoDVExWEgoyMDI3LTAyLTI0GgNEWEIqAjZIMgM2NjNqBRIDVExWcgUSA0RYQkIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-01T21:26:43.109Z",
+   "fetched_at": "2026-12-15T21:30:17.808Z",
    "source": "rest"
   },
   {
@@ -243,18 +225,18 @@
    "date": "2027-03-10",
    "status": "ok",
    "fare": {
-    "price": 204,
-    "price_text": "$204",
-    "airline": "Israir Airlines",
+    "price": 229,
+    "price_text": "$229",
+    "airline": "El Al",
     "stops": 0,
-    "duration": "3 hr 25 min",
-    "departure_description": "10:15 AM on Wed, Mar 10",
+    "duration": "3 hr 15 min",
+    "departure_description": "2:00 PM on Wed, Mar 10",
     "verdict": "typical",
     "band_low": 155,
     "band_high": 435,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDMtMTAiHwoDVExWEgoyMDI3LTAzLTEwGgNEWEIqAjZIMgM2NjNqBRIDVExWcgUSA0RYQkIBAUgBmAEC&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDMtMTAiHwoDVExWEgoyMDI3LTAzLTEwGgNEWEIqAkxZMgM5NzNqBRIDVExWcgUSA0RYQkIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-01T21:26:43.109Z",
+   "fetched_at": "2026-12-15T21:30:17.808Z",
    "source": "rest"
   },
   {
@@ -290,7 +272,7 @@
     "band_high": 435,
     "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDMtMjQiHwoDVExWEgoyMDI3LTAzLTI0GgNEWEIqAkxZMgM5NzNqBRIDVExWcgUSA0RYQkIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-01T21:26:43.109Z",
+   "fetched_at": "2026-12-15T21:30:17.808Z",
    "source": "rest"
   },
   {
@@ -313,20 +295,9 @@
   },
   {
    "date": "2027-04-07",
-   "status": "ok",
-   "fare": {
-    "price": 229,
-    "price_text": "$229",
-    "airline": "El Al",
-    "stops": 0,
-    "duration": "4 hr 5 min",
-    "departure_description": "6:05 AM on Wed, Apr 7",
-    "verdict": "typical",
-    "band_low": 205,
-    "band_high": 560,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDQtMDciHwoDVExWEgoyMDI3LTA0LTA3GgNEWEIqAkxZMgM5NzFqBRIDVExWcgUSA0RYQkIBAUgBmAEC&curr=usd"
-   },
-   "fetched_at": "2026-12-01T21:26:37.925Z",
+   "status": "failed",
+   "reason": "http 502",
+   "fetched_at": "2026-12-15T21:30:17.808Z",
    "source": "rest"
   },
   {
@@ -351,8 +322,8 @@
    "date": "2027-04-21",
    "status": "ok",
    "fare": {
-    "price": 487,
-    "price_text": "$487",
+    "price": 520,
+    "price_text": "$520",
     "airline": "Cyprus Airways",
     "stops": 1,
     "duration": "20 hr 10 min",
@@ -362,7 +333,7 @@
     "band_high": 560,
     "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDQtMjEiHwoDVExWEgoyMDI3LTA0LTIxGgNMQ0EqAkNZMgMxMTEiHwoDTENBEgoyMDI3LTA0LTIyGgNEWEIqAkNZMgMxMDZqBRIDVExWcgUSA0RYQkIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-01T21:26:37.925Z",
+   "fetched_at": "2026-12-15T21:29:29.928Z",
    "source": "rest"
   },
   {
@@ -387,18 +358,18 @@
    "date": "2027-05-05",
    "status": "ok",
    "fare": {
-    "price": 187,
-    "price_text": "$187",
-    "airline": "El Al",
+    "price": 198,
+    "price_text": "$198",
+    "airline": "LY",
     "stops": 0,
     "duration": "4 hr 5 min",
-    "departure_description": "6:05 AM on Wed, May 5",
-    "verdict": "low",
-    "band_low": 235,
-    "band_high": 485,
+    "departure_description": "6:05 AM",
+    "verdict": null,
+    "band_low": null,
+    "band_high": null,
     "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDUtMDUiHwoDVExWEgoyMDI3LTA1LTA1GgNEWEIqAkxZMgM5NzFqBRIDVExWcgUSA0RYQkIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-01T21:26:37.925Z",
+   "fetched_at": "2026-12-15T21:29:29.928Z",
    "source": "rest"
   },
   {
@@ -417,6 +388,24 @@
     "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDUtMTIiHwoDVExWEgoyMDI3LTA1LTEyGgNEWEIqAkxZMgM5NzFqBRIDVExWcgUSA0RYQkIBAUgBmAEC&curr=usd"
    },
    "fetched_at": "2026-12-08T21:28:07.589Z",
+   "source": "rest"
+  },
+  {
+   "date": "2027-05-19",
+   "status": "ok",
+   "fare": {
+    "price": 198,
+    "price_text": "$198",
+    "airline": "El Al",
+    "stops": 0,
+    "duration": "4 hr 5 min",
+    "departure_description": "6:05 AM on Wed, May 19",
+    "verdict": "low",
+    "band_low": 235,
+    "band_high": 485,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDUtMTkiHwoDVExWEgoyMDI3LTA1LTE5GgNEWEIqAkxZMgM5NzFqBRIDVExWcgUSA0RYQkIBAUgBmAEC&curr=usd"
+   },
+   "fetched_at": "2026-12-15T21:29:29.928Z",
    "source": "rest"
   }
  ]

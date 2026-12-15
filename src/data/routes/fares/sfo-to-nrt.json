@@ -6,24 +6,6 @@
  "trip": "one-way, 1 adult, economy",
  "points": [
   {
-   "date": "2026-12-09",
-   "status": "ok",
-   "fare": {
-    "price": 634,
-    "price_text": "$634",
-    "airline": "ZIPAIR Tokyo",
-    "stops": 0,
-    "duration": "11 hr 20 min",
-    "departure_description": "3:35 PM on Wed, Dec 9",
-    "verdict": "typical",
-    "band_low": 380,
-    "band_high": 1400,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjoSCjIwMjYtMTItMDkiHgoDU0ZPEgoyMDI2LTEyLTA5GgNOUlQqAlpHMgIyNWoFEgNTRk9yBRIDTlJUQgEBSAGYAQI&curr=usd"
-   },
-   "fetched_at": "2026-11-24T21:24:19.590Z",
-   "source": "rest"
-  },
-  {
    "date": "2026-12-16",
    "status": "ok",
    "fare": {
@@ -63,18 +45,18 @@
    "date": "2026-12-30",
    "status": "ok",
    "fare": {
-    "price": 359,
-    "price_text": "$359",
-    "airline": "ZIPAIR Tokyo",
-    "stops": 0,
-    "duration": "11 hr 20 min",
-    "departure_description": "3:35 PM on Wed, Dec 30",
-    "verdict": "low",
-    "band_low": 380,
-    "band_high": 1400,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjoSCjIwMjYtMTItMzAiHgoDU0ZPEgoyMDI2LTEyLTMwGgNOUlQqAlpHMgIyNWoFEgNTRk9yBRIDTlJUQgEBSAGYAQI&curr=usd"
+    "price": 607,
+    "price_text": "$607",
+    "airline": "Air Premia",
+    "stops": 1,
+    "duration": "27 hr",
+    "departure_description": "3:20 PM on Wed, Dec 30",
+    "verdict": null,
+    "band_low": null,
+    "band_high": null,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjYtMTItMzAiHwoDU0ZPEgoyMDI2LTEyLTMwGgNJQ04qAllQMgMxMTIiHwoDSUNOEgoyMDI3LTAxLTAxGgNOUlQqAllQMgM3MzFqBRIDU0ZPcgUSA05SVEIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-01T21:24:15.815Z",
+   "fetched_at": "2026-12-15T21:26:00.409Z",
    "source": "rest"
   },
   {
@@ -99,8 +81,8 @@
    "date": "2027-01-13",
    "status": "ok",
    "fare": {
-    "price": 359,
-    "price_text": "$359",
+    "price": 409,
+    "price_text": "$409",
     "airline": "ZIPAIR Tokyo",
     "stops": 0,
     "duration": "11 hr 10 min",
@@ -110,7 +92,7 @@
     "band_high": 540,
     "buy_link": "https://www.google.com/travel/flights?tfs=GjoSCjIwMjctMDEtMTMiHgoDU0ZPEgoyMDI3LTAxLTEzGgNOUlQqAlpHMgIyNWoFEgNTRk9yBRIDTlJUQgEBSAGYAQI&curr=usd"
    },
-   "fetched_at": "2026-12-01T21:24:15.815Z",
+   "fetched_at": "2026-12-15T21:26:00.409Z",
    "source": "rest"
   },
   {
@@ -146,7 +128,7 @@
     "band_high": 540,
     "buy_link": "https://www.google.com/travel/flights?tfs=GjoSCjIwMjctMDEtMjciHgoDU0ZPEgoyMDI3LTAxLTI3GgNOUlQqAlpHMgIyNWoFEgNTRk9yBRIDTlJUQgEBSAGYAQI&curr=usd"
    },
-   "fetched_at": "2026-12-01T21:24:15.815Z",
+   "fetched_at": "2026-12-15T21:26:00.409Z",
    "source": "rest"
   },
   {
@@ -182,7 +164,7 @@
     "band_high": 475,
     "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDItMTAiHwoDU0ZPEgoyMDI3LTAyLTEwGgNIS0cqAkNYMgM4NzkiHwoDSEtHEgoyMDI3LTAyLTEyGgNOUlQqAkNYMgM1MjZqBRIDU0ZPcgUSA05SVEIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-01T21:24:15.815Z",
+   "fetched_at": "2026-12-15T21:26:00.409Z",
    "source": "rest"
   },
   {
@@ -218,7 +200,7 @@
     "band_high": 475,
     "buy_link": "https://www.google.com/travel/flights?tfs=GjoSCjIwMjctMDItMjQiHgoDU0ZPEgoyMDI3LTAyLTI0GgNOUlQqAlpHMgIyNWoFEgNTRk9yBRIDTlJUQgEBSAGYAQI&curr=usd"
    },
-   "fetched_at": "2026-12-01T21:24:15.815Z",
+   "fetched_at": "2026-12-15T21:26:00.409Z",
    "source": "rest"
   },
   {
@@ -241,20 +223,9 @@
   },
   {
    "date": "2027-03-10",
-   "status": "ok",
-   "fare": {
-    "price": 527,
-    "price_text": "$527",
-    "airline": "Cathay Pacific",
-    "stops": 1,
-    "duration": "21 hr 15 min",
-    "departure_description": "10:55 PM on Wed, Mar 10",
-    "verdict": "typical",
-    "band_low": 380,
-    "band_high": 830,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDMtMTAiHwoDU0ZPEgoyMDI3LTAzLTEwGgNIS0cqAkNYMgM4NzMiHwoDSEtHEgoyMDI3LTAzLTEyGgNOUlQqAkNYMgM1MjZqBRIDU0ZPcgUSA05SVEIBAUgBmAEC&curr=usd"
-   },
-   "fetched_at": "2026-12-01T21:24:15.815Z",
+   "status": "failed",
+   "reason": "http 502",
+   "fetched_at": "2026-12-15T21:26:00.409Z",
    "source": "rest"
   },
   {
@@ -279,8 +250,8 @@
    "date": "2027-03-24",
    "status": "ok",
    "fare": {
-    "price": 619,
-    "price_text": "$619",
+    "price": 625,
+    "price_text": "$625",
     "airline": "China Airlines",
     "stops": 1,
     "duration": "21 hr 50 min",
@@ -290,7 +261,7 @@
     "band_high": 830,
     "buy_link": "https://www.google.com/travel/flights?tfs=GloSCjIwMjctMDMtMjQiHQoDU0ZPEgoyMDI3LTAzLTI0GgNUUEUqAkNJMgEzIh8KA1RQRRIKMjAyNy0wMy0yNhoDTlJUKgJDSTIDMTAwagUSA1NGT3IFEgNOUlRCAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-12-01T21:24:15.815Z",
+   "fetched_at": "2026-12-15T21:26:00.409Z",
    "source": "rest"
   },
   {
@@ -326,7 +297,7 @@
     "band_high": 630,
     "buy_link": "https://www.google.com/travel/flights?tfs=GjoSCjIwMjctMDQtMDciHgoDU0ZPEgoyMDI3LTA0LTA3GgNOUlQqAlpHMgIyNWoFEgNTRk9yBRIDTlJUQgEBSAGYAQI&curr=usd"
    },
-   "fetched_at": "2026-12-01T21:24:22.721Z",
+   "fetched_at": "2026-12-15T21:26:00.409Z",
    "source": "rest"
   },
   {
@@ -362,7 +333,7 @@
     "band_high": 630,
     "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDQtMjEiHwoDU0ZPEgoyMDI3LTA0LTIxGgNIS0cqAkNYMgM4NzMiHwoDSEtHEgoyMDI3LTA0LTIyGgNOUlQqAkNYMgM1MjBqBRIDU0ZPcgUSA05SVEIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-01T21:24:22.721Z",
+   "fetched_at": "2026-12-15T21:25:37.325Z",
    "source": "rest"
   },
   {
@@ -387,8 +358,8 @@
    "date": "2027-05-05",
    "status": "ok",
    "fare": {
-    "price": 619,
-    "price_text": "$619",
+    "price": 625,
+    "price_text": "$625",
     "airline": "China Airlines",
     "stops": 1,
     "duration": "20 hr 10 min",
@@ -398,7 +369,7 @@
     "band_high": 950,
     "buy_link": "https://www.google.com/travel/flights?tfs=GloSCjIwMjctMDUtMDUiHQoDU0ZPEgoyMDI3LTA1LTA1GgNUUEUqAkNJMgEzIh8KA1RQRRIKMjAyNy0wNS0wNhoDTlJUKgJDSTIDMTAwagUSA1NGT3IFEgNOUlRCAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-12-01T21:24:22.721Z",
+   "fetched_at": "2026-12-15T21:25:37.325Z",
    "source": "rest"
   },
   {
@@ -417,6 +388,24 @@
     "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDUtMTIiHwoDU0ZPEgoyMDI3LTA1LTEyGgNIS0cqAkNYMgM4NzMiHwoDSEtHEgoyMDI3LTA1LTEzGgNOUlQqAkNYMgM1MjZqBRIDU0ZPcgUSA05SVEIBAUgBmAEC&curr=usd"
    },
    "fetched_at": "2026-12-08T21:24:42.149Z",
+   "source": "rest"
+  },
+  {
+   "date": "2027-05-19",
+   "status": "ok",
+   "fare": {
+    "price": 625,
+    "price_text": "$625",
+    "airline": "China Airlines",
+    "stops": 1,
+    "duration": "20 hr 10 min",
+    "departure_description": "1:05 AM on Wed, May 19",
+    "verdict": "typical",
+    "band_low": 425,
+    "band_high": 950,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GloSCjIwMjctMDUtMTkiHQoDU0ZPEgoyMDI3LTA1LTE5GgNUUEUqAkNJMgEzIh8KA1RQRRIKMjAyNy0wNS0yMBoDTlJUKgJDSTIDMTAwagUSA1NGT3IFEgNOUlRCAQFIAZgBAg&curr=usd"
+   },
+   "fetched_at": "2026-12-15T21:25:37.325Z",
    "source": "rest"
   }
  ]

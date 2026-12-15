@@ -6,24 +6,6 @@
  "trip": "one-way, 1 adult, economy",
  "points": [
   {
-   "date": "2026-12-09",
-   "status": "ok",
-   "fare": {
-    "price": 436,
-    "price_text": "$436",
-    "airline": "Aer Lingus",
-    "stops": 1,
-    "duration": "12 hr 10 min",
-    "departure_description": "5:00 PM on Wed, Dec 9",
-    "verdict": "typical",
-    "band_low": 380,
-    "band_high": 750,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjYtMTItMDkiHwoDSkZLEgoyMDI2LTEyLTA5GgNEVUIqAkVJMgMxMDQiHwoDRFVCEgoyMDI2LTEyLTEwGgNMSVMqAkVJMgM0ODJqBRIDSkZLcgUSA0xJU0IBAUgBmAEC&curr=usd"
-   },
-   "fetched_at": "2026-11-24T21:23:51.497Z",
-   "source": "rest"
-  },
-  {
    "date": "2026-12-16",
    "status": "ok",
    "fare": {
@@ -70,11 +52,11 @@
     "duration": "9 hr 30 min",
     "departure_description": "9:20 PM on Wed, Dec 30",
     "verdict": "typical",
-    "band_low": 380,
+    "band_low": 390,
     "band_high": 750,
     "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjYtMTItMzAiHwoDSkZLEgoyMDI2LTEyLTMwGgNQREwqAlM0MgMyNDYiHwoDUERMEgoyMDI2LTEyLTMxGgNMSVMqAlM0MgMxMjBqBRIDSkZLcgUSA0xJU0IBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-01T21:24:11.377Z",
+   "fetched_at": "2026-12-15T21:25:33.938Z",
    "source": "rest"
   },
   {
@@ -99,18 +81,18 @@
    "date": "2027-01-13",
    "status": "ok",
    "fare": {
-    "price": 270,
-    "price_text": "$270",
-    "airline": "Tap Air Portugal | JetBlue",
-    "stops": 0,
-    "duration": "7 hr",
-    "departure_description": "10:00 PM on Wed, Jan 13",
+    "price": 381,
+    "price_text": "$381",
+    "airline": "Azores Airlines",
+    "stops": 1,
+    "duration": "20 hr 55 min",
+    "departure_description": "9:20 PM on Wed, Jan 13",
     "verdict": "typical",
-    "band_low": 240,
-    "band_high": 440,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDEtMTMiHwoDSkZLEgoyMDI3LTAxLTEzGgNMSVMqAlRQMgMyMTBqBRIDSkZLcgUSA0xJU0IBAUgBmAEC&curr=usd"
+    "band_low": 260,
+    "band_high": 490,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDEtMTMiHwoDSkZLEgoyMDI3LTAxLTEzGgNQREwqAlM0MgMyNDYiHwoDUERMEgoyMDI3LTAxLTE0GgNMSVMqAlM0MgMxMjhqBRIDSkZLcgUSA0xJU0IBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-01T21:24:11.377Z",
+   "fetched_at": "2026-12-15T21:25:33.938Z",
    "source": "rest"
   },
   {
@@ -135,18 +117,18 @@
    "date": "2027-01-27",
    "status": "ok",
    "fare": {
-    "price": 270,
-    "price_text": "$270",
-    "airline": "Tap Air Portugal | JetBlue",
-    "stops": 0,
-    "duration": "7 hr",
-    "departure_description": "10:00 PM on Wed, Jan 27",
+    "price": 381,
+    "price_text": "$381",
+    "airline": "Azores Airlines",
+    "stops": 1,
+    "duration": "9 hr 30 min",
+    "departure_description": "9:20 PM on Wed, Jan 27",
     "verdict": "typical",
-    "band_low": 240,
-    "band_high": 440,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDEtMjciHwoDSkZLEgoyMDI3LTAxLTI3GgNMSVMqAlRQMgMyMTBqBRIDSkZLcgUSA0xJU0IBAUgBmAEC&curr=usd"
+    "band_low": 260,
+    "band_high": 490,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDEtMjciHwoDSkZLEgoyMDI3LTAxLTI3GgNQREwqAlM0MgMyNDYiHwoDUERMEgoyMDI3LTAxLTI4GgNMSVMqAlM0MgMxMjBqBRIDSkZLcgUSA0xJU0IBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-01T21:24:11.377Z",
+   "fetched_at": "2026-12-15T21:25:33.938Z",
    "source": "rest"
   },
   {
@@ -171,18 +153,18 @@
    "date": "2027-02-10",
    "status": "ok",
    "fare": {
-    "price": 384,
-    "price_text": "$384",
-    "airline": "Tap Air Portugal | JetBlue",
-    "stops": 0,
-    "duration": "7 hr",
-    "departure_description": "10:00 PM on Wed, Feb 10",
+    "price": 391,
+    "price_text": "$391",
+    "airline": "Azores Airlines",
+    "stops": 1,
+    "duration": "9 hr 30 min",
+    "departure_description": "9:20 PM on Wed, Feb 10",
     "verdict": "typical",
     "band_low": 240,
     "band_high": 395,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDItMTAiHwoDSkZLEgoyMDI3LTAyLTEwGgNMSVMqAlRQMgMyMTBqBRIDSkZLcgUSA0xJU0IBAUgBmAEC&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDItMTAiHwoDSkZLEgoyMDI3LTAyLTEwGgNQREwqAlM0MgMyNDYiHwoDUERMEgoyMDI3LTAyLTExGgNMSVMqAlM0MgMxMjBqBRIDSkZLcgUSA0xJU0IBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-01T21:24:11.377Z",
+   "fetched_at": "2026-12-15T21:25:33.938Z",
    "source": "rest"
   },
   {
@@ -207,18 +189,18 @@
    "date": "2027-02-24",
    "status": "ok",
    "fare": {
-    "price": 270,
-    "price_text": "$270",
-    "airline": "Tap Air Portugal | JetBlue",
-    "stops": 0,
-    "duration": "7 hr",
-    "departure_description": "10:00 PM on Wed, Feb 24",
+    "price": 381,
+    "price_text": "$381",
+    "airline": "Azores Airlines",
+    "stops": 1,
+    "duration": "9 hr 30 min",
+    "departure_description": "9:20 PM on Wed, Feb 24",
     "verdict": "typical",
     "band_low": 240,
     "band_high": 395,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDItMjQiHwoDSkZLEgoyMDI3LTAyLTI0GgNMSVMqAlRQMgMyMTBqBRIDSkZLcgUSA0xJU0IBAUgBmAEC&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDItMjQiHwoDSkZLEgoyMDI3LTAyLTI0GgNQREwqAlM0MgMyNDYiHwoDUERMEgoyMDI3LTAyLTI1GgNMSVMqAlM0MgMxMjBqBRIDSkZLcgUSA0xJU0IBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-01T21:24:11.377Z",
+   "fetched_at": "2026-12-15T21:25:33.938Z",
    "source": "rest"
   },
   {
@@ -243,18 +225,18 @@
    "date": "2027-03-10",
    "status": "ok",
    "fare": {
-    "price": 270,
-    "price_text": "$270",
-    "airline": "Tap Air Portugal | JetBlue",
-    "stops": 0,
-    "duration": "7 hr",
-    "departure_description": "10:00 PM on Wed, Mar 10",
+    "price": 381,
+    "price_text": "$381",
+    "airline": "Azores Airlines",
+    "stops": 1,
+    "duration": "9 hr 30 min",
+    "departure_description": "9:20 PM on Wed, Mar 10",
     "verdict": "typical",
     "band_low": 270,
     "band_high": 485,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDMtMTAiHwoDSkZLEgoyMDI3LTAzLTEwGgNMSVMqAlRQMgMyMTBqBRIDSkZLcgUSA0xJU0IBAUgBmAEC&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDMtMTAiHwoDSkZLEgoyMDI3LTAzLTEwGgNQREwqAlM0MgMyNDYiHwoDUERMEgoyMDI3LTAzLTExGgNMSVMqAlM0MgMxMjBqBRIDSkZLcgUSA0xJU0IBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-01T21:24:11.377Z",
+   "fetched_at": "2026-12-15T21:25:33.938Z",
    "source": "rest"
   },
   {
@@ -290,7 +272,7 @@
     "band_high": 485,
     "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDMtMjQiHwoDSkZLEgoyMDI3LTAzLTI0GgNQREwqAlM0MgMyNDYiHwoDUERMEgoyMDI3LTAzLTI1GgNMSVMqAlM0MgMxMjBqBRIDSkZLcgUSA0xJU0IBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-01T21:24:11.377Z",
+   "fetched_at": "2026-12-15T21:25:33.938Z",
    "source": "rest"
   },
   {
@@ -315,18 +297,18 @@
    "date": "2027-04-07",
    "status": "ok",
    "fare": {
-    "price": 270,
-    "price_text": "$270",
+    "price": 384,
+    "price_text": "$384",
     "airline": "Tap Air Portugal | JetBlue",
     "stops": 0,
     "duration": "7 hr 15 min",
     "departure_description": "10:05 PM on Wed, Apr 7",
-    "verdict": "low",
+    "verdict": "typical",
     "band_low": 335,
     "band_high": 490,
     "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDQtMDciHwoDSkZLEgoyMDI3LTA0LTA3GgNMSVMqAlRQMgMyMTBqBRIDSkZLcgUSA0xJU0IBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-01T21:23:33.987Z",
+   "fetched_at": "2026-12-15T21:25:33.938Z",
    "source": "rest"
   },
   {
@@ -351,18 +333,18 @@
    "date": "2027-04-21",
    "status": "ok",
    "fare": {
-    "price": 462,
-    "price_text": "$462",
-    "airline": "Tap Air Portugal | JetBlue",
-    "stops": 0,
-    "duration": "7 hr 15 min",
-    "departure_description": "10:05 PM on Wed, Apr 21",
+    "price": 432,
+    "price_text": "$432",
+    "airline": "Aer Lingus",
+    "stops": 1,
+    "duration": "13 hr",
+    "departure_description": "4:45 PM on Wed, Apr 21",
     "verdict": "typical",
     "band_low": 335,
     "band_high": 490,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDQtMjEiHwoDSkZLEgoyMDI3LTA0LTIxGgNMSVMqAlRQMgMyMTBqBRIDSkZLcgUSA0xJU0IBAUgBmAEC&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDQtMjEiHwoDSkZLEgoyMDI3LTA0LTIxGgNEVUIqAkVJMgMxMDQiHwoDRFVCEgoyMDI3LTA0LTIyGgNMSVMqAkVJMgM0ODJqBRIDSkZLcgUSA0xJU0IBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-01T21:23:33.987Z",
+   "fetched_at": "2026-12-15T21:24:17.038Z",
    "source": "rest"
   },
   {
@@ -387,18 +369,18 @@
    "date": "2027-05-05",
    "status": "ok",
    "fare": {
-    "price": 270,
-    "price_text": "$270",
-    "airline": "Tap Air Portugal | JetBlue",
-    "stops": 0,
-    "duration": "7 hr 15 min",
-    "departure_description": "10:05 PM on Wed, May 5",
-    "verdict": "low",
+    "price": 419,
+    "price_text": "$419",
+    "airline": "Aer Lingus",
+    "stops": 1,
+    "duration": "13 hr",
+    "departure_description": "4:45 PM on Wed, May 5",
+    "verdict": "typical",
     "band_low": 390,
     "band_high": 670,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDUtMDUiHwoDSkZLEgoyMDI3LTA1LTA1GgNMSVMqAlRQMgMyMTBqBRIDSkZLcgUSA0xJU0IBAUgBmAEC&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDUtMDUiHwoDSkZLEgoyMDI3LTA1LTA1GgNEVUIqAkVJMgMxMDQiHwoDRFVCEgoyMDI3LTA1LTA2GgNMSVMqAkVJMgM0ODJqBRIDSkZLcgUSA0xJU0IBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-01T21:23:33.987Z",
+   "fetched_at": "2026-12-15T21:24:17.038Z",
    "source": "rest"
   },
   {
@@ -417,6 +399,24 @@
     "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDUtMTIiHwoDSkZLEgoyMDI3LTA1LTEyGgNEVUIqAkVJMgMxMDQiHwoDRFVCEgoyMDI3LTA1LTEzGgNMSVMqAkVJMgM0ODJqBRIDSkZLcgUSA0xJU0IBAUgBmAEC&curr=usd"
    },
    "fetched_at": "2026-12-08T21:23:27.360Z",
+   "source": "rest"
+  },
+  {
+   "date": "2027-05-19",
+   "status": "ok",
+   "fare": {
+    "price": 462,
+    "price_text": "$462",
+    "airline": "Aer Lingus",
+    "stops": 1,
+    "duration": "13 hr",
+    "departure_description": "4:45 PM on Wed, May 19",
+    "verdict": "typical",
+    "band_low": 390,
+    "band_high": 670,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDUtMTkiHwoDSkZLEgoyMDI3LTA1LTE5GgNEVUIqAkVJMgMxMDQiHwoDRFVCEgoyMDI3LTA1LTIwGgNMSVMqAkVJMgM0ODJqBRIDSkZLcgUSA0xJU0IBAUgBmAEC&curr=usd"
+   },
+   "fetched_at": "2026-12-15T21:24:17.038Z",
    "source": "rest"
   }
  ]

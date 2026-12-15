@@ -6,24 +6,6 @@
  "trip": "one-way, 1 adult, economy",
  "points": [
   {
-   "date": "2026-12-09",
-   "status": "ok",
-   "fare": {
-    "price": 167,
-    "price_text": "$167",
-    "airline": "Transavia",
-    "stops": 0,
-    "duration": "3 hr",
-    "departure_description": "4:50 PM on Wed, Dec 9",
-    "verdict": "typical",
-    "band_low": 115,
-    "band_high": 290,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjwSCjIwMjYtMTItMDkiIAoDQU1TEgoyMDI2LTEyLTA5GgNMSVMqAkhWMgQ1OTU1agUSA0FNU3IFEgNMSVNCAQFIAZgBAg&curr=usd"
-   },
-   "fetched_at": "2026-11-24T21:25:30.069Z",
-   "source": "rest"
-  },
-  {
    "date": "2026-12-16",
    "status": "ok",
    "fare": {
@@ -63,18 +45,18 @@
    "date": "2026-12-30",
    "status": "ok",
    "fare": {
-    "price": 166,
-    "price_text": "$166",
+    "price": 132,
+    "price_text": "$132",
     "airline": "Transavia",
     "stops": 0,
     "duration": "3 hr",
     "departure_description": "7:40 AM on Wed, Dec 30",
     "verdict": "typical",
     "band_low": 115,
-    "band_high": 280,
+    "band_high": 275,
     "buy_link": "https://www.google.com/travel/flights?tfs=GjwSCjIwMjYtMTItMzAiIAoDQU1TEgoyMDI2LTEyLTMwGgNMSVMqAkhWMgQ1OTUxagUSA0FNU3IFEgNMSVNCAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-12-01T21:26:02.305Z",
+   "fetched_at": "2026-12-15T21:28:48.317Z",
    "source": "rest"
   },
   {
@@ -99,18 +81,18 @@
    "date": "2027-01-13",
    "status": "ok",
    "fare": {
-    "price": 108,
-    "price_text": "$108",
-    "airline": "Tap Air Portugal",
+    "price": 119,
+    "price_text": "$119",
+    "airline": "KLM",
     "stops": 0,
-    "duration": "3 hr 10 min",
-    "departure_description": "7:00 AM on Wed, Jan 13",
+    "duration": "3 hr",
+    "departure_description": "8:30 AM on Wed, Jan 13",
     "verdict": "typical",
     "band_low": 100,
     "band_high": 145,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDEtMTMiHwoDQU1TEgoyMDI3LTAxLTEzGgNMSVMqAlRQMgM2NzVqBRIDQU1TcgUSA0xJU0IBAUgBmAEC&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjwSCjIwMjctMDEtMTMiIAoDQU1TEgoyMDI3LTAxLTEzGgNMSVMqAktMMgQxNTc5agUSA0FNU3IFEgNMSVNCAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-12-01T21:26:02.305Z",
+   "fetched_at": "2026-12-15T21:28:48.317Z",
    "source": "rest"
   },
   {
@@ -135,18 +117,18 @@
    "date": "2027-01-27",
    "status": "ok",
    "fare": {
-    "price": 162,
-    "price_text": "$162",
-    "airline": "Vueling | Iberia",
+    "price": 161,
+    "price_text": "$161",
+    "airline": "Air Europa | Operated by Air Europa Express",
     "stops": 1,
-    "duration": "7 hr 25 min",
-    "departure_description": "7:00 AM on Wed, Jan 27",
+    "duration": "20 hr 50 min",
+    "departure_description": "11:00 AM on Wed, Jan 27",
     "verdict": "high",
     "band_low": 100,
     "band_high": 145,
-    "buy_link": "https://www.google.com/travel/flights?tfs=Gl4SCjIwMjctMDEtMjciIAoDQU1TEgoyMDI3LTAxLTI3GgNCQ04qAlZZMgQxMDUxIiAKA0JDThIKMjAyNy0wMS0yNxoDTElTKgJWWTIEMTE0NmoFEgNBTVNyBRIDTElTQgEBSAGYAQI&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=Gl4SCjIwMjctMDEtMjciIAoDQU1TEgoyMDI3LTAxLTI3GgNNQUQqAlVYMgQxMDk4IiAKA01BRBIKMjAyNy0wMS0yOBoDTElTKgJVWDIEMTE1OWoFEgNBTVNyBRIDTElTQgEBSAGYAQI&curr=usd"
    },
-   "fetched_at": "2026-12-01T21:26:02.305Z",
+   "fetched_at": "2026-12-15T21:28:48.317Z",
    "source": "rest"
   },
   {
@@ -171,18 +153,18 @@
    "date": "2027-02-10",
    "status": "ok",
    "fare": {
-    "price": 144,
-    "price_text": "$144",
-    "airline": "Air Europa",
-    "stops": 1,
-    "duration": "9 hr 15 min",
-    "departure_description": "11:00 AM on Wed, Feb 10",
+    "price": 152,
+    "price_text": "$152",
+    "airline": "Transavia",
+    "stops": 0,
+    "duration": "3 hr",
+    "departure_description": "4:50 PM on Wed, Feb 10",
     "verdict": "typical",
     "band_low": 105,
     "band_high": 170,
-    "buy_link": "https://www.google.com/travel/flights?tfs=Gl4SCjIwMjctMDItMTAiIAoDQU1TEgoyMDI3LTAyLTEwGgNNQUQqAlVYMgQxMDk4IiAKA01BRBIKMjAyNy0wMi0xMBoDTElTKgJVWDIEMTE1N2oFEgNBTVNyBRIDTElTQgEBSAGYAQI&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjwSCjIwMjctMDItMTAiIAoDQU1TEgoyMDI3LTAyLTEwGgNMSVMqAkhWMgQ1OTU1agUSA0FNU3IFEgNMSVNCAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-12-01T21:26:02.305Z",
+   "fetched_at": "2026-12-15T21:28:48.317Z",
    "source": "rest"
   },
   {
@@ -207,18 +189,18 @@
    "date": "2027-02-24",
    "status": "ok",
    "fare": {
-    "price": 108,
-    "price_text": "$108",
-    "airline": "Tap Air Portugal",
+    "price": 102,
+    "price_text": "$102",
+    "airline": "Transavia",
     "stops": 0,
-    "duration": "3 hr 10 min",
-    "departure_description": "1:40 PM on Wed, Feb 24",
-    "verdict": "typical",
+    "duration": "3 hr",
+    "departure_description": "4:50 PM on Wed, Feb 24",
+    "verdict": "low",
     "band_low": 105,
     "band_high": 170,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDItMjQiHwoDQU1TEgoyMDI3LTAyLTI0GgNMSVMqAlRQMgM2NjlqBRIDQU1TcgUSA0xJU0IBAUgBmAEC&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjwSCjIwMjctMDItMjQiIAoDQU1TEgoyMDI3LTAyLTI0GgNMSVMqAkhWMgQ1OTU1agUSA0FNU3IFEgNMSVNCAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-12-01T21:26:02.305Z",
+   "fetched_at": "2026-12-15T21:28:48.317Z",
    "source": "rest"
   },
   {
@@ -243,18 +225,18 @@
    "date": "2027-03-10",
    "status": "ok",
    "fare": {
-    "price": 98,
-    "price_text": "$98",
+    "price": 102,
+    "price_text": "$102",
     "airline": "Transavia",
     "stops": 0,
     "duration": "3 hr",
     "departure_description": "4:50 PM on Wed, Mar 10",
-    "verdict": "low",
+    "verdict": "typical",
     "band_low": 100,
     "band_high": 170,
     "buy_link": "https://www.google.com/travel/flights?tfs=GjwSCjIwMjctMDMtMTAiIAoDQU1TEgoyMDI3LTAzLTEwGgNMSVMqAkhWMgQ1OTU1agUSA0FNU3IFEgNMSVNCAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-12-01T21:26:02.305Z",
+   "fetched_at": "2026-12-15T21:28:48.317Z",
    "source": "rest"
   },
   {
@@ -279,18 +261,18 @@
    "date": "2027-03-24",
    "status": "ok",
    "fare": {
-    "price": 192,
-    "price_text": "$192",
-    "airline": "Transavia",
-    "stops": 0,
-    "duration": "3 hr",
-    "departure_description": "4:50 PM on Wed, Mar 24",
+    "price": 173,
+    "price_text": "$173",
+    "airline": "Vueling | Iberia",
+    "stops": 1,
+    "duration": "7 hr 25 min",
+    "departure_description": "7:00 AM on Wed, Mar 24",
     "verdict": "high",
     "band_low": 100,
     "band_high": 170,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjwSCjIwMjctMDMtMjQiIAoDQU1TEgoyMDI3LTAzLTI0GgNMSVMqAkhWMgQ1OTU1agUSA0FNU3IFEgNMSVNCAQFIAZgBAg&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=Gl4SCjIwMjctMDMtMjQiIAoDQU1TEgoyMDI3LTAzLTI0GgNCQ04qAlZZMgQxMDUxIiAKA0JDThIKMjAyNy0wMy0yNBoDTElTKgJWWTIEMTE0NmoFEgNBTVNyBRIDTElTQgEBSAGYAQI&curr=usd"
    },
-   "fetched_at": "2026-12-01T21:26:02.305Z",
+   "fetched_at": "2026-12-15T21:28:48.317Z",
    "source": "rest"
   },
   {
@@ -315,8 +297,8 @@
    "date": "2027-04-07",
    "status": "ok",
    "fare": {
-    "price": 135,
-    "price_text": "$135",
+    "price": 142,
+    "price_text": "$142",
     "airline": "Vueling",
     "stops": 1,
     "duration": "14 hr 40 min",
@@ -326,7 +308,7 @@
     "band_high": 285,
     "buy_link": "https://www.google.com/travel/flights?tfs=Gl4SCjIwMjctMDQtMDciIAoDQU1TEgoyMDI3LTA0LTA3GgNCQ04qAlZZMgQxMDUxIiAKA0JDThIKMjAyNy0wNC0wNxoDTElTKgJWWTIEMTE5NGoFEgNBTVNyBRIDTElTQgEBSAGYAQI&curr=usd"
    },
-   "fetched_at": "2026-12-01T21:25:58.392Z",
+   "fetched_at": "2026-12-15T21:28:48.317Z",
    "source": "rest"
   },
   {
@@ -351,8 +333,8 @@
    "date": "2027-04-21",
    "status": "ok",
    "fare": {
-    "price": 178,
-    "price_text": "$178",
+    "price": 165,
+    "price_text": "$165",
     "airline": "Vueling | Iberia",
     "stops": 1,
     "duration": "7 hr 20 min",
@@ -362,7 +344,7 @@
     "band_high": 285,
     "buy_link": "https://www.google.com/travel/flights?tfs=Gl4SCjIwMjctMDQtMjEiIAoDQU1TEgoyMDI3LTA0LTIxGgNCQ04qAlZZMgQxMDUxIiAKA0JDThIKMjAyNy0wNC0yMRoDTElTKgJWWTIEMTE4OGoFEgNBTVNyBRIDTElTQgEBSAGYAQI&curr=usd"
    },
-   "fetched_at": "2026-12-01T21:25:58.392Z",
+   "fetched_at": "2026-12-15T21:28:37.612Z",
    "source": "rest"
   },
   {
@@ -387,18 +369,18 @@
    "date": "2027-05-05",
    "status": "ok",
    "fare": {
-    "price": 178,
-    "price_text": "$178",
-    "airline": "Vueling | Iberia",
-    "stops": 1,
-    "duration": "7 hr 20 min",
-    "departure_description": "7:00 AM on Wed, May 5",
+    "price": 163,
+    "price_text": "$163",
+    "airline": "Transavia",
+    "stops": 0,
+    "duration": "3 hr 5 min",
+    "departure_description": "4:20 PM on Wed, May 5",
     "verdict": "typical",
     "band_low": 135,
-    "band_high": 225,
-    "buy_link": "https://www.google.com/travel/flights?tfs=Gl4SCjIwMjctMDUtMDUiIAoDQU1TEgoyMDI3LTA1LTA1GgNCQ04qAlZZMgQxMDUxIiAKA0JDThIKMjAyNy0wNS0wNRoDTElTKgJWWTIEMTE4OGoFEgNBTVNyBRIDTElTQgEBSAGYAQI&curr=usd"
+    "band_high": 220,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjwSCjIwMjctMDUtMDUiIAoDQU1TEgoyMDI3LTA1LTA1GgNMSVMqAkhWMgQ1OTUxagUSA0FNU3IFEgNMSVNCAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-12-01T21:25:58.392Z",
+   "fetched_at": "2026-12-15T21:28:37.612Z",
    "source": "rest"
   },
   {
@@ -417,6 +399,24 @@
     "buy_link": "https://www.google.com/travel/flights?tfs=Gl4SCjIwMjctMDUtMTIiIAoDQU1TEgoyMDI3LTA1LTEyGgNNQUQqAlVYMgQxMDk4IiAKA01BRBIKMjAyNy0wNS0xMhoDTElTKgJVWDIEMTE1N2oFEgNBTVNyBRIDTElTQgEBSAGYAQI&curr=usd"
    },
    "fetched_at": "2026-12-08T21:27:22.233Z",
+   "source": "rest"
+  },
+  {
+   "date": "2027-05-19",
+   "status": "ok",
+   "fare": {
+    "price": 151,
+    "price_text": "$151",
+    "airline": "Vueling",
+    "stops": 1,
+    "duration": "11 hr 5 min",
+    "departure_description": "7:00 AM on Wed, May 19",
+    "verdict": "typical",
+    "band_low": 135,
+    "band_high": 220,
+    "buy_link": "https://www.google.com/travel/flights?tfs=Gl4SCjIwMjctMDUtMTkiIAoDQU1TEgoyMDI3LTA1LTE5GgNCQ04qAlZZMgQxMDUxIiAKA0JDThIKMjAyNy0wNS0xORoDTElTKgJWWTIEMTE5MGoFEgNBTVNyBRIDTElTQgEBSAGYAQI&curr=usd"
+   },
+   "fetched_at": "2026-12-15T21:28:37.612Z",
    "source": "rest"
   }
  ]

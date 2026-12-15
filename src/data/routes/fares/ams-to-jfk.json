@@ -6,24 +6,6 @@
  "trip": "one-way, 1 adult, economy",
  "points": [
   {
-   "date": "2026-12-09",
-   "status": "ok",
-   "fare": {
-    "price": 426,
-    "price_text": "$426",
-    "airline": "Air Europa",
-    "stops": 1,
-    "duration": "12 hr 50 min",
-    "departure_description": "11:00 AM on Wed, Dec 9",
-    "verdict": "typical",
-    "band_low": 420,
-    "band_high": 760,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjYtMTItMDkiIAoDQU1TEgoyMDI2LTEyLTA5GgNNQUQqAlVYMgQxMDk4Ih4KA01BRBIKMjAyNi0xMi0wORoDSkZLKgJVWDICOTFqBRIDQU1TcgUSA0pGS0IBAUgBmAEC&curr=usd"
-   },
-   "fetched_at": "2026-11-24T21:25:30.069Z",
-   "source": "rest"
-  },
-  {
    "date": "2026-12-16",
    "status": "ok",
    "fare": {
@@ -63,8 +45,8 @@
    "date": "2026-12-30",
    "status": "ok",
    "fare": {
-    "price": 716,
-    "price_text": "$716",
+    "price": 711,
+    "price_text": "$711",
     "airline": "Royal Air Maroc",
     "stops": 1,
     "duration": "21 hr",
@@ -74,7 +56,7 @@
     "band_high": 750,
     "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjYtMTItMzAiHwoDQU1TEgoyMDI2LTEyLTMwGgNDTU4qAkFUMgM4NTEiHwoDQ01OEgoyMDI2LTEyLTMxGgNKRksqAkFUMgMyMDJqBRIDQU1TcgUSA0pGS0IBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-01T21:26:02.305Z",
+   "fetched_at": "2026-12-15T21:28:48.317Z",
    "source": "rest"
   },
   {
@@ -99,18 +81,18 @@
    "date": "2027-01-13",
    "status": "ok",
    "fare": {
-    "price": 354,
-    "price_text": "$354",
+    "price": 444,
+    "price_text": "$444",
     "airline": "Tap Air Portugal",
     "stops": 1,
-    "duration": "19 hr 5 min",
-    "departure_description": "7:00 AM on Wed, Jan 13",
-    "verdict": "low",
-    "band_low": 400,
-    "band_high": 920,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDEtMTMiHwoDQU1TEgoyMDI3LTAxLTEzGgNMSVMqAlRQMgM2NzUiHwoDTElTEgoyMDI3LTAxLTEzGgNKRksqAlRQMgMyMDlqBRIDQU1TcgUSA0pGS0IBAUgBmAEC&curr=usd"
+    "duration": "36 hr 25 min",
+    "departure_description": "1:40 PM on Wed, Jan 13",
+    "verdict": "typical",
+    "band_low": 440,
+    "band_high": 910,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDEtMTMiHwoDQU1TEgoyMDI3LTAxLTEzGgNMSVMqAlRQMgM2NjkiHwoDTElTEgoyMDI3LTAxLTE0GgNKRksqAlRQMgMyMDlqBRIDQU1TcgUSA0pGS0IBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-01T21:26:02.305Z",
+   "fetched_at": "2026-12-15T21:28:48.317Z",
    "source": "rest"
   },
   {
@@ -135,18 +117,18 @@
    "date": "2027-01-27",
    "status": "ok",
    "fare": {
-    "price": 463,
-    "price_text": "$463",
-    "airline": "Aer Lingus",
+    "price": 474,
+    "price_text": "$474",
+    "airline": "Royal Air Maroc",
     "stops": 1,
-    "duration": "11 hr 59 min",
-    "departure_description": "1:30 PM on Wed, Jan 27",
+    "duration": "21 hr",
+    "departure_description": "5:15 PM on Wed, Jan 27",
     "verdict": "typical",
-    "band_low": 400,
-    "band_high": 920,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDEtMjciHwoDQU1TEgoyMDI3LTAxLTI3GgNEVUIqAkVJMgM2MDUiHwoDRFVCEgoyMDI3LTAxLTI3GgNKRksqAkVJMgMxMDdqBRIDQU1TcgUSA0pGS0IBAUgBmAEC&curr=usd"
+    "band_low": 440,
+    "band_high": 910,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDEtMjciHwoDQU1TEgoyMDI3LTAxLTI3GgNDTU4qAkFUMgM4NTEiHwoDQ01OEgoyMDI3LTAxLTI4GgNKRksqAkFUMgMyMDJqBRIDQU1TcgUSA0pGS0IBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-01T21:26:02.305Z",
+   "fetched_at": "2026-12-15T21:28:48.317Z",
    "source": "rest"
   },
   {
@@ -171,18 +153,18 @@
    "date": "2027-02-10",
    "status": "ok",
    "fare": {
-    "price": 354,
-    "price_text": "$354",
-    "airline": "Tap Air Portugal",
+    "price": 474,
+    "price_text": "$474",
+    "airline": "Royal Air Maroc",
     "stops": 1,
-    "duration": "19 hr 5 min",
-    "departure_description": "7:00 AM on Wed, Feb 10",
-    "verdict": "low",
+    "duration": "30 hr 40 min",
+    "departure_description": "5:15 PM on Wed, Feb 10",
+    "verdict": "typical",
     "band_low": 365,
-    "band_high": 590,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDItMTAiHwoDQU1TEgoyMDI3LTAyLTEwGgNMSVMqAlRQMgM2NzUiHwoDTElTEgoyMDI3LTAyLTEwGgNKRksqAlRQMgMyMDlqBRIDQU1TcgUSA0pGS0IBAUgBmAEC&curr=usd"
+    "band_high": 580,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDItMTAiHwoDQU1TEgoyMDI3LTAyLTEwGgNDTU4qAkFUMgM4NTEiHwoDQ01OEgoyMDI3LTAyLTExGgNKRksqAkFUMgMyMDBqBRIDQU1TcgUSA0pGS0IBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-01T21:26:02.305Z",
+   "fetched_at": "2026-12-15T21:28:48.317Z",
    "source": "rest"
   },
   {
@@ -207,18 +189,18 @@
    "date": "2027-02-24",
    "status": "ok",
    "fare": {
-    "price": 316,
-    "price_text": "$316",
+    "price": 444,
+    "price_text": "$444",
     "airline": "Tap Air Portugal",
     "stops": 1,
     "duration": "36 hr 25 min",
     "departure_description": "1:40 PM on Wed, Feb 24",
-    "verdict": "low",
+    "verdict": "typical",
     "band_low": 365,
-    "band_high": 590,
+    "band_high": 580,
     "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDItMjQiHwoDQU1TEgoyMDI3LTAyLTI0GgNMSVMqAlRQMgM2NjkiHwoDTElTEgoyMDI3LTAyLTI1GgNKRksqAlRQMgMyMDlqBRIDQU1TcgUSA0pGS0IBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-01T21:26:02.305Z",
+   "fetched_at": "2026-12-15T21:28:48.317Z",
    "source": "rest"
   },
   {
@@ -243,18 +225,18 @@
    "date": "2027-03-10",
    "status": "ok",
    "fare": {
-    "price": 316,
-    "price_text": "$316",
+    "price": 444,
+    "price_text": "$444",
     "airline": "Tap Air Portugal",
     "stops": 1,
     "duration": "43 hr 5 min",
     "departure_description": "7:00 AM on Wed, Mar 10",
-    "verdict": "low",
-    "band_low": 400,
-    "band_high": 620,
+    "verdict": "typical",
+    "band_low": 395,
+    "band_high": 610,
     "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDMtMTAiHwoDQU1TEgoyMDI3LTAzLTEwGgNMSVMqAlRQMgM2NzUiHwoDTElTEgoyMDI3LTAzLTExGgNKRksqAlRQMgMyMDlqBRIDQU1TcgUSA0pGS0IBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-01T21:26:02.305Z",
+   "fetched_at": "2026-12-15T21:28:48.317Z",
    "source": "rest"
   },
   {
@@ -279,18 +261,18 @@
    "date": "2027-03-24",
    "status": "ok",
    "fare": {
-    "price": 463,
-    "price_text": "$463",
+    "price": 475,
+    "price_text": "$475",
     "airline": "Aer Lingus",
     "stops": 1,
     "duration": "11 hr 59 min",
     "departure_description": "1:30 PM on Wed, Mar 24",
     "verdict": "typical",
-    "band_low": 400,
-    "band_high": 620,
+    "band_low": 395,
+    "band_high": 610,
     "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDMtMjQiHwoDQU1TEgoyMDI3LTAzLTI0GgNEVUIqAkVJMgM2MDUiHwoDRFVCEgoyMDI3LTAzLTI0GgNKRksqAkVJMgMxMDdqBRIDQU1TcgUSA0pGS0IBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-01T21:26:02.305Z",
+   "fetched_at": "2026-12-15T21:28:48.317Z",
    "source": "rest"
   },
   {
@@ -313,20 +295,9 @@
   },
   {
    "date": "2027-04-07",
-   "status": "ok",
-   "fare": {
-    "price": 353,
-    "price_text": "$353",
-    "airline": "Tap Air Portugal",
-    "stops": 1,
-    "duration": "12 hr 15 min",
-    "departure_description": "1:50 PM on Wed, Apr 7",
-    "verdict": "low",
-    "band_low": 415,
-    "band_high": 650,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDQtMDciHwoDQU1TEgoyMDI3LTA0LTA3GgNMSVMqAlRQMgM2NjkiHwoDTElTEgoyMDI3LTA0LTA3GgNKRksqAlRQMgMyMDlqBRIDQU1TcgUSA0pGS0IBAUgBmAEC&curr=usd"
-   },
-   "fetched_at": "2026-12-01T21:25:58.392Z",
+   "status": "failed",
+   "reason": "http 502",
+   "fetched_at": "2026-12-15T21:28:48.317Z",
    "source": "rest"
   },
   {
@@ -351,18 +322,18 @@
    "date": "2027-04-21",
    "status": "ok",
    "fare": {
-    "price": 353,
-    "price_text": "$353",
-    "airline": "Tap Air Portugal",
+    "price": 474,
+    "price_text": "$474",
+    "airline": "Royal Air Maroc",
     "stops": 1,
-    "duration": "12 hr 15 min",
-    "departure_description": "1:50 PM on Wed, Apr 21",
-    "verdict": "low",
-    "band_low": 415,
+    "duration": "20 hr 20 min",
+    "departure_description": "6:00 PM on Wed, Apr 21",
+    "verdict": "typical",
+    "band_low": 410,
     "band_high": 650,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDQtMjEiHwoDQU1TEgoyMDI3LTA0LTIxGgNMSVMqAlRQMgM2NjkiHwoDTElTEgoyMDI3LTA0LTIxGgNKRksqAlRQMgMyMDlqBRIDQU1TcgUSA0pGS0IBAUgBmAEC&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDQtMjEiHwoDQU1TEgoyMDI3LTA0LTIxGgNDTU4qAkFUMgM4NTEiHwoDQ01OEgoyMDI3LTA0LTIyGgNKRksqAkFUMgMyMDJqBRIDQU1TcgUSA0pGS0IBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-01T21:25:58.392Z",
+   "fetched_at": "2026-12-15T21:28:37.612Z",
    "source": "rest"
   },
   {
@@ -387,18 +358,18 @@
    "date": "2027-05-05",
    "status": "ok",
    "fare": {
-    "price": 353,
-    "price_text": "$353",
-    "airline": "Tap Air Portugal",
+    "price": 474,
+    "price_text": "$474",
+    "airline": "Royal Air Maroc",
     "stops": 1,
-    "duration": "12 hr 15 min",
-    "departure_description": "1:50 PM on Wed, May 5",
-    "verdict": "low",
-    "band_low": 410,
-    "band_high": 560,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDUtMDUiHwoDQU1TEgoyMDI3LTA1LTA1GgNMSVMqAlRQMgM2NjkiHwoDTElTEgoyMDI3LTA1LTA1GgNKRksqAlRQMgMyMDlqBRIDQU1TcgUSA0pGS0IBAUgBmAEC&curr=usd"
+    "duration": "20 hr 20 min",
+    "departure_description": "6:00 PM on Wed, May 5",
+    "verdict": "typical",
+    "band_low": 405,
+    "band_high": 550,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDUtMDUiHwoDQU1TEgoyMDI3LTA1LTA1GgNDTU4qAkFUMgM4NTEiHwoDQ01OEgoyMDI3LTA1LTA2GgNKRksqAkFUMgMyMDJqBRIDQU1TcgUSA0pGS0IBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-01T21:25:58.392Z",
+   "fetched_at": "2026-12-15T21:28:37.612Z",
    "source": "rest"
   },
   {
@@ -417,6 +388,24 @@
     "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDUtMTIiHwoDQU1TEgoyMDI3LTA1LTEyGgNEVUIqAkVJMgM2MDMiHwoDRFVCEgoyMDI3LTA1LTEyGgNKRksqAkVJMgMxMDdqBRIDQU1TcgUSA0pGS0IBAUgBmAEC&curr=usd"
    },
    "fetched_at": "2026-12-08T21:27:22.233Z",
+   "source": "rest"
+  },
+  {
+   "date": "2027-05-19",
+   "status": "ok",
+   "fare": {
+    "price": 474,
+    "price_text": "$474",
+    "airline": "Royal Air Maroc",
+    "stops": 1,
+    "duration": "20 hr 20 min",
+    "departure_description": "6:00 PM on Wed, May 19",
+    "verdict": "typical",
+    "band_low": 405,
+    "band_high": 550,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDUtMTkiHwoDQU1TEgoyMDI3LTA1LTE5GgNDTU4qAkFUMgM4NTEiHwoDQ01OEgoyMDI3LTA1LTIwGgNKRksqAkFUMgMyMDJqBRIDQU1TcgUSA0pGS0IBAUgBmAEC&curr=usd"
+   },
+   "fetched_at": "2026-12-15T21:28:37.612Z",
    "source": "rest"
   }
  ]

@@ -6,24 +6,6 @@
  "trip": "one-way, 1 adult, economy",
  "points": [
   {
-   "date": "2026-12-09",
-   "status": "ok",
-   "fare": {
-    "price": 201,
-    "price_text": "$201",
-    "airline": "Aegean",
-    "stops": 0,
-    "duration": "3 hr 45 min",
-    "departure_description": "4:35 PM on Wed, Dec 9",
-    "verdict": "typical",
-    "band_low": 115,
-    "band_high": 255,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjYtMTItMDkiHwoDTEhSEgoyMDI2LTEyLTA5GgNBVEgqAkEzMgM2MDNqBRIDTEhScgUSA0FUSEIBAUgBmAEC&curr=usd"
-   },
-   "fetched_at": "2026-11-24T21:25:06.803Z",
-   "source": "rest"
-  },
-  {
    "date": "2026-12-16",
    "status": "ok",
    "fare": {
@@ -61,20 +43,9 @@
   },
   {
    "date": "2026-12-30",
-   "status": "ok",
-   "fare": {
-    "price": 230,
-    "price_text": "$230",
-    "airline": "LOT",
-    "stops": 1,
-    "duration": "22 hr 45 min",
-    "departure_description": "6:20 PM on Wed, Dec 30",
-    "verdict": "typical",
-    "band_low": 115,
-    "band_high": 255,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjYtMTItMzAiHwoDTEhSEgoyMDI2LTEyLTMwGgNXQVcqAkxPMgMyODAiHwoDV0FXEgoyMDI2LTEyLTMxGgNBVEgqAkxPMgM2MDNqBRIDTEhScgUSA0FUSEIBAUgBmAEC&curr=usd"
-   },
-   "fetched_at": "2026-12-01T21:25:31.352Z",
+   "status": "failed",
+   "reason": "http 502",
+   "fetched_at": "2026-12-15T21:28:19.111Z",
    "source": "rest"
   },
   {
@@ -99,18 +70,18 @@
    "date": "2027-01-13",
    "status": "ok",
    "fare": {
-    "price": 116,
-    "price_text": "$116",
+    "price": 115,
+    "price_text": "$115",
     "airline": "Aegean",
     "stops": 0,
     "duration": "3 hr 35 min",
     "departure_description": "10:15 PM on Wed, Jan 13",
     "verdict": "typical",
     "band_low": 90,
-    "band_high": 145,
+    "band_high": 140,
     "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDEtMTMiHwoDTEhSEgoyMDI3LTAxLTEzGgNBVEgqAkEzMgM2MDlqBRIDTEhScgUSA0FUSEIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-01T21:25:31.352Z",
+   "fetched_at": "2026-12-15T21:28:19.111Z",
    "source": "rest"
   },
   {
@@ -135,18 +106,18 @@
    "date": "2027-01-27",
    "status": "ok",
    "fare": {
-    "price": 123,
-    "price_text": "$123",
-    "airline": "KLM",
+    "price": 133,
+    "price_text": "$133",
+    "airline": "Air Serbia | Operated by Bulgaria Air for Air Serbia",
     "stops": 1,
-    "duration": "13 hr 20 min",
-    "departure_description": "10:00 AM on Wed, Jan 27",
+    "duration": "12 hr 5 min",
+    "departure_description": "1:20 PM on Wed, Jan 27",
     "verdict": "typical",
     "band_low": 90,
-    "band_high": 145,
-    "buy_link": "https://www.google.com/travel/flights?tfs=Gl4SCjIwMjctMDEtMjciIAoDTEhSEgoyMDI3LTAxLTI3GgNBTVMqAktMMgQxMDA0IiAKA0FNUxIKMjAyNy0wMS0yNxoDQVRIKgJLTDIEMTk1N2oFEgNMSFJyBRIDQVRIQgEBSAGYAQI&curr=usd"
+    "band_high": 140,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDEtMjciHwoDTEhSEgoyMDI3LTAxLTI3GgNCRUcqAkpVMgMyMTEiHwoDQkVHEgoyMDI3LTAxLTI4GgNBVEgqAkpVMgM1MzZqBRIDTEhScgUSA0FUSEIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-01T21:25:31.352Z",
+   "fetched_at": "2026-12-15T21:28:19.111Z",
    "source": "rest"
   },
   {
@@ -171,8 +142,8 @@
    "date": "2027-02-10",
    "status": "ok",
    "fare": {
-    "price": 154,
-    "price_text": "$154",
+    "price": 124,
+    "price_text": "$124",
     "airline": "British Airways",
     "stops": 0,
     "duration": "3 hr 50 min",
@@ -182,7 +153,7 @@
     "band_high": 170,
     "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDItMTAiHwoDTEhSEgoyMDI3LTAyLTEwGgNBVEgqAkJBMgM2MzZqBRIDTEhScgUSA0FUSEIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-01T21:25:31.352Z",
+   "fetched_at": "2026-12-15T21:28:19.111Z",
    "source": "rest"
   },
   {
@@ -207,18 +178,18 @@
    "date": "2027-02-24",
    "status": "ok",
    "fare": {
-    "price": 123,
-    "price_text": "$123",
-    "airline": "KLMOperated by KLM Cityhopper",
-    "stops": 1,
-    "duration": "6 hr 15 min",
-    "departure_description": "5:05 PM on Wed, Feb 24",
+    "price": 121,
+    "price_text": "$121",
+    "airline": "British Airways",
+    "stops": 0,
+    "duration": "3 hr 50 min",
+    "departure_description": "1:25 PM on Wed, Feb 24",
     "verdict": "typical",
     "band_low": 105,
     "band_high": 170,
-    "buy_link": "https://www.google.com/travel/flights?tfs=Gl4SCjIwMjctMDItMjQiIAoDTEhSEgoyMDI3LTAyLTI0GgNBTVMqAktMMgQxMDEyIiAKA0FNUxIKMjAyNy0wMi0yNBoDQVRIKgJLTDIEMTk1N2oFEgNMSFJyBRIDQVRIQgEBSAGYAQI&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDItMjQiHwoDTEhSEgoyMDI3LTAyLTI0GgNBVEgqAkJBMgM2MzZqBRIDTEhScgUSA0FUSEIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-01T21:25:31.352Z",
+   "fetched_at": "2026-12-15T21:28:19.111Z",
    "source": "rest"
   },
   {
@@ -243,18 +214,18 @@
    "date": "2027-03-10",
    "status": "ok",
    "fare": {
-    "price": 127,
-    "price_text": "$127",
-    "airline": "Vueling | Iberia",
-    "stops": 1,
-    "duration": "12 hr 20 min",
-    "departure_description": "8:50 PM on Wed, Mar 10",
-    "verdict": "typical",
-    "band_low": 110,
-    "band_high": 230,
-    "buy_link": "https://www.google.com/travel/flights?tfs=Gl4SCjIwMjctMDMtMTAiIAoDTEhSEgoyMDI3LTAzLTEwGgNCQ04qAlZZMgQ3NjQzIiAKA0JDThIKMjAyNy0wMy0xMRoDQVRIKgJWWTIEMTA2NmoFEgNMSFJyBRIDQVRIQgEBSAGYAQI&curr=usd"
+    "price": 92,
+    "price_text": "$92",
+    "airline": "Aegean",
+    "stops": 0,
+    "duration": "3 hr 45 min",
+    "departure_description": "4:35 PM on Wed, Mar 10",
+    "verdict": "low",
+    "band_low": 105,
+    "band_high": 225,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDMtMTAiHwoDTEhSEgoyMDI3LTAzLTEwGgNBVEgqAkEzMgM2MDNqBRIDTEhScgUSA0FUSEIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-01T21:25:31.352Z",
+   "fetched_at": "2026-12-15T21:28:19.111Z",
    "source": "rest"
   },
   {
@@ -279,18 +250,18 @@
    "date": "2027-03-24",
    "status": "ok",
    "fare": {
-    "price": 181,
-    "price_text": "$181",
-    "airline": "KLMOperated by KLM Cityhopper",
+    "price": 145,
+    "price_text": "$145",
+    "airline": "Air Serbia | Operated by Bulgaria Air for Air Serbia",
     "stops": 1,
-    "duration": "14 hr 40 min",
-    "departure_description": "8:40 AM on Wed, Mar 24",
+    "duration": "12 hr 5 min",
+    "departure_description": "1:20 PM on Wed, Mar 24",
     "verdict": "typical",
-    "band_low": 110,
-    "band_high": 230,
-    "buy_link": "https://www.google.com/travel/flights?tfs=Gl4SCjIwMjctMDMtMjQiIAoDTEhSEgoyMDI3LTAzLTI0GgNBTVMqAktMMgQxMDAyIiAKA0FNUxIKMjAyNy0wMy0yNBoDQVRIKgJLTDIEMTk1N2oFEgNMSFJyBRIDQVRIQgEBSAGYAQI&curr=usd"
+    "band_low": 105,
+    "band_high": 225,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDMtMjQiHwoDTEhSEgoyMDI3LTAzLTI0GgNCRUcqAkpVMgMyMTEiHwoDQkVHEgoyMDI3LTAzLTI1GgNBVEgqAkpVMgM1MzZqBRIDTEhScgUSA0FUSEIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-01T21:25:31.352Z",
+   "fetched_at": "2026-12-15T21:28:19.111Z",
    "source": "rest"
   },
   {
@@ -315,8 +286,8 @@
    "date": "2027-04-07",
    "status": "ok",
    "fare": {
-    "price": 139,
-    "price_text": "$139",
+    "price": 122,
+    "price_text": "$122",
     "airline": "Vueling | Iberia",
     "stops": 1,
     "duration": "11 hr 20 min",
@@ -326,7 +297,7 @@
     "band_high": 195,
     "buy_link": "https://www.google.com/travel/flights?tfs=Gl4SCjIwMjctMDQtMDciIAoDTEhSEgoyMDI3LTA0LTA3GgNCQ04qAlZZMgQ3NjQzIiAKA0JDThIKMjAyNy0wNC0wOBoDQVRIKgJWWTIEMTA2OGoFEgNMSFJyBRIDQVRIQgEBSAGYAQI&curr=usd"
    },
-   "fetched_at": "2026-12-01T21:25:21.581Z",
+   "fetched_at": "2026-12-15T21:28:19.111Z",
    "source": "rest"
   },
   {
@@ -351,18 +322,18 @@
    "date": "2027-04-21",
    "status": "ok",
    "fare": {
-    "price": 151,
-    "price_text": "$151",
-    "airline": "Vueling | Iberia",
+    "price": 134,
+    "price_text": "$134",
+    "airline": "Air Serbia",
     "stops": 1,
-    "duration": "11 hr 20 min",
-    "departure_description": "8:50 PM on Wed, Apr 21",
+    "duration": "11 hr 50 min",
+    "departure_description": "1:30 PM on Wed, Apr 21",
     "verdict": "typical",
     "band_low": 115,
     "band_high": 195,
-    "buy_link": "https://www.google.com/travel/flights?tfs=Gl4SCjIwMjctMDQtMjEiIAoDTEhSEgoyMDI3LTA0LTIxGgNCQ04qAlZZMgQ3NjQzIiAKA0JDThIKMjAyNy0wNC0yMhoDQVRIKgJWWTIEMTA2OGoFEgNMSFJyBRIDQVRIQgEBSAGYAQI&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDQtMjEiHwoDTEhSEgoyMDI3LTA0LTIxGgNCRUcqAkpVMgMyMTEiHwoDQkVHEgoyMDI3LTA0LTIyGgNBVEgqAkpVMgM1MzZqBRIDTEhScgUSA0FUSEIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-01T21:25:21.581Z",
+   "fetched_at": "2026-12-15T21:27:28.060Z",
    "source": "rest"
   },
   {
@@ -387,8 +358,8 @@
    "date": "2027-05-05",
    "status": "ok",
    "fare": {
-    "price": 141,
-    "price_text": "$141",
+    "price": 116,
+    "price_text": "$116",
     "airline": "Aegean",
     "stops": 0,
     "duration": "3 hr 35 min",
@@ -398,7 +369,7 @@
     "band_high": 205,
     "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDUtMDUiHwoDTEhSEgoyMDI3LTA1LTA1GgNBVEgqAkEzMgM2MDlqBRIDTEhScgUSA0FUSEIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-01T21:25:21.581Z",
+   "fetched_at": "2026-12-15T21:27:28.060Z",
    "source": "rest"
   },
   {
@@ -417,6 +388,24 @@
     "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDUtMTIiHwoDTEhSEgoyMDI3LTA1LTEyGgNBVEgqAkEzMgM2MDNqBRIDTEhScgUSA0FUSEIBAUgBmAEC&curr=usd"
    },
    "fetched_at": "2026-12-08T21:26:14.244Z",
+   "source": "rest"
+  },
+  {
+   "date": "2027-05-19",
+   "status": "ok",
+   "fare": {
+    "price": 134,
+    "price_text": "$134",
+    "airline": "Air Serbia",
+    "stops": 1,
+    "duration": "11 hr 50 min",
+    "departure_description": "1:30 PM on Wed, May 19",
+    "verdict": "typical",
+    "band_low": 115,
+    "band_high": 205,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDUtMTkiHwoDTEhSEgoyMDI3LTA1LTE5GgNCRUcqAkpVMgMyMTEiHwoDQkVHEgoyMDI3LTA1LTIwGgNBVEgqAkpVMgM1MzZqBRIDTEhScgUSA0FUSEIBAUgBmAEC&curr=usd"
+   },
+   "fetched_at": "2026-12-15T21:27:28.060Z",
    "source": "rest"
   }
  ]

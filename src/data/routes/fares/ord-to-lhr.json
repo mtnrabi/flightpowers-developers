@@ -6,24 +6,6 @@
  "trip": "one-way, 1 adult, economy",
  "points": [
   {
-   "date": "2026-12-09",
-   "status": "ok",
-   "fare": {
-    "price": 396,
-    "price_text": "$396",
-    "airline": "Icelandair",
-    "stops": 1,
-    "duration": "19 hr",
-    "departure_description": "6:30 PM on Wed, Dec 9",
-    "verdict": "typical",
-    "band_low": 345,
-    "band_high": 850,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjYtMTItMDkiHwoDT1JEEgoyMDI2LTEyLTA5GgNLRUYqAkZJMgM4NTIiHwoDS0VGEgoyMDI2LTEyLTEwGgNMSFIqAkZJMgM0NTRqBRIDT1JEcgUSA0xIUkIBAUgBmAEC&curr=usd"
-   },
-   "fetched_at": "2026-11-24T21:24:33.361Z",
-   "source": "rest"
-  },
-  {
    "date": "2026-12-16",
    "status": "ok",
    "fare": {
@@ -63,18 +45,18 @@
    "date": "2026-12-30",
    "status": "ok",
    "fare": {
-    "price": 325,
-    "price_text": "$325",
+    "price": 361,
+    "price_text": "$361",
     "airline": "Tap Air Portugal",
     "stops": 1,
-    "duration": "20 hr 35 min",
+    "duration": "14 hr 30 min",
     "departure_description": "7:00 PM on Wed, Dec 30",
-    "verdict": "low",
-    "band_low": 345,
-    "band_high": 850,
-    "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjYtMTItMzAiHwoDT1JEEgoyMDI2LTEyLTMwGgNMSVMqAlRQMgMyNDQiIAoDTElTEgoyMDI2LTEyLTMxGgNMSFIqAlRQMgQxMzU4agUSA09SRHIFEgNMSFJCAQFIAZgBAg&curr=usd"
+    "verdict": "typical",
+    "band_low": 340,
+    "band_high": 840,
+    "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjYtMTItMzAiHwoDT1JEEgoyMDI2LTEyLTMwGgNMSVMqAlRQMgMyNDQiIAoDTElTEgoyMDI2LTEyLTMxGgNMSFIqAlRQMgQxMzY4agUSA09SRHIFEgNMSFJCAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-12-01T21:25:05.306Z",
+   "fetched_at": "2026-12-15T21:27:00.005Z",
    "source": "rest"
   },
   {
@@ -105,12 +87,12 @@
     "stops": 1,
     "duration": "10 hr",
     "departure_description": "2:55 PM on Wed, Jan 13",
-    "verdict": "low",
-    "band_low": 355,
+    "verdict": "typical",
+    "band_low": 295,
     "band_high": 450,
     "buy_link": "https://www.google.com/travel/flights?tfs=Gl4SCjIwMjctMDEtMTMiIAoDT1JEEgoyMDI3LTAxLTEzGgNCT1MqAkI2MgQxMDEyIiAKA0JPUxIKMjAyNy0wMS0xMxoDTEhSKgJCNjIEMTYyMGoFEgNPUkRyBRIDTEhSQgEBSAGYAQI&curr=usd"
    },
-   "fetched_at": "2026-12-01T21:25:05.306Z",
+   "fetched_at": "2026-12-15T21:27:00.005Z",
    "source": "rest"
   },
   {
@@ -141,12 +123,12 @@
     "stops": 1,
     "duration": "10 hr",
     "departure_description": "2:55 PM on Wed, Jan 27",
-    "verdict": "low",
-    "band_low": 355,
+    "verdict": "typical",
+    "band_low": 295,
     "band_high": 450,
     "buy_link": "https://www.google.com/travel/flights?tfs=Gl4SCjIwMjctMDEtMjciIAoDT1JEEgoyMDI3LTAxLTI3GgNCT1MqAkI2MgQxMDEyIiAKA0JPUxIKMjAyNy0wMS0yNxoDTEhSKgJCNjIEMTYyMGoFEgNPUkRyBRIDTEhSQgEBSAGYAQI&curr=usd"
    },
-   "fetched_at": "2026-12-01T21:25:05.306Z",
+   "fetched_at": "2026-12-15T21:27:00.005Z",
    "source": "rest"
   },
   {
@@ -182,7 +164,7 @@
     "band_high": 405,
     "buy_link": "https://www.google.com/travel/flights?tfs=Gl4SCjIwMjctMDItMTAiIAoDT1JEEgoyMDI3LTAyLTEwGgNCT1MqAkI2MgQxMDEyIiAKA0JPUxIKMjAyNy0wMi0xMBoDTEhSKgJCNjIEMTYyMGoFEgNPUkRyBRIDTEhSQgEBSAGYAQI&curr=usd"
    },
-   "fetched_at": "2026-12-01T21:25:05.306Z",
+   "fetched_at": "2026-12-15T21:27:00.005Z",
    "source": "rest"
   },
   {
@@ -207,18 +189,18 @@
    "date": "2027-02-24",
    "status": "ok",
    "fare": {
-    "price": 262,
-    "price_text": "$262",
-    "airline": "Icelandair",
+    "price": 299,
+    "price_text": "$299",
+    "airline": "JetBlue",
     "stops": 1,
-    "duration": "10 hr 20 min",
-    "departure_description": "6:30 PM on Wed, Feb 24",
+    "duration": "10 hr",
+    "departure_description": "2:55 PM on Wed, Feb 24",
     "verdict": "low",
     "band_low": 320,
     "band_high": 405,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDItMjQiHwoDT1JEEgoyMDI3LTAyLTI0GgNLRUYqAkZJMgM4NTIiHwoDS0VGEgoyMDI3LTAyLTI1GgNMSFIqAkZJMgM0NTBqBRIDT1JEcgUSA0xIUkIBAUgBmAEC&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjctMDItMjQiHwoDT1JEEgoyMDI3LTAyLTI0GgNCT1MqAkI2MgMzMTIiIAoDQk9TEgoyMDI3LTAyLTI0GgNMSFIqAkI2MgQxNjIwagUSA09SRHIFEgNMSFJCAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-12-01T21:25:05.306Z",
+   "fetched_at": "2026-12-15T21:27:00.005Z",
    "source": "rest"
   },
   {
@@ -243,18 +225,18 @@
    "date": "2027-03-10",
    "status": "ok",
    "fare": {
-    "price": 242,
-    "price_text": "$242",
-    "airline": "American, British Airways | Operated by Envoy Air as American Eagle",
+    "price": 309,
+    "price_text": "$309",
+    "airline": "Icelandair",
     "stops": 1,
-    "duration": "18 hr 59 min",
-    "departure_description": "8:06 AM on Wed, Mar 10",
+    "duration": "10 hr 20 min",
+    "departure_description": "6:30 PM on Wed, Mar 10",
     "verdict": "low",
     "band_low": 320,
     "band_high": 450,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDMtMTAiIAoDT1JEEgoyMDI3LTAzLTEwGgNZVUwqAkFBMgQzNjAwIh4KA1lVTBIKMjAyNy0wMy0xMBoDTEhSKgJCQTICOTRqBRIDT1JEcgUSA0xIUkIBAUgBmAEC&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDMtMTAiHwoDT1JEEgoyMDI3LTAzLTEwGgNLRUYqAkZJMgM4NTIiHwoDS0VGEgoyMDI3LTAzLTExGgNMSFIqAkZJMgM0NTBqBRIDT1JEcgUSA0xIUkIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-01T21:25:05.306Z",
+   "fetched_at": "2026-12-15T21:27:00.005Z",
    "source": "rest"
   },
   {
@@ -279,18 +261,18 @@
    "date": "2027-03-24",
    "status": "ok",
    "fare": {
-    "price": 247,
-    "price_text": "$247",
-    "airline": "American, British Airways | Finnair | Operated by Envoy Air as American Eagle",
+    "price": 299,
+    "price_text": "$299",
+    "airline": "JetBlue",
     "stops": 1,
-    "duration": "13 hr 5 min",
-    "departure_description": "11:45 AM on Wed, Mar 24",
+    "duration": "11 hr 25 min",
+    "departure_description": "2:30 PM on Wed, Mar 24",
     "verdict": "low",
     "band_low": 320,
     "band_high": 450,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDMtMjQiIAoDT1JEEgoyMDI3LTAzLTI0GgNZWVoqAkFBMgQzNjA4Ih4KA1lZWhIKMjAyNy0wMy0yNBoDTEhSKgJCQTICOTJqBRIDT1JEcgUSA0xIUkIBAUgBmAEC&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjctMDMtMjQiHwoDT1JEEgoyMDI3LTAzLTI0GgNCT1MqAkI2MgMzMTIiIAoDQk9TEgoyMDI3LTAzLTI0GgNMSFIqAkI2MgQxNjIwagUSA09SRHIFEgNMSFJCAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-12-01T21:25:05.306Z",
+   "fetched_at": "2026-12-15T21:27:00.005Z",
    "source": "rest"
   },
   {
@@ -315,18 +297,18 @@
    "date": "2027-04-07",
    "status": "ok",
    "fare": {
-    "price": 242,
-    "price_text": "$242",
-    "airline": "American, British Airways | Operated by Envoy Air as American Eagle",
+    "price": 325,
+    "price_text": "$325",
+    "airline": "Tap Air Portugal",
     "stops": 1,
-    "duration": "19 hr 22 min",
-    "departure_description": "8:18 AM on Wed, Apr 7",
+    "duration": "13 hr",
+    "departure_description": "5:45 PM on Wed, Apr 7",
     "verdict": "low",
     "band_low": 350,
     "band_high": 480,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDQtMDciIAoDT1JEEgoyMDI3LTA0LTA3GgNZVUwqAkFBMgQzNjAwIh4KA1lVTBIKMjAyNy0wNC0wNxoDTEhSKgJCQTICOTRqBRIDT1JEcgUSA0xIUkIBAUgBmAEC&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjctMDQtMDciHwoDT1JEEgoyMDI3LTA0LTA3GgNMSVMqAlRQMgMyNDQiIAoDTElTEgoyMDI3LTA0LTA4GgNMSFIqAlRQMgQxMzUyagUSA09SRHIFEgNMSFJCAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-12-01T21:24:28.814Z",
+   "fetched_at": "2026-12-15T21:27:00.005Z",
    "source": "rest"
   },
   {
@@ -349,20 +331,9 @@
   },
   {
    "date": "2027-04-21",
-   "status": "ok",
-   "fare": {
-    "price": 242,
-    "price_text": "$242",
-    "airline": "American, British Airways | Operated by Envoy Air as American Eagle",
-    "stops": 1,
-    "duration": "19 hr 22 min",
-    "departure_description": "8:18 AM on Wed, Apr 21",
-    "verdict": "low",
-    "band_low": 350,
-    "band_high": 480,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDQtMjEiIAoDT1JEEgoyMDI3LTA0LTIxGgNZVUwqAkFBMgQzNjAwIh4KA1lVTBIKMjAyNy0wNC0yMRoDTEhSKgJCQTICOTRqBRIDT1JEcgUSA0xIUkIBAUgBmAEC&curr=usd"
-   },
-   "fetched_at": "2026-12-01T21:24:28.814Z",
+   "status": "failed",
+   "reason": "http 502",
+   "fetched_at": "2026-12-15T21:26:10.004Z",
    "source": "rest"
   },
   {
@@ -387,18 +358,18 @@
    "date": "2027-05-05",
    "status": "ok",
    "fare": {
-    "price": 242,
-    "price_text": "$242",
-    "airline": "American, British Airways | Operated by Envoy Air as American Eagle",
+    "price": 305,
+    "price_text": "$305",
+    "airline": "Icelandair",
     "stops": 1,
-    "duration": "19 hr 22 min",
-    "departure_description": "8:18 AM on Wed, May 5",
+    "duration": "31 hr 30 min",
+    "departure_description": "10:25 PM on Wed, May 5",
     "verdict": "low",
     "band_low": 410,
     "band_high": 720,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDUtMDUiIAoDT1JEEgoyMDI3LTA1LTA1GgNZVUwqAkFBMgQzNjAwIh4KA1lVTBIKMjAyNy0wNS0wNRoDTEhSKgJCQTICOTRqBRIDT1JEcgUSA0xIUkIBAUgBmAEC&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDUtMDUiHwoDT1JEEgoyMDI3LTA1LTA1GgNLRUYqAkZJMgM4NTYiHwoDS0VGEgoyMDI3LTA1LTA3GgNMSFIqAkZJMgM0NTBqBRIDT1JEcgUSA0xIUkIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-01T21:24:28.814Z",
+   "fetched_at": "2026-12-15T21:26:10.004Z",
    "source": "rest"
   },
   {
@@ -417,6 +388,24 @@
     "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDUtMTIiIAoDT1JEEgoyMDI3LTA1LTEyGgNZVUwqAkFBMgQzNjAwIh4KA1lVTBIKMjAyNy0wNS0xMhoDTEhSKgJCQTICOTRqBRIDT1JEcgUSA0xIUkIBAUgBmAEC&curr=usd"
    },
    "fetched_at": "2026-12-08T21:25:34.999Z",
+   "source": "rest"
+  },
+  {
+   "date": "2027-05-19",
+   "status": "ok",
+   "fare": {
+    "price": 374,
+    "price_text": "$374",
+    "airline": "British Airways | Finnair, American, Iberia, Alaska",
+    "stops": 0,
+    "duration": "7 hr 55 min",
+    "departure_description": "4:55 PM on Wed, May 19",
+    "verdict": "low",
+    "band_low": 410,
+    "band_high": 720,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDUtMTkiHwoDT1JEEgoyMDI3LTA1LTE5GgNMSFIqAkJBMgMyOTRqBRIDT1JEcgUSA0xIUkIBAUgBmAEC&curr=usd"
+   },
+   "fetched_at": "2026-12-15T21:26:10.004Z",
    "source": "rest"
   }
  ]

@@ -6,24 +6,6 @@
  "trip": "one-way, 1 adult, economy",
  "points": [
   {
-   "date": "2026-12-09",
-   "status": "ok",
-   "fare": {
-    "price": 206,
-    "price_text": "$206",
-    "airline": "ZIPAIR Tokyo",
-    "stops": 0,
-    "duration": "6 hr 45 min",
-    "departure_description": "11:10 PM on Wed, Dec 9",
-    "verdict": "low",
-    "band_low": 220,
-    "band_high": 310,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjoSCjIwMjYtMTItMDkiHgoDU0lOEgoyMDI2LTEyLTA5GgNOUlQqAlpHMgI2NGoFEgNTSU5yBRIDTlJUQgEBSAGYAQI&curr=usd"
-   },
-   "fetched_at": "2026-11-24T21:26:20.809Z",
-   "source": "rest"
-  },
-  {
    "date": "2026-12-16",
    "status": "ok",
    "fare": {
@@ -63,18 +45,18 @@
    "date": "2026-12-30",
    "status": "ok",
    "fare": {
-    "price": 238,
-    "price_text": "$238",
+    "price": 231,
+    "price_text": "$231",
     "airline": "Scoot",
-    "stops": 1,
-    "duration": "9 hr",
-    "departure_description": "12:55 AM on Wed, Dec 30",
+    "stops": 0,
+    "duration": "6 hr 40 min",
+    "departure_description": "11:30 PM on Wed, Dec 30",
     "verdict": "typical",
-    "band_low": 220,
+    "band_low": 230,
     "band_high": 320,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjYtMTItMzAiHwoDU0lOEgoyMDI2LTEyLTMwGgNUUEUqAlRSMgM4NjYiHwoDVFBFEgoyMDI2LTEyLTMwGgNOUlQqAlRSMgM4NjZqBRIDU0lOcgUSA05SVEIBAUgBmAEC&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjYtMTItMzAiHwoDU0lOEgoyMDI2LTEyLTMwGgNOUlQqAlRSMgM4OTRqBRIDU0lOcgUSA05SVEIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-01T21:27:08.590Z",
+   "fetched_at": "2026-12-15T21:30:54.907Z",
    "source": "rest"
   },
   {
@@ -99,18 +81,18 @@
    "date": "2027-01-13",
    "status": "ok",
    "fare": {
-    "price": 225,
-    "price_text": "$225",
+    "price": 246,
+    "price_text": "$246",
     "airline": "Scoot",
     "stops": 1,
     "duration": "9 hr",
     "departure_description": "8:30 AM on Wed, Jan 13",
     "verdict": "typical",
-    "band_low": 160,
+    "band_low": 165,
     "band_high": 250,
     "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDEtMTMiHwoDU0lOEgoyMDI3LTAxLTEzGgNUUEUqAlRSMgM4NzQiHwoDVFBFEgoyMDI3LTAxLTEzGgNOUlQqAlRSMgM4NzRqBRIDU0lOcgUSA05SVEIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-01T21:27:08.590Z",
+   "fetched_at": "2026-12-15T21:30:54.907Z",
    "source": "rest"
   },
   {
@@ -135,18 +117,18 @@
    "date": "2027-01-27",
    "status": "ok",
    "fare": {
-    "price": 205,
-    "price_text": "$205",
-    "airline": "Scoot",
+    "price": 176,
+    "price_text": "$176",
+    "airline": "ZIPAIR Tokyo",
     "stops": 0,
-    "duration": "6 hr 40 min",
-    "departure_description": "11:30 PM on Wed, Jan 27",
+    "duration": "6 hr 45 min",
+    "departure_description": "12:40 AM on Wed, Jan 27",
     "verdict": "typical",
-    "band_low": 160,
+    "band_low": 165,
     "band_high": 250,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDEtMjciHwoDU0lOEgoyMDI3LTAxLTI3GgNOUlQqAlRSMgM4OTRqBRIDU0lOcgUSA05SVEIBAUgBmAEC&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjoSCjIwMjctMDEtMjciHgoDU0lOEgoyMDI3LTAxLTI3GgNOUlQqAlpHMgI1NGoFEgNTSU5yBRIDTlJUQgEBSAGYAQI&curr=usd"
    },
-   "fetched_at": "2026-12-01T21:27:08.590Z",
+   "fetched_at": "2026-12-15T21:30:54.907Z",
    "source": "rest"
   },
   {
@@ -171,18 +153,18 @@
    "date": "2027-02-10",
    "status": "ok",
    "fare": {
-    "price": 217,
-    "price_text": "$217",
-    "airline": "Scoot",
+    "price": 207,
+    "price_text": "$207",
+    "airline": "ZIPAIR Tokyo",
     "stops": 0,
-    "duration": "6 hr 40 min",
-    "departure_description": "11:30 PM on Wed, Feb 10",
+    "duration": "6 hr 45 min",
+    "departure_description": "12:40 AM on Wed, Feb 10",
     "verdict": "typical",
     "band_low": 160,
     "band_high": 325,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDItMTAiHwoDU0lOEgoyMDI3LTAyLTEwGgNOUlQqAlRSMgM4OTRqBRIDU0lOcgUSA05SVEIBAUgBmAEC&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjoSCjIwMjctMDItMTAiHgoDU0lOEgoyMDI3LTAyLTEwGgNOUlQqAlpHMgI1NGoFEgNTSU5yBRIDTlJUQgEBSAGYAQI&curr=usd"
    },
-   "fetched_at": "2026-12-01T21:27:08.590Z",
+   "fetched_at": "2026-12-15T21:30:54.907Z",
    "source": "rest"
   },
   {
@@ -207,18 +189,18 @@
    "date": "2027-02-24",
    "status": "ok",
    "fare": {
-    "price": 225,
-    "price_text": "$225",
+    "price": 267,
+    "price_text": "$267",
     "airline": "Scoot",
-    "stops": 0,
-    "duration": "6 hr 40 min",
-    "departure_description": "11:30 PM on Wed, Feb 24",
+    "stops": 1,
+    "duration": "9 hr",
+    "departure_description": "8:30 AM on Wed, Feb 24",
     "verdict": "typical",
     "band_low": 160,
     "band_high": 325,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDItMjQiHwoDU0lOEgoyMDI3LTAyLTI0GgNOUlQqAlRSMgM4OTRqBRIDU0lOcgUSA05SVEIBAUgBmAEC&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDItMjQiHwoDU0lOEgoyMDI3LTAyLTI0GgNUUEUqAlRSMgM4NzQiHwoDVFBFEgoyMDI3LTAyLTI0GgNOUlQqAlRSMgM4NzRqBRIDU0lOcgUSA05SVEIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-01T21:27:08.590Z",
+   "fetched_at": "2026-12-15T21:30:54.907Z",
    "source": "rest"
   },
   {
@@ -243,18 +225,18 @@
    "date": "2027-03-10",
    "status": "ok",
    "fare": {
-    "price": 286,
-    "price_text": "$286",
+    "price": 284,
+    "price_text": "$284",
     "airline": "Scoot",
     "stops": 0,
     "duration": "6 hr 40 min",
     "departure_description": "11:30 PM on Wed, Mar 10",
     "verdict": "typical",
     "band_low": 240,
-    "band_high": 470,
+    "band_high": 465,
     "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDMtMTAiHwoDU0lOEgoyMDI3LTAzLTEwGgNOUlQqAlRSMgM4OTRqBRIDU0lOcgUSA05SVEIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-01T21:27:08.590Z",
+   "fetched_at": "2026-12-15T21:30:54.907Z",
    "source": "rest"
   },
   {
@@ -279,18 +261,18 @@
    "date": "2027-03-24",
    "status": "ok",
    "fare": {
-    "price": 225,
-    "price_text": "$225",
+    "price": 307,
+    "price_text": "$307",
     "airline": "Scoot",
     "stops": 1,
     "duration": "9 hr",
     "departure_description": "8:30 AM on Wed, Mar 24",
-    "verdict": "low",
+    "verdict": "typical",
     "band_low": 240,
-    "band_high": 470,
+    "band_high": 465,
     "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDMtMjQiHwoDU0lOEgoyMDI3LTAzLTI0GgNUUEUqAlRSMgM4NzQiHwoDVFBFEgoyMDI3LTAzLTI0GgNOUlQqAlRSMgM4NzRqBRIDU0lOcgUSA05SVEIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-01T21:27:08.590Z",
+   "fetched_at": "2026-12-15T21:30:54.907Z",
    "source": "rest"
   },
   {
@@ -304,8 +286,8 @@
    "date": "2027-04-07",
    "status": "ok",
    "fare": {
-    "price": 182,
-    "price_text": "$182",
+    "price": 268,
+    "price_text": "$268",
     "airline": "ZIPAIR Tokyo",
     "stops": 0,
     "duration": "7 hr 10 min",
@@ -315,7 +297,7 @@
     "band_high": 345,
     "buy_link": "https://www.google.com/travel/flights?tfs=GjoSCjIwMjctMDQtMDciHgoDU0lOEgoyMDI3LTA0LTA3GgNOUlQqAlpHMgI1NGoFEgNTSU5yBRIDTlJUQgEBSAGYAQI&curr=usd"
    },
-   "fetched_at": "2026-12-01T21:26:54.841Z",
+   "fetched_at": "2026-12-15T21:30:54.907Z",
    "source": "rest"
   },
   {
@@ -340,18 +322,18 @@
    "date": "2027-04-21",
    "status": "ok",
    "fare": {
-    "price": 166,
-    "price_text": "$166",
-    "airline": "ZIPAIR Tokyo",
+    "price": 227,
+    "price_text": "$227",
+    "airline": "Scoot",
     "stops": 0,
-    "duration": "7 hr 10 min",
-    "departure_description": "12:45 AM on Wed, Apr 21",
+    "duration": "7 hr",
+    "departure_description": "11:05 PM on Wed, Apr 21",
     "verdict": "typical",
     "band_low": 165,
     "band_high": 345,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjoSCjIwMjctMDQtMjEiHgoDU0lOEgoyMDI3LTA0LTIxGgNOUlQqAlpHMgI1NGoFEgNTSU5yBRIDTlJUQgEBSAGYAQI&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDQtMjEiHwoDU0lOEgoyMDI3LTA0LTIxGgNOUlQqAlRSMgM4OTRqBRIDU0lOcgUSA05SVEIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-01T21:26:54.841Z",
+   "fetched_at": "2026-12-15T21:30:37.353Z",
    "source": "rest"
   },
   {
@@ -376,8 +358,8 @@
    "date": "2027-05-05",
    "status": "ok",
    "fare": {
-    "price": 270,
-    "price_text": "$270",
+    "price": 310,
+    "price_text": "$310",
     "airline": "ZIPAIR Tokyo",
     "stops": 0,
     "duration": "7 hr 10 min",
@@ -387,7 +369,7 @@
     "band_high": 340,
     "buy_link": "https://www.google.com/travel/flights?tfs=GjoSCjIwMjctMDUtMDUiHgoDU0lOEgoyMDI3LTA1LTA1GgNOUlQqAlpHMgI1NGoFEgNTSU5yBRIDTlJUQgEBSAGYAQI&curr=usd"
    },
-   "fetched_at": "2026-12-01T21:26:54.841Z",
+   "fetched_at": "2026-12-15T21:30:37.353Z",
    "source": "rest"
   },
   {
@@ -406,6 +388,24 @@
     "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDUtMTIiHwoDU0lOEgoyMDI3LTA1LTEyGgNIQU4qAlZKMgM5MTYiHwoDSEFOEgoyMDI3LTA1LTEzGgNOUlQqAlZKMgM5MzJqBRIDU0lOcgUSA05SVEIBAUgBmAEC&curr=usd"
    },
    "fetched_at": "2026-12-08T21:28:53.167Z",
+   "source": "rest"
+  },
+  {
+   "date": "2027-05-19",
+   "status": "ok",
+   "fare": {
+    "price": 249,
+    "price_text": "$249",
+    "airline": "ZIPAIR Tokyo",
+    "stops": 0,
+    "duration": "7 hr 10 min",
+    "departure_description": "12:45 AM on Wed, May 19",
+    "verdict": "typical",
+    "band_low": 215,
+    "band_high": 340,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjoSCjIwMjctMDUtMTkiHgoDU0lOEgoyMDI3LTA1LTE5GgNOUlQqAlpHMgI1NGoFEgNTSU5yBRIDTlJUQgEBSAGYAQI&curr=usd"
+   },
+   "fetched_at": "2026-12-15T21:30:37.353Z",
    "source": "rest"
   }
  ]

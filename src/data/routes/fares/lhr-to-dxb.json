@@ -6,24 +6,6 @@
  "trip": "one-way, 1 adult, economy",
  "points": [
   {
-   "date": "2026-12-09",
-   "status": "ok",
-   "fare": {
-    "price": 374,
-    "price_text": "$374",
-    "airline": "Eurowings",
-    "stops": 1,
-    "duration": "17 hr 55 min",
-    "departure_description": "6:35 PM on Wed, Dec 9",
-    "verdict": "low",
-    "band_low": 405,
-    "band_high": 690,
-    "buy_link": "https://www.google.com/travel/flights?tfs=Gl4SCjIwMjYtMTItMDkiIAoDTEhSEgoyMDI2LTEyLTA5GgNCRVIqAkVXMgQ4NDY1IiAKA0JFUhIKMjAyNi0xMi0xMBoDRFhCKgJFVzIEMTE1MGoFEgNMSFJyBRIDRFhCQgEBSAGYAQI&curr=usd"
-   },
-   "fetched_at": "2026-11-24T21:25:06.803Z",
-   "source": "rest"
-  },
-  {
    "date": "2026-12-16",
    "status": "ok",
    "fare": {
@@ -63,18 +45,18 @@
    "date": "2026-12-30",
    "status": "ok",
    "fare": {
-    "price": 404,
-    "price_text": "$404",
+    "price": 367,
+    "price_text": "$367",
     "airline": "Eurowings",
     "stops": 1,
     "duration": "17 hr 55 min",
     "departure_description": "6:35 PM on Wed, Dec 30",
     "verdict": "typical",
-    "band_low": 370,
-    "band_high": 660,
+    "band_low": 365,
+    "band_high": 680,
     "buy_link": "https://www.google.com/travel/flights?tfs=Gl4SCjIwMjYtMTItMzAiIAoDTEhSEgoyMDI2LTEyLTMwGgNCRVIqAkVXMgQ4NDY1IiAKA0JFUhIKMjAyNi0xMi0zMRoDRFhCKgJFVzIEMTE1MGoFEgNMSFJyBRIDRFhCQgEBSAGYAQI&curr=usd"
    },
-   "fetched_at": "2026-12-01T21:25:31.352Z",
+   "fetched_at": "2026-12-15T21:28:19.111Z",
    "source": "rest"
   },
   {
@@ -99,18 +81,18 @@
    "date": "2027-01-13",
    "status": "ok",
    "fare": {
-    "price": 261,
-    "price_text": "$261",
+    "price": 277,
+    "price_text": "$277",
     "airline": "Eurowings",
     "stops": 1,
     "duration": "17 hr 55 min",
     "departure_description": "6:35 PM on Wed, Jan 13",
-    "verdict": "low",
-    "band_low": 305,
-    "band_high": 445,
+    "verdict": "typical",
+    "band_low": 275,
+    "band_high": 440,
     "buy_link": "https://www.google.com/travel/flights?tfs=Gl4SCjIwMjctMDEtMTMiIAoDTEhSEgoyMDI3LTAxLTEzGgNCRVIqAkVXMgQ4NDY1IiAKA0JFUhIKMjAyNy0wMS0xNBoDRFhCKgJFVzIEMTE1MGoFEgNMSFJyBRIDRFhCQgEBSAGYAQI&curr=usd"
    },
-   "fetched_at": "2026-12-01T21:25:31.352Z",
+   "fetched_at": "2026-12-15T21:28:19.111Z",
    "source": "rest"
   },
   {
@@ -135,18 +117,18 @@
    "date": "2027-01-27",
    "status": "ok",
    "fare": {
-    "price": 300,
-    "price_text": "$300",
+    "price": 335,
+    "price_text": "$335",
     "airline": "Eurowings",
     "stops": 1,
     "duration": "17 hr 55 min",
     "departure_description": "6:35 PM on Wed, Jan 27",
-    "verdict": "low",
-    "band_low": 305,
-    "band_high": 445,
+    "verdict": "typical",
+    "band_low": 275,
+    "band_high": 440,
     "buy_link": "https://www.google.com/travel/flights?tfs=Gl4SCjIwMjctMDEtMjciIAoDTEhSEgoyMDI3LTAxLTI3GgNCRVIqAkVXMgQ4NDY1IiAKA0JFUhIKMjAyNy0wMS0yOBoDRFhCKgJFVzIEMTE1MGoFEgNMSFJyBRIDRFhCQgEBSAGYAQI&curr=usd"
    },
-   "fetched_at": "2026-12-01T21:25:31.352Z",
+   "fetched_at": "2026-12-15T21:28:19.111Z",
    "source": "rest"
   },
   {
@@ -171,18 +153,18 @@
    "date": "2027-02-10",
    "status": "ok",
    "fare": {
-    "price": 300,
-    "price_text": "$300",
+    "price": 367,
+    "price_text": "$367",
     "airline": "Eurowings",
     "stops": 1,
     "duration": "17 hr 55 min",
     "departure_description": "6:35 PM on Wed, Feb 10",
-    "verdict": "low",
+    "verdict": "typical",
     "band_low": 305,
     "band_high": 440,
     "buy_link": "https://www.google.com/travel/flights?tfs=Gl4SCjIwMjctMDItMTAiIAoDTEhSEgoyMDI3LTAyLTEwGgNCRVIqAkVXMgQ4NDY1IiAKA0JFUhIKMjAyNy0wMi0xMRoDRFhCKgJFVzIEMTE1MGoFEgNMSFJyBRIDRFhCQgEBSAGYAQI&curr=usd"
    },
-   "fetched_at": "2026-12-01T21:25:31.352Z",
+   "fetched_at": "2026-12-15T21:28:19.111Z",
    "source": "rest"
   },
   {
@@ -207,8 +189,8 @@
    "date": "2027-02-24",
    "status": "ok",
    "fare": {
-    "price": 300,
-    "price_text": "$300",
+    "price": 277,
+    "price_text": "$277",
     "airline": "Eurowings",
     "stops": 1,
     "duration": "17 hr 55 min",
@@ -218,7 +200,7 @@
     "band_high": 440,
     "buy_link": "https://www.google.com/travel/flights?tfs=Gl4SCjIwMjctMDItMjQiIAoDTEhSEgoyMDI3LTAyLTI0GgNCRVIqAkVXMgQ4NDY1IiAKA0JFUhIKMjAyNy0wMi0yNRoDRFhCKgJFVzIEMTE1MGoFEgNMSFJyBRIDRFhCQgEBSAGYAQI&curr=usd"
    },
-   "fetched_at": "2026-12-01T21:25:31.352Z",
+   "fetched_at": "2026-12-15T21:28:19.111Z",
    "source": "rest"
   },
   {
@@ -243,18 +225,18 @@
    "date": "2027-03-10",
    "status": "ok",
    "fare": {
-    "price": 300,
-    "price_text": "$300",
+    "price": 296,
+    "price_text": "$296",
     "airline": "Eurowings",
     "stops": 1,
     "duration": "17 hr 55 min",
     "departure_description": "6:35 PM on Wed, Mar 10",
     "verdict": "low",
-    "band_low": 335,
-    "band_high": 660,
+    "band_low": 330,
+    "band_high": 650,
     "buy_link": "https://www.google.com/travel/flights?tfs=Gl4SCjIwMjctMDMtMTAiIAoDTEhSEgoyMDI3LTAzLTEwGgNCRVIqAkVXMgQ4NDY1IiAKA0JFUhIKMjAyNy0wMy0xMRoDRFhCKgJFVzIEMTE1MGoFEgNMSFJyBRIDRFhCQgEBSAGYAQI&curr=usd"
    },
-   "fetched_at": "2026-12-01T21:25:31.352Z",
+   "fetched_at": "2026-12-15T21:28:19.111Z",
    "source": "rest"
   },
   {
@@ -279,18 +261,18 @@
    "date": "2027-03-24",
    "status": "ok",
    "fare": {
-    "price": 371,
-    "price_text": "$371",
+    "price": 367,
+    "price_text": "$367",
     "airline": "Eurowings",
     "stops": 1,
     "duration": "17 hr 55 min",
     "departure_description": "6:35 PM on Wed, Mar 24",
     "verdict": "typical",
-    "band_low": 335,
-    "band_high": 660,
+    "band_low": 330,
+    "band_high": 650,
     "buy_link": "https://www.google.com/travel/flights?tfs=Gl4SCjIwMjctMDMtMjQiIAoDTEhSEgoyMDI3LTAzLTI0GgNCRVIqAkVXMgQ4NDY1IiAKA0JFUhIKMjAyNy0wMy0yNRoDRFhCKgJFVzIEMTE1MGoFEgNMSFJyBRIDRFhCQgEBSAGYAQI&curr=usd"
    },
-   "fetched_at": "2026-12-01T21:25:31.352Z",
+   "fetched_at": "2026-12-15T21:28:19.111Z",
    "source": "rest"
   },
   {
@@ -315,18 +297,18 @@
    "date": "2027-04-07",
    "status": "ok",
    "fare": {
-    "price": 452,
-    "price_text": "$452",
-    "airline": "Qatar Airways | British Airways",
+    "price": 442,
+    "price_text": "$442",
+    "airline": "Oman Air",
     "stops": 1,
-    "duration": "8 hr 55 min",
-    "departure_description": "9:30 AM on Wed, Apr 7",
+    "duration": "10 hr",
+    "departure_description": "8:50 PM on Wed, Apr 7",
     "verdict": "typical",
-    "band_low": 365,
-    "band_high": 490,
-    "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjctMDQtMDciHwoDTEhSEgoyMDI3LTA0LTA3GgNET0gqAlFSMgMxMjAiIAoDRE9IEgoyMDI3LTA0LTA3GgNEWEIqAlFSMgQxMDE4agUSA0xIUnIFEgNEWEJCAQFIAZgBAg&curr=usd"
+    "band_low": 360,
+    "band_high": 485,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDQtMDciHwoDTEhSEgoyMDI3LTA0LTA3GgNNQ1QqAldZMgMxMDIiHwoDTUNUEgoyMDI3LTA0LTA4GgNEWEIqAldZMgM2MDNqBRIDTEhScgUSA0RYQkIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-01T21:25:21.581Z",
+   "fetched_at": "2026-12-15T21:28:19.111Z",
    "source": "rest"
   },
   {
@@ -351,18 +333,18 @@
    "date": "2027-04-21",
    "status": "ok",
    "fare": {
-    "price": 452,
-    "price_text": "$452",
-    "airline": "Qatar Airways | British Airways",
+    "price": 442,
+    "price_text": "$442",
+    "airline": "Oman Air",
     "stops": 1,
-    "duration": "8 hr 55 min",
-    "departure_description": "9:30 AM on Wed, Apr 21",
+    "duration": "10 hr",
+    "departure_description": "8:50 PM on Wed, Apr 21",
     "verdict": "typical",
-    "band_low": 365,
-    "band_high": 490,
-    "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjctMDQtMjEiHwoDTEhSEgoyMDI3LTA0LTIxGgNET0gqAlFSMgMxMjAiIAoDRE9IEgoyMDI3LTA0LTIxGgNEWEIqAlFSMgQxMDE4agUSA0xIUnIFEgNEWEJCAQFIAZgBAg&curr=usd"
+    "band_low": 360,
+    "band_high": 485,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDQtMjEiHwoDTEhSEgoyMDI3LTA0LTIxGgNNQ1QqAldZMgMxMDIiHwoDTUNUEgoyMDI3LTA0LTIyGgNEWEIqAldZMgM2MDNqBRIDTEhScgUSA0RYQkIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-01T21:25:21.581Z",
+   "fetched_at": "2026-12-15T21:27:28.060Z",
    "source": "rest"
   },
   {
@@ -387,18 +369,18 @@
    "date": "2027-05-05",
    "status": "ok",
    "fare": {
-    "price": 452,
-    "price_text": "$452",
+    "price": 450,
+    "price_text": "$450",
     "airline": "Qatar Airways | British Airways",
     "stops": 1,
     "duration": "8 hr 55 min",
     "departure_description": "9:30 AM on Wed, May 5",
     "verdict": "typical",
-    "band_low": 360,
+    "band_low": 355,
     "band_high": 530,
     "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjctMDUtMDUiHwoDTEhSEgoyMDI3LTA1LTA1GgNET0gqAlFSMgMxMjAiIAoDRE9IEgoyMDI3LTA1LTA1GgNEWEIqAlFSMgQxMDE0agUSA0xIUnIFEgNEWEJCAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-12-01T21:25:21.581Z",
+   "fetched_at": "2026-12-15T21:27:28.060Z",
    "source": "rest"
   },
   {
@@ -417,6 +399,24 @@
     "buy_link": "https://www.google.com/travel/flights?tfs=GlsSCjIwMjctMDUtMTIiHQoDTEhSEgoyMDI3LTA1LTEyGgNET0gqAlFSMgE0IiAKA0RPSBIKMjAyNy0wNS0xMxoDRFhCKgJRUjIEMTAwMmoFEgNMSFJyBRIDRFhCQgEBSAGYAQI&curr=usd"
    },
    "fetched_at": "2026-12-08T21:26:14.244Z",
+   "source": "rest"
+  },
+  {
+   "date": "2027-05-19",
+   "status": "ok",
+   "fare": {
+    "price": 442,
+    "price_text": "$442",
+    "airline": "Oman Air",
+    "stops": 1,
+    "duration": "10 hr",
+    "departure_description": "8:50 PM on Wed, May 19",
+    "verdict": "typical",
+    "band_low": 355,
+    "band_high": 530,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDUtMTkiHwoDTEhSEgoyMDI3LTA1LTE5GgNNQ1QqAldZMgMxMDIiHwoDTUNUEgoyMDI3LTA1LTIwGgNEWEIqAldZMgM2MDNqBRIDTEhScgUSA0RYQkIBAUgBmAEC&curr=usd"
+   },
+   "fetched_at": "2026-12-15T21:27:28.060Z",
    "source": "rest"
   }
  ]

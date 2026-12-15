@@ -6,24 +6,6 @@
  "trip": "one-way, 1 adult, economy",
  "points": [
   {
-   "date": "2026-12-09",
-   "status": "ok",
-   "fare": {
-    "price": 222,
-    "price_text": "$222",
-    "airline": "Frontier",
-    "stops": 0,
-    "duration": "4 hr 18 min",
-    "departure_description": "7:42 AM on Wed, Dec 9",
-    "verdict": "typical",
-    "band_low": 145,
-    "band_high": 325,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjoSCjIwMjYtMTItMDkiHgoDT1JEEgoyMDI2LTEyLTA5GgNDVU4qAkY5MgI0NGoFEgNPUkRyBRIDQ1VOQgEBSAGYAQI&curr=usd"
-   },
-   "fetched_at": "2026-11-24T21:24:33.361Z",
-   "source": "rest"
-  },
-  {
    "date": "2026-12-16",
    "status": "ok",
    "fare": {
@@ -63,18 +45,18 @@
    "date": "2026-12-30",
    "status": "ok",
    "fare": {
-    "price": 245,
-    "price_text": "$245",
-    "airline": "JetBlue",
-    "stops": 1,
-    "duration": "8 hr 15 min",
-    "departure_description": "7:00 AM on Wed, Dec 30",
+    "price": 211,
+    "price_text": "$211",
+    "airline": "United",
+    "stops": 0,
+    "duration": "4 hr",
+    "departure_description": "10:30 AM on Wed, Dec 30",
     "verdict": "typical",
-    "band_low": 160,
-    "band_high": 335,
-    "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjYtMTItMzAiHwoDT1JEEgoyMDI2LTEyLTMwGgNGTEwqAkI2MgM2NjQiIAoDRkxMEgoyMDI2LTEyLTMwGgNDVU4qAkI2MgQxMjk1agUSA09SRHIFEgNDVU5CAQFIAZgBAg&curr=usd"
+    "band_low": 180,
+    "band_high": 345,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjwSCjIwMjYtMTItMzAiIAoDT1JEEgoyMDI2LTEyLTMwGgNDVU4qAlVBMgQxNjU5agUSA09SRHIFEgNDVU5CAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-12-01T21:25:05.306Z",
+   "fetched_at": "2026-12-15T21:27:00.005Z",
    "source": "rest"
   },
   {
@@ -99,18 +81,18 @@
    "date": "2027-01-13",
    "status": "ok",
    "fare": {
-    "price": 212,
-    "price_text": "$212",
-    "airline": "United",
+    "price": 182,
+    "price_text": "$182",
+    "airline": "Air Canada | Operated by Air Canada Express - Jazz, Air Canada Rouge",
     "stops": 1,
-    "duration": "7 hr 4 min",
-    "departure_description": "5:30 AM on Wed, Jan 13",
+    "duration": "14 hr 40 min",
+    "departure_description": "7:05 AM on Wed, Jan 13",
     "verdict": "high",
     "band_low": 90,
-    "band_high": 160,
-    "buy_link": "https://www.google.com/travel/flights?tfs=Gl4SCjIwMjctMDEtMTMiIAoDT1JEEgoyMDI3LTAxLTEzGgNJQUgqAlVBMgQxODA0IiAKA0lBSBIKMjAyNy0wMS0xMxoDQ1VOKgJVQTIEMTAxNGoFEgNPUkRyBRIDQ1VOQgEBSAGYAQI&curr=usd"
+    "band_high": 170,
+    "buy_link": "https://www.google.com/travel/flights?tfs=Gl4SCjIwMjctMDEtMTMiIAoDT1JEEgoyMDI3LTAxLTEzGgNZVUwqAkFDMgQ4NDc4IiAKA1lVTBIKMjAyNy0wMS0xMxoDQ1VOKgJBQzIEMTg4NGoFEgNPUkRyBRIDQ1VOQgEBSAGYAQI&curr=usd"
    },
-   "fetched_at": "2026-12-01T21:25:05.306Z",
+   "fetched_at": "2026-12-15T21:27:00.005Z",
    "source": "rest"
   },
   {
@@ -135,18 +117,18 @@
    "date": "2027-01-27",
    "status": "ok",
    "fare": {
-    "price": 131,
-    "price_text": "$131",
+    "price": 132,
+    "price_text": "$132",
     "airline": "Viva",
     "stops": 1,
     "duration": "9 hr 25 min",
     "departure_description": "1:05 AM on Wed, Jan 27",
     "verdict": "typical",
     "band_low": 90,
-    "band_high": 160,
+    "band_high": 170,
     "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjctMDEtMjciHwoDT1JEEgoyMDI3LTAxLTI3GgNNRVgqAlZCMgMxODciIAoDTUVYEgoyMDI3LTAxLTI3GgNDVU4qAlZCMgQxMzgwagUSA09SRHIFEgNDVU5CAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-12-01T21:25:05.306Z",
+   "fetched_at": "2026-12-15T21:27:00.005Z",
    "source": "rest"
   },
   {
@@ -171,18 +153,18 @@
    "date": "2027-02-10",
    "status": "ok",
    "fare": {
-    "price": 243,
-    "price_text": "$243",
+    "price": 199,
+    "price_text": "$199",
     "airline": "Air Canada | Operated by Air Canada Express - Jazz, Air Canada Rouge",
     "stops": 1,
-    "duration": "10 hr 45 min",
+    "duration": "13 hr 45 min",
     "departure_description": "8:45 AM on Wed, Feb 10",
     "verdict": "high",
     "band_low": 90,
     "band_high": 150,
-    "buy_link": "https://www.google.com/travel/flights?tfs=Gl4SCjIwMjctMDItMTAiIAoDT1JEEgoyMDI3LTAyLTEwGgNZWVoqAkFDMgQ4OTAwIiAKA1lZWhIKMjAyNy0wMi0xMBoDQ1VOKgJBQzIEMTgxMmoFEgNPUkRyBRIDQ1VOQgEBSAGYAQI&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=Gl4SCjIwMjctMDItMTAiIAoDT1JEEgoyMDI3LTAyLTEwGgNZWVoqAkFDMgQ4OTAwIiAKA1lZWhIKMjAyNy0wMi0xMBoDQ1VOKgJBQzIEMTgxNGoFEgNPUkRyBRIDQ1VOQgEBSAGYAQI&curr=usd"
    },
-   "fetched_at": "2026-12-01T21:25:05.306Z",
+   "fetched_at": "2026-12-15T21:27:00.005Z",
    "source": "rest"
   },
   {
@@ -207,18 +189,18 @@
    "date": "2027-02-24",
    "status": "ok",
    "fare": {
-    "price": 212,
-    "price_text": "$212",
-    "airline": "United",
+    "price": 199,
+    "price_text": "$199",
+    "airline": "Air Canada | Operated by Air Canada Express - Jazz, Air Canada Rouge",
     "stops": 1,
-    "duration": "6 hr 8 min",
-    "departure_description": "5:46 AM on Wed, Feb 24",
+    "duration": "13 hr 45 min",
+    "departure_description": "8:45 AM on Wed, Feb 24",
     "verdict": "high",
     "band_low": 90,
     "band_high": 150,
-    "buy_link": "https://www.google.com/travel/flights?tfs=Gl4SCjIwMjctMDItMjQiIAoDT1JEEgoyMDI3LTAyLTI0GgNJQUgqAlVBMgQxNTQ4IiAKA0lBSBIKMjAyNy0wMi0yNBoDQ1VOKgJVQTIEMTAxOGoFEgNPUkRyBRIDQ1VOQgEBSAGYAQI&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=Gl4SCjIwMjctMDItMjQiIAoDT1JEEgoyMDI3LTAyLTI0GgNZWVoqAkFDMgQ4OTAwIiAKA1lZWhIKMjAyNy0wMi0yNBoDQ1VOKgJBQzIEMTgxNGoFEgNPUkRyBRIDQ1VOQgEBSAGYAQI&curr=usd"
    },
-   "fetched_at": "2026-12-01T21:25:05.306Z",
+   "fetched_at": "2026-12-15T21:27:00.005Z",
    "source": "rest"
   },
   {
@@ -243,8 +225,8 @@
    "date": "2027-03-10",
    "status": "ok",
    "fare": {
-    "price": 131,
-    "price_text": "$131",
+    "price": 132,
+    "price_text": "$132",
     "airline": "Viva",
     "stops": 1,
     "duration": "9 hr 30 min",
@@ -254,7 +236,7 @@
     "band_high": 185,
     "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjctMDMtMTAiHwoDT1JEEgoyMDI3LTAzLTEwGgNNRVgqAlZCMgMxODciIAoDTUVYEgoyMDI3LTAzLTEwGgNDVU4qAlZCMgQxMzgwagUSA09SRHIFEgNDVU5CAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-12-01T21:25:05.306Z",
+   "fetched_at": "2026-12-15T21:27:00.005Z",
    "source": "rest"
   },
   {
@@ -279,8 +261,8 @@
    "date": "2027-03-24",
    "status": "ok",
    "fare": {
-    "price": 131,
-    "price_text": "$131",
+    "price": 132,
+    "price_text": "$132",
     "airline": "Viva",
     "stops": 1,
     "duration": "20 hr 25 min",
@@ -290,7 +272,7 @@
     "band_high": 185,
     "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjctMDMtMjQiHwoDT1JEEgoyMDI3LTAzLTI0GgNNRVgqAlZCMgMxODciIAoDTUVYEgoyMDI3LTAzLTI0GgNDVU4qAlZCMgQxMDM4agUSA09SRHIFEgNDVU5CAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-12-01T21:25:05.306Z",
+   "fetched_at": "2026-12-15T21:27:00.005Z",
    "source": "rest"
   },
   {
@@ -315,8 +297,8 @@
    "date": "2027-04-07",
    "status": "ok",
    "fare": {
-    "price": 131,
-    "price_text": "$131",
+    "price": 132,
+    "price_text": "$132",
     "airline": "Viva",
     "stops": 1,
     "duration": "10 hr 20 min",
@@ -324,9 +306,9 @@
     "verdict": "typical",
     "band_low": 95,
     "band_high": 140,
-    "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjctMDQtMDciHwoDT1JEEgoyMDI3LTA0LTA3GgNNRVgqAlZCMgMxODciIAoDTUVYEgoyMDI3LTA0LTA3GgNDVU4qAlZCMgQxMzgwagUSA09SRHIFEgNDVU5CAQFIAZgBAg&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=Gl4SCjIwMjctMDQtMDciIAoDT1JEEgoyMDI3LTA0LTA3GgNNRVgqAlZCMgQxOTk5IiAKA01FWBIKMjAyNy0wNC0wNxoDQ1VOKgJWQjIENTY4OGoFEgNPUkRyBRIDQ1VOQgEBSAGYAQI&curr=usd"
    },
-   "fetched_at": "2026-12-01T21:24:28.814Z",
+   "fetched_at": "2026-12-15T21:27:00.005Z",
    "source": "rest"
   },
   {
@@ -351,8 +333,8 @@
    "date": "2027-04-21",
    "status": "ok",
    "fare": {
-    "price": 131,
-    "price_text": "$131",
+    "price": 132,
+    "price_text": "$132",
     "airline": "Viva",
     "stops": 1,
     "duration": "10 hr 20 min",
@@ -360,9 +342,9 @@
     "verdict": "typical",
     "band_low": 95,
     "band_high": 140,
-    "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjctMDQtMjEiHwoDT1JEEgoyMDI3LTA0LTIxGgNNRVgqAlZCMgMxODciIAoDTUVYEgoyMDI3LTA0LTIxGgNDVU4qAlZCMgQxMzgwagUSA09SRHIFEgNDVU5CAQFIAZgBAg&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=Gl4SCjIwMjctMDQtMjEiIAoDT1JEEgoyMDI3LTA0LTIxGgNNRVgqAlZCMgQxOTk5IiAKA01FWBIKMjAyNy0wNC0yMRoDQ1VOKgJWQjIENTY4OGoFEgNPUkRyBRIDQ1VOQgEBSAGYAQI&curr=usd"
    },
-   "fetched_at": "2026-12-01T21:24:28.814Z",
+   "fetched_at": "2026-12-15T21:26:10.004Z",
    "source": "rest"
   },
   {
@@ -387,8 +369,8 @@
    "date": "2027-05-05",
    "status": "ok",
    "fare": {
-    "price": 131,
-    "price_text": "$131",
+    "price": 132,
+    "price_text": "$132",
     "airline": "Viva",
     "stops": 1,
     "duration": "10 hr 20 min",
@@ -398,7 +380,7 @@
     "band_high": 175,
     "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjctMDUtMDUiHwoDT1JEEgoyMDI3LTA1LTA1GgNNRVgqAlZCMgMxODciIAoDTUVYEgoyMDI3LTA1LTA1GgNDVU4qAlZCMgQxMzgwagUSA09SRHIFEgNDVU5CAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-12-01T21:24:28.814Z",
+   "fetched_at": "2026-12-15T21:26:10.004Z",
    "source": "rest"
   },
   {
@@ -417,6 +399,24 @@
     "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjctMDUtMTIiHwoDT1JEEgoyMDI3LTA1LTEyGgNHREwqAlZCMgM1NDciIAoDR0RMEgoyMDI3LTA1LTEyGgNDVU4qAlZCMgQyMTM5agUSA09SRHIFEgNDVU5CAQFIAZgBAg&curr=usd"
    },
    "fetched_at": "2026-12-08T21:25:34.999Z",
+   "source": "rest"
+  },
+  {
+   "date": "2027-05-19",
+   "status": "ok",
+   "fare": {
+    "price": 132,
+    "price_text": "$132",
+    "airline": "Viva",
+    "stops": 1,
+    "duration": "9 hr 15 min",
+    "departure_description": "12:20 PM on Wed, May 19",
+    "verdict": "typical",
+    "band_low": 105,
+    "band_high": 175,
+    "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjctMDUtMTkiHwoDT1JEEgoyMDI3LTA1LTE5GgNHREwqAlZCMgM1NDciIAoDR0RMEgoyMDI3LTA1LTE5GgNDVU4qAlZCMgQyMTM5agUSA09SRHIFEgNDVU5CAQFIAZgBAg&curr=usd"
+   },
+   "fetched_at": "2026-12-15T21:26:10.004Z",
    "source": "rest"
   }
  ]
