@@ -110,7 +110,7 @@ export default function CompareHasDataPage() {
           </h1>
           <Quotable>
             FlightPowers is a HasData alternative for Google Flights: the same Google fares and price band, both legs of a round trip
-            in one request (HasData returns the round-trip total in one call, but the return flight’s details need a second departureToken request), and ${pro.priceMonthly} for{' '}
+            in one request (on HasData, the return flight’s details need a second departureToken request), and ${pro.priceMonthly} for{' '}
             {pro.quota.toLocaleString('en-US')} searches against HasData&apos;s $59 for 13,333. Best for small round-trip workloads;
             HasData for a bigger free tier and price history.
           </Quotable>
@@ -267,8 +267,8 @@ export default function CompareHasDataPage() {
             <p className="text-[14.5px] text-ink-400 leading-relaxed">
               Ten itineraries, each with both legs. The cheapest, on the right, is $500 on TAP through Lisbon, inside Google&apos;s
               usual range of $470 to $580, so “typical”. It is cheap for a reason: a 24-hour stop in Lisbon on the way out. The
-              nonstop British Airways options in the same answer were $720. On HasData, the first call gives the round-trip total, but seeing the
-              return flight of any one of these is a second request.
+              nonstop British Airways options in the same answer were $720. On HasData, seeing the return flight of any one of these is a
+              second request.
             </p>
           </div>
           <Code label={`response · cheapest of 10 rows · captured ${CAPTURED}`}>{`{
