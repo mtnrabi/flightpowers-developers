@@ -169,7 +169,7 @@ export default function HomePage() {
                 </span>
               </h1>
               <p className="mt-5 max-w-xl text-[17px] leading-relaxed text-ink-300">
-                Live Google Flights and Booking.com prices as clean JSON, for your app or your AI agent. See <a href="/mcp/google-flights">Google Flights MCP</a>.
+                Live Google Flights and Booking.com prices as clean JSON, for your app or your AI agent.
               </p>
               <ul className="mt-6 space-y-2.5 text-[15px] leading-snug text-ink-300">
                 {HERO_FACTS.map(([lead, rest]) => (
@@ -361,6 +361,10 @@ export default function HomePage() {
             {' · '}
             <Link href="/hotels-api/google-hotels" className="text-ink-300 underline underline-offset-4 hover:text-signal-400">
               Google Hotels Live API
+            </Link>
+            {' · '}
+            <Link href="/mcp/google-flights" className="text-ink-300 underline underline-offset-4 hover:text-signal-400">
+              Google Flights MCP
             </Link>
             {' · '}
             <Link href="/mcp/booking-hotels" className="text-ink-300 underline underline-offset-4 hover:text-signal-400">
