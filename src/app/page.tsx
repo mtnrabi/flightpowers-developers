@@ -363,6 +363,10 @@ export default function HomePage() {
               Google Hotels Live API
             </Link>
             {' · '}
+            <Link href="/mcp/google-flights" className="text-ink-300 underline underline-offset-4 hover:text-signal-400">
+              Google Flights MCP
+            </Link>
+            {' · '}
             <Link href="/mcp/booking-hotels" className="text-ink-300 underline underline-offset-4 hover:text-signal-400">
               hotels server for Claude
             </Link>
