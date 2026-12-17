@@ -169,7 +169,7 @@ export default function HomePage() {
                 </span>
               </h1>
               <p className="mt-5 max-w-xl text-[17px] leading-relaxed text-ink-300">
-                Live Google Flights and Booking.com prices as clean JSON, for your app or your AI agent.
+                Live Google Flights and Booking.com prices as clean JSON, for your app or your AI agent. See <a href="/compare/kiwi-tequila">Kiwi Tequila API</a>.
               </p>
               <ul className="mt-6 space-y-2.5 text-[15px] leading-snug text-ink-300">
                 {HERO_FACTS.map(([lead, rest]) => (
