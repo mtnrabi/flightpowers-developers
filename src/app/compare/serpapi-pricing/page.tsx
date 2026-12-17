@@ -85,7 +85,7 @@ export default function SerpApiPricingPage() {
             SerpApi’s plans run from a free {n(FREE.searches)} searches a month to ${STARTER.price} for {n(STARTER.searches)} and
             up; we know of no public coupon or promo code, and their pricing page lists no annual discount. For Google Flights
             only, FlightPowers PRO is ${PRO.priceMonthly} for {n(PRO.quota)} searches, about a sixth of SerpApi’s price per search
-            (their cheapest plan is ${STARTER.price} for {n(STARTER.searches)}).
+            (their cheapest paid plan is ${STARTER.price} for {n(STARTER.searches)}).
           </Quotable>
           <p className="mt-5 max-w-3xl text-[14px] text-ink-400 leading-relaxed">
             This page is written by FlightPowers, a competitor for one of SerpApi’s engines. Every SerpApi figure below was read
@@ -162,8 +162,8 @@ export default function SerpApiPricingPage() {
                 {n(STARTER.searches)}.
               </li>
               <li>
-                You price round trips: ours is one request with both legs and one total; SerpApi’s docs describe a second
-                call with a departure_token (read 2026-10-06, see the{' '}
+                You price round trips: ours is one request with both legs and one total; SerpApi’s first call returns the total, but
+                the return flight’s details need a second call with a departure_token (see the{' '}
                 <Link href="/compare/serpapi" className="text-signal-400 underline underline-offset-4">
                   row-by-row page
                 </Link>

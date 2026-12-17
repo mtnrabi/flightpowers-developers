@@ -177,8 +177,9 @@ caps how many come back. The full list is in the [OpenAPI spec](/openapi.json).
 
 ## How do other flight APIs handle a round trip?
 
-Not all the same way, so check before you build on one. SerpApi and HasData need a second
-search with a departure token to get the return leg priced. Ignav and flight-mcp.com also
+Not all the same way, so check before you build on one. SerpApi and SearchApi return the
+round-trip total in the first call, but the return flight's details need a second search with a
+departure token; HasData also needs a second request for the return flight. Ignav and flight-mcp.com also
 price a round trip in one request. If you are moving from a two-step flow, the change is
 mostly deletion: no token to carry from the first answer into the second, and no join.
 

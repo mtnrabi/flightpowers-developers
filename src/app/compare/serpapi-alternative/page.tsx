@@ -12,13 +12,14 @@ import { PRO, SwitchPage, link } from '../_components/SwitchPage';
  * 250 searches per month", and from the Google Flights docs: "To obtain the
  * returning flight information for Round Trip (1), you need to make another
  * request using a departure_token." Price line scoped as CLAUDE.md requires:
- * about a sixth of SerpApi's price per search, their cheapest plan is $25 for
- * 1,000. Re-read both pages before changing a number here.
+ * about a sixth of SerpApi's price per search, their cheapest paid plan is $25
+ * for 1,000. Their first round-trip call already carries the round-trip total;
+ * only the return flight's details need the departure_token request (2026-12-16). Re-read both pages before changing a number here.
  */
 const READ = '2026-12-11';
 const PATH = '/compare/serpapi-alternative';
 const TITLE = `SerpApi Google Flights alternative: $${PRO.priceMonthly} for ${PRO.quota.toLocaleString('en-US')} searches`;
-const DESCRIPTION = `Moving Google Flights calls off SerpApi: the same live fares and price range, the return leg in the same request, PRO $${PRO.priceMonthly} for ${PRO.quota.toLocaleString('en-US')} against their $25 for 1,000.`;
+const DESCRIPTION = `Moving Google Flights calls off SerpApi: the same live fares and price range, both legs in one request, PRO $${PRO.priceMonthly} for ${PRO.quota.toLocaleString('en-US')} against their $25 for 1,000.`;
 
 export const metadata: Metadata = {
   ...withOg({ title: TITLE, description: DESCRIPTION, alternates: { canonical: PATH } }),
@@ -30,11 +31,11 @@ export const dynamic = 'force-static';
 const faq: Faq[] = [
   {
     q: 'How much cheaper is it per search?',
-    a: `PRO is $${PRO.priceMonthly} for ${PRO.quota.toLocaleString('en-US')} searches (${perThousand(PRO)} per 1,000), about a sixth of SerpApi’s price per search: their cheapest plan is $25 for 1,000 (serpapi.com/pricing, read ${READ}).`,
+    a: `PRO is $${PRO.priceMonthly} for ${PRO.quota.toLocaleString('en-US')} searches (${perThousand(PRO)} per 1,000), about a sixth of SerpApi’s price per search: their cheapest paid plan is $25 for 1,000 (serpapi.com/pricing, read ${READ}).`,
   },
   {
     q: 'Does SerpApi need a second request for a round trip?',
-    a: `To see the return flights, yes. Their Google Flights docs say: “To obtain the returning flight information for Round Trip (1), you need to make another request using a departure_token.” (read ${READ}). FlightPowers returns both legs and one total in one POST /v1/flights/roundtrip.`,
+    a: `For the round-trip total, no: their first call already returns it. To see the return flight’s details, yes. Their Google Flights docs say: “To obtain the returning flight information for Round Trip (1), you need to make another request using a departure_token.” (read ${READ}). FlightPowers returns both legs and one total in one POST /v1/flights/roundtrip.`,
   },
   {
     q: 'Do I keep Google’s price insights?',
@@ -59,11 +60,11 @@ export default function Page() {
           A SerpApi alternative for Google Flights, <span className="text-signal-500">at about a sixth of the price per search.</span>
         </>
       }
-      situation="Google Flights is most of your SerpApi volume, and the quota or the second round-trip call is what hurts."
+      situation="Google Flights is most of your SerpApi volume, and the quota or the second call for the return flight is what hurts."
       bullets={[
         'The same live Google Flights fares, and Google’s price range when Google shows one.',
         'A round trip in one request: both legs, one total, one booking link.',
-        `PRO $${PRO.priceMonthly} for ${PRO.quota.toLocaleString('en-US')} searches; their cheapest plan is $25 for 1,000.`,
+        `PRO $${PRO.priceMonthly} for ${PRO.quota.toLocaleString('en-US')} searches; their cheapest paid plan is $25 for 1,000.`,
       ]}
       same={[
         { title: 'Google Flights data', line: 'Live fares, airlines, stops, durations and a Google Flights link.' },
@@ -71,7 +72,7 @@ export default function Page() {
         { title: 'Same inputs', line: 'Airports, dates, cabin, passengers and currency map one to one.' },
       ]}
       different={[
-        { title: 'Return leg included', line: 'No departure_token and no second call for the way home.' },
+        { title: 'Return leg included', line: 'SerpApi returns the total in one call, but the return flight’s details need a second request with a departure_token. Ours returns both legs in one request.' },
         { title: 'Price per search', line: `${perThousand(PRO)} per 1,000 on PRO, against $25.00 on their Starter plan.` },
         { title: 'Flights specialist', line: 'One-way and round trip only. No multi-city, no price history series.' },
         { title: 'Booking.com on the same key', line: 'Hotel rates by city or hotel name, a separate subscription on one RapidAPI key.' },
@@ -83,7 +84,7 @@ export default function Page() {
 &outbound_date=2027-04-15&return_date=2027-04-22\\
 &type=1&currency=USD&api_key=$SERPAPI_KEY"
 
-# the return flights need another request:
+# the round-trip total is in this answer; the return flight's details need another request:
 # ...&departure_token=<token from the first answer>`,
       }}
       after={{

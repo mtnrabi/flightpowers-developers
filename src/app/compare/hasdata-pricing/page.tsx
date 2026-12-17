@@ -165,7 +165,7 @@ export default function HasDataPricingPage() {
               </li>
               <li>
                 Round trips are a real share of your searches: ours is one request with both legs and one total. HasData’s
-                FAQ described the return leg as a second request when we read it on 2026-10-06 (see{' '}
+                first call returns the total, but its docs put the return flight’s details on a second request (see{' '}
                 <Link href="/compare/hasdata" className="text-signal-400 underline underline-offset-4">
                   the row-by-row page
                 </Link>
