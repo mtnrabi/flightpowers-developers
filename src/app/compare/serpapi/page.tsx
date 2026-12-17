@@ -61,7 +61,7 @@ const faq: Faq[] = [
   },
   {
     q: 'Why are round-trips cheaper on FlightPowers?',
-    a: 'SerpApi’s own documentation describes round-trip as a two-request flow: search the outbound, then use a departure_token to fetch matching returns. Our POST /v1/flights/roundtrip returns paired legs and a combined total in a single call, so a round-trip costs one request instead of two.',
+    a: 'SerpApi’s first round-trip call already returns the round-trip total price, but the return flight’s details need a second request with a departure_token, per their own docs. Our POST /v1/flights/roundtrip returns both legs and the combined total in one request, so a round trip with its return flight costs one request instead of two.',
   },
   {
     q: 'Can I use both APIs together?',
@@ -157,8 +157,8 @@ export default function CompareSerpApiPage() {
           </h1>
           <Quotable>
             FlightPowers is a SerpApi alternative for Google Flights: the same live fares and Google&apos;s price band, a round trip
-            priced in one request where SerpApi needs a second call with a departure_token, and PRO at{' '}
-            {`$${PRO_PLAN.priceMonthly}`} for {PRO_PLAN.quota.toLocaleString('en-US')} searches; SerpApi&apos;s cheapest plan is
+            with both legs in one request (SerpApi returns the total in one call, but the return flight’s details need a second request with a departure_token), and PRO at{' '}
+            {`$${PRO_PLAN.priceMonthly}`} for {PRO_PLAN.quota.toLocaleString('en-US')} searches; SerpApi&apos;s cheapest paid plan is
             $25 for 1,000. Best for flight-heavy workloads; SerpApi if you need many Google engines.
           </Quotable>
           <p className="lede mt-5 max-w-3xl">
@@ -268,7 +268,7 @@ export default function CompareSerpApiPage() {
       <Section>
         <SectionHead
           eyebrow="The largest practical gap"
-          title="Round-trips: one request or two"
+          title="Round-trips: the return flight in one request or two"
           lede="Not a matter of opinion. It is in SerpApi’s own parameter documentation."
         />
         <div className="mt-8 max-w-3xl">
@@ -278,11 +278,13 @@ export default function CompareSerpApiPage() {
             <footer className="mt-2 font-mono text-[11px] text-ink-500">serpapi.com/google-flights-api · retrieved {RETRIEVED}</footer>
           </blockquote>
           <p className="mt-6 text-[15px] text-ink-300 leading-relaxed">
-            So a round-trip <em>search</em> on SerpApi is a <strong className="text-ink-100">two-request flow</strong>: search the
-            outbound, take a <code className="font-mono text-[13px]">departure_token</code> off a chosen result, search again for
-            the matching returns. Two requests, two credits, two round-trips of latency, and state to carry in between. On
+            To be fair to them: SerpApi&apos;s first round-trip call already returns the round-trip <em>total</em> for each
+            outbound, so if you only need the number, one request is enough. The return flight&apos;s <em>details</em> (airline,
+            times, stops) are the <strong className="text-ink-100">second request</strong>: take a{' '}
+            <code className="font-mono text-[13px]">departure_token</code> off a chosen result and search again. Two requests,
+            two credits, two round-trips of latency, and state to carry in between. On
             FlightPowers, <code className="font-mono text-[13px]">POST /v1/flights/roundtrip</code> is a single call that returns
-            paired legs and a combined total in one object:
+            both legs and a combined total in one object:
           </p>
           <p className="mt-4 text-[15px] text-ink-300 leading-relaxed">
             One correction we owe them, new since we first wrote this page. SerpApi now documents{' '}
@@ -321,7 +323,8 @@ export default function CompareSerpApiPage() {
               caption="Restated as cost per round-trip search, on published list prices"
               head={['', 'Per round-trip search']}
               rows={[
-                ['SerpApi Developer (2 credits)', '$0.030'],
+                ['SerpApi Developer, total only (1 credit)', '$0.015'],
+                ['SerpApi Developer, with the return flight (2 credits)', '$0.030'],
                 [`FlightPowers ${ultra.name} (1 credit)`, perSearch(ultra)],
               ]}
             />
@@ -368,7 +371,7 @@ export default function CompareSerpApiPage() {
               ],
               [
                 'Round-trip',
-                'A two-request flow via departure_token, per their own docs, which also enables a pick-your-outbound interaction model ours cannot express.',
+                'The first call returns the round-trip total; the return flight’s details need a second request with a departure_token, per their own docs. That flow also enables a pick-your-outbound interaction model ours cannot express.',
                 <>
                   One paired-leg request with a combined total and per-leg filters.{' '}
                   <Link href="/flights-api/round-trip" className="text-signal-400 underline underline-offset-4">Round-trip API →</Link>

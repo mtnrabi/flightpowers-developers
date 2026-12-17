@@ -47,7 +47,7 @@ const faq: Faq[] = [
   },
   {
     q: 'How many requests is a round trip on SearchApi?',
-    a: 'The first call lists outbound flights, each with a price. To see the return flights you send a second call with the departure_token from the outbound you picked; their docs describe the token as "used to select a flight and view return flights (for round trips)". On FlightPowers one POST /v1/flights/roundtrip returns both legs, the total and one booking link.',
+    a: 'One for the total, two for the return flight. The first call lists outbound flights, each with the round-trip total price. To see the return flights you send a second call with the departure_token from the outbound you picked; their docs describe the token as "used to select a flight and view return flights (for round trips)". On FlightPowers one POST /v1/flights/roundtrip returns both legs, the total and one booking link.',
   },
   {
     q: 'Can FlightPowers price a whole range of dates like the SearchApi calendar?',
@@ -127,7 +127,7 @@ export default function CompareSearchApiPage() {
               ['Free to try', '"Sign up for 100 free requests"', '50 requests a month on BASIC, no card'],
               [
                 'Round trip with the return flight',
-                'Two calls: the search, then a second call with the departure_token of the outbound you picked. $8 per 1,000 priced round trips on Developer.',
+                'The first call returns the round-trip total; the return flight’s details need a second call with the departure_token of the outbound you picked. $4 per 1,000 for the total, $8 with the return flight, on Developer.',
                 `One call to POST /v1/flights/roundtrip: both legs, one total, one booking link. ${perThousand(PRO)} per 1,000 on PRO.`,
               ],
               [
@@ -215,7 +215,7 @@ export default function CompareSearchApiPage() {
         </blockquote>
         <p className="mt-6 max-w-3xl text-[15px] text-ink-300 leading-relaxed">
           To be fair to them: in SearchApi&apos;s own sample response the first call already shows a price on each outbound row,
-          marked “Round trip”, so if you only need the number, one call may be enough there too. The second call is for the return flight itself, which a fare alert or a booking link usually
+          marked “Round trip”, so if you only need the number, one call is enough there too. The second call is for the return flight itself, which a fare alert or a booking link usually
           needs.
         </p>
       </Section>

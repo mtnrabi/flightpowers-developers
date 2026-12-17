@@ -121,7 +121,7 @@ I read, not that it cannot exist.
 | 2 | trivago MCP | hotels | trivago's metasearch | none asked | free, no key | none published | one stay per call | n/a | n/a |
 | 3 | HasData | flights, hotels, Airbnb | Google Flights, Booking.com, Google Hotels, Airbnb | key or OAuth | 1,000 credits a month (about 66 flight searches) | $59 a month for 200,000 credits | no, one date | two calls | yes |
 | 4 | Ignav | flights | not named on its pages | OAuth or key | first 1,000 requests free, no card | $2 per 1,000 successful requests, $1 at scale | not documented | one call | not documented |
-| 5 | SerpApi MCP | flights, hotels and much more | SerpApi's Google Flights and Google Hotels engines | key | a free plan on its pricing page | their cheapest plan is $25 for 1,000 | no, one date | two calls | yes |
+| 5 | SerpApi MCP | flights, hotels and much more | SerpApi's Google Flights and Google Hotels engines | key | a free plan on its pricing page | their cheapest paid plan is $25 for 1,000 | no, one date | two calls | yes |
 | 6 | flight-mcp.com | flights | providers not named | key | $0.10 of credit a month; cached results free | prepaid, billed per byte of fresh data (2026-12-08) | no, one date | one call | not documented |
 | 7 | StayingAPI | stays | Airbnb, Booking.com, Vrbo, Google Hotels | OAuth 2.1 | 300 credits, once, for 90 days | $19 a month for 1,900 credits | availability over a range | n/a | n/a |
 | 8 | fli | flights | Google Flights | you run it | free, MIT | none | yes | one call | not documented |
@@ -132,7 +132,8 @@ I read, not that it cannot exist.
 
 "Price band" means Google's own historical range for the route with a low / typical / high
 verdict, the field that tells you whether a fare is a good one. "Round trip: two calls" means
-the server's own docs say the return leg is a second request.
+the server's own docs put the return flight's details on a second request (the first call may
+already carry the round-trip total).
 
 <TwoStepCta medium="guide" />
 
@@ -210,9 +211,10 @@ for hosts that render MCP Apps. Its README says no key is needed to connect or l
 
 Through the Google Flights engine you get Google's `price_insights` (lowest price, price
 level, typical range). One search takes one `outbound_date`, and SerpApi's own docs say the
-return leg of a round trip is "another request using a departure_token".
+return flight's details on a round trip need "another request using a departure_token" (the first
+call already returns the round-trip total).
 
-Price: their cheapest plan is $25 for 1,000 searches, and a free plan is listed on the same
+Price: their cheapest paid plan is $25 for 1,000 searches, and a free plan is listed on the same
 pricing page.
 
 **Best for:** teams that already use SerpApi for other engines and want travel in the same

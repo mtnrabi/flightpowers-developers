@@ -102,9 +102,9 @@ export default function CompareIndexPage() {
                   SerpApi
                 </Link>,
                 'Sign up',
-                'Cheapest plan $25 for 1,000',
+                'Cheapest paid plan $25 for 1,000',
                 '$25.00',
-                '2 requests (departure_token)',
+                'Total in 1; return details need a 2nd (departure_token)',
               ],
               [
                 <Link key="sa" href="/compare/searchapi" className="text-signal-400 underline underline-offset-4">
@@ -113,7 +113,7 @@ export default function CompareIndexPage() {
                 'Sign up',
                 '$40 for 10,000',
                 '$4.00',
-                '2 requests (departure_token)',
+                'Total in 1; return details need a 2nd (departure_token)',
               ],
               [
                 <Link key="hd" href="/compare/hasdata" className="text-signal-400 underline underline-offset-4">
@@ -122,7 +122,7 @@ export default function CompareIndexPage() {
                 'Sign up',
                 '$59 for 13,333 route searches',
                 '$4.43',
-                '2 requests (departureToken)',
+                'Total in 1; return details need a 2nd (departureToken)',
               ],
               [
                 <Link key="fa" href="/compare/flightapi-io" className="text-signal-400 underline underline-offset-4">

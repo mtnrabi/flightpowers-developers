@@ -27,7 +27,7 @@ export const COMPARE_PAGES: ComparePage[] = [
   {
     href: '/guides/serpapi-google-flights-alternative',
     title: 'SerpApi alternative for Google Flights',
-    sub: 'The move-a-workload guide: what changes in your code, one round trip instead of two calls, and when to stay on SerpApi.',
+    sub: 'The move-a-workload guide: what changes in your code, both legs in one request instead of a second call for the return flight, and when to stay on SerpApi.',
     read: '2026-10-06',
     group: 'google-flights',
   },

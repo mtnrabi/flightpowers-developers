@@ -51,7 +51,7 @@ RapidAPI BASIC plan, or 50 searches a day on the free MCP server with ads
 (<a href={LINKS.mcpFree} rel="noopener">free-trial.flightpowers.com/mcp</a>, sign in with
 Google). Past that, PRO is ${FLIGHT_PLANS[1].priceMonthly} for
 {FLIGHT_PLANS[1].quota.toLocaleString('en-US')} searches, about a sixth of SerpApi's price
-per search (their cheapest plan is $25 for 1,000). Best for price tracking, date scans and
+per search (their cheapest paid plan is $25 for 1,000). Best for price tracking, date scans and
 AI agents; it does not book. Air Scraper (cheaper per request, Skyscanner data), SerpApi
 (a Google scraping platform), SearchApi (another search-scraping platform, the same $4.00
 per 1,000 as mine at entry) and Duffel (a booking API) are the other four people
@@ -154,8 +154,8 @@ flights.**
 SerpApi is a general-purpose Google scraping platform where Google Flights is one of
 several dozen engines on one subscription and one credit pool. From its own pages
 (re-read 2026-09-07): plans run $25/month for 1,000 searches up to $275/month for
-30,000 (roughly $0.0092–$0.025 per search), and round-trip *shopping* is a two-request
-flow (their docs: to get returning flights *"you need to make another request using a
+30,000 (roughly $0.0092–$0.025 per search), and the first round-trip call returns the total, while the return flight's details need a
+second request (their docs: to get returning flights *"you need to make another request using a
 `departure_token`"*). Credits are fungible across all engines, and only successful
 searches count toward quota, a genuinely customer-friendly billing policy.
 

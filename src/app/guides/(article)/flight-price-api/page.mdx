@@ -122,17 +122,17 @@ and does not book them. Details on the [flights API page](/flights-api) and [pri
 ## SerpApi
 
 A Google scraping platform where Google Flights is one engine. Free is 250 searches a month, then
-Starter is $25 for 1,000 searches, Developer $75 for 5,000. Its docs say that to get the returning
-flights of a round trip "you need to make another request using a departure_token", so a priced
-round trip with both legs is two searches. Its flights response carries `price_level` and
+Starter is $25 for 1,000 searches, Developer $75 for 5,000. Its first round-trip call already returns the total; its docs say that to get the returning
+flights "you need to make another request using a departure_token", so a round trip with the
+return flight's details is two searches. Its flights response carries `price_level` and
 `typical_price_range`. Pick it if you also need Google Search, Maps or other engines on one key.
 More in [FlightPowers vs SerpApi](/compare/serpapi).
 
 ## SearchApi
 
 The same family of product. 100 free searches at sign-up, then Developer is $40 for 10,000
-($4.00 per 1,000), Production $100 for 35,000. Round trips use a departure token and a second
-request, as at SerpApi, and its response has `price_level`, `typical_price_range` and
+($4.00 per 1,000), Production $100 for 35,000. The first round-trip call returns the total; the return flight's
+details need a departure token and a second request, as at SerpApi, and its response has `price_level`, `typical_price_range` and
 `price_history`. It also supports multi-city, which mine does not. Compare in detail at [FlightPowers vs SearchApi](/compare/searchapi).
 
 ## HasData

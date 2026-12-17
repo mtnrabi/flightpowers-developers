@@ -22,7 +22,7 @@ const PRO = FLIGHT_PLANS.find((p) => p.name === 'PRO')!;
 
 export const metadata: Metadata = withOg({
   title: 'FlightPowers vs HasData Google Flights API',
-  description: `HasData: $59 for 13,333 Google Flights searches, return legs on a second call, 66 free. FlightPowers: $${PRO.priceMonthly} for ${PRO.quota.toLocaleString('en-US')}, round trip in one. Read 2026-10-06.`,
+  description: `HasData: $59 for 13,333 Google Flights searches, return flight details on a second call, 66 free. FlightPowers: $${PRO.priceMonthly} for ${PRO.quota.toLocaleString('en-US')}, both legs in one. Read 2026-10-06.`,
   alternates: { canonical: '/compare/hasdata' },
 });
 
@@ -110,7 +110,7 @@ export default function CompareHasDataPage() {
           </h1>
           <Quotable>
             FlightPowers is a HasData alternative for Google Flights: the same Google fares and price band, both legs of a round trip
-            in one request where HasData needs a second departureToken call, and ${pro.priceMonthly} for{' '}
+            in one request (HasData returns the round-trip total in one call, but the return flight’s details need a second departureToken request), and ${pro.priceMonthly} for{' '}
             {pro.quota.toLocaleString('en-US')} searches against HasData&apos;s $59 for 13,333. Best for small round-trip workloads;
             HasData for a bigger free tier and price history.
           </Quotable>
@@ -224,7 +224,7 @@ export default function CompareHasDataPage() {
               ],
               [
                 'Round trips',
-                'Documented. Their FAQ: "For a round trip, use type=roundTrip and include returnDate. Return-leg options are retrieved separately using departureToken." So the return leg is a second call, and a second 15 credits.',
+                'Documented. Their FAQ: "For a round trip, use type=roundTrip and include returnDate. Return-leg options are retrieved separately using departureToken." Their parameter docs: "For round trips, retrieve return flight details with a separate request using departureToken." So the round-trip total comes in the first call; the return flight’s details are a second call, and a second 15 credits.',
                 <>
                   One paired-leg request with a combined total and one booking link.{' '}
                   <Link href="/flights-api/round-trip" className="text-signal-400 underline underline-offset-4">Round-Trip API →</Link>
@@ -267,8 +267,8 @@ export default function CompareHasDataPage() {
             <p className="text-[14.5px] text-ink-400 leading-relaxed">
               Ten itineraries, each with both legs. The cheapest, on the right, is $500 on TAP through Lisbon, inside Google&apos;s
               usual range of $470 to $580, so “typical”. It is cheap for a reason: a 24-hour stop in Lisbon on the way out. The
-              nonstop British Airways options in the same answer were $720. On HasData, seeing the return flight of any one of these
-              is a second request.
+              nonstop British Airways options in the same answer were $720. On HasData, the first call gives the round-trip total, but seeing the
+              return flight of any one of these is a second request.
             </p>
           </div>
           <Code label={`response · cheapest of 10 rows · captured ${CAPTURED}`}>{`{
@@ -316,7 +316,7 @@ export default function CompareHasDataPage() {
             <h3 className="text-[16px] font-semibold text-ink-100">Choose FlightPowers when</h3>
             <ul className="mt-3 space-y-2 text-[14.5px] text-ink-400 leading-relaxed list-disc pl-5">
               <li>You are pricing an entry-tier production workload and the per-search cost decides it.</li>
-              <li>You want the return leg in the same response rather than a second call with a token.</li>
+              <li>You want the return flight&apos;s details in the same response rather than a second call with a token.</li>
               <li>Round trips are a real share of your searches and you want them priced as one itinerary.</li>
               <li>You want flights and hotels from one vendor on one key.</li>
             </ul>

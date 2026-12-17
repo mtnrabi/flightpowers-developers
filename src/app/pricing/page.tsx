@@ -306,7 +306,7 @@ export default function PricingPage() {
           )}
         </h1>
         <p className="lede mt-4 max-w-3xl">
-          On flights, PRO is about a sixth of SerpApi&apos;s price per search (their cheapest plan is $25 for 1,000).
+          On flights, PRO is about a sixth of SerpApi&apos;s price per search (their cheapest paid plan is $25 for 1,000).
         </p>
         <div className="mt-8">
           <PlanCards api="flights" label="Google Flights Live API" plans={FLIGHT_PLANS} />
