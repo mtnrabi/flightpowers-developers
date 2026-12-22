@@ -6,24 +6,6 @@
  "trip": "one-way, 1 adult, economy",
  "points": [
   {
-   "date": "2026-12-16",
-   "status": "ok",
-   "fare": {
-    "price": 677,
-    "price_text": "$677",
-    "airline": "Etihad",
-    "stops": 1,
-    "duration": "12 hr 20 min",
-    "departure_description": "6:20 AM on Wed, Dec 16",
-    "verdict": "typical",
-    "band_low": 550,
-    "band_high": 720,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjYtMTItMTYiHwoDVExWEgoyMDI2LTEyLTE2GgNBVUgqAkVZMgM2MTAiHwoDQVVIEgoyMDI2LTEyLTE2GgNCS0sqAkVZMgM0MDBqBRIDVExWcgUSA0JLS0IBAUgBmAEC&curr=usd"
-   },
-   "fetched_at": "2026-12-01T21:26:43.109Z",
-   "source": "rest"
-  },
-  {
    "date": "2026-12-23",
    "status": "ok",
    "fare": {
@@ -63,18 +45,18 @@
    "date": "2027-01-06",
    "status": "ok",
    "fare": {
-    "price": 631,
-    "price_text": "$631",
+    "price": 621,
+    "price_text": "$621",
     "airline": "Etihad",
     "stops": 1,
-    "duration": "12 hr 20 min",
-    "departure_description": "6:20 AM on Wed, Jan 6",
+    "duration": "31 hr",
+    "departure_description": "5:45 AM on Wed, Jan 6",
     "verdict": "high",
-    "band_low": 420,
-    "band_high": 610,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDEtMDYiHwoDVExWEgoyMDI3LTAxLTA2GgNBVUgqAkVZMgM2MTAiHwoDQVVIEgoyMDI3LTAxLTA2GgNCS0sqAkVZMgM0MDBqBRIDVExWcgUSA0JLS0IBAUgBmAEC&curr=usd"
+    "band_low": 430,
+    "band_high": 620,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDEtMDYiHwoDVExWEgoyMDI3LTAxLTA2GgNBVUgqAkVZMgM2MTAiHwoDQVVIEgoyMDI3LTAxLTA3GgNCS0sqAkVZMgM0MDZqBRIDVExWcgUSA0JLS0IBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-08T21:28:37.769Z",
+   "fetched_at": "2026-12-22T21:31:00.549Z",
    "source": "rest"
   },
   {
@@ -99,18 +81,18 @@
    "date": "2027-01-20",
    "status": "ok",
    "fare": {
-    "price": 587,
-    "price_text": "$587",
-    "airline": "Ethiopian",
+    "price": 621,
+    "price_text": "$621",
+    "airline": "Etihad",
     "stops": 1,
-    "duration": "40 hr 50 min",
-    "departure_description": "2:40 PM on Wed, Jan 20",
-    "verdict": "typical",
-    "band_low": 420,
-    "band_high": 610,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDEtMjAiHwoDVExWEgoyMDI3LTAxLTIwGgNBREQqAkVUMgM0MTkiHwoDQUREEgoyMDI3LTAxLTIxGgNCS0sqAkVUMgM2MDhqBRIDVExWcgUSA0JLS0IBAUgBmAEC&curr=usd"
+    "duration": "12 hr 20 min",
+    "departure_description": "6:20 AM on Wed, Jan 20",
+    "verdict": "high",
+    "band_low": 430,
+    "band_high": 620,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDEtMjAiHwoDVExWEgoyMDI3LTAxLTIwGgNBVUgqAkVZMgM2MTAiHwoDQVVIEgoyMDI3LTAxLTIwGgNCS0sqAkVZMgM0MDBqBRIDVExWcgUSA0JLS0IBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-08T21:28:37.769Z",
+   "fetched_at": "2026-12-22T21:31:00.549Z",
    "source": "rest"
   },
   {
@@ -135,18 +117,18 @@
    "date": "2027-02-03",
    "status": "ok",
    "fare": {
-    "price": 614,
-    "price_text": "$614",
+    "price": 613,
+    "price_text": "$613",
     "airline": "Aegean, Qatar Airways",
     "stops": 2,
-    "duration": "20 hr 20 min",
+    "duration": "25 hr 55 min",
     "departure_description": "5:20 AM on Wed, Feb 3",
     "verdict": "high",
-    "band_low": 420,
-    "band_high": 455,
-    "buy_link": "https://www.google.com/travel/flights?tfs=Gn0SCjIwMjctMDItMDMiHwoDVExWEgoyMDI3LTAyLTAzGgNBVEgqAkEzMgM5MjkiHwoDQVRIEgoyMDI3LTAyLTAzGgNET0gqAlFSMgMyMDQiHwoDRE9IEgoyMDI3LTAyLTAzGgNCS0sqAlFSMgM4MzhqBRIDVExWcgUSA0JLS0IBAUgBmAEC&curr=usd"
+    "band_low": 430,
+    "band_high": 495,
+    "buy_link": "https://www.google.com/travel/flights?tfs=Gn0SCjIwMjctMDItMDMiHwoDVExWEgoyMDI3LTAyLTAzGgNBVEgqAkEzMgM5MjkiHwoDQVRIEgoyMDI3LTAyLTAzGgNET0gqAlFSMgMyMDQiHwoDRE9IEgoyMDI3LTAyLTA0GgNCS0sqAlFSMgM4MzRqBRIDVExWcgUSA0JLS0IBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-08T21:28:37.769Z",
+   "fetched_at": "2026-12-22T21:31:00.549Z",
    "source": "rest"
   },
   {
@@ -171,18 +153,18 @@
    "date": "2027-02-17",
    "status": "ok",
    "fare": {
-    "price": 559,
-    "price_text": "$559",
-    "airline": "Austrian",
+    "price": 527,
+    "price_text": "$527",
+    "airline": "Etihad",
     "stops": 1,
-    "duration": "15 hr 40 min",
-    "departure_description": "3:40 PM on Wed, Feb 17",
+    "duration": "12 hr 20 min",
+    "departure_description": "6:20 AM on Wed, Feb 17",
     "verdict": "high",
-    "band_low": 420,
-    "band_high": 455,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlkSCjIwMjctMDItMTciHgoDVExWEgoyMDI3LTAyLTE3GgNWSUUqAk9TMgI4MCIdCgNWSUUSCjIwMjctMDItMTcaA0JLSyoCT1MyATVqBRIDVExWcgUSA0JLS0IBAUgBmAEC&curr=usd"
+    "band_low": 430,
+    "band_high": 495,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDItMTciHwoDVExWEgoyMDI3LTAyLTE3GgNBVUgqAkVZMgM2MTAiHwoDQVVIEgoyMDI3LTAyLTE3GgNCS0sqAkVZMgM0MDBqBRIDVExWcgUSA0JLS0IBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-08T21:28:37.769Z",
+   "fetched_at": "2026-12-22T21:31:00.549Z",
    "source": "rest"
   },
   {
@@ -207,18 +189,18 @@
    "date": "2027-03-03",
    "status": "ok",
    "fare": {
-    "price": 559,
-    "price_text": "$559",
-    "airline": "Austrian",
+    "price": 526,
+    "price_text": "$526",
+    "airline": "Ethiopian",
     "stops": 1,
     "duration": "15 hr 40 min",
-    "departure_description": "3:40 PM on Wed, Mar 3",
-    "verdict": "high",
+    "departure_description": "3:50 PM on Wed, Mar 3",
+    "verdict": "typical",
     "band_low": 435,
     "band_high": 530,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlkSCjIwMjctMDMtMDMiHgoDVExWEgoyMDI3LTAzLTAzGgNWSUUqAk9TMgI4MCIdCgNWSUUSCjIwMjctMDMtMDMaA0JLSyoCT1MyATVqBRIDVExWcgUSA0JLS0IBAUgBmAEC&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDMtMDMiHwoDVExWEgoyMDI3LTAzLTAzGgNBREQqAkVUMgM0NDkiHwoDQUREEgoyMDI3LTAzLTAzGgNCS0sqAkVUMgM2MjhqBRIDVExWcgUSA0JLS0IBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-08T21:28:37.769Z",
+   "fetched_at": "2026-12-22T21:31:00.549Z",
    "source": "rest"
   },
   {
@@ -243,8 +225,8 @@
    "date": "2027-03-17",
    "status": "ok",
    "fare": {
-    "price": 559,
-    "price_text": "$559",
+    "price": 552,
+    "price_text": "$552",
     "airline": "Austrian",
     "stops": 1,
     "duration": "15 hr 40 min",
@@ -254,7 +236,7 @@
     "band_high": 530,
     "buy_link": "https://www.google.com/travel/flights?tfs=GlkSCjIwMjctMDMtMTciHgoDVExWEgoyMDI3LTAzLTE3GgNWSUUqAk9TMgI4MCIdCgNWSUUSCjIwMjctMDMtMTcaA0JLSyoCT1MyATVqBRIDVExWcgUSA0JLS0IBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-08T21:28:37.769Z",
+   "fetched_at": "2026-12-22T21:31:00.549Z",
    "source": "rest"
   },
   {
@@ -279,8 +261,8 @@
    "date": "2027-03-31",
    "status": "ok",
    "fare": {
-    "price": 559,
-    "price_text": "$559",
+    "price": 552,
+    "price_text": "$552",
     "airline": "Austrian",
     "stops": 1,
     "duration": "19 hr 20 min",
@@ -290,7 +272,7 @@
     "band_high": 530,
     "buy_link": "https://www.google.com/travel/flights?tfs=GlkSCjIwMjctMDMtMzEiHgoDVExWEgoyMDI3LTAzLTMxGgNWSUUqAk9TMgI4MCIdCgNWSUUSCjIwMjctMDMtMzEaA0JLSyoCT1MyATdqBRIDVExWcgUSA0JLS0IBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-08T21:28:37.769Z",
+   "fetched_at": "2026-12-22T21:31:00.549Z",
    "source": "rest"
   },
   {
@@ -315,8 +297,8 @@
    "date": "2027-04-14",
    "status": "ok",
    "fare": {
-    "price": 756,
-    "price_text": "$756",
+    "price": 645,
+    "price_text": "$645",
     "airline": "SKY express, Qatar Airways",
     "stops": 2,
     "duration": "33 hr 25 min",
@@ -326,7 +308,7 @@
     "band_high": 530,
     "buy_link": "https://www.google.com/travel/flights?tfs=Gn0SCjIwMjctMDQtMTQiHwoDVExWEgoyMDI3LTA0LTE0GgNBVEgqAkdRMgM3MjEiHwoDQVRIEgoyMDI3LTA0LTE1GgNET0gqAlFSMgMyMDQiHwoDRE9IEgoyMDI3LTA0LTE2GgNCS0sqAlFSMgM4MzRqBRIDVExWcgUSA0JLS0IBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-08T21:28:07.589Z",
+   "fetched_at": "2026-12-22T21:31:00.549Z",
    "source": "rest"
   },
   {
@@ -351,18 +333,18 @@
    "date": "2027-04-28",
    "status": "ok",
    "fare": {
-    "price": 559,
-    "price_text": "$559",
-    "airline": "Austrian",
-    "stops": 1,
-    "duration": "19 hr 20 min",
-    "departure_description": "3:30 PM on Wed, Apr 28",
-    "verdict": "high",
+    "price": 530,
+    "price_text": "$530",
+    "airline": "Aegean, Emirates",
+    "stops": 2,
+    "duration": "27 hr 15 min",
+    "departure_description": "5:00 AM on Wed, Apr 28",
+    "verdict": "typical",
     "band_low": 450,
     "band_high": 530,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlkSCjIwMjctMDQtMjgiHgoDVExWEgoyMDI3LTA0LTI4GgNWSUUqAk9TMgI4MCIdCgNWSUUSCjIwMjctMDQtMjgaA0JLSyoCT1MyATdqBRIDVExWcgUSA0JLS0IBAUgBmAEC&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=Gn0SCjIwMjctMDQtMjgiHwoDVExWEgoyMDI3LTA0LTI4GgNBVEgqAkEzMgM5MjkiHwoDQVRIEgoyMDI3LTA0LTI4GgNEWEIqAkVLMgMyMTAiHwoDRFhCEgoyMDI3LTA0LTI5GgNCS0sqAkVLMgMzODRqBRIDVExWcgUSA0JLS0IBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-08T21:28:07.589Z",
+   "fetched_at": "2026-12-22T21:29:54.381Z",
    "source": "rest"
   },
   {
@@ -387,8 +369,8 @@
    "date": "2027-05-12",
    "status": "ok",
    "fare": {
-    "price": 551,
-    "price_text": "$551",
+    "price": 530,
+    "price_text": "$530",
     "airline": "Aegean, Emirates",
     "stops": 2,
     "duration": "18 hr 25 min",
@@ -398,7 +380,7 @@
     "band_high": 500,
     "buy_link": "https://www.google.com/travel/flights?tfs=Gn0SCjIwMjctMDUtMTIiHwoDVExWEgoyMDI3LTA1LTEyGgNBVEgqAkEzMgM5MjciHwoDQVRIEgoyMDI3LTA1LTEyGgNEWEIqAkVLMgMxMDQiHwoDRFhCEgoyMDI3LTA1LTEzGgNCS0sqAkVLMgMzNzBqBRIDVExWcgUSA0JLS0IBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-08T21:28:07.589Z",
+   "fetched_at": "2026-12-22T21:29:54.381Z",
    "source": "rest"
   },
   {
@@ -417,6 +399,24 @@
     "buy_link": "https://www.google.com/travel/flights?tfs=GlkSCjIwMjctMDUtMTkiHgoDVExWEgoyMDI3LTA1LTE5GgNWSUUqAk9TMgI4MCIdCgNWSUUSCjIwMjctMDUtMTkaA0JLSyoCT1MyATdqBRIDVExWcgUSA0JLS0IBAUgBmAEC&curr=usd"
    },
    "fetched_at": "2026-12-15T21:29:29.928Z",
+   "source": "rest"
+  },
+  {
+   "date": "2027-05-26",
+   "status": "ok",
+   "fare": {
+    "price": 463,
+    "price_text": "$463",
+    "airline": "Ethiopian",
+    "stops": 1,
+    "duration": "17 hr",
+    "departure_description": "3:35 PM on Wed, May 26",
+    "verdict": "typical",
+    "band_low": 445,
+    "band_high": 500,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDUtMjYiHwoDVExWEgoyMDI3LTA1LTI2GgNBREQqAkVUMgM0MTkiHwoDQUREEgoyMDI3LTA1LTI2GgNCS0sqAkVUMgM2MjhqBRIDVExWcgUSA0JLS0IBAUgBmAEC&curr=usd"
+   },
+   "fetched_at": "2026-12-22T21:29:54.381Z",
    "source": "rest"
   }
  ]

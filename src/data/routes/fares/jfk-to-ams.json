@@ -6,24 +6,6 @@
  "trip": "one-way, 1 adult, economy",
  "points": [
   {
-   "date": "2026-12-16",
-   "status": "ok",
-   "fare": {
-    "price": 654,
-    "price_text": "$654",
-    "airline": "Azores Airlines, Tap Air Portugal",
-    "stops": 2,
-    "duration": "33 hr 30 min",
-    "departure_description": "9:20 PM on Wed, Dec 16",
-    "verdict": "typical",
-    "band_low": 320,
-    "band_high": 820,
-    "buy_link": "https://www.google.com/travel/flights?tfs=Gn0SCjIwMjYtMTItMTYiHwoDSkZLEgoyMDI2LTEyLTE2GgNQREwqAlM0MgMyNDYiHwoDUERMEgoyMDI2LTEyLTE3GgNMSVMqAlM0MgMxMjgiHwoDTElTEgoyMDI2LTEyLTE4GgNBTVMqAlRQMgM2NjhqBRIDSkZLcgUSA0FNU0IBAUgBmAEC&curr=usd"
-   },
-   "fetched_at": "2026-12-01T21:24:11.377Z",
-   "source": "rest"
-  },
-  {
    "date": "2026-12-23",
    "status": "ok",
    "fare": {
@@ -63,18 +45,18 @@
    "date": "2027-01-06",
    "status": "ok",
    "fare": {
-    "price": 474,
-    "price_text": "$474",
-    "airline": "Tap Air Portugal",
+    "price": 462,
+    "price_text": "$462",
+    "airline": "Aer Lingus",
     "stops": 1,
-    "duration": "13 hr",
-    "departure_description": "10:00 PM on Wed, Jan 6",
+    "duration": "9 hr 55 min",
+    "departure_description": "5:00 PM on Wed, Jan 6",
     "verdict": "high",
-    "band_low": 210,
+    "band_low": 215,
     "band_high": 450,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDEtMDYiHwoDSkZLEgoyMDI3LTAxLTA2GgNMSVMqAlRQMgMyMTAiHwoDTElTEgoyMDI3LTAxLTA3GgNBTVMqAlRQMgM2NzJqBRIDSkZLcgUSA0FNU0IBAUgBmAEC&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDEtMDYiHwoDSkZLEgoyMDI3LTAxLTA2GgNEVUIqAkVJMgMxMDQiHwoDRFVCEgoyMDI3LTAxLTA3GgNBTVMqAkVJMgM2MDJqBRIDSkZLcgUSA0FNU0IBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-08T21:24:54.592Z",
+   "fetched_at": "2026-12-22T21:25:31.519Z",
    "source": "rest"
   },
   {
@@ -99,18 +81,18 @@
    "date": "2027-01-20",
    "status": "ok",
    "fare": {
-    "price": 303,
-    "price_text": "$303",
+    "price": 291,
+    "price_text": "$291",
     "airline": "Icelandair",
     "stops": 1,
     "duration": "10 hr 30 min",
     "departure_description": "7:25 PM on Wed, Jan 20",
     "verdict": "typical",
-    "band_low": 210,
+    "band_low": 215,
     "band_high": 450,
     "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDEtMjAiHwoDSkZLEgoyMDI3LTAxLTIwGgNLRUYqAkZJMgM2MTQiHwoDS0VGEgoyMDI3LTAxLTIxGgNBTVMqAkZJMgM1MDBqBRIDSkZLcgUSA0FNU0IBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-08T21:24:54.592Z",
+   "fetched_at": "2026-12-22T21:25:31.519Z",
    "source": "rest"
   },
   {
@@ -143,10 +125,10 @@
     "departure_description": "10:00 PM on Wed, Feb 3",
     "verdict": "typical",
     "band_low": 195,
-    "band_high": 415,
+    "band_high": 420,
     "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDItMDMiHwoDSkZLEgoyMDI3LTAyLTAzGgNMSVMqAlRQMgMyMTAiHwoDTElTEgoyMDI3LTAyLTA0GgNBTVMqAlRQMgM2NzJqBRIDSkZLcgUSA0FNU0IBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-08T21:24:54.592Z",
+   "fetched_at": "2026-12-22T21:25:31.519Z",
    "source": "rest"
   },
   {
@@ -171,18 +153,18 @@
    "date": "2027-02-17",
    "status": "ok",
    "fare": {
-    "price": 300,
-    "price_text": "$300",
-    "airline": "Tap Air Portugal",
+    "price": 291,
+    "price_text": "$291",
+    "airline": "Icelandair",
     "stops": 1,
-    "duration": "13 hr",
-    "departure_description": "10:00 PM on Wed, Feb 17",
+    "duration": "10 hr 30 min",
+    "departure_description": "7:25 PM on Wed, Feb 17",
     "verdict": "typical",
     "band_low": 195,
-    "band_high": 415,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDItMTciHwoDSkZLEgoyMDI3LTAyLTE3GgNMSVMqAlRQMgMyMTAiHwoDTElTEgoyMDI3LTAyLTE4GgNBTVMqAlRQMgM2NzJqBRIDSkZLcgUSA0FNU0IBAUgBmAEC&curr=usd"
+    "band_high": 420,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDItMTciHwoDSkZLEgoyMDI3LTAyLTE3GgNLRUYqAkZJMgM2MTQiHwoDS0VGEgoyMDI3LTAyLTE4GgNBTVMqAkZJMgM1MDBqBRIDSkZLcgUSA0FNU0IBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-08T21:24:54.592Z",
+   "fetched_at": "2026-12-22T21:25:31.519Z",
    "source": "rest"
   },
   {
@@ -207,18 +189,18 @@
    "date": "2027-03-03",
    "status": "ok",
    "fare": {
-    "price": 300,
-    "price_text": "$300",
-    "airline": "Tap Air Portugal",
+    "price": 291,
+    "price_text": "$291",
+    "airline": "Icelandair",
     "stops": 1,
-    "duration": "13 hr",
-    "departure_description": "10:00 PM on Wed, Mar 3",
+    "duration": "10 hr 30 min",
+    "departure_description": "7:25 PM on Wed, Mar 3",
     "verdict": "typical",
     "band_low": 225,
     "band_high": 530,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDMtMDMiHwoDSkZLEgoyMDI3LTAzLTAzGgNMSVMqAlRQMgMyMTAiHwoDTElTEgoyMDI3LTAzLTA0GgNBTVMqAlRQMgM2NzJqBRIDSkZLcgUSA0FNU0IBAUgBmAEC&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDMtMDMiHwoDSkZLEgoyMDI3LTAzLTAzGgNLRUYqAkZJMgM2MTQiHwoDS0VGEgoyMDI3LTAzLTA0GgNBTVMqAkZJMgM1MDBqBRIDSkZLcgUSA0FNU0IBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-08T21:24:54.592Z",
+   "fetched_at": "2026-12-22T21:25:31.519Z",
    "source": "rest"
   },
   {
@@ -254,7 +236,7 @@
     "band_high": 530,
     "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDMtMTciHwoDSkZLEgoyMDI3LTAzLTE3GgNMSVMqAlRQMgMyMTAiHwoDTElTEgoyMDI3LTAzLTE4GgNBTVMqAlRQMgM2NzJqBRIDSkZLcgUSA0FNU0IBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-08T21:24:54.592Z",
+   "fetched_at": "2026-12-22T21:25:31.519Z",
    "source": "rest"
   },
   {
@@ -290,7 +272,7 @@
     "band_high": 530,
     "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDMtMzEiHwoDSkZLEgoyMDI3LTAzLTMxGgNMSVMqAlRQMgMyMTAiHwoDTElTEgoyMDI3LTA0LTAxGgNBTVMqAlRQMgM2NzJqBRIDSkZLcgUSA0FNU0IBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-08T21:24:54.592Z",
+   "fetched_at": "2026-12-22T21:25:31.519Z",
    "source": "rest"
   },
   {
@@ -315,18 +297,18 @@
    "date": "2027-04-14",
    "status": "ok",
    "fare": {
-    "price": 303,
-    "price_text": "$303",
-    "airline": "Icelandair",
+    "price": 267,
+    "price_text": "$267",
+    "airline": "Scandinavian Airlines",
     "stops": 1,
-    "duration": "10 hr 30 min",
-    "departure_description": "8:30 PM on Wed, Apr 14",
-    "verdict": "typical",
+    "duration": "10 hr 55 min",
+    "departure_description": "5:10 PM on Wed, Apr 14",
+    "verdict": "low",
     "band_low": 290,
     "band_high": 530,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDQtMTQiHwoDSkZLEgoyMDI3LTA0LTE0GgNLRUYqAkZJMgM2MTQiHwoDS0VGEgoyMDI3LTA0LTE1GgNBTVMqAkZJMgM1MDBqBRIDSkZLcgUSA0FNU0IBAUgBmAEC&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDQtMTQiHwoDSkZLEgoyMDI3LTA0LTE0GgNPU0wqAlNLMgM5MjQiHwoDT1NMEgoyMDI3LTA0LTE1GgNBTVMqAlNLMgM4MjFqBRIDSkZLcgUSA0FNU0IBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-08T21:23:27.360Z",
+   "fetched_at": "2026-12-22T21:25:31.519Z",
    "source": "rest"
   },
   {
@@ -351,18 +333,18 @@
    "date": "2027-04-28",
    "status": "ok",
    "fare": {
-    "price": 303,
-    "price_text": "$303",
-    "airline": "Icelandair",
+    "price": 267,
+    "price_text": "$267",
+    "airline": "Scandinavian Airlines",
     "stops": 1,
-    "duration": "10 hr 30 min",
-    "departure_description": "8:30 PM on Wed, Apr 28",
-    "verdict": "typical",
+    "duration": "10 hr 55 min",
+    "departure_description": "5:10 PM on Wed, Apr 28",
+    "verdict": "low",
     "band_low": 290,
     "band_high": 530,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDQtMjgiHwoDSkZLEgoyMDI3LTA0LTI4GgNLRUYqAkZJMgM2MTQiHwoDS0VGEgoyMDI3LTA0LTI5GgNBTVMqAkZJMgM1MDBqBRIDSkZLcgUSA0FNU0IBAUgBmAEC&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDQtMjgiHwoDSkZLEgoyMDI3LTA0LTI4GgNPU0wqAlNLMgM5MjQiHwoDT1NMEgoyMDI3LTA0LTI5GgNBTVMqAlNLMgM4MjFqBRIDSkZLcgUSA0FNU0IBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-08T21:23:27.360Z",
+   "fetched_at": "2026-12-22T21:24:20.366Z",
    "source": "rest"
   },
   {
@@ -387,18 +369,18 @@
    "date": "2027-05-12",
    "status": "ok",
    "fare": {
-    "price": 315,
-    "price_text": "$315",
-    "airline": "ITA",
+    "price": 267,
+    "price_text": "$267",
+    "airline": "Scandinavian Airlines",
     "stops": 1,
-    "duration": "13 hr 55 min",
-    "departure_description": "9:10 PM on Wed, May 12",
+    "duration": "10 hr 55 min",
+    "departure_description": "5:10 PM on Wed, May 12",
     "verdict": "low",
     "band_low": 400,
     "band_high": 740,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDUtMTIiHwoDSkZLEgoyMDI3LTA1LTEyGgNGQ08qAkFaMgM2MTEiHwoDRkNPEgoyMDI3LTA1LTEzGgNBTVMqAkFaMgMxMTBqBRIDSkZLcgUSA0FNU0IBAUgBmAEC&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDUtMTIiHwoDSkZLEgoyMDI3LTA1LTEyGgNPU0wqAlNLMgM5MjQiHwoDT1NMEgoyMDI3LTA1LTEzGgNBTVMqAlNLMgM4MjFqBRIDSkZLcgUSA0FNU0IBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-08T21:23:27.360Z",
+   "fetched_at": "2026-12-22T21:24:20.366Z",
    "source": "rest"
   },
   {
@@ -417,6 +399,24 @@
     "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDUtMTkiHwoDSkZLEgoyMDI3LTA1LTE5GgNEVUIqAkVJMgMxMDYiHwoDRFVCEgoyMDI3LTA1LTIwGgNBTVMqAkVJMgM2MDRqBRIDSkZLcgUSA0FNU0IBAUgBmAEC&curr=usd"
    },
    "fetched_at": "2026-12-15T21:24:17.038Z",
+   "source": "rest"
+  },
+  {
+   "date": "2027-05-26",
+   "status": "ok",
+   "fare": {
+    "price": 309,
+    "price_text": "$309",
+    "airline": "Scandinavian Airlines",
+    "stops": 1,
+    "duration": "10 hr 55 min",
+    "departure_description": "5:10 PM on Wed, May 26",
+    "verdict": "low",
+    "band_low": 400,
+    "band_high": 740,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDUtMjYiHwoDSkZLEgoyMDI3LTA1LTI2GgNPU0wqAlNLMgM5MjQiHwoDT1NMEgoyMDI3LTA1LTI3GgNBTVMqAlNLMgM4MjFqBRIDSkZLcgUSA0FNU0IBAUgBmAEC&curr=usd"
+   },
+   "fetched_at": "2026-12-22T21:24:20.366Z",
    "source": "rest"
   }
  ]

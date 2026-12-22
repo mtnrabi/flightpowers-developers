@@ -6,24 +6,6 @@
  "trip": "one-way, 1 adult, economy",
  "points": [
   {
-   "date": "2026-12-16",
-   "status": "ok",
-   "fare": {
-    "price": 464,
-    "price_text": "$464",
-    "airline": "Iberia | Operated by Iberia Express, Iberia Express",
-    "stops": 2,
-    "duration": "15 hr 35 min",
-    "departure_description": "11:25 AM on Wed, Dec 16",
-    "verdict": "high",
-    "band_low": 270,
-    "band_high": 440,
-    "buy_link": "https://www.google.com/travel/flights?tfs=Gn8SCjIwMjYtMTItMTYiHwoDTEhSEgoyMDI2LTEyLTE2GgNNQUQqAklCMgM3MTYiIAoDTUFEEgoyMDI2LTEyLTE2GgNBVEgqAklCMgQxODczIiAKA0FUSBIKMjAyNi0xMi0xNxoDVExWKgJJQjIEMTg3M2oFEgNMSFJyBRIDVExWQgEBSAGYAQI&curr=usd"
-   },
-   "fetched_at": "2026-12-01T21:25:31.352Z",
-   "source": "rest"
-  },
-  {
    "date": "2026-12-23",
    "status": "ok",
    "fare": {
@@ -63,18 +45,18 @@
    "date": "2027-01-06",
    "status": "ok",
    "fare": {
-    "price": 278,
-    "price_text": "$278",
-    "airline": "ITA",
+    "price": 269,
+    "price_text": "$269",
+    "airline": "Eurowings | Lufthansa",
     "stops": 1,
-    "duration": "7 hr 50 min",
-    "departure_description": "10:30 AM on Wed, Jan 6",
+    "duration": "14 hr 25 min",
+    "departure_description": "7:30 PM on Wed, Jan 6",
     "verdict": "typical",
-    "band_low": 270,
-    "band_high": 325,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDEtMDYiHwoDTEhSEgoyMDI3LTAxLTA2GgNGQ08qAkFaMgMyMDMiHwoDRkNPEgoyMDI3LTAxLTA2GgNUTFYqAkFaMgM4MTJqBRIDTEhScgUSA1RMVkIBAUgBmAEC&curr=usd"
+    "band_low": 265,
+    "band_high": 300,
+    "buy_link": "https://www.google.com/travel/flights?tfs=Gl4SCjIwMjctMDEtMDYiIAoDTEhSEgoyMDI3LTAxLTA2GgNEVVMqAkVXMgQ5NDY5IiAKA0RVUxIKMjAyNy0wMS0wNxoDVExWKgJFVzIEOTk3NGoFEgNMSFJyBRIDVExWQgEBSAGYAQI&curr=usd"
    },
-   "fetched_at": "2026-12-08T21:26:58.707Z",
+   "fetched_at": "2026-12-22T21:28:50.445Z",
    "source": "rest"
   },
   {
@@ -99,18 +81,18 @@
    "date": "2027-01-20",
    "status": "ok",
    "fare": {
-    "price": 235,
-    "price_text": "$235",
+    "price": 218,
+    "price_text": "$218",
     "airline": "Eurowings | Lufthansa",
     "stops": 1,
     "duration": "14 hr 25 min",
     "departure_description": "7:30 PM on Wed, Jan 20",
     "verdict": "low",
-    "band_low": 270,
-    "band_high": 325,
+    "band_low": 265,
+    "band_high": 300,
     "buy_link": "https://www.google.com/travel/flights?tfs=Gl4SCjIwMjctMDEtMjAiIAoDTEhSEgoyMDI3LTAxLTIwGgNEVVMqAkVXMgQ5NDY5IiAKA0RVUxIKMjAyNy0wMS0yMRoDVExWKgJFVzIEOTk3NGoFEgNMSFJyBRIDVExWQgEBSAGYAQI&curr=usd"
    },
-   "fetched_at": "2026-12-08T21:26:58.707Z",
+   "fetched_at": "2026-12-22T21:28:50.445Z",
    "source": "rest"
   },
   {
@@ -135,18 +117,18 @@
    "date": "2027-02-03",
    "status": "ok",
    "fare": {
-    "price": 278,
-    "price_text": "$278",
+    "price": 273,
+    "price_text": "$273",
     "airline": "ITA",
     "stops": 1,
     "duration": "7 hr 50 min",
     "departure_description": "10:30 AM on Wed, Feb 3",
     "verdict": "typical",
     "band_low": 235,
-    "band_high": 300,
+    "band_high": 295,
     "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDItMDMiHwoDTEhSEgoyMDI3LTAyLTAzGgNGQ08qAkFaMgMyMDMiHwoDRkNPEgoyMDI3LTAyLTAzGgNUTFYqAkFaMgM4MTJqBRIDTEhScgUSA1RMVkIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-08T21:26:58.707Z",
+   "fetched_at": "2026-12-22T21:28:50.445Z",
    "source": "rest"
   },
   {
@@ -171,18 +153,18 @@
    "date": "2027-02-17",
    "status": "ok",
    "fare": {
-    "price": 278,
-    "price_text": "$278",
+    "price": 273,
+    "price_text": "$273",
     "airline": "ITA",
     "stops": 1,
     "duration": "7 hr 50 min",
     "departure_description": "10:30 AM on Wed, Feb 17",
     "verdict": "typical",
     "band_low": 235,
-    "band_high": 300,
+    "band_high": 295,
     "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDItMTciHwoDTEhSEgoyMDI3LTAyLTE3GgNGQ08qAkFaMgMyMDMiHwoDRkNPEgoyMDI3LTAyLTE3GgNUTFYqAkFaMgM4MTJqBRIDTEhScgUSA1RMVkIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-08T21:26:58.707Z",
+   "fetched_at": "2026-12-22T21:28:50.445Z",
    "source": "rest"
   },
   {
@@ -207,18 +189,18 @@
    "date": "2027-03-03",
    "status": "ok",
    "fare": {
-    "price": 235,
-    "price_text": "$235",
+    "price": 231,
+    "price_text": "$231",
     "airline": "Eurowings | Lufthansa",
     "stops": 1,
     "duration": "14 hr 25 min",
     "departure_description": "7:30 PM on Wed, Mar 3",
     "verdict": "typical",
-    "band_low": 220,
-    "band_high": 390,
+    "band_low": 215,
+    "band_high": 385,
     "buy_link": "https://www.google.com/travel/flights?tfs=Gl4SCjIwMjctMDMtMDMiIAoDTEhSEgoyMDI3LTAzLTAzGgNEVVMqAkVXMgQ5NDY5IiAKA0RVUxIKMjAyNy0wMy0wNBoDVExWKgJFVzIEOTk3NGoFEgNMSFJyBRIDVExWQgEBSAGYAQI&curr=usd"
    },
-   "fetched_at": "2026-12-08T21:26:58.707Z",
+   "fetched_at": "2026-12-22T21:28:50.445Z",
    "source": "rest"
   },
   {
@@ -232,18 +214,18 @@
    "date": "2027-03-17",
    "status": "ok",
    "fare": {
-    "price": 278,
-    "price_text": "$278",
+    "price": 273,
+    "price_text": "$273",
     "airline": "ITA",
     "stops": 1,
     "duration": "7 hr 50 min",
     "departure_description": "10:30 AM on Wed, Mar 17",
     "verdict": "typical",
-    "band_low": 220,
-    "band_high": 390,
+    "band_low": 215,
+    "band_high": 385,
     "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDMtMTciHwoDTEhSEgoyMDI3LTAzLTE3GgNGQ08qAkFaMgMyMDMiHwoDRkNPEgoyMDI3LTAzLTE3GgNUTFYqAkFaMgM4MTJqBRIDTEhScgUSA1RMVkIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-08T21:26:58.707Z",
+   "fetched_at": "2026-12-22T21:28:50.445Z",
    "source": "rest"
   },
   {
@@ -268,18 +250,18 @@
    "date": "2027-03-31",
    "status": "ok",
    "fare": {
-    "price": 287,
-    "price_text": "$287",
+    "price": 282,
+    "price_text": "$282",
     "airline": "ITA",
     "stops": 1,
     "duration": "7 hr 50 min",
     "departure_description": "10:30 AM on Wed, Mar 31",
     "verdict": "typical",
-    "band_low": 220,
-    "band_high": 390,
+    "band_low": 215,
+    "band_high": 385,
     "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDMtMzEiHwoDTEhSEgoyMDI3LTAzLTMxGgNGQ08qAkFaMgMyMDMiHwoDRkNPEgoyMDI3LTAzLTMxGgNUTFYqAkFaMgM4MTJqBRIDTEhScgUSA1RMVkIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-08T21:26:58.707Z",
+   "fetched_at": "2026-12-22T21:28:50.445Z",
    "source": "rest"
   },
   {
@@ -304,18 +286,18 @@
    "date": "2027-04-14",
    "status": "ok",
    "fare": {
-    "price": 235,
-    "price_text": "$235",
-    "airline": "Eurowings | Lufthansa",
+    "price": 278,
+    "price_text": "$278",
+    "airline": "ITA",
     "stops": 1,
-    "duration": "14 hr 20 min",
-    "departure_description": "7:35 PM on Wed, Apr 14",
-    "verdict": "low",
-    "band_low": 240,
-    "band_high": 720,
-    "buy_link": "https://www.google.com/travel/flights?tfs=Gl4SCjIwMjctMDQtMTQiIAoDTEhSEgoyMDI3LTA0LTE0GgNEVVMqAkVXMgQ5NDY5IiAKA0RVUxIKMjAyNy0wNC0xNRoDVExWKgJFVzIEOTk3NGoFEgNMSFJyBRIDVExWQgEBSAGYAQI&curr=usd"
+    "duration": "14 hr 40 min",
+    "departure_description": "10:30 AM on Wed, Apr 14",
+    "verdict": "typical",
+    "band_low": 235,
+    "band_high": 710,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDQtMTQiHwoDTEhSEgoyMDI3LTA0LTE0GgNGQ08qAkFaMgMyMDMiHwoDRkNPEgoyMDI3LTA0LTE0GgNUTFYqAkFaMgM4MTBqBRIDTEhScgUSA1RMVkIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-08T21:26:14.244Z",
+   "fetched_at": "2026-12-22T21:28:50.445Z",
    "source": "rest"
   },
   {
@@ -340,18 +322,18 @@
    "date": "2027-04-28",
    "status": "ok",
    "fare": {
-    "price": 443,
-    "price_text": "$443",
+    "price": 410,
+    "price_text": "$410",
     "airline": "Eurowings | Lufthansa",
     "stops": 1,
     "duration": "14 hr 20 min",
     "departure_description": "7:35 PM on Wed, Apr 28",
     "verdict": "typical",
-    "band_low": 240,
-    "band_high": 720,
+    "band_low": 235,
+    "band_high": 710,
     "buy_link": "https://www.google.com/travel/flights?tfs=Gl4SCjIwMjctMDQtMjgiIAoDTEhSEgoyMDI3LTA0LTI4GgNEVVMqAkVXMgQ5NDY5IiAKA0RVUxIKMjAyNy0wNC0yORoDVExWKgJFVzIEOTk3NGoFEgNMSFJyBRIDVExWQgEBSAGYAQI&curr=usd"
    },
-   "fetched_at": "2026-12-08T21:26:14.244Z",
+   "fetched_at": "2026-12-22T21:27:21.462Z",
    "source": "rest"
   },
   {
@@ -376,18 +358,18 @@
    "date": "2027-05-12",
    "status": "ok",
    "fare": {
-    "price": 282,
-    "price_text": "$282",
-    "airline": "ITA",
+    "price": 324,
+    "price_text": "$324",
+    "airline": "Aegean",
     "stops": 1,
-    "duration": "19 hr",
-    "departure_description": "4:30 PM on Wed, May 12",
+    "duration": "8 hr 10 min",
+    "departure_description": "4:35 PM on Wed, May 12",
     "verdict": "typical",
-    "band_low": 260,
-    "band_high": 520,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDUtMTIiHwoDTEhSEgoyMDI3LTA1LTEyGgNGQ08qAkFaMgMyMDciHwoDRkNPEgoyMDI3LTA1LTEzGgNUTFYqAkFaMgM4MDZqBRIDTEhScgUSA1RMVkIBAUgBmAEC&curr=usd"
+    "band_low": 255,
+    "band_high": 510,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDUtMTIiHwoDTEhSEgoyMDI3LTA1LTEyGgNBVEgqAkEzMgM2MDMiHwoDQVRIEgoyMDI3LTA1LTEzGgNUTFYqAkEzMgM5MjhqBRIDTEhScgUSA1RMVkIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-08T21:26:14.244Z",
+   "fetched_at": "2026-12-22T21:27:21.462Z",
    "source": "rest"
   },
   {
@@ -406,6 +388,24 @@
     "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDUtMTkiHwoDTEhSEgoyMDI3LTA1LTE5GgNGQ08qAkFaMgMyMDMiHwoDRkNPEgoyMDI3LTA1LTE5GgNUTFYqAkFaMgM4MTJqBRIDTEhScgUSA1RMVkIBAUgBmAEC&curr=usd"
    },
    "fetched_at": "2026-12-15T21:27:28.060Z",
+   "source": "rest"
+  },
+  {
+   "date": "2027-05-26",
+   "status": "ok",
+   "fare": {
+    "price": 278,
+    "price_text": "$278",
+    "airline": "ITA",
+    "stops": 1,
+    "duration": "14 hr 40 min",
+    "departure_description": "10:30 AM on Wed, May 26",
+    "verdict": "typical",
+    "band_low": 255,
+    "band_high": 510,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDUtMjYiHwoDTEhSEgoyMDI3LTA1LTI2GgNGQ08qAkFaMgMyMDMiHwoDRkNPEgoyMDI3LTA1LTI2GgNUTFYqAkFaMgM4MTBqBRIDTEhScgUSA1RMVkIBAUgBmAEC&curr=usd"
+   },
+   "fetched_at": "2026-12-22T21:27:21.462Z",
    "source": "rest"
   }
  ]

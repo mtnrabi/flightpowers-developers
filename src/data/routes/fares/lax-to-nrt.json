@@ -6,24 +6,6 @@
  "trip": "one-way, 1 adult, economy",
  "points": [
   {
-   "date": "2026-12-16",
-   "status": "ok",
-   "fare": {
-    "price": 1119,
-    "price_text": "$1119",
-    "airline": "United | ANA",
-    "stops": 0,
-    "duration": "11 hr 50 min",
-    "departure_description": "11:05 AM on Wed, Dec 16",
-    "verdict": "typical",
-    "band_low": 380,
-    "band_high": 1200,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjoSCjIwMjYtMTItMTYiHgoDTEFYEgoyMDI2LTEyLTE2GgNOUlQqAlVBMgIzMmoFEgNMQVhyBRIDTlJUQgEBSAGYAQI&curr=usd"
-   },
-   "fetched_at": "2026-12-01T21:24:13.420Z",
-   "source": "rest"
-  },
-  {
    "date": "2026-12-23",
    "status": "ok",
    "fare": {
@@ -63,18 +45,18 @@
    "date": "2027-01-06",
    "status": "ok",
    "fare": {
-    "price": 384,
-    "price_text": "$384",
+    "price": 429,
+    "price_text": "$429",
     "airline": "ZIPAIR Tokyo",
     "stops": 0,
     "duration": "11 hr 45 min",
     "departure_description": "12:10 PM on Wed, Jan 6",
     "verdict": "typical",
     "band_low": 255,
-    "band_high": 510,
+    "band_high": 530,
     "buy_link": "https://www.google.com/travel/flights?tfs=GjoSCjIwMjctMDEtMDYiHgoDTEFYEgoyMDI3LTAxLTA2GgNOUlQqAlpHMgIzM2oFEgNMQVhyBRIDTlJUQgEBSAGYAQI&curr=usd"
    },
-   "fetched_at": "2026-12-08T21:24:30.877Z",
+   "fetched_at": "2026-12-22T21:24:54.894Z",
    "source": "rest"
   },
   {
@@ -99,18 +81,18 @@
    "date": "2027-01-20",
    "status": "ok",
    "fare": {
-    "price": 497,
-    "price_text": "$497",
-    "airline": "Cathay Pacific",
-    "stops": 1,
-    "duration": "22 hr 50 min",
-    "departure_description": "9:20 PM on Wed, Jan 20",
+    "price": 334,
+    "price_text": "$334",
+    "airline": "ZIPAIR Tokyo",
+    "stops": 0,
+    "duration": "11 hr 45 min",
+    "departure_description": "9:40 AM on Wed, Jan 20",
     "verdict": "typical",
     "band_low": 255,
-    "band_high": 510,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDEtMjAiHwoDTEFYEgoyMDI3LTAxLTIwGgNIS0cqAkNYMgM4ODMiHwoDSEtHEgoyMDI3LTAxLTIyGgNOUlQqAkNYMgM1MjZqBRIDTEFYcgUSA05SVEIBAUgBmAEC&curr=usd"
+    "band_high": 530,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjoSCjIwMjctMDEtMjAiHgoDTEFYEgoyMDI3LTAxLTIwGgNOUlQqAlpHMgIyM2oFEgNMQVhyBRIDTlJUQgEBSAGYAQI&curr=usd"
    },
-   "fetched_at": "2026-12-08T21:24:30.877Z",
+   "fetched_at": "2026-12-22T21:24:54.894Z",
    "source": "rest"
   },
   {
@@ -124,18 +106,18 @@
    "date": "2027-02-03",
    "status": "ok",
    "fare": {
-    "price": 497,
-    "price_text": "$497",
-    "airline": "Cathay Pacific",
-    "stops": 1,
-    "duration": "23 hr 45 min",
-    "departure_description": "9:20 PM on Wed, Feb 3",
-    "verdict": "high",
+    "price": 334,
+    "price_text": "$334",
+    "airline": "ZIPAIR Tokyo",
+    "stops": 0,
+    "duration": "11 hr 45 min",
+    "departure_description": "9:40 AM on Wed, Feb 3",
+    "verdict": "typical",
     "band_low": 255,
-    "band_high": 385,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDItMDMiHwoDTEFYEgoyMDI3LTAyLTAzGgNIS0cqAkNYMgM4ODMiHwoDSEtHEgoyMDI3LTAyLTA1GgNOUlQqAkNYMgM1MDRqBRIDTEFYcgUSA05SVEIBAUgBmAEC&curr=usd"
+    "band_high": 395,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjoSCjIwMjctMDItMDMiHgoDTEFYEgoyMDI3LTAyLTAzGgNOUlQqAlpHMgIyM2oFEgNMQVhyBRIDTlJUQgEBSAGYAQI&curr=usd"
    },
-   "fetched_at": "2026-12-08T21:24:30.877Z",
+   "fetched_at": "2026-12-22T21:24:54.894Z",
    "source": "rest"
   },
   {
@@ -160,18 +142,18 @@
    "date": "2027-02-17",
    "status": "ok",
    "fare": {
-    "price": 497,
-    "price_text": "$497",
-    "airline": "Cathay Pacific",
-    "stops": 1,
-    "duration": "22 hr 50 min",
-    "departure_description": "9:20 PM on Wed, Feb 17",
-    "verdict": "high",
+    "price": 334,
+    "price_text": "$334",
+    "airline": "ZIPAIR Tokyo",
+    "stops": 0,
+    "duration": "11 hr 45 min",
+    "departure_description": "9:40 AM on Wed, Feb 17",
+    "verdict": "typical",
     "band_low": 255,
-    "band_high": 385,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDItMTciHwoDTEFYEgoyMDI3LTAyLTE3GgNIS0cqAkNYMgM4ODMiHwoDSEtHEgoyMDI3LTAyLTE5GgNOUlQqAkNYMgM1MjZqBRIDTEFYcgUSA05SVEIBAUgBmAEC&curr=usd"
+    "band_high": 395,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjoSCjIwMjctMDItMTciHgoDTEFYEgoyMDI3LTAyLTE3GgNOUlQqAlpHMgIyM2oFEgNMQVhyBRIDTlJUQgEBSAGYAQI&curr=usd"
    },
-   "fetched_at": "2026-12-08T21:24:30.877Z",
+   "fetched_at": "2026-12-22T21:24:54.894Z",
    "source": "rest"
   },
   {
@@ -194,20 +176,9 @@
   },
   {
    "date": "2027-03-03",
-   "status": "ok",
-   "fare": {
-    "price": 423,
-    "price_text": "$423",
-    "airline": "Philippine Airlines",
-    "stops": 1,
-    "duration": "27 hr 50 min",
-    "departure_description": "11:10 AM on Wed, Mar 3",
-    "verdict": "typical",
-    "band_low": 370,
-    "band_high": 890,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDMtMDMiHwoDTEFYEgoyMDI3LTAzLTAzGgNNTkwqAlBSMgMxMTMiHwoDTU5MEgoyMDI3LTAzLTA1GgNOUlQqAlBSMgM0MzBqBRIDTEFYcgUSA05SVEIBAUgBmAEC&curr=usd"
-   },
-   "fetched_at": "2026-12-08T21:24:30.877Z",
+   "status": "failed",
+   "reason": "http 502",
+   "fetched_at": "2026-12-22T21:24:54.894Z",
    "source": "rest"
   },
   {
@@ -232,18 +203,18 @@
    "date": "2027-03-17",
    "status": "ok",
    "fare": {
-    "price": 497,
-    "price_text": "$497",
+    "price": 554,
+    "price_text": "$554",
     "airline": "Cathay Pacific",
     "stops": 1,
-    "duration": "22 hr 50 min",
-    "departure_description": "10:20 PM on Wed, Mar 17",
+    "duration": "22 hr 20 min",
+    "departure_description": "11:45 PM on Wed, Mar 17",
     "verdict": "typical",
     "band_low": 370,
     "band_high": 890,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDMtMTciHwoDTEFYEgoyMDI3LTAzLTE3GgNIS0cqAkNYMgM4ODMiHwoDSEtHEgoyMDI3LTAzLTE5GgNOUlQqAkNYMgM1MjZqBRIDTEFYcgUSA05SVEIBAUgBmAEC&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDMtMTciHwoDTEFYEgoyMDI3LTAzLTE3GgNIS0cqAkNYMgM4ODEiHwoDSEtHEgoyMDI3LTAzLTE5GgNOUlQqAkNYMgM1MDRqBRIDTEFYcgUSA05SVEIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-08T21:24:30.877Z",
+   "fetched_at": "2026-12-22T21:24:54.894Z",
    "source": "rest"
   },
   {
@@ -268,18 +239,18 @@
    "date": "2027-03-31",
    "status": "ok",
    "fare": {
-    "price": 547,
-    "price_text": "$547",
-    "airline": "Cathay Pacific",
+    "price": 423,
+    "price_text": "$423",
+    "airline": "Philippine Airlines",
     "stops": 1,
-    "duration": "28 hr 25 min",
-    "departure_description": "12:25 AM on Wed, Mar 31",
+    "duration": "42 hr",
+    "departure_description": "11:30 PM on Wed, Mar 31",
     "verdict": "typical",
     "band_low": 370,
     "band_high": 890,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDMtMzEiHwoDTEFYEgoyMDI3LTAzLTMxGgNIS0cqAkNYMgM4ODEiHwoDSEtHEgoyMDI3LTA0LTAxGgNOUlQqAkNYMgM1MDBqBRIDTEFYcgUSA05SVEIBAUgBmAEC&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDMtMzEiHwoDTEFYEgoyMDI3LTAzLTMxGgNNTkwqAlBSMgMxMDMiHwoDTU5MEgoyMDI3LTA0LTAzGgNOUlQqAlBSMgM0MzBqBRIDTEFYcgUSA05SVEIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-08T21:24:30.877Z",
+   "fetched_at": "2026-12-22T21:24:54.894Z",
    "source": "rest"
   },
   {
@@ -304,18 +275,18 @@
    "date": "2027-04-14",
    "status": "ok",
    "fare": {
-    "price": 497,
-    "price_text": "$497",
-    "airline": "Singapore Airlines",
-    "stops": 0,
-    "duration": "11 hr 30 min",
-    "departure_description": "2:20 PM on Wed, Apr 14",
+    "price": 423,
+    "price_text": "$423",
+    "airline": "Philippine Airlines",
+    "stops": 1,
+    "duration": "21 hr 40 min",
+    "departure_description": "11:30 PM on Wed, Apr 14",
     "verdict": "typical",
     "band_low": 330,
     "band_high": 580,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjoSCjIwMjctMDQtMTQiHgoDTEFYEgoyMDI3LTA0LTE0GgNOUlQqAlNRMgIxMWoFEgNMQVhyBRIDTlJUQgEBSAGYAQI&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDQtMTQiHwoDTEFYEgoyMDI3LTA0LTE0GgNNTkwqAlBSMgMxMDMiHwoDTU5MEgoyMDI3LTA0LTE2GgNOUlQqAlBSMgM0MjhqBRIDTEFYcgUSA05SVEIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-08T21:23:52.422Z",
+   "fetched_at": "2026-12-22T21:24:54.894Z",
    "source": "rest"
   },
   {
@@ -329,18 +300,18 @@
    "date": "2027-04-28",
    "status": "ok",
    "fare": {
-    "price": 497,
-    "price_text": "$497",
-    "airline": "Singapore Airlines",
-    "stops": 0,
-    "duration": "11 hr 30 min",
-    "departure_description": "2:20 PM on Wed, Apr 28",
+    "price": 423,
+    "price_text": "$423",
+    "airline": "Philippine Airlines",
+    "stops": 1,
+    "duration": "21 hr 40 min",
+    "departure_description": "11:30 PM on Wed, Apr 28",
     "verdict": "typical",
     "band_low": 330,
     "band_high": 580,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjoSCjIwMjctMDQtMjgiHgoDTEFYEgoyMDI3LTA0LTI4GgNOUlQqAlNRMgIxMWoFEgNMQVhyBRIDTlJUQgEBSAGYAQI&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDQtMjgiHwoDTEFYEgoyMDI3LTA0LTI4GgNNTkwqAlBSMgMxMDMiHwoDTU5MEgoyMDI3LTA0LTMwGgNOUlQqAlBSMgM0MjhqBRIDTEFYcgUSA05SVEIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-08T21:23:52.422Z",
+   "fetched_at": "2026-12-22T21:25:00.554Z",
    "source": "rest"
   },
   {
@@ -365,18 +336,18 @@
    "date": "2027-05-12",
    "status": "ok",
    "fare": {
-    "price": 534,
-    "price_text": "$534",
-    "airline": "ZIPAIR Tokyo",
-    "stops": 0,
-    "duration": "11 hr 45 min",
-    "departure_description": "10:25 AM on Wed, May 12",
-    "verdict": "typical",
+    "price": 423,
+    "price_text": "$423",
+    "airline": "Philippine Airlines",
+    "stops": 1,
+    "duration": "25 hr",
+    "departure_description": "4:30 PM on Wed, May 12",
+    "verdict": "low",
     "band_low": 530,
     "band_high": 920,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjoSCjIwMjctMDUtMTIiHgoDTEFYEgoyMDI3LTA1LTEyGgNOUlQqAlpHMgIyM2oFEgNMQVhyBRIDTlJUQgEBSAGYAQI&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDUtMTIiHwoDTEFYEgoyMDI3LTA1LTEyGgNNTkwqAlBSMgMxMjMiHwoDTU5MEgoyMDI3LTA1LTE0GgNOUlQqAlBSMgM0MzBqBRIDTEFYcgUSA05SVEIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-08T21:23:52.422Z",
+   "fetched_at": "2026-12-22T21:25:00.554Z",
    "source": "rest"
   },
   {
@@ -395,6 +366,24 @@
     "buy_link": "https://www.google.com/travel/flights?tfs=GjoSCjIwMjctMDUtMTkiHgoDTEFYEgoyMDI3LTA1LTE5GgNOUlQqAlpHMgIyM2oFEgNMQVhyBRIDTlJUQgEBSAGYAQI&curr=usd"
    },
    "fetched_at": "2026-12-15T21:24:52.268Z",
+   "source": "rest"
+  },
+  {
+   "date": "2027-05-26",
+   "status": "ok",
+   "fare": {
+    "price": 559,
+    "price_text": "$559",
+    "airline": "ZIPAIR Tokyo",
+    "stops": 0,
+    "duration": "11 hr 45 min",
+    "departure_description": "10:25 AM on Wed, May 26",
+    "verdict": "typical",
+    "band_low": 530,
+    "band_high": 920,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjoSCjIwMjctMDUtMjYiHgoDTEFYEgoyMDI3LTA1LTI2GgNOUlQqAlpHMgIyM2oFEgNMQVhyBRIDTlJUQgEBSAGYAQI&curr=usd"
+   },
+   "fetched_at": "2026-12-22T21:25:00.554Z",
    "source": "rest"
   }
  ]

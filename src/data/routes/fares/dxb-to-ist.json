@@ -6,24 +6,6 @@
  "trip": "one-way, 1 adult, economy",
  "points": [
   {
-   "date": "2026-12-16",
-   "status": "ok",
-   "fare": {
-    "price": 222,
-    "price_text": "$222",
-    "airline": "Royal Jordanian",
-    "stops": 1,
-    "duration": "8 hr 20 min",
-    "departure_description": "1:45 PM on Wed, Dec 16",
-    "verdict": "typical",
-    "band_low": 215,
-    "band_high": 305,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjYtMTItMTYiHwoDRFhCEgoyMDI2LTEyLTE2GgNBTU0qAlJKMgM2MTEiHwoDQU1NEgoyMDI2LTEyLTE2GgNJU1QqAlJKMgMxNjNqBRIDRFhCcgUSA0lTVEIBAUgBmAEC&curr=usd"
-   },
-   "fetched_at": "2026-12-01T21:26:48.912Z",
-   "source": "rest"
-  },
-  {
    "date": "2026-12-23",
    "status": "ok",
    "fare": {
@@ -74,7 +56,7 @@
     "band_high": 305,
     "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDEtMDYiHwoDRFhCEgoyMDI3LTAxLTA2GgNJU1QqAkZaMgM3MjdqBRIDRFhCcgUSA0lTVEIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-08T21:28:40.125Z",
+   "fetched_at": "2026-12-22T21:30:55.141Z",
    "source": "rest"
   },
   {
@@ -99,8 +81,8 @@
    "date": "2027-01-20",
    "status": "ok",
    "fare": {
-    "price": 222,
-    "price_text": "$222",
+    "price": 282,
+    "price_text": "$282",
     "airline": "Royal Jordanian",
     "stops": 1,
     "duration": "7 hr 20 min",
@@ -110,7 +92,7 @@
     "band_high": 305,
     "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDEtMjAiHwoDRFhCEgoyMDI3LTAxLTIwGgNBTU0qAlJKMgM2MTMiHwoDQU1NEgoyMDI3LTAxLTIwGgNJU1QqAlJKMgMxNjVqBRIDRFhCcgUSA0lTVEIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-08T21:28:40.125Z",
+   "fetched_at": "2026-12-22T21:30:55.141Z",
    "source": "rest"
   },
   {
@@ -135,18 +117,18 @@
    "date": "2027-02-03",
    "status": "ok",
    "fare": {
-    "price": 214,
-    "price_text": "$214",
-    "airline": "Royal Jordanian",
+    "price": 233,
+    "price_text": "$233",
+    "airline": "Oman Air",
     "stops": 1,
-    "duration": "8 hr 20 min",
-    "departure_description": "1:45 PM on Wed, Feb 3",
-    "verdict": "typical",
+    "duration": "7 hr 40 min",
+    "departure_description": "11:00 AM on Wed, Feb 3",
+    "verdict": "high",
     "band_low": 155,
     "band_high": 215,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDItMDMiHwoDRFhCEgoyMDI3LTAyLTAzGgNBTU0qAlJKMgM2MTEiHwoDQU1NEgoyMDI3LTAyLTAzGgNJU1QqAlJKMgMxNjNqBRIDRFhCcgUSA0lTVEIBAUgBmAEC&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDItMDMiHwoDRFhCEgoyMDI3LTAyLTAzGgNNQ1QqAldZMgM2MDQiHwoDTUNUEgoyMDI3LTAyLTAzGgNJU1QqAldZMgMxNjVqBRIDRFhCcgUSA0lTVEIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-08T21:28:40.125Z",
+   "fetched_at": "2026-12-22T21:30:55.141Z",
    "source": "rest"
   },
   {
@@ -171,18 +153,18 @@
    "date": "2027-02-17",
    "status": "ok",
    "fare": {
-    "price": 214,
-    "price_text": "$214",
+    "price": 282,
+    "price_text": "$282",
     "airline": "Royal Jordanian",
     "stops": 1,
     "duration": "7 hr 20 min",
     "departure_description": "6:45 AM on Wed, Feb 17",
-    "verdict": "typical",
+    "verdict": "high",
     "band_low": 155,
     "band_high": 215,
     "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDItMTciHwoDRFhCEgoyMDI3LTAyLTE3GgNBTU0qAlJKMgM2MTMiHwoDQU1NEgoyMDI3LTAyLTE3GgNJU1QqAlJKMgMxNjVqBRIDRFhCcgUSA0lTVEIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-08T21:28:40.125Z",
+   "fetched_at": "2026-12-22T21:30:55.141Z",
    "source": "rest"
   },
   {
@@ -207,18 +189,18 @@
    "date": "2027-03-03",
    "status": "ok",
    "fare": {
-    "price": 302,
-    "price_text": "$302",
-    "airline": "flydubai | Emirates",
-    "stops": 0,
-    "duration": "5 hr 15 min",
-    "departure_description": "1:20 PM on Wed, Mar 3",
-    "verdict": "typical",
+    "price": 333,
+    "price_text": "$333",
+    "airline": "Gulf Air",
+    "stops": 1,
+    "duration": "8 hr 35 min",
+    "departure_description": "7:45 AM on Wed, Mar 3",
+    "verdict": "high",
     "band_low": 175,
     "band_high": 305,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDMtMDMiHwoDRFhCEgoyMDI3LTAzLTAzGgNJU1QqAkZaMgM3MjdqBRIDRFhCcgUSA0lTVEIBAUgBmAEC&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlsSCjIwMjctMDMtMDMiHwoDRFhCEgoyMDI3LTAzLTAzGgNCQUgqAkdGMgM1MDEiHgoDQkFIEgoyMDI3LTAzLTAzGgNJU1QqAkdGMgI0M2oFEgNEWEJyBRIDSVNUQgEBSAGYAQI&curr=usd"
    },
-   "fetched_at": "2026-12-08T21:28:40.125Z",
+   "fetched_at": "2026-12-22T21:30:55.141Z",
    "source": "rest"
   },
   {
@@ -243,8 +225,8 @@
    "date": "2027-03-17",
    "status": "ok",
    "fare": {
-    "price": 214,
-    "price_text": "$214",
+    "price": 266,
+    "price_text": "$266",
     "airline": "Royal Jordanian",
     "stops": 1,
     "duration": "7 hr 20 min",
@@ -254,7 +236,7 @@
     "band_high": 305,
     "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDMtMTciHwoDRFhCEgoyMDI3LTAzLTE3GgNBTU0qAlJKMgM2MTMiHwoDQU1NEgoyMDI3LTAzLTE3GgNJU1QqAlJKMgMxNjVqBRIDRFhCcgUSA0lTVEIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-08T21:28:40.125Z",
+   "fetched_at": "2026-12-22T21:30:55.141Z",
    "source": "rest"
   },
   {
@@ -279,18 +261,18 @@
    "date": "2027-03-31",
    "status": "ok",
    "fare": {
-    "price": 222,
-    "price_text": "$222",
-    "airline": "Royal Jordanian",
+    "price": 206,
+    "price_text": "$206",
+    "airline": "Kuwait Airways",
     "stops": 1,
-    "duration": "8 hr 10 min",
-    "departure_description": "1:20 PM on Wed, Mar 31",
+    "duration": "8 hr 5 min",
+    "departure_description": "4:30 AM on Wed, Mar 31",
     "verdict": "typical",
     "band_low": 175,
     "band_high": 305,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDMtMzEiHwoDRFhCEgoyMDI3LTAzLTMxGgNBTU0qAlJKMgM2MTEiHwoDQU1NEgoyMDI3LTAzLTMxGgNJU1QqAlJKMgMxNjNqBRIDRFhCcgUSA0lTVEIBAUgBmAEC&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDMtMzEiHwoDRFhCEgoyMDI3LTAzLTMxGgNLV0kqAktVMgM2NzgiHwoDS1dJEgoyMDI3LTAzLTMxGgNJU1QqAktVMgMxNTVqBRIDRFhCcgUSA0lTVEIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-08T21:28:40.125Z",
+   "fetched_at": "2026-12-22T21:30:55.141Z",
    "source": "rest"
   },
   {
@@ -315,18 +297,18 @@
    "date": "2027-04-14",
    "status": "ok",
    "fare": {
-    "price": 292,
-    "price_text": "$292",
-    "airline": "Gulf Air",
+    "price": 206,
+    "price_text": "$206",
+    "airline": "Kuwait Airways",
     "stops": 1,
-    "duration": "7 hr 50 min",
-    "departure_description": "7:55 AM on Wed, Apr 14",
+    "duration": "8 hr 5 min",
+    "departure_description": "4:30 AM on Wed, Apr 14",
     "verdict": "typical",
     "band_low": 155,
     "band_high": 385,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlsSCjIwMjctMDQtMTQiHwoDRFhCEgoyMDI3LTA0LTE0GgNCQUgqAkdGMgM1MDEiHgoDQkFIEgoyMDI3LTA0LTE0GgNJU1QqAkdGMgI0M2oFEgNEWEJyBRIDSVNUQgEBSAGYAQI&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDQtMTQiHwoDRFhCEgoyMDI3LTA0LTE0GgNLV0kqAktVMgM2NzgiHwoDS1dJEgoyMDI3LTA0LTE0GgNJU1QqAktVMgMxNTVqBRIDRFhCcgUSA0lTVEIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-08T21:28:20.090Z",
+   "fetched_at": "2026-12-22T21:30:55.141Z",
    "source": "rest"
   },
   {
@@ -351,18 +333,18 @@
    "date": "2027-04-28",
    "status": "ok",
    "fare": {
-    "price": 292,
-    "price_text": "$292",
-    "airline": "Gulf Air",
+    "price": 206,
+    "price_text": "$206",
+    "airline": "Kuwait Airways",
     "stops": 1,
-    "duration": "6 hr 50 min",
-    "departure_description": "11:35 PM on Wed, Apr 28",
+    "duration": "8 hr 5 min",
+    "departure_description": "4:30 AM on Wed, Apr 28",
     "verdict": "typical",
     "band_low": 155,
     "band_high": 385,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlsSCjIwMjctMDQtMjgiHwoDRFhCEgoyMDI3LTA0LTI4GgNCQUgqAkdGMgM1MTMiHgoDQkFIEgoyMDI3LTA0LTI5GgNJU1QqAkdGMgI0NWoFEgNEWEJyBRIDSVNUQgEBSAGYAQI&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDQtMjgiHwoDRFhCEgoyMDI3LTA0LTI4GgNLV0kqAktVMgM2NzgiHwoDS1dJEgoyMDI3LTA0LTI4GgNJU1QqAktVMgMxNTVqBRIDRFhCcgUSA0lTVEIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-08T21:28:20.090Z",
+   "fetched_at": "2026-12-22T21:30:14.829Z",
    "source": "rest"
   },
   {
@@ -387,18 +369,18 @@
    "date": "2027-05-12",
    "status": "ok",
    "fare": {
-    "price": 292,
-    "price_text": "$292",
-    "airline": "Gulf Air",
+    "price": 206,
+    "price_text": "$206",
+    "airline": "Kuwait Airways",
     "stops": 1,
-    "duration": "7 hr 50 min",
-    "departure_description": "7:55 AM on Wed, May 12",
+    "duration": "8 hr 5 min",
+    "departure_description": "4:30 AM on Wed, May 12",
     "verdict": "typical",
     "band_low": 155,
     "band_high": 370,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlsSCjIwMjctMDUtMTIiHwoDRFhCEgoyMDI3LTA1LTEyGgNCQUgqAkdGMgM1MDEiHgoDQkFIEgoyMDI3LTA1LTEyGgNJU1QqAkdGMgI0M2oFEgNEWEJyBRIDSVNUQgEBSAGYAQI&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDUtMTIiHwoDRFhCEgoyMDI3LTA1LTEyGgNLV0kqAktVMgM2NzgiHwoDS1dJEgoyMDI3LTA1LTEyGgNJU1QqAktVMgMxNTVqBRIDRFhCcgUSA0lTVEIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-08T21:28:20.090Z",
+   "fetched_at": "2026-12-22T21:30:14.829Z",
    "source": "rest"
   },
   {
@@ -417,6 +399,24 @@
     "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDUtMTkiHwoDRFhCEgoyMDI3LTA1LTE5GgNLV0kqAktVMgM2NzgiHwoDS1dJEgoyMDI3LTA1LTE5GgNJU1QqAktVMgMxNTVqBRIDRFhCcgUSA0lTVEIBAUgBmAEC&curr=usd"
    },
    "fetched_at": "2026-12-15T21:29:55.557Z",
+   "source": "rest"
+  },
+  {
+   "date": "2027-05-26",
+   "status": "ok",
+   "fare": {
+    "price": 206,
+    "price_text": "$206",
+    "airline": "Kuwait Airways",
+    "stops": 1,
+    "duration": "8 hr 5 min",
+    "departure_description": "4:30 AM on Wed, May 26",
+    "verdict": "typical",
+    "band_low": 155,
+    "band_high": 370,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDUtMjYiHwoDRFhCEgoyMDI3LTA1LTI2GgNLV0kqAktVMgM2NzgiHwoDS1dJEgoyMDI3LTA1LTI2GgNJU1QqAktVMgMxNTVqBRIDRFhCcgUSA0lTVEIBAUgBmAEC&curr=usd"
+   },
+   "fetched_at": "2026-12-22T21:30:14.829Z",
    "source": "rest"
   }
  ]

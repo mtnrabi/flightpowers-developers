@@ -6,24 +6,6 @@
  "trip": "one-way, 1 adult, economy",
  "points": [
   {
-   "date": "2026-12-16",
-   "status": "ok",
-   "fare": {
-    "price": 173,
-    "price_text": "$173",
-    "airline": "JetBlue",
-    "stops": 0,
-    "duration": "3 hr 57 min",
-    "departure_description": "8:55 PM on Wed, Dec 16",
-    "verdict": "typical",
-    "band_low": 105,
-    "band_high": 275,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjYtMTItMTYiHwoDSkZLEgoyMDI2LTEyLTE2GgNTSlUqAkI2MgM4MDNqBRIDSkZLcgUSA1NKVUIBAUgBmAEC&curr=usd"
-   },
-   "fetched_at": "2026-12-01T21:24:11.377Z",
-   "source": "rest"
-  },
-  {
    "date": "2026-12-23",
    "status": "ok",
    "fare": {
@@ -63,18 +45,18 @@
    "date": "2027-01-06",
    "status": "ok",
    "fare": {
-    "price": 117,
-    "price_text": "$117",
-    "airline": "American",
+    "price": 193,
+    "price_text": "$193",
+    "airline": "JetBlue",
     "stops": 1,
-    "duration": "7 hr 16 min",
-    "departure_description": "12:55 PM on Wed, Jan 6",
-    "verdict": "typical",
-    "band_low": 60,
+    "duration": "8 hr 22 min",
+    "departure_description": "2:25 PM on Wed, Jan 6",
+    "verdict": "high",
+    "band_low": 75,
     "band_high": 160,
-    "buy_link": "https://www.google.com/travel/flights?tfs=Gl4SCjIwMjctMDEtMDYiIAoDSkZLEgoyMDI3LTAxLTA2GgNDTFQqAkFBMgQxNDE5IiAKA0NMVBIKMjAyNy0wMS0wNhoDU0pVKgJBQTIEMjA5OGoFEgNKRktyBRIDU0pVQgEBSAGYAQI&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDEtMDYiHwoDSkZLEgoyMDI3LTAxLTA2GgNGTEwqAkI2MgM3MDEiHwoDRkxMEgoyMDI3LTAxLTA2GgNTSlUqAkI2MgM2NTNqBRIDSkZLcgUSA1NKVUIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-08T21:24:54.592Z",
+   "fetched_at": "2026-12-22T21:25:31.519Z",
    "source": "rest"
   },
   {
@@ -99,18 +81,18 @@
    "date": "2027-01-20",
    "status": "ok",
    "fare": {
-    "price": 158,
-    "price_text": "$158",
+    "price": 194,
+    "price_text": "$194",
     "airline": "American | Operated by Republic Airways as American Eagle",
     "stops": 2,
-    "duration": "23 hr 38 min",
-    "departure_description": "9:00 AM on Wed, Jan 20",
-    "verdict": "typical",
-    "band_low": 60,
+    "duration": "21 hr 21 min",
+    "departure_description": "4:01 PM on Wed, Jan 20",
+    "verdict": "high",
+    "band_low": 75,
     "band_high": 160,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GoABEgoyMDI3LTAxLTIwIiAKA0pGSxIKMjAyNy0wMS0yMBoDRENBKgJBQTIENDY0NCIgCgNEQ0ESCjIwMjctMDEtMjAaA01JQSoCQUEyBDIyNDMiIAoDTUlBEgoyMDI3LTAxLTIxGgNTSlUqAkFBMgQyNjgyagUSA0pGS3IFEgNTSlVCAQFIAZgBAg&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GoABEgoyMDI3LTAxLTIwIiAKA0pGSxIKMjAyNy0wMS0yMBoDQk9TKgJBQTIENDM3MCIgCgNCT1MSCjIwMjctMDEtMjEaA01JQSoCQUEyBDI1OTEiIAoDTUlBEgoyMDI3LTAxLTIxGgNTSlUqAkFBMgQzMDE1agUSA0pGS3IFEgNTSlVCAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-12-08T21:24:54.592Z",
+   "fetched_at": "2026-12-22T21:25:31.519Z",
    "source": "rest"
   },
   {
@@ -135,18 +117,18 @@
    "date": "2027-02-03",
    "status": "ok",
    "fare": {
-    "price": 152,
-    "price_text": "$152",
+    "price": 108,
+    "price_text": "$108",
     "airline": "American",
     "stops": 1,
-    "duration": "7 hr 34 min",
-    "departure_description": "12:56 PM on Wed, Feb 3",
-    "verdict": "high",
-    "band_low": 80,
-    "band_high": 145,
-    "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjctMDItMDMiHwoDSkZLEgoyMDI3LTAyLTAzGgNNSUEqAkFBMgM2ODgiIAoDTUlBEgoyMDI3LTAyLTAzGgNTSlUqAkFBMgQzMTc0agUSA0pGS3IFEgNTSlVCAQFIAZgBAg&curr=usd"
+    "duration": "7 hr 16 min",
+    "departure_description": "12:55 PM on Wed, Feb 3",
+    "verdict": "typical",
+    "band_low": 85,
+    "band_high": 155,
+    "buy_link": "https://www.google.com/travel/flights?tfs=Gl4SCjIwMjctMDItMDMiIAoDSkZLEgoyMDI3LTAyLTAzGgNDTFQqAkFBMgQyNjQ3IiAKA0NMVBIKMjAyNy0wMi0wMxoDU0pVKgJBQTIEMjA5OGoFEgNKRktyBRIDU0pVQgEBSAGYAQI&curr=usd"
    },
-   "fetched_at": "2026-12-08T21:24:54.592Z",
+   "fetched_at": "2026-12-22T21:25:31.519Z",
    "source": "rest"
   },
   {
@@ -171,18 +153,18 @@
    "date": "2027-02-17",
    "status": "ok",
    "fare": {
-    "price": 152,
-    "price_text": "$152",
+    "price": 107,
+    "price_text": "$107",
     "airline": "JetBlue",
     "stops": 1,
-    "duration": "7 hr 32 min",
+    "duration": "7 hr 24 min",
     "departure_description": "5:35 PM on Wed, Feb 17",
-    "verdict": "high",
-    "band_low": 80,
-    "band_high": 145,
+    "verdict": "typical",
+    "band_low": 85,
+    "band_high": 155,
     "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjctMDItMTciHwoDSkZLEgoyMDI3LTAyLTE3GgNNQ08qAkI2MgM0ODMiIAoDTUNPEgoyMDI3LTAyLTE3GgNTSlUqAkI2MgQyMTMzagUSA0pGS3IFEgNTSlVCAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-12-08T21:24:54.592Z",
+   "fetched_at": "2026-12-22T21:25:31.519Z",
    "source": "rest"
   },
   {
@@ -207,18 +189,18 @@
    "date": "2027-03-03",
    "status": "ok",
    "fare": {
-    "price": 152,
-    "price_text": "$152",
+    "price": 94,
+    "price_text": "$94",
     "airline": "JetBlue",
     "stops": 1,
-    "duration": "7 hr 9 min",
-    "departure_description": "6:42 PM on Wed, Mar 3",
-    "verdict": "typical",
+    "duration": "6 hr 48 min",
+    "departure_description": "2:59 PM on Wed, Mar 3",
+    "verdict": "low",
     "band_low": 95,
     "band_high": 200,
-    "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjctMDMtMDMiIAoDSkZLEgoyMDI3LTAzLTAzGgNNQ08qAkI2MgQyNTgzIh8KA01DTxIKMjAyNy0wMy0wMxoDU0pVKgJCNjIDNDMzagUSA0pGS3IFEgNTSlVCAQFIAZgBAg&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjctMDMtMDMiHwoDSkZLEgoyMDI3LTAzLTAzGgNNQ08qAkI2MgM2ODMiIAoDTUNPEgoyMDI3LTAzLTAzGgNTSlUqAkI2MgQxNDMzagUSA0pGS3IFEgNTSlVCAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-12-08T21:24:54.592Z",
+   "fetched_at": "2026-12-22T21:25:31.519Z",
    "source": "rest"
   },
   {
@@ -243,8 +225,8 @@
    "date": "2027-03-17",
    "status": "ok",
    "fare": {
-    "price": 170,
-    "price_text": "$170",
+    "price": 98,
+    "price_text": "$98",
     "airline": "JetBlue",
     "stops": 1,
     "duration": "7 hr 9 min",
@@ -254,7 +236,7 @@
     "band_high": 200,
     "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjctMDMtMTciIAoDSkZLEgoyMDI3LTAzLTE3GgNNQ08qAkI2MgQyNTgzIh8KA01DTxIKMjAyNy0wMy0xNxoDU0pVKgJCNjIDNDMzagUSA0pGS3IFEgNTSlVCAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-12-08T21:24:54.592Z",
+   "fetched_at": "2026-12-22T21:25:31.519Z",
    "source": "rest"
   },
   {
@@ -279,18 +261,18 @@
    "date": "2027-03-31",
    "status": "ok",
    "fare": {
-    "price": 182,
-    "price_text": "$182",
+    "price": 99,
+    "price_text": "$99",
     "airline": "JetBlue",
-    "stops": 1,
-    "duration": "7 hr 25 min",
-    "departure_description": "2:30 PM on Wed, Mar 31",
+    "stops": 0,
+    "duration": "4 hr 5 min",
+    "departure_description": "1:30 PM on Wed, Mar 31",
     "verdict": "typical",
     "band_low": 95,
     "band_high": 200,
-    "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjctMDMtMzEiHwoDSkZLEgoyMDI3LTAzLTMxGgNNQ08qAkI2MgM2ODMiIAoDTUNPEgoyMDI3LTAzLTMxGgNTSlUqAkI2MgQxMTMzagUSA0pGS3IFEgNTSlVCAQFIAZgBAg&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDMtMzEiHwoDSkZLEgoyMDI3LTAzLTMxGgNTSlUqAkI2MgM1MDNqBRIDSkZLcgUSA1NKVUIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-08T21:24:54.592Z",
+   "fetched_at": "2026-12-22T21:25:31.519Z",
    "source": "rest"
   },
   {
@@ -315,18 +297,18 @@
    "date": "2027-04-14",
    "status": "ok",
    "fare": {
-    "price": 215,
-    "price_text": "$215",
-    "airline": "Delta",
-    "stops": 0,
-    "duration": "4 hr",
-    "departure_description": "8:05 AM on Wed, Apr 14",
-    "verdict": "high",
+    "price": 170,
+    "price_text": "$170",
+    "airline": "JetBlue",
+    "stops": 1,
+    "duration": "10 hr 25 min",
+    "departure_description": "3:30 PM on Wed, Apr 14",
+    "verdict": "typical",
     "band_low": 105,
     "band_high": 190,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjwSCjIwMjctMDQtMTQiIAoDSkZLEgoyMDI3LTA0LTE0GgNTSlUqAkRMMgQxODc3agUSA0pGS3IFEgNTSlVCAQFIAZgBAg&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjctMDQtMTQiHwoDSkZLEgoyMDI3LTA0LTE0GgNNQ08qAkI2MgM0ODMiIAoDTUNPEgoyMDI3LTA0LTE0GgNTSlUqAkI2MgQxMDMzagUSA0pGS3IFEgNTSlVCAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-12-08T21:23:27.360Z",
+   "fetched_at": "2026-12-22T21:25:31.519Z",
    "source": "rest"
   },
   {
@@ -351,18 +333,18 @@
    "date": "2027-04-28",
    "status": "ok",
    "fare": {
-    "price": 215,
-    "price_text": "$215",
-    "airline": "Delta",
-    "stops": 0,
-    "duration": "4 hr",
-    "departure_description": "8:05 AM on Wed, Apr 28",
+    "price": 212,
+    "price_text": "$212",
+    "airline": "American",
+    "stops": 1,
+    "duration": "6 hr 49 min",
+    "departure_description": "6:00 AM on Wed, Apr 28",
     "verdict": "high",
     "band_low": 105,
     "band_high": 190,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjwSCjIwMjctMDQtMjgiIAoDSkZLEgoyMDI3LTA0LTI4GgNTSlUqAkRMMgQxODc3agUSA0pGS3IFEgNTSlVCAQFIAZgBAg&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=Gl4SCjIwMjctMDQtMjgiIAoDSkZLEgoyMDI3LTA0LTI4GgNNSUEqAkFBMgQxNzU4IiAKA01JQRIKMjAyNy0wNC0yOBoDU0pVKgJBQTIEMjgzOGoFEgNKRktyBRIDU0pVQgEBSAGYAQI&curr=usd"
    },
-   "fetched_at": "2026-12-08T21:23:27.360Z",
+   "fetched_at": "2026-12-22T21:24:20.366Z",
    "source": "rest"
   },
   {
@@ -387,18 +369,18 @@
    "date": "2027-05-12",
    "status": "ok",
    "fare": {
-    "price": 215,
-    "price_text": "$215",
-    "airline": "Delta",
-    "stops": 0,
-    "duration": "4 hr",
-    "departure_description": "8:05 AM on Wed, May 12",
+    "price": 212,
+    "price_text": "$212",
+    "airline": "American",
+    "stops": 1,
+    "duration": "6 hr 49 min",
+    "departure_description": "6:00 AM on Wed, May 12",
     "verdict": "high",
     "band_low": 145,
     "band_high": 205,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjwSCjIwMjctMDUtMTIiIAoDSkZLEgoyMDI3LTA1LTEyGgNTSlUqAkRMMgQxOTY2agUSA0pGS3IFEgNTSlVCAQFIAZgBAg&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=Gl4SCjIwMjctMDUtMTIiIAoDSkZLEgoyMDI3LTA1LTEyGgNNSUEqAkFBMgQxNzU4IiAKA01JQRIKMjAyNy0wNS0xMhoDU0pVKgJBQTIEMjgzOGoFEgNKRktyBRIDU0pVQgEBSAGYAQI&curr=usd"
    },
-   "fetched_at": "2026-12-08T21:23:27.360Z",
+   "fetched_at": "2026-12-22T21:24:20.366Z",
    "source": "rest"
   },
   {
@@ -417,6 +399,24 @@
     "buy_link": "https://www.google.com/travel/flights?tfs=GjwSCjIwMjctMDUtMTkiIAoDSkZLEgoyMDI3LTA1LTE5GgNTSlUqAkRMMgQxOTY2agUSA0pGS3IFEgNTSlVCAQFIAZgBAg&curr=usd"
    },
    "fetched_at": "2026-12-15T21:24:17.038Z",
+   "source": "rest"
+  },
+  {
+   "date": "2027-05-26",
+   "status": "ok",
+   "fare": {
+    "price": 212,
+    "price_text": "$212",
+    "airline": "American",
+    "stops": 1,
+    "duration": "8 hr 54 min",
+    "departure_description": "6:00 AM on Wed, May 26",
+    "verdict": "high",
+    "band_low": 145,
+    "band_high": 205,
+    "buy_link": "https://www.google.com/travel/flights?tfs=Gl4SCjIwMjctMDUtMjYiIAoDSkZLEgoyMDI3LTA1LTI2GgNDTFQqAkFBMgQxMDYyIiAKA0NMVBIKMjAyNy0wNS0yNhoDU0pVKgJBQTIEMjIxOGoFEgNKRktyBRIDU0pVQgEBSAGYAQI&curr=usd"
+   },
+   "fetched_at": "2026-12-22T21:24:20.366Z",
    "source": "rest"
   }
  ]

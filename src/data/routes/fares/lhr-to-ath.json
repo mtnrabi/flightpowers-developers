@@ -6,24 +6,6 @@
  "trip": "one-way, 1 adult, economy",
  "points": [
   {
-   "date": "2026-12-16",
-   "status": "ok",
-   "fare": {
-    "price": 217,
-    "price_text": "$217",
-    "airline": "Vueling | Iberia",
-    "stops": 1,
-    "duration": "12 hr 20 min",
-    "departure_description": "8:50 PM on Wed, Dec 16",
-    "verdict": "typical",
-    "band_low": 115,
-    "band_high": 255,
-    "buy_link": "https://www.google.com/travel/flights?tfs=Gl4SCjIwMjYtMTItMTYiIAoDTEhSEgoyMDI2LTEyLTE2GgNCQ04qAlZZMgQ3NjQzIiAKA0JDThIKMjAyNi0xMi0xNxoDQVRIKgJWWTIEMTA2NmoFEgNMSFJyBRIDQVRIQgEBSAGYAQI&curr=usd"
-   },
-   "fetched_at": "2026-12-01T21:25:31.352Z",
-   "source": "rest"
-  },
-  {
    "date": "2026-12-23",
    "status": "ok",
    "fare": {
@@ -52,18 +34,18 @@
    "date": "2027-01-06",
    "status": "ok",
    "fare": {
-    "price": 154,
-    "price_text": "$154",
+    "price": 112,
+    "price_text": "$112",
     "airline": "Vueling | Iberia",
     "stops": 1,
     "duration": "12 hr 20 min",
     "departure_description": "8:50 PM on Wed, Jan 6",
-    "verdict": "high",
+    "verdict": "typical",
     "band_low": 90,
     "band_high": 140,
     "buy_link": "https://www.google.com/travel/flights?tfs=Gl4SCjIwMjctMDEtMDYiIAoDTEhSEgoyMDI3LTAxLTA2GgNCQ04qAlZZMgQ3NjQzIiAKA0JDThIKMjAyNy0wMS0wNxoDQVRIKgJWWTIEMTA2NmoFEgNMSFJyBRIDQVRIQgEBSAGYAQI&curr=usd"
    },
-   "fetched_at": "2026-12-08T21:26:58.707Z",
+   "fetched_at": "2026-12-22T21:28:50.445Z",
    "source": "rest"
   },
   {
@@ -88,18 +70,18 @@
    "date": "2027-01-20",
    "status": "ok",
    "fare": {
-    "price": 125,
-    "price_text": "$125",
+    "price": 141,
+    "price_text": "$141",
     "airline": "KLM",
     "stops": 1,
     "duration": "13 hr 20 min",
     "departure_description": "10:00 AM on Wed, Jan 20",
-    "verdict": "typical",
+    "verdict": "high",
     "band_low": 90,
     "band_high": 140,
     "buy_link": "https://www.google.com/travel/flights?tfs=Gl4SCjIwMjctMDEtMjAiIAoDTEhSEgoyMDI3LTAxLTIwGgNBTVMqAktMMgQxMDA0IiAKA0FNUxIKMjAyNy0wMS0yMBoDQVRIKgJLTDIEMTk1N2oFEgNMSFJyBRIDQVRIQgEBSAGYAQI&curr=usd"
    },
-   "fetched_at": "2026-12-08T21:26:58.707Z",
+   "fetched_at": "2026-12-22T21:28:50.445Z",
    "source": "rest"
   },
   {
@@ -126,16 +108,16 @@
    "fare": {
     "price": 123,
     "price_text": "$123",
-    "airline": "British Airways",
-    "stops": 0,
-    "duration": "3 hr 50 min",
-    "departure_description": "1:25 PM on Wed, Feb 3",
+    "airline": "KLMOperated by KLM Cityhopper",
+    "stops": 1,
+    "duration": "5 hr 50 min",
+    "departure_description": "8:40 AM on Wed, Feb 3",
     "verdict": "typical",
     "band_low": 110,
     "band_high": 170,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDItMDMiHwoDTEhSEgoyMDI3LTAyLTAzGgNBVEgqAkJBMgM2MzZqBRIDTEhScgUSA0FUSEIBAUgBmAEC&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=Gl4SCjIwMjctMDItMDMiIAoDTEhSEgoyMDI3LTAyLTAzGgNBTVMqAktMMgQxMDAyIiAKA0FNUxIKMjAyNy0wMi0wMxoDQVRIKgJLTDIEMTk1NWoFEgNMSFJyBRIDQVRIQgEBSAGYAQI&curr=usd"
    },
-   "fetched_at": "2026-12-08T21:26:58.707Z",
+   "fetched_at": "2026-12-22T21:28:50.445Z",
    "source": "rest"
   },
   {
@@ -160,8 +142,8 @@
    "date": "2027-02-17",
    "status": "ok",
    "fare": {
-    "price": 114,
-    "price_text": "$114",
+    "price": 112,
+    "price_text": "$112",
     "airline": "Vueling | Iberia",
     "stops": 1,
     "duration": "12 hr 20 min",
@@ -171,7 +153,7 @@
     "band_high": 170,
     "buy_link": "https://www.google.com/travel/flights?tfs=Gl4SCjIwMjctMDItMTciIAoDTEhSEgoyMDI3LTAyLTE3GgNCQ04qAlZZMgQ3NjQzIiAKA0JDThIKMjAyNy0wMi0xOBoDQVRIKgJWWTIEMTA2NmoFEgNMSFJyBRIDQVRIQgEBSAGYAQI&curr=usd"
    },
-   "fetched_at": "2026-12-08T21:26:58.707Z",
+   "fetched_at": "2026-12-22T21:28:50.445Z",
    "source": "rest"
   },
   {
@@ -196,18 +178,18 @@
    "date": "2027-03-03",
    "status": "ok",
    "fare": {
-    "price": 123,
-    "price_text": "$123",
-    "airline": "British Airways",
+    "price": 114,
+    "price_text": "$114",
+    "airline": "Aegean",
     "stops": 0,
-    "duration": "3 hr 50 min",
-    "departure_description": "1:25 PM on Wed, Mar 3",
+    "duration": "3 hr 35 min",
+    "departure_description": "10:15 PM on Wed, Mar 3",
     "verdict": "typical",
-    "band_low": 110,
-    "band_high": 230,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDMtMDMiHwoDTEhSEgoyMDI3LTAzLTAzGgNBVEgqAkJBMgM2MzZqBRIDTEhScgUSA0FUSEIBAUgBmAEC&curr=usd"
+    "band_low": 105,
+    "band_high": 225,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDMtMDMiHwoDTEhSEgoyMDI3LTAzLTAzGgNBVEgqAkEzMgM2MDlqBRIDTEhScgUSA0FUSEIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-08T21:26:58.707Z",
+   "fetched_at": "2026-12-22T21:28:50.445Z",
    "source": "rest"
   },
   {
@@ -232,18 +214,18 @@
    "date": "2027-03-17",
    "status": "ok",
    "fare": {
-    "price": 123,
-    "price_text": "$123",
+    "price": 121,
+    "price_text": "$121",
     "airline": "British Airways",
     "stops": 0,
     "duration": "3 hr 50 min",
     "departure_description": "1:25 PM on Wed, Mar 17",
     "verdict": "typical",
-    "band_low": 110,
-    "band_high": 230,
+    "band_low": 105,
+    "band_high": 225,
     "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDMtMTciHwoDTEhSEgoyMDI3LTAzLTE3GgNBVEgqAkJBMgM2MzZqBRIDTEhScgUSA0FUSEIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-08T21:26:58.707Z",
+   "fetched_at": "2026-12-22T21:28:50.445Z",
    "source": "rest"
   },
   {
@@ -268,18 +250,18 @@
    "date": "2027-03-31",
    "status": "ok",
    "fare": {
-    "price": 121,
-    "price_text": "$121",
+    "price": 115,
+    "price_text": "$115",
     "airline": "Vueling | Iberia",
     "stops": 1,
     "duration": "11 hr 20 min",
     "departure_description": "8:50 PM on Wed, Mar 31",
     "verdict": "typical",
-    "band_low": 110,
-    "band_high": 230,
+    "band_low": 105,
+    "band_high": 225,
     "buy_link": "https://www.google.com/travel/flights?tfs=Gl4SCjIwMjctMDMtMzEiIAoDTEhSEgoyMDI3LTAzLTMxGgNCQ04qAlZZMgQ3NjQzIiAKA0JDThIKMjAyNy0wNC0wMRoDQVRIKgJWWTIEMTA2OGoFEgNMSFJyBRIDQVRIQgEBSAGYAQI&curr=usd"
    },
-   "fetched_at": "2026-12-08T21:26:58.707Z",
+   "fetched_at": "2026-12-22T21:28:50.445Z",
    "source": "rest"
   },
   {
@@ -304,18 +286,18 @@
    "date": "2027-04-14",
    "status": "ok",
    "fare": {
-    "price": 124,
-    "price_text": "$124",
+    "price": 122,
+    "price_text": "$122",
     "airline": "British Airways",
     "stops": 0,
     "duration": "3 hr 55 min",
-    "departure_description": "12:10 PM on Wed, Apr 14",
+    "departure_description": "12:25 PM on Wed, Apr 14",
     "verdict": "typical",
     "band_low": 115,
     "band_high": 195,
     "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDQtMTQiHwoDTEhSEgoyMDI3LTA0LTE0GgNBVEgqAkJBMgM2MzBqBRIDTEhScgUSA0FUSEIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-08T21:26:14.244Z",
+   "fetched_at": "2026-12-22T21:28:50.445Z",
    "source": "rest"
   },
   {
@@ -340,18 +322,18 @@
    "date": "2027-04-28",
    "status": "ok",
    "fare": {
-    "price": 168,
-    "price_text": "$168",
-    "airline": "Vueling | Iberia",
-    "stops": 1,
-    "duration": "11 hr 20 min",
-    "departure_description": "8:50 PM on Wed, Apr 28",
+    "price": 122,
+    "price_text": "$122",
+    "airline": "British Airways",
+    "stops": 0,
+    "duration": "3 hr 45 min",
+    "departure_description": "8:30 PM on Wed, Apr 28",
     "verdict": "typical",
     "band_low": 115,
     "band_high": 195,
-    "buy_link": "https://www.google.com/travel/flights?tfs=Gl4SCjIwMjctMDQtMjgiIAoDTEhSEgoyMDI3LTA0LTI4GgNCQ04qAlZZMgQ3NjQzIiAKA0JDThIKMjAyNy0wNC0yORoDQVRIKgJWWTIEMTA2OGoFEgNMSFJyBRIDQVRIQgEBSAGYAQI&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDQtMjgiHwoDTEhSEgoyMDI3LTA0LTI4GgNBVEgqAkJBMgM2MzhqBRIDTEhScgUSA0FUSEIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-08T21:26:14.244Z",
+   "fetched_at": "2026-12-22T21:27:21.462Z",
    "source": "rest"
   },
   {
@@ -376,8 +358,8 @@
    "date": "2027-05-12",
    "status": "ok",
    "fare": {
-    "price": 117,
-    "price_text": "$117",
+    "price": 115,
+    "price_text": "$115",
     "airline": "Aegean",
     "stops": 0,
     "duration": "3 hr 40 min",
@@ -387,7 +369,7 @@
     "band_high": 205,
     "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDUtMTIiHwoDTEhSEgoyMDI3LTA1LTEyGgNBVEgqAkEzMgM2MDNqBRIDTEhScgUSA0FUSEIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-08T21:26:14.244Z",
+   "fetched_at": "2026-12-22T21:27:21.462Z",
    "source": "rest"
   },
   {
@@ -406,6 +388,24 @@
     "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDUtMTkiHwoDTEhSEgoyMDI3LTA1LTE5GgNCRUcqAkpVMgMyMTEiHwoDQkVHEgoyMDI3LTA1LTIwGgNBVEgqAkpVMgM1MzZqBRIDTEhScgUSA0FUSEIBAUgBmAEC&curr=usd"
    },
    "fetched_at": "2026-12-15T21:27:28.060Z",
+   "source": "rest"
+  },
+  {
+   "date": "2027-05-26",
+   "status": "ok",
+   "fare": {
+    "price": 122,
+    "price_text": "$122",
+    "airline": "British Airways",
+    "stops": 0,
+    "duration": "3 hr 45 min",
+    "departure_description": "8:30 PM on Wed, May 26",
+    "verdict": "typical",
+    "band_low": 115,
+    "band_high": 205,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDUtMjYiHwoDTEhSEgoyMDI3LTA1LTI2GgNBVEgqAkJBMgM2MzhqBRIDTEhScgUSA0FUSEIBAUgBmAEC&curr=usd"
+   },
+   "fetched_at": "2026-12-22T21:27:21.462Z",
    "source": "rest"
   }
  ]

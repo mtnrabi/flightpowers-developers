@@ -6,24 +6,6 @@
  "trip": "one-way, 1 adult, economy",
  "points": [
   {
-   "date": "2026-12-16",
-   "status": "ok",
-   "fare": {
-    "price": 280,
-    "price_text": "$280",
-    "airline": "IndiGo",
-    "stops": 1,
-    "duration": "7 hr 50 min",
-    "departure_description": "11:45 AM on Wed, Dec 16",
-    "verdict": "high",
-    "band_low": 185,
-    "band_high": 275,
-    "buy_link": "https://www.google.com/travel/flights?tfs=Gl4SCjIwMjYtMTItMTYiIAoDRFhCEgoyMDI2LTEyLTE2GgNJWEMqAjZFMgQxNDgyIiAKA0lYQxIKMjAyNi0xMi0xNhoDREVMKgI2RTIEMjE4NWoFEgNEWEJyBRIDREVMQgEBSAGYAQI&curr=usd"
-   },
-   "fetched_at": "2026-12-01T21:26:48.912Z",
-   "source": "rest"
-  },
-  {
    "date": "2026-12-23",
    "status": "ok",
    "fare": {
@@ -63,18 +45,18 @@
    "date": "2027-01-06",
    "status": "ok",
    "fare": {
-    "price": 231,
-    "price_text": "$231",
-    "airline": "Oman Air",
+    "price": 204,
+    "price_text": "$204",
+    "airline": "IndiGo",
     "stops": 1,
-    "duration": "9 hr 10 min",
-    "departure_description": "10:20 PM on Wed, Jan 6",
-    "verdict": "high",
+    "duration": "7 hr 50 min",
+    "departure_description": "2:10 AM on Wed, Jan 6",
+    "verdict": "typical",
     "band_low": 130,
-    "band_high": 210,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDEtMDYiHwoDRFhCEgoyMDI3LTAxLTA2GgNNQ1QqAldZMgM2MTIiHwoDTUNUEgoyMDI3LTAxLTA3GgNERUwqAldZMgMyNDFqBRIDRFhCcgUSA0RFTEIBAUgBmAEC&curr=usd"
+    "band_high": 230,
+    "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjctMDEtMDYiIAoDRFhCEgoyMDI3LTAxLTA2GgNCT00qAjZFMgQxNTI4Ih8KA0JPTRIKMjAyNy0wMS0wNhoDREVMKgI2RTIDMzU1agUSA0RYQnIFEgNERUxCAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-12-08T21:28:40.125Z",
+   "fetched_at": "2026-12-22T21:30:55.141Z",
    "source": "rest"
   },
   {
@@ -99,18 +81,18 @@
    "date": "2027-01-20",
    "status": "ok",
    "fare": {
-    "price": 209,
-    "price_text": "$209",
+    "price": 204,
+    "price_text": "$204",
     "airline": "IndiGo",
-    "stops": 0,
-    "duration": "3 hr 40 min",
-    "departure_description": "11:25 AM on Wed, Jan 20",
+    "stops": 1,
+    "duration": "7 hr 50 min",
+    "departure_description": "2:10 AM on Wed, Jan 20",
     "verdict": "typical",
     "band_low": 130,
-    "band_high": 210,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjwSCjIwMjctMDEtMjAiIAoDRFhCEgoyMDI3LTAxLTIwGgNERUwqAjZFMgQxNDYyagUSA0RYQnIFEgNERUxCAQFIAZgBAg&curr=usd"
+    "band_high": 230,
+    "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjctMDEtMjAiIAoDRFhCEgoyMDI3LTAxLTIwGgNCT00qAjZFMgQxNTI4Ih8KA0JPTRIKMjAyNy0wMS0yMBoDREVMKgI2RTIDMzU1agUSA0RYQnIFEgNERUxCAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-12-08T21:28:40.125Z",
+   "fetched_at": "2026-12-22T21:30:55.141Z",
    "source": "rest"
   },
   {
@@ -135,18 +117,18 @@
    "date": "2027-02-03",
    "status": "ok",
    "fare": {
-    "price": 176,
-    "price_text": "$176",
+    "price": 190,
+    "price_text": "$190",
     "airline": "Oman Air",
     "stops": 1,
     "duration": "9 hr 10 min",
     "departure_description": "10:20 PM on Wed, Feb 3",
     "verdict": "high",
     "band_low": 115,
-    "band_high": 145,
+    "band_high": 175,
     "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDItMDMiHwoDRFhCEgoyMDI3LTAyLTAzGgNNQ1QqAldZMgM2MTIiHwoDTUNUEgoyMDI3LTAyLTA0GgNERUwqAldZMgMyNDFqBRIDRFhCcgUSA0RFTEIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-08T21:28:40.125Z",
+   "fetched_at": "2026-12-22T21:30:55.141Z",
    "source": "rest"
   },
   {
@@ -175,14 +157,14 @@
     "price_text": "$176",
     "airline": "Oman Air",
     "stops": 1,
-    "duration": "9 hr 10 min",
-    "departure_description": "10:20 PM on Wed, Feb 17",
+    "duration": "11 hr 25 min",
+    "departure_description": "8:05 PM on Wed, Feb 17",
     "verdict": "high",
     "band_low": 115,
-    "band_high": 145,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDItMTciHwoDRFhCEgoyMDI3LTAyLTE3GgNNQ1QqAldZMgM2MTIiHwoDTUNUEgoyMDI3LTAyLTE4GgNERUwqAldZMgMyNDFqBRIDRFhCcgUSA0RFTEIBAUgBmAEC&curr=usd"
+    "band_high": 175,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDItMTciHwoDRFhCEgoyMDI3LTAyLTE3GgNNQ1QqAldZMgM2MjQiHwoDTUNUEgoyMDI3LTAyLTE4GgNERUwqAldZMgMyNDFqBRIDRFhCcgUSA0RFTEIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-08T21:28:40.125Z",
+   "fetched_at": "2026-12-22T21:30:55.141Z",
    "source": "rest"
   },
   {
@@ -207,18 +189,18 @@
    "date": "2027-03-03",
    "status": "ok",
    "fare": {
-    "price": 241,
-    "price_text": "$241",
-    "airline": "Gulf Air",
-    "stops": 1,
-    "duration": "6 hr 25 min",
-    "departure_description": "12:50 PM on Wed, Mar 3",
+    "price": 246,
+    "price_text": "$246",
+    "airline": "IndiGo",
+    "stops": 0,
+    "duration": "3 hr 40 min",
+    "departure_description": "11:25 AM on Wed, Mar 3",
     "verdict": "high",
     "band_low": 115,
     "band_high": 210,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDMtMDMiHwoDRFhCEgoyMDI3LTAzLTAzGgNCQUgqAkdGMgM1MDUiHwoDQkFIEgoyMDI3LTAzLTAzGgNERUwqAkdGMgMxMzRqBRIDRFhCcgUSA0RFTEIBAUgBmAEC&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjwSCjIwMjctMDMtMDMiIAoDRFhCEgoyMDI3LTAzLTAzGgNERUwqAjZFMgQxNDYyagUSA0RYQnIFEgNERUxCAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-12-08T21:28:40.125Z",
+   "fetched_at": "2026-12-22T21:30:55.141Z",
    "source": "rest"
   },
   {
@@ -247,14 +229,14 @@
     "price_text": "$176",
     "airline": "Oman Air",
     "stops": 1,
-    "duration": "9 hr 10 min",
-    "departure_description": "10:20 PM on Wed, Mar 17",
+    "duration": "11 hr 25 min",
+    "departure_description": "8:05 PM on Wed, Mar 17",
     "verdict": "typical",
     "band_low": 115,
     "band_high": 210,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDMtMTciHwoDRFhCEgoyMDI3LTAzLTE3GgNNQ1QqAldZMgM2MTIiHwoDTUNUEgoyMDI3LTAzLTE4GgNERUwqAldZMgMyNDFqBRIDRFhCcgUSA0RFTEIBAUgBmAEC&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDMtMTciHwoDRFhCEgoyMDI3LTAzLTE3GgNNQ1QqAldZMgM2MjQiHwoDTUNUEgoyMDI3LTAzLTE4GgNERUwqAldZMgMyNDFqBRIDRFhCcgUSA0RFTEIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-08T21:28:40.125Z",
+   "fetched_at": "2026-12-22T21:30:55.141Z",
    "source": "rest"
   },
   {
@@ -279,18 +261,18 @@
    "date": "2027-03-31",
    "status": "ok",
    "fare": {
-    "price": 198,
-    "price_text": "$198",
-    "airline": "Gulf Air",
-    "stops": 1,
-    "duration": "6 hr 30 min",
-    "departure_description": "12:55 PM on Wed, Mar 31",
+    "price": 177,
+    "price_text": "$177",
+    "airline": "IndiGo",
+    "stops": 0,
+    "duration": "4 hr 10 min",
+    "departure_description": "10:20 PM on Wed, Mar 31",
     "verdict": "typical",
     "band_low": 115,
     "band_high": 210,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDMtMzEiHwoDRFhCEgoyMDI3LTAzLTMxGgNCQUgqAkdGMgM1MDUiHwoDQkFIEgoyMDI3LTAzLTMxGgNERUwqAkdGMgMxMzRqBRIDRFhCcgUSA0RFTEIBAUgBmAEC&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjwSCjIwMjctMDMtMzEiIAoDRFhCEgoyMDI3LTAzLTMxGgNERUwqAjZFMgQxNDY0agUSA0RYQnIFEgNERUxCAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-12-08T21:28:40.125Z",
+   "fetched_at": "2026-12-22T21:30:55.141Z",
    "source": "rest"
   },
   {
@@ -319,14 +301,14 @@
     "price_text": "$176",
     "airline": "Oman Air",
     "stops": 1,
-    "duration": "8 hr 15 min",
-    "departure_description": "10:20 PM on Wed, Apr 14",
+    "duration": "13 hr 25 min",
+    "departure_description": "5:10 PM on Wed, Apr 14",
     "verdict": "typical",
     "band_low": 115,
     "band_high": 255,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDQtMTQiHwoDRFhCEgoyMDI3LTA0LTE0GgNNQ1QqAldZMgM2MTIiHwoDTUNUEgoyMDI3LTA0LTE1GgNERUwqAldZMgMyNDFqBRIDRFhCcgUSA0RFTEIBAUgBmAEC&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDQtMTQiHwoDRFhCEgoyMDI3LTA0LTE0GgNNQ1QqAldZMgM2MTAiHwoDTUNUEgoyMDI3LTA0LTE1GgNERUwqAldZMgMyNDFqBRIDRFhCcgUSA0RFTEIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-08T21:28:20.090Z",
+   "fetched_at": "2026-12-22T21:30:55.141Z",
    "source": "rest"
   },
   {
@@ -355,14 +337,14 @@
     "price_text": "$176",
     "airline": "Oman Air",
     "stops": 1,
-    "duration": "8 hr 15 min",
-    "departure_description": "10:20 PM on Wed, Apr 28",
+    "duration": "13 hr 25 min",
+    "departure_description": "5:10 PM on Wed, Apr 28",
     "verdict": "typical",
     "band_low": 115,
     "band_high": 255,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDQtMjgiHwoDRFhCEgoyMDI3LTA0LTI4GgNNQ1QqAldZMgM2MTIiHwoDTUNUEgoyMDI3LTA0LTI5GgNERUwqAldZMgMyNDFqBRIDRFhCcgUSA0RFTEIBAUgBmAEC&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDQtMjgiHwoDRFhCEgoyMDI3LTA0LTI4GgNNQ1QqAldZMgM2MTAiHwoDTUNUEgoyMDI3LTA0LTI5GgNERUwqAldZMgMyNDFqBRIDRFhCcgUSA0RFTEIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-08T21:28:20.090Z",
+   "fetched_at": "2026-12-22T21:30:14.829Z",
    "source": "rest"
   },
   {
@@ -398,7 +380,7 @@
     "band_high": 275,
     "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDUtMTIiHwoDRFhCEgoyMDI3LTA1LTEyGgNCQUgqAkdGMgM1MDUiHwoDQkFIEgoyMDI3LTA1LTEyGgNERUwqAkdGMgMxMzRqBRIDRFhCcgUSA0RFTEIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-08T21:28:20.090Z",
+   "fetched_at": "2026-12-22T21:30:14.829Z",
    "source": "rest"
   },
   {
@@ -417,6 +399,24 @@
     "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDUtMTkiHwoDRFhCEgoyMDI3LTA1LTE5GgNNQ1QqAldZMgM2MTAiHwoDTUNUEgoyMDI3LTA1LTIwGgNERUwqAldZMgMyNDFqBRIDRFhCcgUSA0RFTEIBAUgBmAEC&curr=usd"
    },
    "fetched_at": "2026-12-15T21:29:55.557Z",
+   "source": "rest"
+  },
+  {
+   "date": "2027-05-26",
+   "status": "ok",
+   "fare": {
+    "price": 177,
+    "price_text": "$177",
+    "airline": "IndiGo",
+    "stops": 0,
+    "duration": "3 hr 45 min",
+    "departure_description": "11:50 AM on Wed, May 26",
+    "verdict": "typical",
+    "band_low": 160,
+    "band_high": 275,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjwSCjIwMjctMDUtMjYiIAoDRFhCEgoyMDI3LTA1LTI2GgNERUwqAjZFMgQxNDYyagUSA0RYQnIFEgNERUxCAQFIAZgBAg&curr=usd"
+   },
+   "fetched_at": "2026-12-22T21:30:14.829Z",
    "source": "rest"
   }
  ]

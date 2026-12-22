@@ -6,24 +6,6 @@
  "trip": "one-way, 1 adult, economy",
  "points": [
   {
-   "date": "2026-12-16",
-   "status": "ok",
-   "fare": {
-    "price": 1018,
-    "price_text": "$1018",
-    "airline": "Air Europa",
-    "stops": 1,
-    "duration": "33 hr 15 min",
-    "departure_description": "10:05 PM on Wed, Dec 16",
-    "verdict": "high",
-    "band_low": 510,
-    "band_high": 900,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjYtMTItMTYiHgoDSkZLEgoyMDI2LTEyLTE2GgNNQUQqAlVYMgI5MiIgCgNNQUQSCjIwMjYtMTItMTgaA1RMVioCVVgyBDEzMDFqBRIDSkZLcgUSA1RMVkIBAUgBmAEC&curr=usd"
-   },
-   "fetched_at": "2026-12-01T21:24:11.377Z",
-   "source": "rest"
-  },
-  {
    "date": "2026-12-23",
    "status": "ok",
    "fare": {
@@ -63,18 +45,18 @@
    "date": "2027-01-06",
    "status": "ok",
    "fare": {
-    "price": 608,
-    "price_text": "$608",
+    "price": 578,
+    "price_text": "$578",
     "airline": "Air Europa, TAROM",
     "stops": 2,
     "duration": "18 hr 15 min",
     "departure_description": "10:05 PM on Wed, Jan 6",
     "verdict": "typical",
-    "band_low": 440,
-    "band_high": 750,
+    "band_low": 485,
+    "band_high": 780,
     "buy_link": "https://www.google.com/travel/flights?tfs=GnwSCjIwMjctMDEtMDYiHgoDSkZLEgoyMDI3LTAxLTA2GgNNQUQqAlVYMgI5MiIfCgNNQUQSCjIwMjctMDEtMDcaA09UUCoCUk8yAzQxNiIfCgNPVFASCjIwMjctMDEtMDcaA1RMVioCUk8yAzE1NWoFEgNKRktyBRIDVExWQgEBSAGYAQI&curr=usd"
    },
-   "fetched_at": "2026-12-08T21:24:54.592Z",
+   "fetched_at": "2026-12-22T21:25:31.519Z",
    "source": "rest"
   },
   {
@@ -99,18 +81,18 @@
    "date": "2027-01-20",
    "status": "ok",
    "fare": {
-    "price": 764,
-    "price_text": "$764",
-    "airline": "Ethiopian",
-    "stops": 2,
-    "duration": "23 hr 5 min",
-    "departure_description": "8:55 PM on Wed, Jan 20",
-    "verdict": "high",
-    "band_low": 440,
-    "band_high": 750,
-    "buy_link": "https://www.google.com/travel/flights?tfs=Gn0SCjIwMjctMDEtMjAiHwoDSkZLEgoyMDI3LTAxLTIwGgNBQkoqAkVUMgM1MTMiHwoDQUJKEgoyMDI3LTAxLTIxGgNBREQqAkVUMgM1MTMiHwoDQUREEgoyMDI3LTAxLTIxGgNUTFYqAkVUMgM0MDRqBRIDSkZLcgUSA1RMVkIBAUgBmAEC&curr=usd"
+    "price": 656,
+    "price_text": "$656",
+    "airline": "LOTOperated by EUROATLANTIC Airways, Hello Jets",
+    "stops": 1,
+    "duration": "14 hr 10 min",
+    "departure_description": "10:35 PM on Wed, Jan 20",
+    "verdict": "typical",
+    "band_low": 485,
+    "band_high": 780,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlsSCjIwMjctMDEtMjAiHgoDSkZLEgoyMDI3LTAxLTIwGgNXQVcqAkxPMgIyNyIfCgNXQVcSCjIwMjctMDEtMjEaA1RMVioCTE8yAzE1NWoFEgNKRktyBRIDVExWQgEBSAGYAQI&curr=usd"
    },
-   "fetched_at": "2026-12-08T21:24:54.592Z",
+   "fetched_at": "2026-12-22T21:25:31.519Z",
    "source": "rest"
   },
   {
@@ -135,18 +117,18 @@
    "date": "2027-02-03",
    "status": "ok",
    "fare": {
-    "price": 651,
-    "price_text": "$651",
-    "airline": "El Al | Delta",
-    "stops": 0,
-    "duration": "10 hr 15 min",
-    "departure_description": "1:30 PM on Wed, Feb 3",
-    "verdict": "high",
+    "price": 656,
+    "price_text": "$656",
+    "airline": "LOTOperated by EUROATLANTIC Airways, Hello Jets",
+    "stops": 1,
+    "duration": "14 hr 10 min",
+    "departure_description": "10:35 PM on Wed, Feb 3",
+    "verdict": "typical",
     "band_low": 420,
-    "band_high": 640,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjoSCjIwMjctMDItMDMiHgoDSkZLEgoyMDI3LTAyLTAzGgNUTFYqAkxZMgIxMGoFEgNKRktyBRIDVExWQgEBSAGYAQI&curr=usd"
+    "band_high": 660,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlsSCjIwMjctMDItMDMiHgoDSkZLEgoyMDI3LTAyLTAzGgNXQVcqAkxPMgIyNyIfCgNXQVcSCjIwMjctMDItMDQaA1RMVioCTE8yAzE1NWoFEgNKRktyBRIDVExWQgEBSAGYAQI&curr=usd"
    },
-   "fetched_at": "2026-12-08T21:24:54.592Z",
+   "fetched_at": "2026-12-22T21:25:31.519Z",
    "source": "rest"
   },
   {
@@ -171,18 +153,18 @@
    "date": "2027-02-17",
    "status": "ok",
    "fare": {
-    "price": 651,
-    "price_text": "$651",
+    "price": 560,
+    "price_text": "$560",
     "airline": "El Al | Delta",
     "stops": 0,
     "duration": "10 hr 15 min",
     "departure_description": "1:30 PM on Wed, Feb 17",
-    "verdict": "high",
+    "verdict": "typical",
     "band_low": 420,
-    "band_high": 640,
+    "band_high": 660,
     "buy_link": "https://www.google.com/travel/flights?tfs=GjoSCjIwMjctMDItMTciHgoDSkZLEgoyMDI3LTAyLTE3GgNUTFYqAkxZMgIxMGoFEgNKRktyBRIDVExWQgEBSAGYAQI&curr=usd"
    },
-   "fetched_at": "2026-12-08T21:24:54.592Z",
+   "fetched_at": "2026-12-22T21:25:31.519Z",
    "source": "rest"
   },
   {
@@ -207,18 +189,18 @@
    "date": "2027-03-03",
    "status": "ok",
    "fare": {
-    "price": 751,
-    "price_text": "$751",
-    "airline": "El Al | Delta",
-    "stops": 0,
-    "duration": "10 hr 15 min",
-    "departure_description": "5:00 PM on Wed, Mar 3",
-    "verdict": "high",
+    "price": 656,
+    "price_text": "$656",
+    "airline": "LOTOperated by EUROATLANTIC Airways, Hello Jets",
+    "stops": 1,
+    "duration": "14 hr 10 min",
+    "departure_description": "10:35 PM on Wed, Mar 3",
+    "verdict": "typical",
     "band_low": 420,
     "band_high": 720,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjkSCjIwMjctMDMtMDMiHQoDSkZLEgoyMDI3LTAzLTAzGgNUTFYqAkxZMgEyagUSA0pGS3IFEgNUTFZCAQFIAZgBAg&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlsSCjIwMjctMDMtMDMiHgoDSkZLEgoyMDI3LTAzLTAzGgNXQVcqAkxPMgIyNyIfCgNXQVcSCjIwMjctMDMtMDQaA1RMVioCTE8yAzE1NWoFEgNKRktyBRIDVExWQgEBSAGYAQI&curr=usd"
    },
-   "fetched_at": "2026-12-08T21:24:54.592Z",
+   "fetched_at": "2026-12-22T21:25:31.519Z",
    "source": "rest"
   },
   {
@@ -243,18 +225,18 @@
    "date": "2027-03-17",
    "status": "ok",
    "fare": {
-    "price": 751,
-    "price_text": "$751",
-    "airline": "El Al | Delta",
-    "stops": 0,
-    "duration": "10 hr 15 min",
-    "departure_description": "6:00 PM on Wed, Mar 17",
+    "price": 764,
+    "price_text": "$764",
+    "airline": "Ethiopian",
+    "stops": 2,
+    "duration": "23 hr 5 min",
+    "departure_description": "9:55 PM on Wed, Mar 17",
     "verdict": "high",
     "band_low": 420,
     "band_high": 720,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjkSCjIwMjctMDMtMTciHQoDSkZLEgoyMDI3LTAzLTE3GgNUTFYqAkxZMgEyagUSA0pGS3IFEgNUTFZCAQFIAZgBAg&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=Gn0SCjIwMjctMDMtMTciHwoDSkZLEgoyMDI3LTAzLTE3GgNBQkoqAkVUMgM1MTMiHwoDQUJKEgoyMDI3LTAzLTE4GgNBREQqAkVUMgM1MTMiHwoDQUREEgoyMDI3LTAzLTE4GgNUTFYqAkVUMgM0MDRqBRIDSkZLcgUSA1RMVkIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-08T21:24:54.592Z",
+   "fetched_at": "2026-12-22T21:25:31.519Z",
    "source": "rest"
   },
   {
@@ -290,7 +272,7 @@
     "band_high": 720,
     "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDMtMzEiHwoDSkZLEgoyMDI3LTAzLTMxGgNUTFYqAklaMgM5OTRqBRIDSkZLcgUSA1RMVkIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-08T21:24:54.592Z",
+   "fetched_at": "2026-12-22T21:25:31.519Z",
    "source": "rest"
   },
   {
@@ -315,18 +297,18 @@
    "date": "2027-04-14",
    "status": "ok",
    "fare": {
-    "price": 764,
-    "price_text": "$764",
-    "airline": "Ethiopian",
-    "stops": 2,
-    "duration": "23 hr",
-    "departure_description": "10:00 PM on Wed, Apr 14",
+    "price": 640,
+    "price_text": "$640",
+    "airline": "Tap Air Portugal",
+    "stops": 1,
+    "duration": "23 hr 10 min",
+    "departure_description": "10:05 PM on Wed, Apr 14",
     "verdict": "typical",
     "band_low": 420,
     "band_high": 790,
-    "buy_link": "https://www.google.com/travel/flights?tfs=Gn0SCjIwMjctMDQtMTQiHwoDSkZLEgoyMDI3LTA0LTE0GgNBQkoqAkVUMgM1MTMiHwoDQUJKEgoyMDI3LTA0LTE1GgNBREQqAkVUMgM1MTMiHwoDQUREEgoyMDI3LTA0LTE1GgNUTFYqAkVUMgM0MDRqBRIDSkZLcgUSA1RMVkIBAUgBmAEC&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjctMDQtMTQiHwoDSkZLEgoyMDI3LTA0LTE0GgNMSVMqAlRQMgMyMTAiIAoDTElTEgoyMDI3LTA0LTE1GgNUTFYqAlRQMgQxNjAzagUSA0pGS3IFEgNUTFZCAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-12-08T21:23:27.360Z",
+   "fetched_at": "2026-12-22T21:25:31.519Z",
    "source": "rest"
   },
   {
@@ -351,8 +333,8 @@
    "date": "2027-04-28",
    "status": "ok",
    "fare": {
-    "price": 799,
-    "price_text": "$799",
+    "price": 814,
+    "price_text": "$814",
     "airline": "LOT",
     "stops": 2,
     "duration": "27 hr 45 min",
@@ -362,7 +344,7 @@
     "band_high": 790,
     "buy_link": "https://www.google.com/travel/flights?tfs=Gn0SCjIwMjctMDQtMjgiHQoDSkZLEgoyMDI3LTA0LTI4GgNXQVcqAkxPMgE3IiAKA1dBVxIKMjAyNy0wNC0yORoDS1JLKgJMTzIEMzkwNyIgCgNLUksSCjIwMjctMDQtMjkaA1RMVioCTE8yBDIxMTFqBRIDSkZLcgUSA1RMVkIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-08T21:23:27.360Z",
+   "fetched_at": "2026-12-22T21:24:20.366Z",
    "source": "rest"
   },
   {
@@ -387,8 +369,8 @@
    "date": "2027-05-12",
    "status": "ok",
    "fare": {
-    "price": 521,
-    "price_text": "$521",
+    "price": 569,
+    "price_text": "$569",
     "airline": "Condor, TAROM",
     "stops": 2,
     "duration": "24 hr",
@@ -398,7 +380,7 @@
     "band_high": 840,
     "buy_link": "https://www.google.com/travel/flights?tfs=Gn4SCjIwMjctMDUtMTIiIAoDSkZLEgoyMDI3LTA1LTEyGgNGUkEqAkRFMgQyMDE3Ih8KA0ZSQRIKMjAyNy0wNS0xMxoDT1RQKgJSTzIDMzAyIh8KA09UUBIKMjAyNy0wNS0xMxoDVExWKgJSTzIDMTU1agUSA0pGS3IFEgNUTFZCAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-12-08T21:23:27.360Z",
+   "fetched_at": "2026-12-22T21:24:20.366Z",
    "source": "rest"
   },
   {
@@ -417,6 +399,13 @@
     "buy_link": "https://www.google.com/travel/flights?tfs=Gn4SCjIwMjctMDUtMTkiIAoDSkZLEgoyMDI3LTA1LTE5GgNGUkEqAkRFMgQyMDE3Ih8KA0ZSQRIKMjAyNy0wNS0yMBoDT1RQKgJSTzIDMzAyIh8KA09UUBIKMjAyNy0wNS0yMBoDVExWKgJSTzIDMTU1agUSA0pGS3IFEgNUTFZCAQFIAZgBAg&curr=usd"
    },
    "fetched_at": "2026-12-15T21:24:17.038Z",
+   "source": "rest"
+  },
+  {
+   "date": "2027-05-26",
+   "status": "failed",
+   "reason": "http 502",
+   "fetched_at": "2026-12-22T21:24:20.366Z",
    "source": "rest"
   }
  ]

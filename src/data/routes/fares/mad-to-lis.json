@@ -6,24 +6,6 @@
  "trip": "one-way, 1 adult, economy",
  "points": [
   {
-   "date": "2026-12-16",
-   "status": "ok",
-   "fare": {
-    "price": 44,
-    "price_text": "$44",
-    "airline": "easyJet",
-    "stops": 0,
-    "duration": "1 hr 25 min",
-    "departure_description": "5:25 PM on Wed, Dec 16",
-    "verdict": "typical",
-    "band_low": 25,
-    "band_high": 65,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjwSCjIwMjYtMTItMTYiIAoDTUFEEgoyMDI2LTEyLTE2GgNMSVMqAlUyMgQ3NjQ2agUSA01BRHIFEgNMSVNCAQFIAZgBAg&curr=usd"
-   },
-   "fetched_at": "2026-12-01T21:26:29.140Z",
-   "source": "rest"
-  },
-  {
    "date": "2026-12-23",
    "status": "ok",
    "fare": {
@@ -63,8 +45,8 @@
    "date": "2027-01-06",
    "status": "ok",
    "fare": {
-    "price": 34,
-    "price_text": "$34",
+    "price": 33,
+    "price_text": "$33",
     "airline": "Air Europa | Operated by Air Europa Express",
     "stops": 0,
     "duration": "1 hr 20 min",
@@ -74,7 +56,7 @@
     "band_high": 55,
     "buy_link": "https://www.google.com/travel/flights?tfs=GjwSCjIwMjctMDEtMDYiIAoDTUFEEgoyMDI3LTAxLTA2GgNMSVMqAlVYMgQxMTU5agUSA01BRHIFEgNMSVNCAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-12-08T21:28:06.367Z",
+   "fetched_at": "2026-12-22T21:29:56.474Z",
    "source": "rest"
   },
   {
@@ -99,18 +81,18 @@
    "date": "2027-01-20",
    "status": "ok",
    "fare": {
-    "price": 42,
-    "price_text": "$42",
-    "airline": "Tap Air Portugal",
+    "price": 49,
+    "price_text": "$49",
+    "airline": "Air Europa",
     "stops": 0,
     "duration": "1 hr 25 min",
-    "departure_description": "12:10 PM on Wed, Jan 20",
+    "departure_description": "9:55 PM on Wed, Jan 20",
     "verdict": "typical",
     "band_low": 20,
     "band_high": 55,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjwSCjIwMjctMDEtMjAiIAoDTUFEEgoyMDI3LTAxLTIwGgNMSVMqAlRQMgQxMDEzagUSA01BRHIFEgNMSVNCAQFIAZgBAg&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjwSCjIwMjctMDEtMjAiIAoDTUFEEgoyMDI3LTAxLTIwGgNMSVMqAlVYMgQxMTUxagUSA01BRHIFEgNMSVNCAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-12-08T21:28:06.367Z",
+   "fetched_at": "2026-12-22T21:29:56.474Z",
    "source": "rest"
   },
   {
@@ -135,8 +117,8 @@
    "date": "2027-02-03",
    "status": "ok",
    "fare": {
-    "price": 28,
-    "price_text": "$28",
+    "price": 26,
+    "price_text": "$26",
     "airline": "easyJet",
     "stops": 0,
     "duration": "1 hr 25 min",
@@ -146,7 +128,7 @@
     "band_high": 50,
     "buy_link": "https://www.google.com/travel/flights?tfs=GjwSCjIwMjctMDItMDMiIAoDTUFEEgoyMDI3LTAyLTAzGgNMSVMqAlUyMgQ3NjQ2agUSA01BRHIFEgNMSVNCAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-12-08T21:28:06.367Z",
+   "fetched_at": "2026-12-22T21:29:56.474Z",
    "source": "rest"
   },
   {
@@ -171,18 +153,18 @@
    "date": "2027-02-17",
    "status": "ok",
    "fare": {
-    "price": 28,
-    "price_text": "$28",
+    "price": 25,
+    "price_text": "$25",
     "airline": "easyJet",
     "stops": 0,
     "duration": "1 hr 25 min",
-    "departure_description": "5:25 PM on Wed, Feb 17",
+    "departure_description": "10:05 PM on Wed, Feb 17",
     "verdict": "typical",
     "band_low": 20,
     "band_high": 50,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjwSCjIwMjctMDItMTciIAoDTUFEEgoyMDI3LTAyLTE3GgNMSVMqAlUyMgQ3NjQ2agUSA01BRHIFEgNMSVNCAQFIAZgBAg&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjwSCjIwMjctMDItMTciIAoDTUFEEgoyMDI3LTAyLTE3GgNMSVMqAlUyMgQ3NjUyagUSA01BRHIFEgNMSVNCAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-12-08T21:28:06.367Z",
+   "fetched_at": "2026-12-22T21:29:56.474Z",
    "source": "rest"
   },
   {
@@ -207,8 +189,8 @@
    "date": "2027-03-03",
    "status": "ok",
    "fare": {
-    "price": 28,
-    "price_text": "$28",
+    "price": 25,
+    "price_text": "$25",
     "airline": "easyJet",
     "stops": 0,
     "duration": "1 hr 25 min",
@@ -218,7 +200,7 @@
     "band_high": 65,
     "buy_link": "https://www.google.com/travel/flights?tfs=GjwSCjIwMjctMDMtMDMiIAoDTUFEEgoyMDI3LTAzLTAzGgNMSVMqAlUyMgQ3NjQ2agUSA01BRHIFEgNMSVNCAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-12-08T21:28:06.367Z",
+   "fetched_at": "2026-12-22T21:29:56.474Z",
    "source": "rest"
   },
   {
@@ -254,7 +236,7 @@
     "band_high": 65,
     "buy_link": "https://www.google.com/travel/flights?tfs=GjwSCjIwMjctMDMtMTciIAoDTUFEEgoyMDI3LTAzLTE3GgNMSVMqAlUyMgQ3NjQwagUSA01BRHIFEgNMSVNCAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-12-08T21:28:06.367Z",
+   "fetched_at": "2026-12-22T21:29:56.474Z",
    "source": "rest"
   },
   {
@@ -290,7 +272,7 @@
     "band_high": 65,
     "buy_link": "https://www.google.com/travel/flights?tfs=GjwSCjIwMjctMDMtMzEiIAoDTUFEEgoyMDI3LTAzLTMxGgNMSVMqAlUyMgQ3NjUyagUSA01BRHIFEgNMSVNCAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-12-08T21:28:06.367Z",
+   "fetched_at": "2026-12-22T21:29:56.474Z",
    "source": "rest"
   },
   {
@@ -315,18 +297,18 @@
    "date": "2027-04-14",
    "status": "ok",
    "fare": {
-    "price": 34,
-    "price_text": "$34",
-    "airline": "Air Europa | Operated by Air Europa Express",
+    "price": 32,
+    "price_text": "$32",
+    "airline": "easyJet",
     "stops": 0,
-    "duration": "1 hr 20 min",
-    "departure_description": "10:25 AM on Wed, Apr 14",
+    "duration": "1 hr 30 min",
+    "departure_description": "9:55 AM on Wed, Apr 14",
     "verdict": "typical",
     "band_low": 19,
     "band_high": 70,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjwSCjIwMjctMDQtMTQiIAoDTUFEEgoyMDI3LTA0LTE0GgNMSVMqAlVYMgQxMTUzagUSA01BRHIFEgNMSVNCAQFIAZgBAg&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjwSCjIwMjctMDQtMTQiIAoDTUFEEgoyMDI3LTA0LTE0GgNMSVMqAlUyMgQ3NjUyagUSA01BRHIFEgNMSVNCAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-12-08T21:28:00.872Z",
+   "fetched_at": "2026-12-22T21:29:56.474Z",
    "source": "rest"
   },
   {
@@ -351,18 +333,18 @@
    "date": "2027-04-28",
    "status": "ok",
    "fare": {
-    "price": 34,
-    "price_text": "$34",
-    "airline": "Air Europa",
+    "price": 32,
+    "price_text": "$32",
+    "airline": "easyJet",
     "stops": 0,
-    "duration": "1 hr 20 min",
-    "departure_description": "6:30 AM on Wed, Apr 28",
+    "duration": "1 hr 30 min",
+    "departure_description": "9:55 AM on Wed, Apr 28",
     "verdict": "typical",
     "band_low": 19,
     "band_high": 70,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjwSCjIwMjctMDQtMjgiIAoDTUFEEgoyMDI3LTA0LTI4GgNMSVMqAlVYMgQxMTU5agUSA01BRHIFEgNMSVNCAQFIAZgBAg&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjwSCjIwMjctMDQtMjgiIAoDTUFEEgoyMDI3LTA0LTI4GgNMSVMqAlUyMgQ3NjUyagUSA01BRHIFEgNMSVNCAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-12-08T21:28:00.872Z",
+   "fetched_at": "2026-12-22T21:29:19.391Z",
    "source": "rest"
   },
   {
@@ -387,18 +369,18 @@
    "date": "2027-05-12",
    "status": "ok",
    "fare": {
-    "price": 34,
-    "price_text": "$34",
-    "airline": "Air Europa",
+    "price": 33,
+    "price_text": "$33",
+    "airline": "Air Europa | Operated by Air Europa Express",
     "stops": 0,
     "duration": "1 hr 20 min",
     "departure_description": "6:30 AM on Wed, May 12",
     "verdict": "typical",
     "band_low": 25,
-    "band_high": 85,
+    "band_high": 80,
     "buy_link": "https://www.google.com/travel/flights?tfs=GjwSCjIwMjctMDUtMTIiIAoDTUFEEgoyMDI3LTA1LTEyGgNMSVMqAlVYMgQxMTU5agUSA01BRHIFEgNMSVNCAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-12-08T21:28:00.872Z",
+   "fetched_at": "2026-12-22T21:29:19.391Z",
    "source": "rest"
   },
   {
@@ -417,6 +399,24 @@
     "buy_link": "https://www.google.com/travel/flights?tfs=GjwSCjIwMjctMDUtMTkiIAoDTUFEEgoyMDI3LTA1LTE5GgNMSVMqAlVYMgQxMTU5agUSA01BRHIFEgNMSVNCAQFIAZgBAg&curr=usd"
    },
    "fetched_at": "2026-12-15T21:28:54.492Z",
+   "source": "rest"
+  },
+  {
+   "date": "2027-05-26",
+   "status": "ok",
+   "fare": {
+    "price": 33,
+    "price_text": "$33",
+    "airline": "Air Europa | Operated by Air Europa Express",
+    "stops": 0,
+    "duration": "1 hr 20 min",
+    "departure_description": "6:30 AM on Wed, May 26",
+    "verdict": "typical",
+    "band_low": 25,
+    "band_high": 80,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjwSCjIwMjctMDUtMjYiIAoDTUFEEgoyMDI3LTA1LTI2GgNMSVMqAlVYMgQxMTU5agUSA01BRHIFEgNMSVNCAQFIAZgBAg&curr=usd"
+   },
+   "fetched_at": "2026-12-22T21:29:19.391Z",
    "source": "rest"
   }
  ]

@@ -6,24 +6,6 @@
  "trip": "one-way, 1 adult, economy",
  "points": [
   {
-   "date": "2026-12-16",
-   "status": "ok",
-   "fare": {
-    "price": 98,
-    "price_text": "$98",
-    "airline": "Iberia",
-    "stops": 0,
-    "duration": "2 hr 10 min",
-    "departure_description": "10:15 AM on Wed, Dec 16",
-    "verdict": "typical",
-    "band_low": 90,
-    "band_high": 205,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjYtMTItMTYiHwoDQ0RHEgoyMDI2LTEyLTE2GgNNQUQqAklCMgM1NzBqBRIDQ0RHcgUSA01BREIBAUgBmAEC&curr=usd"
-   },
-   "fetched_at": "2026-12-01T21:26:06.096Z",
-   "source": "rest"
-  },
-  {
    "date": "2026-12-23",
    "status": "ok",
    "fare": {
@@ -63,18 +45,18 @@
    "date": "2027-01-06",
    "status": "ok",
    "fare": {
-    "price": 126,
-    "price_text": "$126",
+    "price": 97,
+    "price_text": "$97",
     "airline": "Iberia",
     "stops": 0,
     "duration": "2 hr 15 min",
     "departure_description": "6:50 AM on Wed, Jan 6",
-    "verdict": "high",
+    "verdict": "typical",
     "band_low": 75,
     "band_high": 120,
     "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDEtMDYiHwoDQ0RHEgoyMDI3LTAxLTA2GgNNQUQqAklCMgM1OTJqBRIDQ0RHcgUSA01BREIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-08T21:27:16.567Z",
+   "fetched_at": "2026-12-22T21:28:29.505Z",
    "source": "rest"
   },
   {
@@ -97,20 +79,9 @@
   },
   {
    "date": "2027-01-20",
-   "status": "ok",
-   "fare": {
-    "price": 98,
-    "price_text": "$98",
-    "airline": "Iberia",
-    "stops": 0,
-    "duration": "2 hr 15 min",
-    "departure_description": "6:50 AM on Wed, Jan 20",
-    "verdict": "typical",
-    "band_low": 75,
-    "band_high": 120,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDEtMjAiHwoDQ0RHEgoyMDI3LTAxLTIwGgNNQUQqAklCMgM1OTJqBRIDQ0RHcgUSA01BREIBAUgBmAEC&curr=usd"
-   },
-   "fetched_at": "2026-12-08T21:27:16.567Z",
+   "status": "failed",
+   "reason": "http 502",
+   "fetched_at": "2026-12-22T21:28:29.505Z",
    "source": "rest"
   },
   {
@@ -135,18 +106,18 @@
    "date": "2027-02-03",
    "status": "ok",
    "fare": {
-    "price": 98,
-    "price_text": "$98",
+    "price": 102,
+    "price_text": "$102",
     "airline": "Iberia",
     "stops": 0,
     "duration": "2 hr 15 min",
     "departure_description": "6:50 AM on Wed, Feb 3",
     "verdict": "typical",
     "band_low": 75,
-    "band_high": 150,
+    "band_high": 155,
     "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDItMDMiHwoDQ0RHEgoyMDI3LTAyLTAzGgNNQUQqAklCMgM1OTJqBRIDQ0RHcgUSA01BREIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-08T21:27:16.567Z",
+   "fetched_at": "2026-12-22T21:28:29.505Z",
    "source": "rest"
   },
   {
@@ -171,18 +142,18 @@
    "date": "2027-02-17",
    "status": "ok",
    "fare": {
-    "price": 98,
-    "price_text": "$98",
+    "price": 97,
+    "price_text": "$97",
     "airline": "Iberia",
     "stops": 0,
     "duration": "2 hr 15 min",
-    "departure_description": "6:50 AM on Wed, Feb 17",
+    "departure_description": "12:40 PM on Wed, Feb 17",
     "verdict": "typical",
     "band_low": 75,
-    "band_high": 150,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDItMTciHwoDQ0RHEgoyMDI3LTAyLTE3GgNNQUQqAklCMgM1OTJqBRIDQ0RHcgUSA01BREIBAUgBmAEC&curr=usd"
+    "band_high": 155,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDItMTciHwoDQ0RHEgoyMDI3LTAyLTE3GgNNQUQqAklCMgM1ODZqBRIDQ0RHcgUSA01BREIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-08T21:27:16.567Z",
+   "fetched_at": "2026-12-22T21:28:29.505Z",
    "source": "rest"
   },
   {
@@ -207,18 +178,18 @@
    "date": "2027-03-03",
    "status": "ok",
    "fare": {
-    "price": 98,
-    "price_text": "$98",
+    "price": 97,
+    "price_text": "$97",
     "airline": "Iberia",
     "stops": 0,
-    "duration": "2 hr 15 min",
-    "departure_description": "12:40 PM on Wed, Mar 3",
+    "duration": "2 hr 10 min",
+    "departure_description": "6:45 PM on Wed, Mar 3",
     "verdict": "typical",
     "band_low": 75,
     "band_high": 105,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDMtMDMiHwoDQ0RHEgoyMDI3LTAzLTAzGgNNQUQqAklCMgM1ODZqBRIDQ0RHcgUSA01BREIBAUgBmAEC&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDMtMDMiHwoDQ0RHEgoyMDI3LTAzLTAzGgNNQUQqAklCMgM1OTBqBRIDQ0RHcgUSA01BREIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-08T21:27:16.567Z",
+   "fetched_at": "2026-12-22T21:28:29.505Z",
    "source": "rest"
   },
   {
@@ -243,8 +214,8 @@
    "date": "2027-03-17",
    "status": "ok",
    "fare": {
-    "price": 98,
-    "price_text": "$98",
+    "price": 97,
+    "price_text": "$97",
     "airline": "Iberia",
     "stops": 0,
     "duration": "2 hr 15 min",
@@ -254,7 +225,7 @@
     "band_high": 105,
     "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDMtMTciHwoDQ0RHEgoyMDI3LTAzLTE3GgNNQUQqAklCMgM1OTJqBRIDQ0RHcgUSA01BREIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-08T21:27:16.567Z",
+   "fetched_at": "2026-12-22T21:28:29.505Z",
    "source": "rest"
   },
   {
@@ -279,8 +250,8 @@
    "date": "2027-03-31",
    "status": "ok",
    "fare": {
-    "price": 98,
-    "price_text": "$98",
+    "price": 97,
+    "price_text": "$97",
     "airline": "Iberia",
     "stops": 0,
     "duration": "2 hr 10 min",
@@ -290,7 +261,7 @@
     "band_high": 105,
     "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDMtMzEiHwoDQ0RHEgoyMDI3LTAzLTMxGgNNQUQqAklCMgM1OTJqBRIDQ0RHcgUSA01BREIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-08T21:27:16.567Z",
+   "fetched_at": "2026-12-22T21:28:29.505Z",
    "source": "rest"
   },
   {
@@ -315,18 +286,18 @@
    "date": "2027-04-14",
    "status": "ok",
    "fare": {
-    "price": 98,
-    "price_text": "$98",
+    "price": 97,
+    "price_text": "$97",
     "airline": "Iberia",
     "stops": 0,
-    "duration": "2 hr 15 min",
-    "departure_description": "12:45 PM on Wed, Apr 14",
+    "duration": "2 hr 10 min",
+    "departure_description": "6:50 AM on Wed, Apr 14",
     "verdict": "typical",
     "band_low": 95,
     "band_high": 245,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDQtMTQiHwoDQ0RHEgoyMDI3LTA0LTE0GgNNQUQqAklCMgM1ODZqBRIDQ0RHcgUSA01BREIBAUgBmAEC&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDQtMTQiHwoDQ0RHEgoyMDI3LTA0LTE0GgNNQUQqAklCMgM1OTJqBRIDQ0RHcgUSA01BREIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-08T21:26:25.047Z",
+   "fetched_at": "2026-12-22T21:28:29.505Z",
    "source": "rest"
   },
   {
@@ -351,8 +322,8 @@
    "date": "2027-04-28",
    "status": "ok",
    "fare": {
-    "price": 98,
-    "price_text": "$98",
+    "price": 102,
+    "price_text": "$102",
     "airline": "Iberia",
     "stops": 0,
     "duration": "2 hr 10 min",
@@ -362,7 +333,7 @@
     "band_high": 245,
     "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDQtMjgiHwoDQ0RHEgoyMDI3LTA0LTI4GgNNQUQqAklCMgM1OTBqBRIDQ0RHcgUSA01BREIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-08T21:26:25.047Z",
+   "fetched_at": "2026-12-22T21:28:07.407Z",
    "source": "rest"
   },
   {
@@ -387,8 +358,8 @@
    "date": "2027-05-12",
    "status": "ok",
    "fare": {
-    "price": 98,
-    "price_text": "$98",
+    "price": 97,
+    "price_text": "$97",
     "airline": "Iberia",
     "stops": 0,
     "duration": "2 hr 10 min",
@@ -398,7 +369,7 @@
     "band_high": 160,
     "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDUtMTIiHwoDQ0RHEgoyMDI3LTA1LTEyGgNNQUQqAklCMgM1OTJqBRIDQ0RHcgUSA01BREIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-08T21:26:25.047Z",
+   "fetched_at": "2026-12-22T21:28:07.407Z",
    "source": "rest"
   },
   {
@@ -417,6 +388,13 @@
     "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDUtMTkiHwoDQ0RHEgoyMDI3LTA1LTE5GgNNQUQqAklCMgM1OTJqBRIDQ0RHcgUSA01BREIBAUgBmAEC&curr=usd"
    },
    "fetched_at": "2026-12-15T21:27:47.933Z",
+   "source": "rest"
+  },
+  {
+   "date": "2027-05-26",
+   "status": "failed",
+   "reason": "http 502",
+   "fetched_at": "2026-12-22T21:28:07.407Z",
    "source": "rest"
   }
  ]

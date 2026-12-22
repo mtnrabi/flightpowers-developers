@@ -6,24 +6,6 @@
  "trip": "one-way, 1 adult, economy",
  "points": [
   {
-   "date": "2026-12-16",
-   "status": "ok",
-   "fare": {
-    "price": 268,
-    "price_text": "$268",
-    "airline": "American",
-    "stops": 0,
-    "duration": "6 hr 3 min",
-    "departure_description": "3:18 PM on Wed, Dec 16",
-    "verdict": "typical",
-    "band_low": 180,
-    "band_high": 310,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjYtMTItMTYiHwoDTEFYEgoyMDI2LTEyLTE2GgNITkwqAkFBMgMxNDNqBRIDTEFYcgUSA0hOTEIBAUgBmAEC&curr=usd"
-   },
-   "fetched_at": "2026-12-01T21:24:13.420Z",
-   "source": "rest"
-  },
-  {
    "date": "2026-12-23",
    "status": "ok",
    "fare": {
@@ -63,18 +45,18 @@
    "date": "2027-01-06",
    "status": "ok",
    "fare": {
-    "price": 199,
-    "price_text": "$199",
-    "airline": "Alaska | Operated by Alaska as Hawaiian Airlines",
+    "price": 268,
+    "price_text": "$268",
+    "airline": "American",
     "stops": 0,
-    "duration": "6 hr 9 min",
-    "departure_description": "7:00 AM on Wed, Jan 6",
-    "verdict": "typical",
-    "band_low": 135,
-    "band_high": 250,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDEtMDYiHwoDTEFYEgoyMDI3LTAxLTA2GgNITkwqAkFTMgM4MDFqBRIDTEFYcgUSA0hOTEIBAUgBmAEC&curr=usd"
+    "duration": "6 hr 11 min",
+    "departure_description": "9:00 AM on Wed, Jan 6",
+    "verdict": "high",
+    "band_low": 160,
+    "band_high": 265,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjoSCjIwMjctMDEtMDYiHgoDTEFYEgoyMDI3LTAxLTA2GgNITkwqAkFBMgIzMWoFEgNMQVhyBRIDSE5MQgEBSAGYAQI&curr=usd"
    },
-   "fetched_at": "2026-12-08T21:24:30.877Z",
+   "fetched_at": "2026-12-22T21:24:54.894Z",
    "source": "rest"
   },
   {
@@ -101,16 +83,16 @@
    "fare": {
     "price": 199,
     "price_text": "$199",
-    "airline": "Delta",
+    "airline": "Alaska | Operated by Alaska as Hawaiian Airlines",
     "stops": 0,
-    "duration": "6 hr 3 min",
-    "departure_description": "7:52 AM on Wed, Jan 20",
+    "duration": "6 hr 6 min",
+    "departure_description": "10:15 AM on Wed, Jan 20",
     "verdict": "typical",
-    "band_low": 135,
-    "band_high": 250,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDEtMjAiHwoDTEFYEgoyMDI3LTAxLTIwGgNITkwqAkRMMgM0ODBqBRIDTEFYcgUSA0hOTEIBAUgBmAEC&curr=usd"
+    "band_low": 160,
+    "band_high": 265,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDEtMjAiHwoDTEFYEgoyMDI3LTAxLTIwGgNITkwqAkFTMgM4MDNqBRIDTEFYcgUSA0hOTEIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-08T21:24:30.877Z",
+   "fetched_at": "2026-12-22T21:24:54.894Z",
    "source": "rest"
   },
   {
@@ -137,16 +119,16 @@
    "fare": {
     "price": 199,
     "price_text": "$199",
-    "airline": "Delta",
+    "airline": "Alaska | Operated by Alaska as Hawaiian Airlines",
     "stops": 0,
-    "duration": "6 hr 3 min",
-    "departure_description": "7:57 AM on Wed, Feb 3",
-    "verdict": "high",
-    "band_low": 130,
-    "band_high": 190,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDItMDMiHwoDTEFYEgoyMDI3LTAyLTAzGgNITkwqAkRMMgM0ODBqBRIDTEFYcgUSA0hOTEIBAUgBmAEC&curr=usd"
+    "duration": "6 hr 6 min",
+    "departure_description": "10:15 AM on Wed, Feb 3",
+    "verdict": "typical",
+    "band_low": 135,
+    "band_high": 200,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDItMDMiHwoDTEFYEgoyMDI3LTAyLTAzGgNITkwqAkFTMgM4MDNqBRIDTEFYcgUSA0hOTEIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-08T21:24:30.877Z",
+   "fetched_at": "2026-12-22T21:24:54.894Z",
    "source": "rest"
   },
   {
@@ -175,14 +157,14 @@
     "price_text": "$199",
     "airline": "Alaska | Operated by Alaska as Hawaiian Airlines",
     "stops": 0,
-    "duration": "6 hr 4 min",
-    "departure_description": "8:20 AM on Wed, Feb 17",
-    "verdict": "high",
-    "band_low": 130,
-    "band_high": 190,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDItMTciHwoDTEFYEgoyMDI3LTAyLTE3GgNITkwqAkFTMgM4ODlqBRIDTEFYcgUSA0hOTEIBAUgBmAEC&curr=usd"
+    "duration": "6 hr 6 min",
+    "departure_description": "10:15 AM on Wed, Feb 17",
+    "verdict": "typical",
+    "band_low": 135,
+    "band_high": 200,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDItMTciHwoDTEFYEgoyMDI3LTAyLTE3GgNITkwqAkFTMgM4MDNqBRIDTEFYcgUSA0hOTEIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-08T21:24:30.877Z",
+   "fetched_at": "2026-12-22T21:24:54.894Z",
    "source": "rest"
   },
   {
@@ -198,16 +180,16 @@
    "fare": {
     "price": 199,
     "price_text": "$199",
-    "airline": "Alaska | Operated by Alaska as Hawaiian Airlines",
+    "airline": "United",
     "stops": 0,
     "duration": "6 hr 4 min",
-    "departure_description": "8:20 AM on Wed, Mar 3",
+    "departure_description": "9:00 AM on Wed, Mar 3",
     "verdict": "typical",
     "band_low": 115,
     "band_high": 290,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDMtMDMiHwoDTEFYEgoyMDI3LTAzLTAzGgNITkwqAkFTMgM4ODlqBRIDTEFYcgUSA0hOTEIBAUgBmAEC&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjwSCjIwMjctMDMtMDMiIAoDTEFYEgoyMDI3LTAzLTAzGgNITkwqAlVBMgQxMTU4agUSA0xBWHIFEgNITkxCAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-12-08T21:24:30.877Z",
+   "fetched_at": "2026-12-22T21:24:54.894Z",
    "source": "rest"
   },
   {
@@ -234,16 +216,16 @@
    "fare": {
     "price": 199,
     "price_text": "$199",
-    "airline": "Alaska | Operated by Alaska as Hawaiian Airlines",
+    "airline": "United",
     "stops": 0,
     "duration": "6 hr 4 min",
-    "departure_description": "8:20 AM on Wed, Mar 17",
+    "departure_description": "9:00 AM on Wed, Mar 17",
     "verdict": "typical",
     "band_low": 115,
     "band_high": 290,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDMtMTciHwoDTEFYEgoyMDI3LTAzLTE3GgNITkwqAkFTMgM4ODlqBRIDTEFYcgUSA0hOTEIBAUgBmAEC&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjwSCjIwMjctMDMtMTciIAoDTEFYEgoyMDI3LTAzLTE3GgNITkwqAlVBMgQxMTU4agUSA0xBWHIFEgNITkxCAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-12-08T21:24:30.877Z",
+   "fetched_at": "2026-12-22T21:24:54.894Z",
    "source": "rest"
   },
   {
@@ -273,13 +255,13 @@
     "airline": "Alaska | Operated by Alaska as Hawaiian Airlines",
     "stops": 0,
     "duration": "6 hr 5 min",
-    "departure_description": "8:20 AM on Wed, Mar 31",
+    "departure_description": "10:00 AM on Wed, Mar 31",
     "verdict": "typical",
     "band_low": 115,
     "band_high": 290,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDMtMzEiHwoDTEFYEgoyMDI3LTAzLTMxGgNITkwqAkFTMgM4ODlqBRIDTEFYcgUSA0hOTEIBAUgBmAEC&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDMtMzEiHwoDTEFYEgoyMDI3LTAzLTMxGgNITkwqAkFTMgM4MDNqBRIDTEFYcgUSA0hOTEIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-08T21:24:30.877Z",
+   "fetched_at": "2026-12-22T21:24:54.894Z",
    "source": "rest"
   },
   {
@@ -306,16 +288,16 @@
    "fare": {
     "price": 199,
     "price_text": "$199",
-    "airline": "United",
+    "airline": "Alaska",
     "stops": 0,
-    "duration": "5 hr 54 min",
-    "departure_description": "8:30 AM on Wed, Apr 14",
+    "duration": "6 hr",
+    "departure_description": "11:19 AM on Wed, Apr 14",
     "verdict": "typical",
     "band_low": 115,
     "band_high": 280,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjwSCjIwMjctMDQtMTQiIAoDTEFYEgoyMDI3LTA0LTE0GgNITkwqAlVBMgQxMTU4agUSA0xBWHIFEgNITkxCAQFIAZgBAg&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDQtMTQiHwoDTEFYEgoyMDI3LTA0LTE0GgNITkwqAkFTMgM1NDhqBRIDTEFYcgUSA0hOTEIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-08T21:23:52.422Z",
+   "fetched_at": "2026-12-22T21:24:54.894Z",
    "source": "rest"
   },
   {
@@ -342,16 +324,16 @@
    "fare": {
     "price": 199,
     "price_text": "$199",
-    "airline": "United",
+    "airline": "Alaska",
     "stops": 0,
-    "duration": "5 hr 54 min",
-    "departure_description": "8:30 AM on Wed, Apr 28",
+    "duration": "6 hr",
+    "departure_description": "11:19 AM on Wed, Apr 28",
     "verdict": "typical",
     "band_low": 115,
     "band_high": 280,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjwSCjIwMjctMDQtMjgiIAoDTEFYEgoyMDI3LTA0LTI4GgNITkwqAlVBMgQxMTU4agUSA0xBWHIFEgNITkxCAQFIAZgBAg&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDQtMjgiHwoDTEFYEgoyMDI3LTA0LTI4GgNITkwqAkFTMgM1NDhqBRIDTEFYcgUSA0hOTEIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-08T21:23:52.422Z",
+   "fetched_at": "2026-12-22T21:25:00.554Z",
    "source": "rest"
   },
   {
@@ -378,16 +360,16 @@
    "fare": {
     "price": 199,
     "price_text": "$199",
-    "airline": "Alaska",
+    "airline": "American",
     "stops": 0,
-    "duration": "6 hr",
-    "departure_description": "11:19 AM on Wed, May 12",
+    "duration": "5 hr 56 min",
+    "departure_description": "8:30 AM on Wed, May 12",
     "verdict": "typical",
     "band_low": 145,
     "band_high": 230,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDUtMTIiHwoDTEFYEgoyMDI3LTA1LTEyGgNITkwqAkFTMgM1NDhqBRIDTEFYcgUSA0hOTEIBAUgBmAEC&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjoSCjIwMjctMDUtMTIiHgoDTEFYEgoyMDI3LTA1LTEyGgNITkwqAkFBMgIzMWoFEgNMQVhyBRIDSE5MQgEBSAGYAQI&curr=usd"
    },
-   "fetched_at": "2026-12-08T21:23:52.422Z",
+   "fetched_at": "2026-12-22T21:25:00.554Z",
    "source": "rest"
   },
   {
@@ -406,6 +388,13 @@
     "buy_link": "https://www.google.com/travel/flights?tfs=GjwSCjIwMjctMDUtMTkiIAoDTEFYEgoyMDI3LTA1LTE5GgNITkwqAlVBMgQxMTU4agUSA0xBWHIFEgNITkxCAQFIAZgBAg&curr=usd"
    },
    "fetched_at": "2026-12-15T21:24:52.268Z",
+   "source": "rest"
+  },
+  {
+   "date": "2027-05-26",
+   "status": "failed",
+   "reason": "http 502",
+   "fetched_at": "2026-12-22T21:25:00.554Z",
    "source": "rest"
   }
  ]
