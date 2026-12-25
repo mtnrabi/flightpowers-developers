@@ -253,7 +253,7 @@ export default function FlightsApiHubPage() {
                 Google Flights API for live <span className="text-signal-500">flight prices</span>
               </h1>
               <p className="lede mt-5">
-                Live Google Flights fares with Google&apos;s price band, for developers and AI agents. FlightPowers returns live Google Flights fares as JSON for fare alerts: free for 50 requests a month, $10 for 2,500, with Google's price band and verdict when it shows one.
+                Live Google Flights fares as JSON, with Google&apos;s price band and verdict, for fare alerts, developers and AI agents. Free for 50 requests a month; PRO is $10 for 2,500.
               </p>
               <ul className="mt-6 space-y-2.5 text-[15px] leading-snug text-ink-300">
                 {[
