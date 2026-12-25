@@ -33,7 +33,7 @@ export const metadata: Metadata = {
   ...withOg({
     title: 'Travel MCP servers: Google Flights + Booking.com for Claude',
     description:
-      'Travel MCP servers for Claude, Cursor and ChatGPT: live Google Flights fares with a price band, live Booking.com rates. 10 free searches a day after Google sign-in; more on your key.',
+      'Travel MCP servers for Claude, Cursor and ChatGPT: live Google Flights fares and Booking.com rates. 10 free searches a day after Google sign-in.',
     alternates: { canonical: '/mcp' },
   }),
   title: { absolute: 'Travel MCP servers: Google Flights + Booking.com for Claude' },

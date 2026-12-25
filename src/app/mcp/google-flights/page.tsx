@@ -32,7 +32,7 @@ export const metadata: Metadata = {
   ...withOg({
     title: TITLE,
     description:
-      "Add live Google Flights fares to Claude, Cursor or ChatGPT with one URL: 10 free searches a day after Google sign-in, no card. Date ranges and round trips in one call.",
+      "Live Google Flights fares in Claude, Cursor or ChatGPT with one URL: 10 free searches a day after Google sign-in. Date ranges and round trips in one call.",
     alternates: { canonical: '/mcp/google-flights' },
   }),
   title: { absolute: TITLE },

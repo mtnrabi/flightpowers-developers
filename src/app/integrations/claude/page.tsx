@@ -31,7 +31,7 @@ export const metadata: Metadata = {
   ...withOg({
     title: 'Google Flights connector for Claude: live fares in claude.ai',
     description:
-      "Google Flights connector for Claude: two connector URLs in claude.ai, Google sign-in, every fare with Google's price band and a low/typical/high verdict when Google shows one.",
+      "Add Google Flights to Claude: two connector URLs, Google sign-in, every fare with Google's price band and a low/typical/high verdict when Google shows one.",
     alternates: { canonical: '/integrations/claude' },
   }),
   title: { absolute: 'Google Flights connector for Claude: live fares in claude.ai' },

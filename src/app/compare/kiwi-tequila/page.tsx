@@ -33,7 +33,7 @@ const TITLE = 'Kiwi Tequila API sign-up: invite only since 2024';
 export const metadata: Metadata = {
   ...withOg({
     title: TITLE,
-    description: `New Kiwi.com Tequila partners are invitation only (Kiwi.com, May 30, 2024; still so on ${INVITE_RECHECKED}). The alternative: FlightPowers, a key you subscribe to today, $${PRO.priceMonthly} for ${PRO.quota.toLocaleString('en-US')} Google Flights searches.`,
+    description: `New Kiwi.com Tequila partners are invitation only (Kiwi.com, May 30, 2024; still so on ${INVITE_RECHECKED}). Instead: $${PRO.priceMonthly} for ${PRO.quota.toLocaleString('en-US')} Google Flights searches, no invite.`,
     alternates: { canonical: '/compare/kiwi-tequila' },
   }),
   title: { absolute: TITLE },

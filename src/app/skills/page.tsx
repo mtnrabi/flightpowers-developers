@@ -17,9 +17,9 @@ import {
 import { COUNTS, LINKS, SITE, rapidApiPricingUrl } from '@/lib/site';
 
 export const metadata: Metadata = withOg({
-  title: `Agent skills: ${COUNTS.skills} open-source travel skills for Claude Code & OpenClaw`,
+  title: `${COUNTS.skills} open-source travel skills for Claude Code`,
   description:
-    'Eight MIT-licensed agent skills for live flight and hotel pricing: cheapest dates, fare watch, trip planning, hotel search, rate-parity monitoring. One install line, works over MCP or plain REST with your own RapidAPI key.',
+    'Eight MIT-licensed skills for live flight and hotel prices: cheapest dates, fare watch, trip planning, hotel search, rate parity. One install line.',
   alternates: { canonical: '/skills' },
 });
 

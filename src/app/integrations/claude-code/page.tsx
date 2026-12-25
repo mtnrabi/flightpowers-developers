@@ -10,7 +10,7 @@ export const dynamic = 'force-static';
 export const metadata: Metadata = withOg({
   title: 'Live flight & hotel data in Claude Code: skills install',
   description:
-    'One install line gives Claude Code eight open-source travel skills over the live FlightPowers API: cheapest dates, fare watch, trip planning, hotel search, rate-parity monitoring. MIT-licensed, bring your own RapidAPI key.',
+    'One install line gives Claude Code eight MIT-licensed travel skills: cheapest dates, fare watch, trip planning, hotel search. Bring your own RapidAPI key.',
   alternates: { canonical: '/integrations/claude-code' },
 });
 
