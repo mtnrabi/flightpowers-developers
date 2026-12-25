@@ -36,7 +36,7 @@ const FLIGHTS_PRO = FLIGHT_PLANS.find((p) => p.name === 'PRO')!;
 export const metadata: Metadata = {
   ...withOg({
     title: 'Google Flights API: live flight prices as JSON',
-    description: `Google Flights API for live flight prices: one-way, round-trip and cheapest-dates fares as JSON, with Google's low/typical/high price band. Free tier; PRO $${FLIGHTS_PRO.priceMonthly} for ${FLIGHTS_PRO.quota.toLocaleString('en-US')}.`,
+    description: `Google Flights API for live prices: one-way, round-trip and cheapest-dates fares as JSON, with Google's low/typical/high band. Free tier; PRO $${FLIGHTS_PRO.priceMonthly} for ${FLIGHTS_PRO.quota.toLocaleString('en-US')}.`,
     alternates: { canonical: '/flights-api' },
   }),
   title: {

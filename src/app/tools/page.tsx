@@ -8,9 +8,9 @@ import { LINKS, SITE } from '@/lib/site';
 import { CITIES, ROUTES, ROUTE_TOOLS, routeArrow } from '@/lib/grid';
 
 export const metadata: Metadata = withOg({
-  title: 'Free travel-data tools',
+  title: 'Free flight search and travel-data tools',
   description:
-    'Two free flagships on the same live API we sell: a full flight search engine, and an MCP server your assistant can use with no API key: sign in with Google and go. Plus seven browser tools: live fare checks, the cheapest day of a month on one calendar, year and month scans, round trips priced as paired legs, and live Booking.com rates.',
+    'A free flight search engine and an MCP server (sign in with Google, no key), plus browser tools: live fare checks, the cheapest day of a month, Booking.com rates.',
   alternates: { canonical: '/tools' },
 });
 
