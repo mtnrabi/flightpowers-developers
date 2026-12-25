@@ -34,7 +34,7 @@ const PRO = FLIGHT_PLANS.find((p) => p.name === 'PRO')!;
 
 export const metadata: Metadata = {
   ...withOg({
-    title: 'Duffel API pricing: $3.00 an order + 1,500 free searches',
+    title: 'Duffel API pricing: from $3/order, $0.005/search past 1,500',
     description: `Duffel: from $3.00 an order, $0.005 a search past 1,500 per order (read ${RETRIEVED}). Only searching flights? $${PRO.priceMonthly} for ${PRO.quota.toLocaleString('en-US')}, with Google's price range when shown.`,
     alternates: { canonical: '/compare/duffel' },
   }),
@@ -46,7 +46,7 @@ export const metadata: Metadata = {
   // Retitled 2026-11-07 (growth push, funnel.md lever 5): 2,697 impressions at 0.8% CTR,
   // position 5.3. Same quoted prices, now with what a pricing-only team gets instead;
   // 2026-11-07 r2: scoped as 'from $3.00'. 2026-12-25: shortened to fit the title row (was 77 chars).
-  title: { absolute: 'Duffel API pricing: $3.00 an order + 1,500 free searches' },
+  title: { absolute: 'Duffel API pricing: from $3/order, $0.005/search past 1,500' },
 };
 
 export const dynamic = 'force-static';
