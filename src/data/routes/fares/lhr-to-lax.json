@@ -6,24 +6,6 @@
  "trip": "one-way, 1 adult, economy",
  "points": [
   {
-   "date": "2026-12-23",
-   "status": "ok",
-   "fare": {
-    "price": 694,
-    "price_text": "$694",
-    "airline": "Tap Air Portugal",
-    "stops": 1,
-    "duration": "28 hr 45 min",
-    "departure_description": "6:30 PM on Wed, Dec 23",
-    "verdict": "typical",
-    "band_low": 440,
-    "band_high": 980,
-    "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjYtMTItMjMiIAoDTEhSEgoyMDI2LTEyLTIzGgNMSVMqAlRQMgQxMzU3Ih8KA0xJUxIKMjAyNi0xMi0yNBoDTEFYKgJUUDIDMjQ3agUSA0xIUnIFEgNMQVhCAQFIAZgBAg&curr=usd"
-   },
-   "fetched_at": "2026-12-08T21:26:58.707Z",
-   "source": "rest"
-  },
-  {
    "date": "2026-12-30",
    "status": "ok",
    "fare": {
@@ -63,18 +45,18 @@
    "date": "2027-01-13",
    "status": "ok",
    "fare": {
-    "price": 446,
-    "price_text": "$446",
+    "price": 443,
+    "price_text": "$443",
     "airline": "Tap Air Portugal",
     "stops": 1,
     "duration": "41 hr 15 min",
     "departure_description": "6:00 AM on Wed, Jan 13",
     "verdict": "typical",
-    "band_low": 440,
-    "band_high": 990,
+    "band_low": 435,
+    "band_high": 980,
     "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjctMDEtMTMiIAoDTEhSEgoyMDI3LTAxLTEzGgNMSVMqAlRQMgQxMzYzIh8KA0xJUxIKMjAyNy0wMS0xNBoDTEFYKgJUUDIDMjQ3agUSA0xIUnIFEgNMQVhCAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-12-15T21:28:19.111Z",
+   "fetched_at": "2026-12-29T21:28:36.964Z",
    "source": "rest"
   },
   {
@@ -97,9 +79,20 @@
   },
   {
    "date": "2027-01-27",
-   "status": "failed",
-   "reason": "http 502",
-   "fetched_at": "2026-12-15T21:28:19.111Z",
+   "status": "ok",
+   "fare": {
+    "price": 615,
+    "price_text": "$615",
+    "airline": "JetBlue",
+    "stops": 1,
+    "duration": "17 hr 56 min",
+    "departure_description": "7:25 AM on Wed, Jan 27",
+    "verdict": "typical",
+    "band_low": 435,
+    "band_high": 980,
+    "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjctMDEtMjciIAoDTEhSEgoyMDI3LTAxLTI3GgNKRksqAkI2MgQyMjIwIh8KA0pGSxIKMjAyNy0wMS0yNxoDTEFYKgJCNjIDNzIzagUSA0xIUnIFEgNMQVhCAQFIAZgBAg&curr=usd"
+   },
+   "fetched_at": "2026-12-29T21:28:36.964Z",
    "source": "rest"
   },
   {
@@ -124,18 +117,18 @@
    "date": "2027-02-10",
    "status": "ok",
    "fare": {
-    "price": 415,
-    "price_text": "$415",
+    "price": 412,
+    "price_text": "$412",
     "airline": "Tap Air Portugal",
     "stops": 1,
     "duration": "41 hr 15 min",
     "departure_description": "6:00 AM on Wed, Feb 10",
     "verdict": "typical",
     "band_low": 390,
-    "band_high": 590,
+    "band_high": 580,
     "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjctMDItMTAiIAoDTEhSEgoyMDI3LTAyLTEwGgNMSVMqAlRQMgQxMzYzIh8KA0xJUxIKMjAyNy0wMi0xMRoDTEFYKgJUUDIDMjQ3agUSA0xIUnIFEgNMQVhCAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-12-15T21:28:19.111Z",
+   "fetched_at": "2026-12-29T21:28:36.964Z",
    "source": "rest"
   },
   {
@@ -158,9 +151,20 @@
   },
   {
    "date": "2027-02-24",
-   "status": "failed",
-   "reason": "http 503 degraded",
-   "fetched_at": "2026-12-15T21:28:19.111Z",
+   "status": "ok",
+   "fare": {
+    "price": 412,
+    "price_text": "$412",
+    "airline": "Tap Air Portugal",
+    "stops": 1,
+    "duration": "41 hr 15 min",
+    "departure_description": "6:00 AM on Wed, Feb 24",
+    "verdict": "typical",
+    "band_low": 390,
+    "band_high": 580,
+    "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjctMDItMjQiIAoDTEhSEgoyMDI3LTAyLTI0GgNMSVMqAlRQMgQxMzYzIh8KA0xJUxIKMjAyNy0wMi0yNRoDTEFYKgJUUDIDMjQ3agUSA0xIUnIFEgNMQVhCAQFIAZgBAg&curr=usd"
+   },
+   "fetched_at": "2026-12-29T21:28:36.964Z",
    "source": "rest"
   },
   {
@@ -185,18 +189,18 @@
    "date": "2027-03-10",
    "status": "ok",
    "fare": {
-    "price": 415,
-    "price_text": "$415",
+    "price": 353,
+    "price_text": "$353",
     "airline": "Tap Air Portugal",
     "stops": 1,
     "duration": "41 hr 15 min",
     "departure_description": "6:00 AM on Wed, Mar 10",
-    "verdict": "typical",
-    "band_low": 375,
+    "verdict": "low",
+    "band_low": 370,
     "band_high": 850,
     "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjctMDMtMTAiIAoDTEhSEgoyMDI3LTAzLTEwGgNMSVMqAlRQMgQxMzYzIh8KA0xJUxIKMjAyNy0wMy0xMRoDTEFYKgJUUDIDMjQ3agUSA0xIUnIFEgNMQVhCAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-12-15T21:28:19.111Z",
+   "fetched_at": "2026-12-29T21:28:36.964Z",
    "source": "rest"
   },
   {
@@ -221,18 +225,18 @@
    "date": "2027-03-24",
    "status": "ok",
    "fare": {
-    "price": 520,
-    "price_text": "$520",
+    "price": 516,
+    "price_text": "$516",
     "airline": "Tap Air Portugal",
     "stops": 1,
     "duration": "33 hr 35 min",
     "departure_description": "1:40 PM on Wed, Mar 24",
     "verdict": "typical",
-    "band_low": 375,
+    "band_low": 370,
     "band_high": 850,
     "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjctMDMtMjQiIAoDTEhSEgoyMDI3LTAzLTI0GgNMSVMqAlRQMgQxMzU5Ih8KA0xJUxIKMjAyNy0wMy0yNRoDTEFYKgJUUDIDMjQ3agUSA0xIUnIFEgNMQVhCAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-12-15T21:28:19.111Z",
+   "fetched_at": "2026-12-29T21:28:36.964Z",
    "source": "rest"
   },
   {
@@ -257,18 +261,18 @@
    "date": "2027-04-07",
    "status": "ok",
    "fare": {
-    "price": 442,
-    "price_text": "$442",
+    "price": 439,
+    "price_text": "$439",
     "airline": "Scandinavian Airlines | Operated by Sas Connect",
     "stops": 1,
-    "duration": "14 hr 35 min",
-    "departure_description": "10:20 AM on Wed, Apr 7",
+    "duration": "29 hr 25 min",
+    "departure_description": "7:30 PM on Wed, Apr 7",
     "verdict": "typical",
     "band_low": 415,
-    "band_high": 760,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDQtMDciHwoDTEhSEgoyMDI3LTA0LTA3GgNDUEgqAlNLMgM1MDIiHwoDQ1BIEgoyMDI3LTA0LTA3GgNMQVgqAlNLMgM5MzFqBRIDTEhScgUSA0xBWEIBAUgBmAEC&curr=usd"
+    "band_high": 750,
+    "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjctMDQtMDciIAoDTEhSEgoyMDI3LTA0LTA3GgNDUEgqAlNLMgQxNTA4Ih8KA0NQSBIKMjAyNy0wNC0wOBoDTEFYKgJTSzIDOTMxagUSA0xIUnIFEgNMQVhCAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-12-15T21:28:19.111Z",
+   "fetched_at": "2026-12-29T21:28:36.964Z",
    "source": "rest"
   },
   {
@@ -293,18 +297,18 @@
    "date": "2027-04-21",
    "status": "ok",
    "fare": {
-    "price": 442,
-    "price_text": "$442",
+    "price": 412,
+    "price_text": "$412",
     "airline": "Scandinavian Airlines | Operated by Sas Connect",
     "stops": 1,
     "duration": "14 hr 35 min",
     "departure_description": "10:20 AM on Wed, Apr 21",
-    "verdict": "typical",
+    "verdict": "low",
     "band_low": 415,
-    "band_high": 760,
+    "band_high": 750,
     "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDQtMjEiHwoDTEhSEgoyMDI3LTA0LTIxGgNDUEgqAlNLMgM1MDIiHwoDQ1BIEgoyMDI3LTA0LTIxGgNMQVgqAlNLMgM5MzFqBRIDTEhScgUSA0xBWEIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-15T21:27:28.060Z",
+   "fetched_at": "2026-12-29T21:28:36.964Z",
    "source": "rest"
   },
   {
@@ -329,18 +333,18 @@
    "date": "2027-05-05",
    "status": "ok",
    "fare": {
-    "price": 415,
-    "price_text": "$415",
+    "price": 412,
+    "price_text": "$412",
     "airline": "Scandinavian Airlines | Operated by Sas Connect",
     "stops": 1,
     "duration": "29 hr 25 min",
     "departure_description": "7:30 PM on Wed, May 5",
     "verdict": "low",
-    "band_low": 460,
-    "band_high": 690,
+    "band_low": 455,
+    "band_high": 680,
     "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjctMDUtMDUiIAoDTEhSEgoyMDI3LTA1LTA1GgNDUEgqAlNLMgQxNTA4Ih8KA0NQSBIKMjAyNy0wNS0wNhoDTEFYKgJTSzIDOTMxagUSA0xIUnIFEgNMQVhCAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-12-15T21:27:28.060Z",
+   "fetched_at": "2026-12-29T21:27:09.394Z",
    "source": "rest"
   },
   {
@@ -365,18 +369,18 @@
    "date": "2027-05-19",
    "status": "ok",
    "fare": {
-    "price": 415,
-    "price_text": "$415",
+    "price": 439,
+    "price_text": "$439",
     "airline": "Scandinavian Airlines | Operated by Sas Connect",
     "stops": 1,
-    "duration": "29 hr 25 min",
-    "departure_description": "7:30 PM on Wed, May 19",
+    "duration": "14 hr 35 min",
+    "departure_description": "10:20 AM on Wed, May 19",
     "verdict": "low",
-    "band_low": 460,
-    "band_high": 690,
-    "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjctMDUtMTkiIAoDTEhSEgoyMDI3LTA1LTE5GgNDUEgqAlNLMgQxNTA4Ih8KA0NQSBIKMjAyNy0wNS0yMBoDTEFYKgJTSzIDOTMxagUSA0xIUnIFEgNMQVhCAQFIAZgBAg&curr=usd"
+    "band_low": 455,
+    "band_high": 680,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDUtMTkiHwoDTEhSEgoyMDI3LTA1LTE5GgNDUEgqAlNLMgM1MDIiHwoDQ1BIEgoyMDI3LTA1LTE5GgNMQVgqAlNLMgM5MzFqBRIDTEhScgUSA0xBWEIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-15T21:27:28.060Z",
+   "fetched_at": "2026-12-29T21:27:09.394Z",
    "source": "rest"
   },
   {
@@ -395,6 +399,24 @@
     "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDUtMjYiHwoDTEhSEgoyMDI3LTA1LTI2GgNDUEgqAlNLMgM1MDIiHwoDQ1BIEgoyMDI3LTA1LTI2GgNMQVgqAlNLMgM5MzFqBRIDTEhScgUSA0xBWEIBAUgBmAEC&curr=usd"
    },
    "fetched_at": "2026-12-22T21:27:21.462Z",
+   "source": "rest"
+  },
+  {
+   "date": "2027-06-02",
+   "status": "ok",
+   "fare": {
+    "price": 439,
+    "price_text": "$439",
+    "airline": "Scandinavian Airlines | Operated by Sas Connect",
+    "stops": 1,
+    "duration": "14 hr 35 min",
+    "departure_description": "10:20 AM on Wed, Jun 2",
+    "verdict": "low",
+    "band_low": 550,
+    "band_high": 780,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDYtMDIiHwoDTEhSEgoyMDI3LTA2LTAyGgNDUEgqAlNLMgM1MDIiHwoDQ1BIEgoyMDI3LTA2LTAyGgNMQVgqAlNLMgM5MzFqBRIDTEhScgUSA0xBWEIBAUgBmAEC&curr=usd"
+   },
+   "fetched_at": "2026-12-29T21:27:09.394Z",
    "source": "rest"
   }
  ]

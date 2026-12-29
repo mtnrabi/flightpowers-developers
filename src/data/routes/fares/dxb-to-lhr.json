@@ -6,24 +6,6 @@
  "trip": "one-way, 1 adult, economy",
  "points": [
   {
-   "date": "2026-12-23",
-   "status": "ok",
-   "fare": {
-    "price": 331,
-    "price_text": "$331",
-    "airline": "Gulf Air",
-    "stops": 1,
-    "duration": "13 hr 15 min",
-    "departure_description": "9:20 PM on Wed, Dec 23",
-    "verdict": "typical",
-    "band_low": 220,
-    "band_high": 345,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GloSCjIwMjYtMTItMjMiHwoDRFhCEgoyMDI2LTEyLTIzGgNCQUgqAkdGMgM1MTEiHQoDQkFIEgoyMDI2LTEyLTI0GgNMSFIqAkdGMgE3agUSA0RYQnIFEgNMSFJCAQFIAZgBAg&curr=usd"
-   },
-   "fetched_at": "2026-12-08T21:28:40.125Z",
-   "source": "rest"
-  },
-  {
    "date": "2026-12-30",
    "status": "ok",
    "fare": {
@@ -61,9 +43,20 @@
   },
   {
    "date": "2027-01-13",
-   "status": "failed",
-   "reason": "http 502",
-   "fetched_at": "2026-12-15T21:30:27.442Z",
+   "status": "ok",
+   "fare": {
+    "price": 290,
+    "price_text": "$290",
+    "airline": "Turkish Airlines",
+    "stops": 1,
+    "duration": "10 hr 20 min",
+    "departure_description": "8:35 AM on Wed, Jan 13",
+    "verdict": "typical",
+    "band_low": 260,
+    "band_high": 650,
+    "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjctMDEtMTMiHwoDRFhCEgoyMDI3LTAxLTEzGgNJU1QqAlRLMgM3NjMiIAoDSVNUEgoyMDI3LTAxLTEzGgNMSFIqAlRLMgQxOTg1agUSA0RYQnIFEgNMSFJCAQFIAZgBAg&curr=usd"
+   },
+   "fetched_at": "2026-12-29T21:30:25.947Z",
    "source": "rest"
   },
   {
@@ -86,9 +79,20 @@
   },
   {
    "date": "2027-01-27",
-   "status": "failed",
-   "reason": "http 502",
-   "fetched_at": "2026-12-15T21:30:27.442Z",
+   "status": "ok",
+   "fare": {
+    "price": 277,
+    "price_text": "$277",
+    "airline": "Oman Air",
+    "stops": 1,
+    "duration": "11 hr 25 min",
+    "departure_description": "11:00 AM on Wed, Jan 27",
+    "verdict": "typical",
+    "band_low": 260,
+    "band_high": 650,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDEtMjciHwoDRFhCEgoyMDI3LTAxLTI3GgNNQ1QqAldZMgM2MDQiHwoDTUNUEgoyMDI3LTAxLTI3GgNMSFIqAldZMgMxMDFqBRIDRFhCcgUSA0xIUkIBAUgBmAEC&curr=usd"
+   },
+   "fetched_at": "2026-12-29T21:30:25.947Z",
    "source": "rest"
   },
   {
@@ -113,18 +117,18 @@
    "date": "2027-02-10",
    "status": "ok",
    "fare": {
-    "price": 310,
-    "price_text": "$310",
-    "airline": "Royal Jordanian",
+    "price": 288,
+    "price_text": "$288",
+    "airline": "Qatar Airways | British Airways",
     "stops": 1,
-    "duration": "11 hr 25 min",
-    "departure_description": "6:45 AM on Wed, Feb 10",
-    "verdict": "high",
-    "band_low": 260,
-    "band_high": 290,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDItMTAiHwoDRFhCEgoyMDI3LTAyLTEwGgNBTU0qAlJKMgM2MTMiHwoDQU1NEgoyMDI3LTAyLTEwGgNMSFIqAlJKMgMxMTFqBRIDRFhCcgUSA0xIUkIBAUgBmAEC&curr=usd"
+    "duration": "12 hr 45 min",
+    "departure_description": "1:10 PM on Wed, Feb 10",
+    "verdict": "typical",
+    "band_low": 255,
+    "band_high": 310,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlsSCjIwMjctMDItMTAiIAoDRFhCEgoyMDI3LTAyLTEwGgNET0gqAlFSMgQxMDIzIh0KA0RPSBIKMjAyNy0wMi0xMBoDTEhSKgJRUjIBNWoFEgNEWEJyBRIDTEhSQgEBSAGYAQI&curr=usd"
    },
-   "fetched_at": "2026-12-15T21:30:27.442Z",
+   "fetched_at": "2026-12-29T21:30:25.947Z",
    "source": "rest"
   },
   {
@@ -149,18 +153,18 @@
    "date": "2027-02-24",
    "status": "ok",
    "fare": {
-    "price": 290,
-    "price_text": "$290",
-    "airline": "Turkish Airlines",
+    "price": 288,
+    "price_text": "$288",
+    "airline": "Qatar Airways | British Airways",
     "stops": 1,
-    "duration": "10 hr 20 min",
-    "departure_description": "8:35 AM on Wed, Feb 24",
+    "duration": "12 hr 45 min",
+    "departure_description": "1:10 PM on Wed, Feb 24",
     "verdict": "typical",
-    "band_low": 260,
-    "band_high": 290,
-    "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjctMDItMjQiHwoDRFhCEgoyMDI3LTAyLTI0GgNJU1QqAlRLMgM3NjMiIAoDSVNUEgoyMDI3LTAyLTI0GgNMSFIqAlRLMgQxOTg1agUSA0RYQnIFEgNMSFJCAQFIAZgBAg&curr=usd"
+    "band_low": 255,
+    "band_high": 310,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlsSCjIwMjctMDItMjQiIAoDRFhCEgoyMDI3LTAyLTI0GgNET0gqAlFSMgQxMDIzIh0KA0RPSBIKMjAyNy0wMi0yNBoDTEhSKgJRUjIBNWoFEgNEWEJyBRIDTEhSQgEBSAGYAQI&curr=usd"
    },
-   "fetched_at": "2026-12-15T21:30:27.442Z",
+   "fetched_at": "2026-12-29T21:30:25.947Z",
    "source": "rest"
   },
   {
@@ -185,18 +189,18 @@
    "date": "2027-03-10",
    "status": "ok",
    "fare": {
-    "price": 318,
-    "price_text": "$318",
-    "airline": "Turkish Airlines",
+    "price": 307,
+    "price_text": "$307",
+    "airline": "Qatar Airways | British Airways",
     "stops": 1,
-    "duration": "29 hr 15 min",
-    "departure_description": "8:35 AM on Wed, Mar 10",
+    "duration": "12 hr",
+    "departure_description": "10:25 PM on Wed, Mar 10",
     "verdict": "typical",
     "band_low": 250,
     "band_high": 350,
-    "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjctMDMtMTAiHwoDRFhCEgoyMDI3LTAzLTEwGgNJU1QqAlRLMgM3NjMiIAoDSVNUEgoyMDI3LTAzLTExGgNMSFIqAlRLMgQxOTc5agUSA0RYQnIFEgNMSFJCAQFIAZgBAg&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDMtMTAiIAoDRFhCEgoyMDI3LTAzLTEwGgNET0gqAlFSMgQxMDE1Ih4KA0RPSBIKMjAyNy0wMy0xMRoDTEhSKgJRUjICMTFqBRIDRFhCcgUSA0xIUkIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-15T21:30:27.442Z",
+   "fetched_at": "2026-12-29T21:30:25.947Z",
    "source": "rest"
   },
   {
@@ -221,18 +225,18 @@
    "date": "2027-03-24",
    "status": "ok",
    "fare": {
-    "price": 290,
-    "price_text": "$290",
-    "airline": "Turkish Airlines",
+    "price": 277,
+    "price_text": "$277",
+    "airline": "Oman Air",
     "stops": 1,
-    "duration": "10 hr 20 min",
-    "departure_description": "8:35 AM on Wed, Mar 24",
+    "duration": "11 hr 25 min",
+    "departure_description": "11:00 AM on Wed, Mar 24",
     "verdict": "typical",
     "band_low": 250,
     "band_high": 350,
-    "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjctMDMtMjQiHwoDRFhCEgoyMDI3LTAzLTI0GgNJU1QqAlRLMgM3NjMiIAoDSVNUEgoyMDI3LTAzLTI0GgNMSFIqAlRLMgQxOTg1agUSA0RYQnIFEgNMSFJCAQFIAZgBAg&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDMtMjQiHwoDRFhCEgoyMDI3LTAzLTI0GgNNQ1QqAldZMgM2MDQiHwoDTUNUEgoyMDI3LTAzLTI0GgNMSFIqAldZMgMxMDFqBRIDRFhCcgUSA0xIUkIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-15T21:30:27.442Z",
+   "fetched_at": "2026-12-29T21:30:25.947Z",
    "source": "rest"
   },
   {
@@ -255,9 +259,20 @@
   },
   {
    "date": "2027-04-07",
-   "status": "failed",
-   "reason": "http 502",
-   "fetched_at": "2026-12-15T21:30:27.442Z",
+   "status": "ok",
+   "fare": {
+    "price": 329,
+    "price_text": "$329",
+    "airline": "Kuwait Airways",
+    "stops": 1,
+    "duration": "13 hr 15 min",
+    "departure_description": "4:30 AM on Wed, Apr 7",
+    "verdict": "typical",
+    "band_low": 280,
+    "band_high": 500,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDQtMDciHwoDRFhCEgoyMDI3LTA0LTA3GgNLV0kqAktVMgM2NzgiHwoDS1dJEgoyMDI3LTA0LTA3GgNMSFIqAktVMgMxMDFqBRIDRFhCcgUSA0xIUkIBAUgBmAEC&curr=usd"
+   },
+   "fetched_at": "2026-12-29T21:30:25.947Z",
    "source": "rest"
   },
   {
@@ -282,18 +297,18 @@
    "date": "2027-04-21",
    "status": "ok",
    "fare": {
-    "price": 312,
-    "price_text": "$312",
+    "price": 288,
+    "price_text": "$288",
     "airline": "Qatar Airways | British Airways",
     "stops": 1,
-    "duration": "10 hr 25 min",
-    "departure_description": "5:50 AM on Wed, Apr 21",
+    "duration": "10 hr",
+    "departure_description": "11:25 PM on Wed, Apr 21",
     "verdict": "typical",
     "band_low": 280,
     "band_high": 500,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlsSCjIwMjctMDQtMjEiIAoDRFhCEgoyMDI3LTA0LTIxGgNET0gqAlFSMgQxMDAzIh0KA0RPSBIKMjAyNy0wNC0yMRoDTEhSKgJRUjIBM2oFEgNEWEJyBRIDTEhSQgEBSAGYAQI&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDQtMjEiIAoDRFhCEgoyMDI3LTA0LTIxGgNET0gqAlFSMgQxMDE5Ih4KA0RPSBIKMjAyNy0wNC0yMhoDTEhSKgJRUjICMTFqBRIDRFhCcgUSA0xIUkIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-15T21:29:55.557Z",
+   "fetched_at": "2026-12-29T21:30:25.947Z",
    "source": "rest"
   },
   {
@@ -318,18 +333,18 @@
    "date": "2027-05-05",
    "status": "ok",
    "fare": {
-    "price": 312,
-    "price_text": "$312",
-    "airline": "Qatar Airways | British Airways",
+    "price": 277,
+    "price_text": "$277",
+    "airline": "Oman Air",
     "stops": 1,
-    "duration": "10 hr 25 min",
-    "departure_description": "5:50 AM on Wed, May 5",
-    "verdict": "typical",
+    "duration": "11 hr 10 min",
+    "departure_description": "11:00 AM on Wed, May 5",
+    "verdict": "low",
     "band_low": 280,
     "band_high": 390,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlsSCjIwMjctMDUtMDUiIAoDRFhCEgoyMDI3LTA1LTA1GgNET0gqAlFSMgQxMDAzIh0KA0RPSBIKMjAyNy0wNS0wNRoDTEhSKgJRUjIBM2oFEgNEWEJyBRIDTEhSQgEBSAGYAQI&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDUtMDUiHwoDRFhCEgoyMDI3LTA1LTA1GgNNQ1QqAldZMgM2MDQiHwoDTUNUEgoyMDI3LTA1LTA1GgNMSFIqAldZMgMxMDFqBRIDRFhCcgUSA0xIUkIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-15T21:29:55.557Z",
+   "fetched_at": "2026-12-29T21:29:51.601Z",
    "source": "rest"
   },
   {
@@ -365,7 +380,7 @@
     "band_high": 390,
     "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDUtMTkiHwoDRFhCEgoyMDI3LTA1LTE5GgNLV0kqAktVMgM2NzgiHwoDS1dJEgoyMDI3LTA1LTE5GgNMSFIqAktVMgMxMDFqBRIDRFhCcgUSA0xIUkIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-15T21:29:55.557Z",
+   "fetched_at": "2026-12-29T21:29:51.601Z",
    "source": "rest"
   },
   {
@@ -384,6 +399,24 @@
     "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDUtMjYiHwoDRFhCEgoyMDI3LTA1LTI2GgNLV0kqAktVMgM2NzgiHwoDS1dJEgoyMDI3LTA1LTI2GgNMSFIqAktVMgMxMDFqBRIDRFhCcgUSA0xIUkIBAUgBmAEC&curr=usd"
    },
    "fetched_at": "2026-12-22T21:30:14.829Z",
+   "source": "rest"
+  },
+  {
+   "date": "2027-06-02",
+   "status": "ok",
+   "fare": {
+    "price": 225,
+    "price_text": "$225",
+    "airline": "Kuwait Airways",
+    "stops": 1,
+    "duration": "13 hr 15 min",
+    "departure_description": "4:30 AM on Wed, Jun 2",
+    "verdict": "low",
+    "band_low": 270,
+    "band_high": 360,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDYtMDIiHwoDRFhCEgoyMDI3LTA2LTAyGgNLV0kqAktVMgM2NzgiHwoDS1dJEgoyMDI3LTA2LTAyGgNMSFIqAktVMgMxMDFqBRIDRFhCcgUSA0xIUkIBAUgBmAEC&curr=usd"
+   },
+   "fetched_at": "2026-12-29T21:29:51.601Z",
    "source": "rest"
   }
  ]

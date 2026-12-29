@@ -6,24 +6,6 @@
  "trip": "one-way, 1 adult, economy",
  "points": [
   {
-   "date": "2026-12-23",
-   "status": "ok",
-   "fare": {
-    "price": 237,
-    "price_text": "$237",
-    "airline": "Thai Vietjet Air",
-    "stops": 0,
-    "duration": "5 hr 20 min",
-    "departure_description": "2:40 AM on Wed, Dec 23",
-    "verdict": "high",
-    "band_low": 175,
-    "band_high": 225,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjYtMTItMjMiHwoDQktLEgoyMDI2LTEyLTIzGgNJQ04qAlZaMgM4NTBqBRIDQktLcgUSA0lDTkIBAUgBmAEC&curr=usd"
-   },
-   "fetched_at": "2026-12-08T21:29:58.502Z",
-   "source": "rest"
-  },
-  {
    "date": "2026-12-30",
    "status": "ok",
    "fare": {
@@ -61,9 +43,20 @@
   },
   {
    "date": "2027-01-13",
-   "status": "failed",
-   "reason": "http 503 degraded",
-   "fetched_at": "2026-12-15T21:32:04.336Z",
+   "status": "ok",
+   "fare": {
+    "price": 153,
+    "price_text": "$153",
+    "airline": "Thai Vietjet Air",
+    "stops": 0,
+    "duration": "5 hr 20 min",
+    "departure_description": "2:40 AM on Wed, Jan 13",
+    "verdict": "typical",
+    "band_low": 140,
+    "band_high": 185,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDEtMTMiHwoDQktLEgoyMDI3LTAxLTEzGgNJQ04qAlZaMgM4NTBqBRIDQktLcgUSA0lDTkIBAUgBmAEC&curr=usd"
+   },
+   "fetched_at": "2026-12-29T21:31:08.607Z",
    "source": "rest"
   },
   {
@@ -88,18 +81,18 @@
    "date": "2027-01-27",
    "status": "ok",
    "fare": {
-    "price": 183,
-    "price_text": "$183",
-    "airline": "Hong Kong Express",
+    "price": 164,
+    "price_text": "$164",
+    "airline": "Sun Phu | Quoc Airways",
     "stops": 1,
-    "duration": "8 hr 25 min",
-    "departure_description": "10:40 AM on Wed, Jan 27",
+    "duration": "12 hr",
+    "departure_description": "3:30 PM on Wed, Jan 27",
     "verdict": "typical",
-    "band_low": 120,
+    "band_low": 140,
     "band_high": 185,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDEtMjciHwoDQktLEgoyMDI3LTAxLTI3GgNIS0cqAlVPMgM3MDUiHwoDSEtHEgoyMDI3LTAxLTI3GgNJQ04qAlVPMgM2MjZqBRIDQktLcgUSA0lDTkIBAUgBmAEC&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDEtMjciHwoDQktLEgoyMDI3LTAxLTI3GgNEQUQqAjlHMgM3NjAiHwoDREFEEgoyMDI3LTAxLTI3GgNJQ04qAjlHMgM0MjBqBRIDQktLcgUSA0lDTkIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-15T21:32:04.336Z",
+   "fetched_at": "2026-12-29T21:31:08.607Z",
    "source": "rest"
   },
   {
@@ -124,18 +117,18 @@
    "date": "2027-02-10",
    "status": "ok",
    "fare": {
-    "price": 258,
-    "price_text": "$258",
-    "airline": "Thai Vietjet Air",
-    "stops": 0,
-    "duration": "5 hr 20 min",
-    "departure_description": "2:40 AM on Wed, Feb 10",
-    "verdict": "high",
+    "price": 152,
+    "price_text": "$152",
+    "airline": "Sun Phu | Quoc Airways",
+    "stops": 1,
+    "duration": "12 hr 45 min",
+    "departure_description": "7:10 PM on Wed, Feb 10",
+    "verdict": "typical",
     "band_low": 120,
     "band_high": 255,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDItMTAiHwoDQktLEgoyMDI3LTAyLTEwGgNJQ04qAlZaMgM4NTBqBRIDQktLcgUSA0lDTkIBAUgBmAEC&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDItMTAiHwoDQktLEgoyMDI3LTAyLTEwGgNQUUMqAjlHMgM3MDgiHwoDUFFDEgoyMDI3LTAyLTExGgNJQ04qAjlHMgM0NTBqBRIDQktLcgUSA0lDTkIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-15T21:32:04.336Z",
+   "fetched_at": "2026-12-29T21:31:08.607Z",
    "source": "rest"
   },
   {
@@ -160,18 +153,18 @@
    "date": "2027-02-24",
    "status": "ok",
    "fare": {
-    "price": 183,
-    "price_text": "$183",
+    "price": 179,
+    "price_text": "$179",
     "airline": "Hong Kong Express",
     "stops": 1,
-    "duration": "9 hr 5 min",
-    "departure_description": "12:35 AM on Wed, Feb 24",
+    "duration": "8 hr 25 min",
+    "departure_description": "10:40 AM on Wed, Feb 24",
     "verdict": "typical",
     "band_low": 120,
     "band_high": 255,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDItMjQiHwoDQktLEgoyMDI3LTAyLTI0GgNIS0cqAlVPMgM3MzUiHwoDSEtHEgoyMDI3LTAyLTI0GgNJQ04qAlVPMgM2MThqBRIDQktLcgUSA0lDTkIBAUgBmAEC&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDItMjQiHwoDQktLEgoyMDI3LTAyLTI0GgNIS0cqAlVPMgM3MDUiHwoDSEtHEgoyMDI3LTAyLTI0GgNJQ04qAlVPMgM2MjZqBRIDQktLcgUSA0lDTkIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-15T21:32:04.336Z",
+   "fetched_at": "2026-12-29T21:31:08.607Z",
    "source": "rest"
   },
   {
@@ -196,18 +189,18 @@
    "date": "2027-03-10",
    "status": "ok",
    "fare": {
-    "price": 181,
-    "price_text": "$181",
-    "airline": "Trinity Airways",
-    "stops": 0,
-    "duration": "5 hr 30 min",
-    "departure_description": "1:30 AM on Wed, Mar 10",
+    "price": 179,
+    "price_text": "$179",
+    "airline": "Hong Kong Express",
+    "stops": 1,
+    "duration": "8 hr 25 min",
+    "departure_description": "10:40 AM on Wed, Mar 10",
     "verdict": "typical",
     "band_low": 120,
-    "band_high": 245,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDMtMTAiHwoDQktLEgoyMDI3LTAzLTEwGgNJQ04qAlRXMgMxMDJqBRIDQktLcgUSA0lDTkIBAUgBmAEC&curr=usd"
+    "band_high": 240,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDMtMTAiHwoDQktLEgoyMDI3LTAzLTEwGgNIS0cqAlVPMgM3MDUiHwoDSEtHEgoyMDI3LTAzLTEwGgNJQ04qAlVPMgM2MjZqBRIDQktLcgUSA0lDTkIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-15T21:32:04.336Z",
+   "fetched_at": "2026-12-29T21:31:08.607Z",
    "source": "rest"
   },
   {
@@ -230,9 +223,20 @@
   },
   {
    "date": "2027-03-24",
-   "status": "failed",
-   "reason": "http 502",
-   "fetched_at": "2026-12-15T21:32:04.336Z",
+   "status": "ok",
+   "fare": {
+    "price": 179,
+    "price_text": "$179",
+    "airline": "Hong Kong Express",
+    "stops": 1,
+    "duration": "8 hr 25 min",
+    "departure_description": "10:40 AM on Wed, Mar 24",
+    "verdict": "typical",
+    "band_low": 120,
+    "band_high": 240,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDMtMjQiHwoDQktLEgoyMDI3LTAzLTI0GgNIS0cqAlVPMgM3MDUiHwoDSEtHEgoyMDI3LTAzLTI0GgNJQ04qAlVPMgM2MjZqBRIDQktLcgUSA0lDTkIBAUgBmAEC&curr=usd"
+   },
+   "fetched_at": "2026-12-29T21:31:08.607Z",
    "source": "rest"
   },
   {
@@ -257,18 +261,18 @@
    "date": "2027-04-07",
    "status": "ok",
    "fare": {
-    "price": 252,
-    "price_text": "$252",
-    "airline": "Cebu Pacific",
+    "price": 227,
+    "price_text": "$227",
+    "airline": "Sun Phu | Quoc Airways",
     "stops": 1,
-    "duration": "25 hr 55 min",
-    "departure_description": "1:25 AM on Wed, Apr 7",
+    "duration": "11 hr 45 min",
+    "departure_description": "3:40 PM on Wed, Apr 7",
     "verdict": "typical",
     "band_low": 150,
     "band_high": 290,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDQtMDciHwoDQktLEgoyMDI3LTA0LTA3GgNNTkwqAjVKMgM5MzIiHwoDTU5MEgoyMDI3LTA0LTA4GgNJQ04qAjVKMgMxODZqBRIDQktLcgUSA0lDTkIBAUgBmAEC&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDQtMDciHwoDQktLEgoyMDI3LTA0LTA3GgNEQUQqAjlHMgM3NjAiHwoDREFEEgoyMDI3LTA0LTA3GgNJQ04qAjlHMgM0MjBqBRIDQktLcgUSA0lDTkIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-15T21:32:04.336Z",
+   "fetched_at": "2026-12-29T21:31:08.607Z",
    "source": "rest"
   },
   {
@@ -293,8 +297,8 @@
    "date": "2027-04-21",
    "status": "ok",
    "fare": {
-    "price": 183,
-    "price_text": "$183",
+    "price": 179,
+    "price_text": "$179",
     "airline": "Hong Kong Express",
     "stops": 1,
     "duration": "9 hr 35 min",
@@ -304,7 +308,7 @@
     "band_high": 290,
     "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDQtMjEiHwoDQktLEgoyMDI3LTA0LTIxGgNIS0cqAlVPMgM3MzMiHwoDSEtHEgoyMDI3LTA0LTIxGgNJQ04qAlVPMgM2MThqBRIDQktLcgUSA0lDTkIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-15T21:30:55.560Z",
+   "fetched_at": "2026-12-29T21:31:08.607Z",
    "source": "rest"
   },
   {
@@ -329,8 +333,8 @@
    "date": "2027-05-05",
    "status": "ok",
    "fare": {
-    "price": 192,
-    "price_text": "$192",
+    "price": 191,
+    "price_text": "$191",
     "airline": "Shandong",
     "stops": 1,
     "duration": "16 hr 50 min",
@@ -340,7 +344,7 @@
     "band_high": 225,
     "buy_link": "https://www.google.com/travel/flights?tfs=Gl4SCjIwMjctMDUtMDUiIAoDQktLEgoyMDI3LTA1LTA1GgNUTkEqAlNDMgQ4MDc2IiAKA1ROQRIKMjAyNy0wNS0wNRoDSUNOKgJTQzIEODAwOWoFEgNCS0tyBRIDSUNOQgEBSAGYAQI&curr=usd"
    },
-   "fetched_at": "2026-12-15T21:30:55.560Z",
+   "fetched_at": "2026-12-29T21:30:43.821Z",
    "source": "rest"
   },
   {
@@ -365,18 +369,18 @@
    "date": "2027-05-19",
    "status": "ok",
    "fare": {
-    "price": 183,
-    "price_text": "$183",
-    "airline": "Hong Kong Express",
+    "price": 174,
+    "price_text": "$174",
+    "airline": "Cebu Pacific",
     "stops": 1,
-    "duration": "9 hr 35 min",
-    "departure_description": "12:20 AM on Wed, May 19",
+    "duration": "21 hr 20 min",
+    "departure_description": "1:25 AM on Wed, May 19",
     "verdict": "typical",
     "band_low": 165,
     "band_high": 225,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDUtMTkiHwoDQktLEgoyMDI3LTA1LTE5GgNIS0cqAlVPMgM3MzMiHwoDSEtHEgoyMDI3LTA1LTE5GgNJQ04qAlVPMgM2MThqBRIDQktLcgUSA0lDTkIBAUgBmAEC&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDUtMTkiHwoDQktLEgoyMDI3LTA1LTE5GgNNTkwqAjVKMgM5MzIiHwoDTU5MEgoyMDI3LTA1LTE5GgNJQ04qAjVKMgMxODhqBRIDQktLcgUSA0lDTkIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-15T21:30:55.560Z",
+   "fetched_at": "2026-12-29T21:30:43.821Z",
    "source": "rest"
   },
   {
@@ -395,6 +399,24 @@
     "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDUtMjYiHwoDQktLEgoyMDI3LTA1LTI2GgNJQ04qAlZaMgM4NTBqBRIDQktLcgUSA0lDTkIBAUgBmAEC&curr=usd"
    },
    "fetched_at": "2026-12-22T21:32:09.269Z",
+   "source": "rest"
+  },
+  {
+   "date": "2027-06-02",
+   "status": "ok",
+   "fare": {
+    "price": 179,
+    "price_text": "$179",
+    "airline": "Hong Kong Express",
+    "stops": 1,
+    "duration": "9 hr 35 min",
+    "departure_description": "12:20 AM on Wed, Jun 2",
+    "verdict": "typical",
+    "band_low": 175,
+    "band_high": 215,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDYtMDIiHwoDQktLEgoyMDI3LTA2LTAyGgNIS0cqAlVPMgM3MzMiHwoDSEtHEgoyMDI3LTA2LTAyGgNJQ04qAlVPMgM2MThqBRIDQktLcgUSA0lDTkIBAUgBmAEC&curr=usd"
+   },
+   "fetched_at": "2026-12-29T21:30:43.821Z",
    "source": "rest"
   }
  ]

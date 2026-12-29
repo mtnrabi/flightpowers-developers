@@ -6,24 +6,6 @@
  "trip": "one-way, 1 adult, economy",
  "points": [
   {
-   "date": "2026-12-23",
-   "status": "ok",
-   "fare": {
-    "price": 381,
-    "price_text": "$381",
-    "airline": "Qantas | Air Tahiti Nui, Emirates",
-    "stops": 0,
-    "duration": "3 hr 10 min",
-    "departure_description": "7:05 AM on Wed, Dec 23",
-    "verdict": "typical",
-    "band_low": 210,
-    "band_high": 430,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjYtMTItMjMiHwoDU1lEEgoyMDI2LTEyLTIzGgNBS0wqAlFGMgMxNDFqBRIDU1lEcgUSA0FLTEIBAUgBmAEC&curr=usd"
-   },
-   "fetched_at": "2026-12-08T21:30:16.936Z",
-   "source": "rest"
-  },
-  {
    "date": "2026-12-30",
    "status": "ok",
    "fare": {
@@ -63,18 +45,18 @@
    "date": "2027-01-13",
    "status": "ok",
    "fare": {
-    "price": 237,
-    "price_text": "$237",
-    "airline": "Air New Zealand | Virgin Australia",
+    "price": 219,
+    "price_text": "$219",
+    "airline": "Jetstar",
     "stops": 0,
-    "duration": "3 hr 15 min",
-    "departure_description": "7:30 AM on Wed, Jan 13",
+    "duration": "3 hr 10 min",
+    "departure_description": "6:30 PM on Wed, Jan 13",
     "verdict": "typical",
-    "band_low": 180,
+    "band_low": 185,
     "band_high": 295,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDEtMTMiHwoDU1lEEgoyMDI3LTAxLTEzGgNBS0wqAk5aMgMxMTBqBRIDU1lEcgUSA0FLTEIBAUgBmAEC&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDEtMTMiHwoDU1lEEgoyMDI3LTAxLTEzGgNBS0wqAkpRMgMyMDlqBRIDU1lEcgUSA0FLTEIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-15T21:32:11.147Z",
+   "fetched_at": "2026-12-29T21:32:19.137Z",
    "source": "rest"
   },
   {
@@ -99,18 +81,18 @@
    "date": "2027-01-27",
    "status": "ok",
    "fare": {
-    "price": 197,
-    "price_text": "$197",
+    "price": 236,
+    "price_text": "$236",
     "airline": "Jetstar",
-    "stops": 0,
-    "duration": "3 hr 10 min",
-    "departure_description": "9:00 AM on Wed, Jan 27",
+    "stops": 1,
+    "duration": "10 hr 45 min",
+    "departure_description": "5:25 PM on Wed, Jan 27",
     "verdict": "typical",
-    "band_low": 180,
+    "band_low": 185,
     "band_high": 295,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDEtMjciHwoDU1lEEgoyMDI3LTAxLTI3GgNBS0wqAkpRMgMyMDFqBRIDU1lEcgUSA0FLTEIBAUgBmAEC&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDEtMjciHwoDU1lEEgoyMDI3LTAxLTI3GgNCTkUqAkpRMgM4MjAiHwoDQk5FEgoyMDI3LTAxLTI3GgNBS0wqAkpRMgMxNTFqBRIDU1lEcgUSA0FLTEIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-15T21:32:11.147Z",
+   "fetched_at": "2026-12-29T21:32:19.137Z",
    "source": "rest"
   },
   {
@@ -135,18 +117,18 @@
    "date": "2027-02-10",
    "status": "ok",
    "fare": {
-    "price": 197,
-    "price_text": "$197",
+    "price": 219,
+    "price_text": "$219",
     "airline": "Jetstar",
     "stops": 0,
     "duration": "3 hr 5 min",
     "departure_description": "11:00 AM on Wed, Feb 10",
     "verdict": "typical",
     "band_low": 155,
-    "band_high": 250,
+    "band_high": 255,
     "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDItMTAiHwoDU1lEEgoyMDI3LTAyLTEwGgNBS0wqAkpRMgMyMDdqBRIDU1lEcgUSA0FLTEIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-15T21:32:11.147Z",
+   "fetched_at": "2026-12-29T21:32:19.137Z",
    "source": "rest"
   },
   {
@@ -160,18 +142,18 @@
    "date": "2027-02-24",
    "status": "ok",
    "fare": {
-    "price": 217,
-    "price_text": "$217",
+    "price": 199,
+    "price_text": "$199",
     "airline": "Jetstar",
     "stops": 0,
-    "duration": "3 hr 10 min",
-    "departure_description": "9:00 AM on Wed, Feb 24",
+    "duration": "3 hr 5 min",
+    "departure_description": "11:00 AM on Wed, Feb 24",
     "verdict": "typical",
     "band_low": 155,
-    "band_high": 250,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDItMjQiHwoDU1lEEgoyMDI3LTAyLTI0GgNBS0wqAkpRMgMyMDFqBRIDU1lEcgUSA0FLTEIBAUgBmAEC&curr=usd"
+    "band_high": 255,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDItMjQiHwoDU1lEEgoyMDI3LTAyLTI0GgNBS0wqAkpRMgMyMDdqBRIDU1lEcgUSA0FLTEIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-15T21:32:11.147Z",
+   "fetched_at": "2026-12-29T21:32:19.137Z",
    "source": "rest"
   },
   {
@@ -196,18 +178,18 @@
    "date": "2027-03-10",
    "status": "ok",
    "fare": {
-    "price": 197,
-    "price_text": "$197",
+    "price": 165,
+    "price_text": "$165",
     "airline": "Jetstar",
     "stops": 0,
-    "duration": "3 hr 10 min",
-    "departure_description": "9:00 AM on Wed, Mar 10",
+    "duration": "3 hr 5 min",
+    "departure_description": "11:00 AM on Wed, Mar 10",
     "verdict": "typical",
     "band_low": 150,
     "band_high": 250,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDMtMTAiHwoDU1lEEgoyMDI3LTAzLTEwGgNBS0wqAkpRMgMyMDFqBRIDU1lEcgUSA0FLTEIBAUgBmAEC&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDMtMTAiHwoDU1lEEgoyMDI3LTAzLTEwGgNBS0wqAkpRMgMyMDdqBRIDU1lEcgUSA0FLTEIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-15T21:32:11.147Z",
+   "fetched_at": "2026-12-29T21:32:19.137Z",
    "source": "rest"
   },
   {
@@ -232,18 +214,18 @@
    "date": "2027-03-24",
    "status": "ok",
    "fare": {
-    "price": 217,
-    "price_text": "$217",
-    "airline": "STARLUX Airlines",
-    "stops": 0,
-    "duration": "3 hr 5 min",
-    "departure_description": "11:05 AM on Wed, Mar 24",
+    "price": 199,
+    "price_text": "$199",
+    "airline": "Jetstar",
+    "stops": 1,
+    "duration": "13 hr 5 min",
+    "departure_description": "9:10 AM on Wed, Mar 24",
     "verdict": "typical",
     "band_low": 150,
     "band_high": 250,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDMtMjQiHwoDU1lEEgoyMDI3LTAzLTI0GgNBS0wqAkpYMgMxODNqBRIDU1lEcgUSA0FLTEIBAUgBmAEC&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDMtMjQiHwoDU1lEEgoyMDI3LTAzLTI0GgNPT0wqAkpRMgM0MDQiHwoDT09MEgoyMDI3LTAzLTI0GgNBS0wqAkpRMgMxMzNqBRIDU1lEcgUSA0FLTEIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-15T21:32:11.147Z",
+   "fetched_at": "2026-12-29T21:32:19.137Z",
    "source": "rest"
   },
   {
@@ -268,18 +250,18 @@
    "date": "2027-04-07",
    "status": "ok",
    "fare": {
-    "price": 184,
-    "price_text": "$184",
+    "price": 186,
+    "price_text": "$186",
     "airline": "Jetstar",
     "stops": 0,
     "duration": "3 hr 10 min",
     "departure_description": "9:05 AM on Wed, Apr 7",
     "verdict": "typical",
     "band_low": 165,
-    "band_high": 310,
+    "band_high": 315,
     "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDQtMDciHwoDU1lEEgoyMDI3LTA0LTA3GgNBS0wqAkpRMgMyMDFqBRIDU1lEcgUSA0FLTEIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-15T21:32:11.147Z",
+   "fetched_at": "2026-12-29T21:32:19.137Z",
    "source": "rest"
   },
   {
@@ -304,18 +286,18 @@
    "date": "2027-04-21",
    "status": "ok",
    "fare": {
-    "price": 197,
-    "price_text": "$197",
+    "price": 199,
+    "price_text": "$199",
     "airline": "Jetstar",
     "stops": 0,
     "duration": "3 hr 10 min",
     "departure_description": "11:00 AM on Wed, Apr 21",
     "verdict": "typical",
     "band_low": 165,
-    "band_high": 310,
+    "band_high": 315,
     "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDQtMjEiHwoDU1lEEgoyMDI3LTA0LTIxGgNBS0wqAkpRMgMyMDVqBRIDU1lEcgUSA0FLTEIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-15T21:31:49.225Z",
+   "fetched_at": "2026-12-29T21:32:19.137Z",
    "source": "rest"
   },
   {
@@ -329,18 +311,18 @@
    "date": "2027-05-05",
    "status": "ok",
    "fare": {
-    "price": 184,
-    "price_text": "$184",
+    "price": 165,
+    "price_text": "$165",
     "airline": "Jetstar",
     "stops": 0,
     "duration": "3 hr 10 min",
-    "departure_description": "11:00 AM on Wed, May 5",
-    "verdict": "typical",
+    "departure_description": "9:05 AM on Wed, May 5",
+    "verdict": "low",
     "band_low": 170,
-    "band_high": 230,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDUtMDUiHwoDU1lEEgoyMDI3LTA1LTA1GgNBS0wqAkpRMgMyMDVqBRIDU1lEcgUSA0FLTEIBAUgBmAEC&curr=usd"
+    "band_high": 235,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDUtMDUiHwoDU1lEEgoyMDI3LTA1LTA1GgNBS0wqAkpRMgMyMDFqBRIDU1lEcgUSA0FLTEIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-15T21:31:49.225Z",
+   "fetched_at": "2026-12-29T21:31:37.695Z",
    "source": "rest"
   },
   {
@@ -365,18 +347,18 @@
    "date": "2027-05-19",
    "status": "ok",
    "fare": {
-    "price": 184,
-    "price_text": "$184",
+    "price": 165,
+    "price_text": "$165",
     "airline": "Jetstar",
     "stops": 0,
     "duration": "3 hr 10 min",
-    "departure_description": "11:00 AM on Wed, May 19",
-    "verdict": "typical",
+    "departure_description": "9:05 AM on Wed, May 19",
+    "verdict": "low",
     "band_low": 170,
-    "band_high": 230,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDUtMTkiHwoDU1lEEgoyMDI3LTA1LTE5GgNBS0wqAkpRMgMyMDVqBRIDU1lEcgUSA0FLTEIBAUgBmAEC&curr=usd"
+    "band_high": 235,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDUtMTkiHwoDU1lEEgoyMDI3LTA1LTE5GgNBS0wqAkpRMgMyMDFqBRIDU1lEcgUSA0FLTEIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-15T21:31:49.225Z",
+   "fetched_at": "2026-12-29T21:31:37.695Z",
    "source": "rest"
   },
   {
@@ -395,6 +377,24 @@
     "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDUtMjYiHwoDU1lEEgoyMDI3LTA1LTI2GgNBS0wqAkpRMgMyMDVqBRIDU1lEcgUSA0FLTEIBAUgBmAEC&curr=usd"
    },
    "fetched_at": "2026-12-22T21:32:43.405Z",
+   "source": "rest"
+  },
+  {
+   "date": "2027-06-02",
+   "status": "ok",
+   "fare": {
+    "price": 165,
+    "price_text": "$165",
+    "airline": "Jetstar",
+    "stops": 0,
+    "duration": "3 hr 10 min",
+    "departure_description": "9:05 AM on Wed, Jun 2",
+    "verdict": "low",
+    "band_low": 170,
+    "band_high": 215,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDYtMDIiHwoDU1lEEgoyMDI3LTA2LTAyGgNBS0wqAkpRMgMyMDFqBRIDU1lEcgUSA0FLTEIBAUgBmAEC&curr=usd"
+   },
+   "fetched_at": "2026-12-29T21:31:37.695Z",
    "source": "rest"
   }
  ]

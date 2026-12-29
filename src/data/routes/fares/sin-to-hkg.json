@@ -6,24 +6,6 @@
  "trip": "one-way, 1 adult, economy",
  "points": [
   {
-   "date": "2026-12-23",
-   "status": "ok",
-   "fare": {
-    "price": 303,
-    "price_text": "$303",
-    "airline": "AirAsia",
-    "stops": 1,
-    "duration": "10 hr",
-    "departure_description": "7:55 AM on Wed, Dec 23",
-    "verdict": "high",
-    "band_low": 190,
-    "band_high": 285,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjYtMTItMjMiHwoDU0lOEgoyMDI2LTEyLTIzGgNLVUwqAkFLMgM3MDAiHwoDS1VMEgoyMDI2LTEyLTIzGgNIS0cqAkFLMgMxMzZqBRIDU0lOcgUSA0hLR0IBAUgBmAEC&curr=usd"
-   },
-   "fetched_at": "2026-12-08T21:29:13.882Z",
-   "source": "rest"
-  },
-  {
    "date": "2026-12-30",
    "status": "ok",
    "fare": {
@@ -74,7 +56,7 @@
     "band_high": 165,
     "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDEtMTMiHwoDU0lOEgoyMDI3LTAxLTEzGgNIS0cqAlRSMgM5ODJqBRIDU0lOcgUSA0hLR0IBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-15T21:30:54.907Z",
+   "fetched_at": "2026-12-29T21:30:56.868Z",
    "source": "rest"
   },
   {
@@ -99,8 +81,8 @@
    "date": "2027-01-27",
    "status": "ok",
    "fare": {
-    "price": 124,
-    "price_text": "$124",
+    "price": 127,
+    "price_text": "$127",
     "airline": "Scoot",
     "stops": 0,
     "duration": "4 hr 35 min",
@@ -110,7 +92,7 @@
     "band_high": 165,
     "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDEtMjciHwoDU0lOEgoyMDI3LTAxLTI3GgNIS0cqAlRSMgM5ODJqBRIDU0lOcgUSA0hLR0IBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-15T21:30:54.907Z",
+   "fetched_at": "2026-12-29T21:30:56.868Z",
    "source": "rest"
   },
   {
@@ -135,8 +117,8 @@
    "date": "2027-02-10",
    "status": "ok",
    "fare": {
-    "price": 190,
-    "price_text": "$190",
+    "price": 186,
+    "price_text": "$186",
     "airline": "Cebu Pacific",
     "stops": 1,
     "duration": "11 hr 45 min",
@@ -146,7 +128,7 @@
     "band_high": 260,
     "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDItMTAiHwoDU0lOEgoyMDI3LTAyLTEwGgNNTkwqAjVKMgM4MDQiHwoDTU5MEgoyMDI3LTAyLTEwGgNIS0cqAjVKMgMxNDJqBRIDU0lOcgUSA0hLR0IBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-15T21:30:54.907Z",
+   "fetched_at": "2026-12-29T21:30:56.868Z",
    "source": "rest"
   },
   {
@@ -171,8 +153,8 @@
    "date": "2027-02-24",
    "status": "ok",
    "fare": {
-    "price": 163,
-    "price_text": "$163",
+    "price": 146,
+    "price_text": "$146",
     "airline": "Scoot",
     "stops": 0,
     "duration": "4 hr 35 min",
@@ -182,7 +164,7 @@
     "band_high": 260,
     "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDItMjQiHwoDU0lOEgoyMDI3LTAyLTI0GgNIS0cqAlRSMgM5ODJqBRIDU0lOcgUSA0hLR0IBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-15T21:30:54.907Z",
+   "fetched_at": "2026-12-29T21:30:56.868Z",
    "source": "rest"
   },
   {
@@ -207,18 +189,18 @@
    "date": "2027-03-10",
    "status": "ok",
    "fare": {
-    "price": 198,
-    "price_text": "$198",
-    "airline": "Cebu Pacific",
+    "price": 187,
+    "price_text": "$187",
+    "airline": "Royal Brunei",
     "stops": 1,
-    "duration": "9 hr 30 min",
-    "departure_description": "10:50 AM on Wed, Mar 10",
+    "duration": "25 hr 25 min",
+    "departure_description": "12:10 PM on Wed, Mar 10",
     "verdict": "high",
     "band_low": 130,
     "band_high": 185,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDMtMTAiHwoDU0lOEgoyMDI3LTAzLTEwGgNNTkwqAjVKMgM4MTgiHwoDTU5MEgoyMDI3LTAzLTEwGgNIS0cqAjVKMgMxMTRqBRIDU0lOcgUSA0hLR0IBAUgBmAEC&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDMtMTAiHwoDU0lOEgoyMDI3LTAzLTEwGgNCV04qAkJJMgM0MjIiHwoDQldOEgoyMDI3LTAzLTExGgNIS0cqAkJJMgM2MzVqBRIDU0lOcgUSA0hLR0IBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-15T21:30:54.907Z",
+   "fetched_at": "2026-12-29T21:30:56.868Z",
    "source": "rest"
   },
   {
@@ -243,8 +225,8 @@
    "date": "2027-03-24",
    "status": "ok",
    "fare": {
-    "price": 163,
-    "price_text": "$163",
+    "price": 146,
+    "price_text": "$146",
     "airline": "Scoot",
     "stops": 0,
     "duration": "4 hr 35 min",
@@ -254,7 +236,7 @@
     "band_high": 185,
     "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDMtMjQiHwoDU0lOEgoyMDI3LTAzLTI0GgNIS0cqAlRSMgM5ODJqBRIDU0lOcgUSA0hLR0IBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-15T21:30:54.907Z",
+   "fetched_at": "2026-12-29T21:30:56.868Z",
    "source": "rest"
   },
   {
@@ -290,7 +272,7 @@
     "band_high": 210,
     "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDQtMDciHwoDU0lOEgoyMDI3LTA0LTA3GgNNTkwqAjVKMgM4MDQiHwoDTU5MEgoyMDI3LTA0LTA3GgNIS0cqAjVKMgMxMTBqBRIDU0lOcgUSA0hLR0IBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-15T21:30:54.907Z",
+   "fetched_at": "2026-12-29T21:30:56.868Z",
    "source": "rest"
   },
   {
@@ -315,8 +297,8 @@
    "date": "2027-04-21",
    "status": "ok",
    "fare": {
-    "price": 173,
-    "price_text": "$173",
+    "price": 169,
+    "price_text": "$169",
     "airline": "Cebu Pacific",
     "stops": 1,
     "duration": "11 hr 50 min",
@@ -326,7 +308,7 @@
     "band_high": 210,
     "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDQtMjEiHwoDU0lOEgoyMDI3LTA0LTIxGgNNTkwqAjVKMgM4MDQiHwoDTU5MEgoyMDI3LTA0LTIxGgNIS0cqAjVKMgMxNDJqBRIDU0lOcgUSA0hLR0IBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-15T21:30:37.353Z",
+   "fetched_at": "2026-12-29T21:30:56.868Z",
    "source": "rest"
   },
   {
@@ -344,14 +326,14 @@
     "price_text": "$177",
     "airline": "Cebu Pacific",
     "stops": 1,
-    "duration": "9 hr 30 min",
-    "departure_description": "10:50 AM on Wed, May 5",
+    "duration": "8 hr 35 min",
+    "departure_description": "1:10 AM on Wed, May 5",
     "verdict": "typical",
     "band_low": 135,
     "band_high": 230,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDUtMDUiHwoDU0lOEgoyMDI3LTA1LTA1GgNNTkwqAjVKMgM4MTgiHwoDTU5MEgoyMDI3LTA1LTA1GgNIS0cqAjVKMgMxMTRqBRIDU0lOcgUSA0hLR0IBAUgBmAEC&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDUtMDUiHwoDU0lOEgoyMDI3LTA1LTA1GgNNTkwqAjVKMgM4MDQiHwoDTU5MEgoyMDI3LTA1LTA1GgNIS0cqAjVKMgMxMTBqBRIDU0lOcgUSA0hLR0IBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-15T21:30:37.353Z",
+   "fetched_at": "2026-12-29T21:30:22.763Z",
    "source": "rest"
   },
   {
@@ -376,18 +358,18 @@
    "date": "2027-05-19",
    "status": "ok",
    "fare": {
-    "price": 163,
-    "price_text": "$163",
+    "price": 169,
+    "price_text": "$169",
     "airline": "Cebu Pacific",
     "stops": 1,
-    "duration": "9 hr 30 min",
-    "departure_description": "10:50 AM on Wed, May 19",
+    "duration": "11 hr 50 min",
+    "departure_description": "1:10 AM on Wed, May 19",
     "verdict": "typical",
     "band_low": 135,
     "band_high": 230,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDUtMTkiHwoDU0lOEgoyMDI3LTA1LTE5GgNNTkwqAjVKMgM4MTgiHwoDTU5MEgoyMDI3LTA1LTE5GgNIS0cqAjVKMgMxMTRqBRIDU0lOcgUSA0hLR0IBAUgBmAEC&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDUtMTkiHwoDU0lOEgoyMDI3LTA1LTE5GgNNTkwqAjVKMgM4MDQiHwoDTU5MEgoyMDI3LTA1LTE5GgNIS0cqAjVKMgMxNDJqBRIDU0lOcgUSA0hLR0IBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-15T21:30:37.353Z",
+   "fetched_at": "2026-12-29T21:30:22.763Z",
    "source": "rest"
   },
   {
@@ -406,6 +388,24 @@
     "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDUtMjYiHwoDU0lOEgoyMDI3LTA1LTI2GgNNTkwqAjVKMgM4MTgiHwoDTU5MEgoyMDI3LTA1LTI2GgNIS0cqAjVKMgMxMTRqBRIDU0lOcgUSA0hLR0IBAUgBmAEC&curr=usd"
    },
    "fetched_at": "2026-12-22T21:31:42.982Z",
+   "source": "rest"
+  },
+  {
+   "date": "2027-06-02",
+   "status": "ok",
+   "fare": {
+    "price": 169,
+    "price_text": "$169",
+    "airline": "Cebu Pacific",
+    "stops": 1,
+    "duration": "8 hr 35 min",
+    "departure_description": "1:10 AM on Wed, Jun 2",
+    "verdict": "typical",
+    "band_low": 140,
+    "band_high": 200,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDYtMDIiHwoDU0lOEgoyMDI3LTA2LTAyGgNNTkwqAjVKMgM4MDQiHwoDTU5MEgoyMDI3LTA2LTAyGgNIS0cqAjVKMgMxMTBqBRIDU0lOcgUSA0hLR0IBAUgBmAEC&curr=usd"
+   },
+   "fetched_at": "2026-12-29T21:30:22.763Z",
    "source": "rest"
   }
  ]

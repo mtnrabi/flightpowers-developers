@@ -6,24 +6,6 @@
  "trip": "one-way, 1 adult, economy",
  "points": [
   {
-   "date": "2026-12-23",
-   "status": "ok",
-   "fare": {
-    "price": 80,
-    "price_text": "$80",
-    "airline": "AirAsia",
-    "stops": 0,
-    "duration": "1 hr 5 min",
-    "departure_description": "7:55 AM on Wed, Dec 23",
-    "verdict": "typical",
-    "band_low": 65,
-    "band_high": 95,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjYtMTItMjMiHwoDU0lOEgoyMDI2LTEyLTIzGgNLVUwqAkFLMgM3MDBqBRIDU0lOcgUSA0tVTEIBAUgBmAEC&curr=usd"
-   },
-   "fetched_at": "2026-12-08T21:29:13.882Z",
-   "source": "rest"
-  },
-  {
    "date": "2026-12-30",
    "status": "ok",
    "fare": {
@@ -67,14 +49,14 @@
     "price_text": "$65",
     "airline": "AirAsia",
     "stops": 0,
-    "duration": "1 hr 10 min",
-    "departure_description": "3:05 PM on Wed, Jan 13",
+    "duration": "1 hr 5 min",
+    "departure_description": "10:00 AM on Wed, Jan 13",
     "verdict": "typical",
-    "band_low": 50,
+    "band_low": 55,
     "band_high": 70,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDEtMTMiHwoDU0lOEgoyMDI3LTAxLTEzGgNLVUwqAkFLMgM3MTJqBRIDU0lOcgUSA0tVTEIBAUgBmAEC&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDEtMTMiHwoDU0lOEgoyMDI3LTAxLTEzGgNLVUwqAkFLMgM3MDRqBRIDU0lOcgUSA0tVTEIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-15T21:30:54.907Z",
+   "fetched_at": "2026-12-29T21:30:56.868Z",
    "source": "rest"
   },
   {
@@ -104,13 +86,13 @@
     "airline": "AirAsia",
     "stops": 0,
     "duration": "1 hr 5 min",
-    "departure_description": "7:55 AM on Wed, Jan 27",
+    "departure_description": "10:00 AM on Wed, Jan 27",
     "verdict": "typical",
-    "band_low": 50,
+    "band_low": 55,
     "band_high": 70,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDEtMjciHwoDU0lOEgoyMDI3LTAxLTI3GgNLVUwqAkFLMgM3MDBqBRIDU0lOcgUSA0tVTEIBAUgBmAEC&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDEtMjciHwoDU0lOEgoyMDI3LTAxLTI3GgNLVUwqAkFLMgM3MDRqBRIDU0lOcgUSA0tVTEIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-15T21:30:54.907Z",
+   "fetched_at": "2026-12-29T21:30:56.868Z",
    "source": "rest"
   },
   {
@@ -146,7 +128,7 @@
     "band_high": 130,
     "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDItMTAiHwoDU0lOEgoyMDI3LTAyLTEwGgNLVUwqAkFLMgM3MDBqBRIDU0lOcgUSA0tVTEIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-15T21:30:54.907Z",
+   "fetched_at": "2026-12-29T21:30:56.868Z",
    "source": "rest"
   },
   {
@@ -169,9 +151,20 @@
   },
   {
    "date": "2027-02-24",
-   "status": "failed",
-   "reason": "http 502",
-   "fetched_at": "2026-12-15T21:30:54.907Z",
+   "status": "ok",
+   "fare": {
+    "price": 65,
+    "price_text": "$65",
+    "airline": "AirAsia",
+    "stops": 0,
+    "duration": "1 hr 5 min",
+    "departure_description": "12:10 PM on Wed, Feb 24",
+    "verdict": "typical",
+    "band_low": 50,
+    "band_high": 130,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDItMjQiHwoDU0lOEgoyMDI3LTAyLTI0GgNLVUwqAkFLMgM3MDZqBRIDU0lOcgUSA0tVTEIBAUgBmAEC&curr=usd"
+   },
+   "fetched_at": "2026-12-29T21:30:56.868Z",
    "source": "rest"
   },
   {
@@ -200,14 +193,14 @@
     "price_text": "$66",
     "airline": "AirAsia",
     "stops": 0,
-    "duration": "1 hr 5 min",
-    "departure_description": "7:55 AM on Wed, Mar 10",
+    "duration": "1 hr 10 min",
+    "departure_description": "8:15 PM on Wed, Mar 10",
     "verdict": "typical",
     "band_low": 50,
     "band_high": 70,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDMtMTAiHwoDU0lOEgoyMDI3LTAzLTEwGgNLVUwqAkFLMgM3MDBqBRIDU0lOcgUSA0tVTEIBAUgBmAEC&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDMtMTAiHwoDU0lOEgoyMDI3LTAzLTEwGgNLVUwqAkFLMgM3MThqBRIDU0lOcgUSA0tVTEIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-15T21:30:54.907Z",
+   "fetched_at": "2026-12-29T21:30:56.868Z",
    "source": "rest"
   },
   {
@@ -243,7 +236,7 @@
     "band_high": 70,
     "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDMtMjQiHwoDU0lOEgoyMDI3LTAzLTI0GgNLVUwqAkFLMgM3MDBqBRIDU0lOcgUSA0tVTEIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-15T21:30:54.907Z",
+   "fetched_at": "2026-12-29T21:30:56.868Z",
    "source": "rest"
   },
   {
@@ -273,13 +266,13 @@
     "airline": "AirAsia",
     "stops": 0,
     "duration": "1 hr 5 min",
-    "departure_description": "7:55 AM on Wed, Apr 7",
+    "departure_description": "12:10 PM on Wed, Apr 7",
     "verdict": "typical",
-    "band_low": 55,
+    "band_low": 50,
     "band_high": 70,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDQtMDciHwoDU0lOEgoyMDI3LTA0LTA3GgNLVUwqAkFLMgM3MDBqBRIDU0lOcgUSA0tVTEIBAUgBmAEC&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDQtMDciHwoDU0lOEgoyMDI3LTA0LTA3GgNLVUwqAkFLMgM3MDZqBRIDU0lOcgUSA0tVTEIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-15T21:30:54.907Z",
+   "fetched_at": "2026-12-29T21:30:56.868Z",
    "source": "rest"
   },
   {
@@ -306,16 +299,16 @@
    "fare": {
     "price": 70,
     "price_text": "$70",
-    "airline": "Scoot",
+    "airline": "AirAsia",
     "stops": 0,
-    "duration": "1 hr 15 min",
-    "departure_description": "5:00 PM on Wed, Apr 21",
+    "duration": "1 hr 5 min",
+    "departure_description": "12:10 PM on Wed, Apr 21",
     "verdict": "typical",
-    "band_low": 55,
+    "band_low": 50,
     "band_high": 70,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDQtMjEiHwoDU0lOEgoyMDI3LTA0LTIxGgNLVUwqAlRSMgM0NjhqBRIDU0lOcgUSA0tVTEIBAUgBmAEC&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDQtMjEiHwoDU0lOEgoyMDI3LTA0LTIxGgNLVUwqAkFLMgM3MDZqBRIDU0lOcgUSA0tVTEIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-15T21:30:37.353Z",
+   "fetched_at": "2026-12-29T21:30:56.868Z",
    "source": "rest"
   },
   {
@@ -345,13 +338,13 @@
     "airline": "AirAsia",
     "stops": 0,
     "duration": "1 hr 5 min",
-    "departure_description": "7:55 AM on Wed, May 5",
+    "departure_description": "12:10 PM on Wed, May 5",
     "verdict": "typical",
     "band_low": 55,
     "band_high": 85,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDUtMDUiHwoDU0lOEgoyMDI3LTA1LTA1GgNLVUwqAkFLMgM3MDBqBRIDU0lOcgUSA0tVTEIBAUgBmAEC&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDUtMDUiHwoDU0lOEgoyMDI3LTA1LTA1GgNLVUwqAkFLMgM3MDZqBRIDU0lOcgUSA0tVTEIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-15T21:30:37.353Z",
+   "fetched_at": "2026-12-29T21:30:22.763Z",
    "source": "rest"
   },
   {
@@ -387,7 +380,7 @@
     "band_high": 85,
     "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDUtMTkiHwoDU0lOEgoyMDI3LTA1LTE5GgNLVUwqAlRSMgM0NjhqBRIDU0lOcgUSA0tVTEIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-15T21:30:37.353Z",
+   "fetched_at": "2026-12-29T21:30:22.763Z",
    "source": "rest"
   },
   {
@@ -406,6 +399,24 @@
     "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDUtMjYiHwoDU0lOEgoyMDI3LTA1LTI2GgNLVUwqAlRSMgM0NTBqBRIDU0lOcgUSA0tVTEIBAUgBmAEC&curr=usd"
    },
    "fetched_at": "2026-12-22T21:31:42.982Z",
+   "source": "rest"
+  },
+  {
+   "date": "2027-06-02",
+   "status": "ok",
+   "fare": {
+    "price": 84,
+    "price_text": "$84",
+    "airline": "Scoot",
+    "stops": 0,
+    "duration": "1 hr 15 min",
+    "departure_description": "9:20 AM on Wed, Jun 2",
+    "verdict": "typical",
+    "band_low": 65,
+    "band_high": 85,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDYtMDIiHwoDU0lOEgoyMDI3LTA2LTAyGgNLVUwqAlRSMgM0NTBqBRIDU0lOcgUSA0tVTEIBAUgBmAEC&curr=usd"
+   },
+   "fetched_at": "2026-12-29T21:30:22.763Z",
    "source": "rest"
   }
  ]

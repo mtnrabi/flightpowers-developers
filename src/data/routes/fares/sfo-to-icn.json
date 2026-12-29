@@ -6,24 +6,6 @@
  "trip": "one-way, 1 adult, economy",
  "points": [
   {
-   "date": "2026-12-23",
-   "status": "ok",
-   "fare": {
-    "price": 1052,
-    "price_text": "$1052",
-    "airline": "United",
-    "stops": 1,
-    "duration": "25 hr 55 min",
-    "departure_description": "9:30 PM on Wed, Dec 23",
-    "verdict": "typical",
-    "band_low": 540,
-    "band_high": 1350,
-    "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjYtMTItMjMiIAoDU0ZPEgoyMDI2LTEyLTIzGgNFV1IqAlVBMgQyNDgyIh8KA0VXUhIKMjAyNi0xMi0yNBoDSUNOKgJVQTIDMjg1agUSA1NGT3IFEgNJQ05CAQFIAZgBAg&curr=usd"
-   },
-   "fetched_at": "2026-12-08T21:24:43.817Z",
-   "source": "rest"
-  },
-  {
    "date": "2026-12-30",
    "status": "ok",
    "fare": {
@@ -63,18 +45,18 @@
    "date": "2027-01-13",
    "status": "ok",
    "fare": {
-    "price": 349,
-    "price_text": "$349",
-    "airline": "United",
+    "price": 339,
+    "price_text": "$339",
+    "airline": "Air Premia",
     "stops": 0,
-    "duration": "12 hr 55 min",
-    "departure_description": "10:20 AM on Wed, Jan 13",
+    "duration": "13 hr",
+    "departure_description": "3:20 PM on Wed, Jan 13",
     "verdict": "typical",
     "band_low": 335,
-    "band_high": 475,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDEtMTMiHwoDU0ZPEgoyMDI3LTAxLTEzGgNJQ04qAlVBMgM4OTNqBRIDU0ZPcgUSA0lDTkIBAUgBmAEC&curr=usd"
+    "band_high": 450,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDEtMTMiHwoDU0ZPEgoyMDI3LTAxLTEzGgNJQ04qAllQMgMxMTJqBRIDU0ZPcgUSA0lDTkIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-15T21:26:00.409Z",
+   "fetched_at": "2026-12-29T21:26:07.072Z",
    "source": "rest"
   },
   {
@@ -107,10 +89,10 @@
     "departure_description": "3:20 PM on Wed, Jan 27",
     "verdict": "typical",
     "band_low": 335,
-    "band_high": 475,
+    "band_high": 450,
     "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDEtMjciHwoDU0ZPEgoyMDI3LTAxLTI3GgNJQ04qAllQMgMxMTJqBRIDU0ZPcgUSA0lDTkIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-15T21:26:00.409Z",
+   "fetched_at": "2026-12-29T21:26:07.072Z",
    "source": "rest"
   },
   {
@@ -141,12 +123,12 @@
     "stops": 0,
     "duration": "13 hr",
     "departure_description": "3:20 PM on Wed, Feb 10",
-    "verdict": "low",
-    "band_low": 365,
+    "verdict": "typical",
+    "band_low": 335,
     "band_high": 540,
     "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDItMTAiHwoDU0ZPEgoyMDI3LTAyLTEwGgNJQ04qAllQMgMxMTJqBRIDU0ZPcgUSA0lDTkIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-15T21:26:00.409Z",
+   "fetched_at": "2026-12-29T21:26:07.072Z",
    "source": "rest"
   },
   {
@@ -177,12 +159,12 @@
     "stops": 0,
     "duration": "13 hr",
     "departure_description": "3:20 PM on Wed, Feb 24",
-    "verdict": "low",
-    "band_low": 365,
+    "verdict": "typical",
+    "band_low": 335,
     "band_high": 540,
     "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDItMjQiHwoDU0ZPEgoyMDI3LTAyLTI0GgNJQ04qAllQMgMxMTJqBRIDU0ZPcgUSA0lDTkIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-15T21:26:00.409Z",
+   "fetched_at": "2026-12-29T21:26:07.072Z",
    "source": "rest"
   },
   {
@@ -218,7 +200,7 @@
     "band_high": 670,
     "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDMtMTAiHwoDU0ZPEgoyMDI3LTAzLTEwGgNJQ04qAllQMgMxMTJqBRIDU0ZPcgUSA0lDTkIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-15T21:26:00.409Z",
+   "fetched_at": "2026-12-29T21:26:07.072Z",
    "source": "rest"
   },
   {
@@ -254,7 +236,7 @@
     "band_high": 670,
     "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjctMDMtMjQiIAoDU0ZPEgoyMDI3LTAzLTI0GgNTRUEqAkFTMgQxMzY1Ih8KA1NFQRIKMjAyNy0wMy0yNBoDSUNOKgJBUzIDMTE5agUSA1NGT3IFEgNJQ05CAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-12-15T21:26:00.409Z",
+   "fetched_at": "2026-12-29T21:26:07.072Z",
    "source": "rest"
   },
   {
@@ -290,7 +272,7 @@
     "band_high": 580,
     "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDQtMDciHwoDU0ZPEgoyMDI3LTA0LTA3GgNJQ04qAllQMgMxMTJqBRIDU0ZPcgUSA0lDTkIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-15T21:26:00.409Z",
+   "fetched_at": "2026-12-29T21:26:07.072Z",
    "source": "rest"
   },
   {
@@ -326,7 +308,7 @@
     "band_high": 580,
     "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDQtMjEiHwoDU0ZPEgoyMDI3LTA0LTIxGgNJQ04qAllQMgMxMTJqBRIDU0ZPcgUSA0lDTkIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-15T21:25:37.325Z",
+   "fetched_at": "2026-12-29T21:26:07.072Z",
    "source": "rest"
   },
   {
@@ -362,7 +344,7 @@
     "band_high": 940,
     "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDUtMDUiHwoDU0ZPEgoyMDI3LTA1LTA1GgNJQ04qAllQMgMxMTJqBRIDU0ZPcgUSA0lDTkIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-15T21:25:37.325Z",
+   "fetched_at": "2026-12-29T21:25:20.848Z",
    "source": "rest"
   },
   {
@@ -387,18 +369,18 @@
    "date": "2027-05-19",
    "status": "ok",
    "fare": {
-    "price": 625,
-    "price_text": "$625",
-    "airline": "China Airlines",
+    "price": 590,
+    "price_text": "$590",
+    "airline": "WestJet",
     "stops": 1,
-    "duration": "18 hr 20 min",
-    "departure_description": "1:05 AM on Wed, May 19",
+    "duration": "20 hr 45 min",
+    "departure_description": "6:00 AM on Wed, May 19",
     "verdict": "typical",
     "band_low": 495,
     "band_high": 940,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GloSCjIwMjctMDUtMTkiHQoDU0ZPEgoyMDI3LTA1LTE5GgNUUEUqAkNJMgEzIh8KA1RQRRIKMjAyNy0wNS0yMBoDSUNOKgJDSTIDMTYwagUSA1NGT3IFEgNJQ05CAQFIAZgBAg&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDUtMTkiIAoDU0ZPEgoyMDI3LTA1LTE5GgNZWUMqAldTMgQxNTAxIh4KA1lZQxIKMjAyNy0wNS0xORoDSUNOKgJXUzICODZqBRIDU0ZPcgUSA0lDTkIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-15T21:25:37.325Z",
+   "fetched_at": "2026-12-29T21:25:20.848Z",
    "source": "rest"
   },
   {
@@ -417,6 +399,24 @@
     "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDUtMjYiIAoDU0ZPEgoyMDI3LTA1LTI2GgNZWUMqAldTMgQxNTAxIh4KA1lZQxIKMjAyNy0wNS0yNhoDSUNOKgJXUzICODZqBRIDU0ZPcgUSA0lDTkIBAUgBmAEC&curr=usd"
    },
    "fetched_at": "2026-12-22T21:25:33.328Z",
+   "source": "rest"
+  },
+  {
+   "date": "2027-06-02",
+   "status": "ok",
+   "fare": {
+    "price": 590,
+    "price_text": "$590",
+    "airline": "WestJet",
+    "stops": 1,
+    "duration": "20 hr 45 min",
+    "departure_description": "6:00 AM on Wed, Jun 2",
+    "verdict": "low",
+    "band_low": 740,
+    "band_high": 1000,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDYtMDIiIAoDU0ZPEgoyMDI3LTA2LTAyGgNZWUMqAldTMgQxNTAxIh4KA1lZQxIKMjAyNy0wNi0wMhoDSUNOKgJXUzICODZqBRIDU0ZPcgUSA0lDTkIBAUgBmAEC&curr=usd"
+   },
+   "fetched_at": "2026-12-29T21:25:20.848Z",
    "source": "rest"
   }
  ]

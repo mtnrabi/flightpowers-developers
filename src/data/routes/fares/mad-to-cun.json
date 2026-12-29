@@ -6,24 +6,6 @@
  "trip": "one-way, 1 adult, economy",
  "points": [
   {
-   "date": "2026-12-23",
-   "status": "ok",
-   "fare": {
-    "price": 758,
-    "price_text": "$758",
-    "airline": "Aeromexico",
-    "stops": 1,
-    "duration": "32 hr 4 min",
-    "departure_description": "10:30 AM on Wed, Dec 23",
-    "verdict": "typical",
-    "band_low": 480,
-    "band_high": 970,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GloSCjIwMjYtMTItMjMiHQoDTUFEEgoyMDI2LTEyLTIzGgNNRVgqAkFNMgEyIh8KA01FWBIKMjAyNi0xMi0yNBoDQ1VOKgJBTTIDNTEyagUSA01BRHIFEgNDVU5CAQFIAZgBAg&curr=usd"
-   },
-   "fetched_at": "2026-12-08T21:28:06.367Z",
-   "source": "rest"
-  },
-  {
    "date": "2026-12-30",
    "status": "ok",
    "fare": {
@@ -63,18 +45,18 @@
    "date": "2027-01-13",
    "status": "ok",
    "fare": {
-    "price": 537,
-    "price_text": "$537",
+    "price": 478,
+    "price_text": "$478",
     "airline": "Aeromexico",
     "stops": 1,
-    "duration": "33 hr 14 min",
-    "departure_description": "10:30 AM on Wed, Jan 13",
+    "duration": "39 hr 2 min",
+    "departure_description": "1:30 PM on Wed, Jan 13",
     "verdict": "typical",
-    "band_low": 375,
-    "band_high": 830,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GloSCjIwMjctMDEtMTMiHQoDTUFEEgoyMDI3LTAxLTEzGgNNRVgqAkFNMgEyIh8KA01FWBIKMjAyNy0wMS0xNBoDQ1VOKgJBTTIDNTE2agUSA01BRHIFEgNDVU5CAQFIAZgBAg&curr=usd"
+    "band_low": 390,
+    "band_high": 820,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlsSCjIwMjctMDEtMTMiHgoDTUFEEgoyMDI3LTAxLTEzGgNNRVgqAkFNMgIyMCIfCgNNRVgSCjIwMjctMDEtMTQaA0NVTioCQU0yAzU1MmoFEgNNQURyBRIDQ1VOQgEBSAGYAQI&curr=usd"
    },
-   "fetched_at": "2026-12-15T21:29:35.089Z",
+   "fetched_at": "2026-12-29T21:29:16.403Z",
    "source": "rest"
   },
   {
@@ -99,18 +81,18 @@
    "date": "2027-01-27",
    "status": "ok",
    "fare": {
-    "price": 430,
-    "price_text": "$430",
+    "price": 397,
+    "price_text": "$397",
     "airline": "Aeromexico",
     "stops": 1,
-    "duration": "33 hr 14 min",
+    "duration": "31 hr 58 min",
     "departure_description": "10:30 AM on Wed, Jan 27",
     "verdict": "typical",
-    "band_low": 375,
-    "band_high": 830,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GloSCjIwMjctMDEtMjciHQoDTUFEEgoyMDI3LTAxLTI3GgNNRVgqAkFNMgEyIh8KA01FWBIKMjAyNy0wMS0yOBoDQ1VOKgJBTTIDNTE2agUSA01BRHIFEgNDVU5CAQFIAZgBAg&curr=usd"
+    "band_low": 390,
+    "band_high": 820,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GloSCjIwMjctMDEtMjciHQoDTUFEEgoyMDI3LTAxLTI3GgNNRVgqAkFNMgEyIh8KA01FWBIKMjAyNy0wMS0yOBoDQ1VOKgJBTTIDNTEyagUSA01BRHIFEgNDVU5CAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-12-15T21:29:35.089Z",
+   "fetched_at": "2026-12-29T21:29:16.403Z",
    "source": "rest"
   },
   {
@@ -135,18 +117,18 @@
    "date": "2027-02-10",
    "status": "ok",
    "fare": {
-    "price": 430,
-    "price_text": "$430",
+    "price": 425,
+    "price_text": "$425",
     "airline": "Aeromexico",
     "stops": 1,
     "duration": "32 hr 4 min",
     "departure_description": "10:30 AM on Wed, Feb 10",
-    "verdict": "high",
-    "band_low": 335,
-    "band_high": 400,
+    "verdict": "typical",
+    "band_low": 330,
+    "band_high": 425,
     "buy_link": "https://www.google.com/travel/flights?tfs=GloSCjIwMjctMDItMTAiHQoDTUFEEgoyMDI3LTAyLTEwGgNNRVgqAkFNMgEyIh8KA01FWBIKMjAyNy0wMi0xMRoDQ1VOKgJBTTIDNTEyagUSA01BRHIFEgNDVU5CAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-12-15T21:29:35.089Z",
+   "fetched_at": "2026-12-29T21:29:16.403Z",
    "source": "rest"
   },
   {
@@ -169,9 +151,20 @@
   },
   {
    "date": "2027-02-24",
-   "status": "failed",
-   "reason": "http 502",
-   "fetched_at": "2026-12-15T21:29:35.089Z",
+   "status": "ok",
+   "fare": {
+    "price": 425,
+    "price_text": "$425",
+    "airline": "Aeromexico",
+    "stops": 1,
+    "duration": "32 hr 4 min",
+    "departure_description": "10:30 AM on Wed, Feb 24",
+    "verdict": "typical",
+    "band_low": 330,
+    "band_high": 425,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GloSCjIwMjctMDItMjQiHQoDTUFEEgoyMDI3LTAyLTI0GgNNRVgqAkFNMgEyIh8KA01FWBIKMjAyNy0wMi0yNRoDQ1VOKgJBTTIDNTEyagUSA01BRHIFEgNDVU5CAQFIAZgBAg&curr=usd"
+   },
+   "fetched_at": "2026-12-29T21:29:16.403Z",
    "source": "rest"
   },
   {
@@ -196,18 +189,18 @@
    "date": "2027-03-10",
    "status": "ok",
    "fare": {
-    "price": 521,
-    "price_text": "$521",
-    "airline": "Iberia, Viva",
+    "price": 425,
+    "price_text": "$425",
+    "airline": "Aeromexico",
     "stops": 1,
-    "duration": "16 hr 20 min",
-    "departure_description": "11:55 PM on Wed, Mar 10",
-    "verdict": "high",
-    "band_low": 310,
+    "duration": "31 hr 58 min",
+    "departure_description": "10:30 AM on Wed, Mar 10",
+    "verdict": "typical",
+    "band_low": 305,
     "band_high": 520,
-    "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjctMDMtMTAiHwoDTUFEEgoyMDI3LTAzLTEwGgNNRVgqAklCMgMzMDMiIAoDTUVYEgoyMDI3LTAzLTExGgNDVU4qAlZCMgQxMDE2agUSA01BRHIFEgNDVU5CAQFIAZgBAg&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GloSCjIwMjctMDMtMTAiHQoDTUFEEgoyMDI3LTAzLTEwGgNNRVgqAkFNMgEyIh8KA01FWBIKMjAyNy0wMy0xMRoDQ1VOKgJBTTIDNTEyagUSA01BRHIFEgNDVU5CAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-12-15T21:29:35.089Z",
+   "fetched_at": "2026-12-29T21:29:16.403Z",
    "source": "rest"
   },
   {
@@ -230,9 +223,20 @@
   },
   {
    "date": "2027-03-24",
-   "status": "failed",
-   "reason": "http 502",
-   "fetched_at": "2026-12-15T21:29:35.089Z",
+   "status": "ok",
+   "fare": {
+    "price": 530,
+    "price_text": "$530",
+    "airline": "Aeromexico",
+    "stops": 1,
+    "duration": "32 hr 36 min",
+    "departure_description": "10:30 AM on Wed, Mar 24",
+    "verdict": "high",
+    "band_low": 305,
+    "band_high": 520,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GloSCjIwMjctMDMtMjQiHQoDTUFEEgoyMDI3LTAzLTI0GgNNRVgqAkFNMgEyIh8KA01FWBIKMjAyNy0wMy0yNRoDQ1VOKgJBTTIDNTEyagUSA01BRHIFEgNDVU5CAQFIAZgBAg&curr=usd"
+   },
+   "fetched_at": "2026-12-29T21:29:16.403Z",
    "source": "rest"
   },
   {
@@ -257,18 +261,18 @@
    "date": "2027-04-07",
    "status": "ok",
    "fare": {
-    "price": 548,
-    "price_text": "$548",
-    "airline": "Iberia, British Airways",
+    "price": 451,
+    "price_text": "$451",
+    "airline": "Aeromexico",
     "stops": 1,
-    "duration": "16 hr 50 min",
-    "departure_description": "8:05 AM on Wed, Apr 7",
+    "duration": "33 hr 49 min",
+    "departure_description": "10:45 AM on Wed, Apr 7",
     "verdict": "high",
-    "band_low": 280,
-    "band_high": 460,
-    "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjctMDQtMDciHwoDTUFEEgoyMDI3LTA0LTA3GgNMSFIqAklCMgM3MTMiIAoDTEdXEgoyMDI3LTA0LTA3GgNDVU4qAkJBMgQyMjAzagUSA01BRHIFEgNDVU5CAQFIAZgBAg&curr=usd"
+    "band_low": 275,
+    "band_high": 450,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GloSCjIwMjctMDQtMDciHQoDTUFEEgoyMDI3LTA0LTA3GgNNRVgqAkFNMgEyIh8KA01FWBIKMjAyNy0wNC0wOBoDQ1VOKgJBTTIDNTE2agUSA01BRHIFEgNDVU5CAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-12-15T21:29:35.089Z",
+   "fetched_at": "2026-12-29T21:29:16.403Z",
    "source": "rest"
   },
   {
@@ -293,18 +297,18 @@
    "date": "2027-04-21",
    "status": "ok",
    "fare": {
-    "price": 548,
-    "price_text": "$548",
-    "airline": "Iberia, British Airways",
+    "price": 451,
+    "price_text": "$451",
+    "airline": "Aeromexico",
     "stops": 1,
-    "duration": "18 hr",
-    "departure_description": "7:00 AM on Wed, Apr 21",
+    "duration": "31 hr 50 min",
+    "departure_description": "9:00 AM on Wed, Apr 21",
     "verdict": "high",
-    "band_low": 280,
-    "band_high": 460,
-    "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjctMDQtMjEiHwoDTUFEEgoyMDI3LTA0LTIxGgNMSFIqAklCMgM3MTEiIAoDTEdXEgoyMDI3LTA0LTIxGgNDVU4qAkJBMgQyMjAzagUSA01BRHIFEgNDVU5CAQFIAZgBAg&curr=usd"
+    "band_low": 275,
+    "band_high": 450,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlsSCjIwMjctMDQtMjEiHgoDTUFEEgoyMDI3LTA0LTIxGgNNRVgqAkFNMgIyMCIfCgNNRVgSCjIwMjctMDQtMjIaA0NVTioCQU0yAzUwMGoFEgNNQURyBRIDQ1VOQgEBSAGYAQI&curr=usd"
    },
-   "fetched_at": "2026-12-15T21:28:54.492Z",
+   "fetched_at": "2026-12-29T21:29:16.403Z",
    "source": "rest"
   },
   {
@@ -329,18 +333,18 @@
    "date": "2027-05-05",
    "status": "ok",
    "fare": {
-    "price": 548,
-    "price_text": "$548",
-    "airline": "Iberia, British Airways",
+    "price": 451,
+    "price_text": "$451",
+    "airline": "Aeromexico",
     "stops": 1,
-    "duration": "17 hr 55 min",
-    "departure_description": "7:00 AM on Wed, May 5",
+    "duration": "35 hr 34 min",
+    "departure_description": "9:00 AM on Wed, May 5",
     "verdict": "high",
-    "band_low": 280,
-    "band_high": 425,
-    "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjctMDUtMDUiHwoDTUFEEgoyMDI3LTA1LTA1GgNMSFIqAklCMgM3MTEiIAoDTEdXEgoyMDI3LTA1LTA1GgNDVU4qAkJBMgQyMjAzagUSA01BRHIFEgNDVU5CAQFIAZgBAg&curr=usd"
+    "band_low": 275,
+    "band_high": 420,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlsSCjIwMjctMDUtMDUiHgoDTUFEEgoyMDI3LTA1LTA1GgNNRVgqAkFNMgIyMCIfCgNNRVgSCjIwMjctMDUtMDYaA0NVTioCQU0yAzUxNmoFEgNNQURyBRIDQ1VOQgEBSAGYAQI&curr=usd"
    },
-   "fetched_at": "2026-12-15T21:28:54.492Z",
+   "fetched_at": "2026-12-29T21:28:44.928Z",
    "source": "rest"
   },
   {
@@ -365,18 +369,18 @@
    "date": "2027-05-19",
    "status": "ok",
    "fare": {
-    "price": 548,
-    "price_text": "$548",
-    "airline": "Iberia, British Airways",
+    "price": 451,
+    "price_text": "$451",
+    "airline": "Aeromexico",
     "stops": 1,
-    "duration": "15 hr 30 min",
-    "departure_description": "9:25 AM on Wed, May 19",
+    "duration": "33 hr 25 min",
+    "departure_description": "9:00 AM on Wed, May 19",
     "verdict": "high",
-    "band_low": 280,
-    "band_high": 425,
-    "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjctMDUtMTkiHwoDTUFEEgoyMDI3LTA1LTE5GgNMR1cqAklCMgM5ODMiIAoDTEdXEgoyMDI3LTA1LTE5GgNDVU4qAkJBMgQyMjAzagUSA01BRHIFEgNDVU5CAQFIAZgBAg&curr=usd"
+    "band_low": 275,
+    "band_high": 420,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlsSCjIwMjctMDUtMTkiHgoDTUFEEgoyMDI3LTA1LTE5GgNNRVgqAkFNMgIyMCIfCgNNRVgSCjIwMjctMDUtMjAaA0NVTioCQU0yAzUwOGoFEgNNQURyBRIDQ1VOQgEBSAGYAQI&curr=usd"
    },
-   "fetched_at": "2026-12-15T21:28:54.492Z",
+   "fetched_at": "2026-12-29T21:28:44.928Z",
    "source": "rest"
   },
   {
@@ -395,6 +399,24 @@
     "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjctMDUtMjYiHwoDTUFEEgoyMDI3LTA1LTI2GgNNRVgqAklCMgMzMDciIAoDTUVYEgoyMDI3LTA1LTI2GgNDVU4qAlZCMgQxMDI0agUSA01BRHIFEgNDVU5CAQFIAZgBAg&curr=usd"
    },
    "fetched_at": "2026-12-22T21:29:19.391Z",
+   "source": "rest"
+  },
+  {
+   "date": "2027-06-02",
+   "status": "ok",
+   "fare": {
+    "price": 451,
+    "price_text": "$451",
+    "airline": "Aeromexico | Air Europa",
+    "stops": 1,
+    "duration": "33 hr 25 min",
+    "departure_description": "9:00 AM on Wed, Jun 2",
+    "verdict": "typical",
+    "band_low": 360,
+    "band_high": 485,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlsSCjIwMjctMDYtMDIiHgoDTUFEEgoyMDI3LTA2LTAyGgNNRVgqAkFNMgIyMCIfCgNNRVgSCjIwMjctMDYtMDMaA0NVTioCQU0yAzUwOGoFEgNNQURyBRIDQ1VOQgEBSAGYAQI&curr=usd"
+   },
+   "fetched_at": "2026-12-29T21:28:44.928Z",
    "source": "rest"
   }
  ]

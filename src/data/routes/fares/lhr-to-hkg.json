@@ -6,24 +6,6 @@
  "trip": "one-way, 1 adult, economy",
  "points": [
   {
-   "date": "2026-12-23",
-   "status": "ok",
-   "fare": {
-    "price": 867,
-    "price_text": "$867",
-    "airline": "Qatar Airways | British Airways",
-    "stops": 1,
-    "duration": "23 hr 25 min",
-    "departure_description": "2:15 PM on Wed, Dec 23",
-    "verdict": "typical",
-    "band_low": 530,
-    "band_high": 1000,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GloSCjIwMjYtMTItMjMiHQoDTEhSEgoyMDI2LTEyLTIzGgNET0gqAlFSMgE0Ih8KA0RPSBIKMjAyNi0xMi0yNBoDSEtHKgJRUjIDODE2agUSA0xIUnIFEgNIS0dCAQFIAZgBAg&curr=usd"
-   },
-   "fetched_at": "2026-12-08T21:26:58.707Z",
-   "source": "rest"
-  },
-  {
    "date": "2026-12-30",
    "status": "ok",
    "fare": {
@@ -63,18 +45,18 @@
    "date": "2027-01-13",
    "status": "ok",
    "fare": {
-    "price": 382,
-    "price_text": "$382",
-    "airline": "China Southern",
+    "price": 400,
+    "price_text": "$400",
+    "airline": "Hainan",
     "stops": 1,
-    "duration": "31 hr 20 min",
-    "departure_description": "9:30 PM on Wed, Jan 13",
+    "duration": "28 hr 5 min",
+    "departure_description": "9:05 PM on Wed, Jan 13",
     "verdict": "typical",
-    "band_low": 305,
-    "band_high": 550,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDEtMTMiHwoDTEhSEgoyMDI3LTAxLTEzGgNQS1gqAkNaMgM2NzQiHwoDUEtYEgoyMDI3LTAxLTE1GgNIS0cqAkNaMgMzNTVqBRIDTEhScgUSA0hLR0IBAUgBmAEC&curr=usd"
+    "band_low": 300,
+    "band_high": 570,
+    "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjctMDEtMTMiIAoDTEhSEgoyMDI3LTAxLTEzGgNIQUsqAkhVMgQ3OTEyIh8KA0hBSxIKMjAyNy0wMS0xNRoDSEtHKgJIVTIDNzA1agUSA0xIUnIFEgNIS0dCAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-12-15T21:28:19.111Z",
+   "fetched_at": "2026-12-29T21:28:36.964Z",
    "source": "rest"
   },
   {
@@ -97,9 +79,20 @@
   },
   {
    "date": "2027-01-27",
-   "status": "failed",
-   "reason": "http 502",
-   "fetched_at": "2026-12-15T21:28:19.111Z",
+   "status": "ok",
+   "fare": {
+    "price": 400,
+    "price_text": "$400",
+    "airline": "Hainan",
+    "stops": 1,
+    "duration": "28 hr 5 min",
+    "departure_description": "9:05 PM on Wed, Jan 27",
+    "verdict": "typical",
+    "band_low": 300,
+    "band_high": 570,
+    "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjctMDEtMjciIAoDTEhSEgoyMDI3LTAxLTI3GgNIQUsqAkhVMgQ3OTEyIh8KA0hBSxIKMjAyNy0wMS0yORoDSEtHKgJIVTIDNzA1agUSA0xIUnIFEgNIS0dCAQFIAZgBAg&curr=usd"
+   },
+   "fetched_at": "2026-12-29T21:28:36.964Z",
    "source": "rest"
   },
   {
@@ -124,18 +117,18 @@
    "date": "2027-02-10",
    "status": "ok",
    "fare": {
-    "price": 705,
-    "price_text": "$705",
-    "airline": "Cathay Pacific",
-    "stops": 0,
-    "duration": "12 hr 30 min",
-    "departure_description": "4:50 PM on Wed, Feb 10",
+    "price": 681,
+    "price_text": "$681",
+    "airline": "Emirates",
+    "stops": 1,
+    "duration": "17 hr 5 min",
+    "departure_description": "1:40 PM on Wed, Feb 10",
     "verdict": "high",
-    "band_low": 385,
-    "band_high": 620,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDItMTAiHwoDTEhSEgoyMDI3LTAyLTEwGgNIS0cqAkNYMgMyMzhqBRIDTEhScgUSA0hLR0IBAUgBmAEC&curr=usd"
+    "band_low": 405,
+    "band_high": 670,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GloSCjIwMjctMDItMTAiHQoDTEhSEgoyMDI3LTAyLTEwGgNEWEIqAkVLMgEyIh8KA0RYQhIKMjAyNy0wMi0xMRoDSEtHKgJFSzIDMzgyagUSA0xIUnIFEgNIS0dCAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-12-15T21:28:19.111Z",
+   "fetched_at": "2026-12-29T21:28:36.964Z",
    "source": "rest"
   },
   {
@@ -160,18 +153,18 @@
    "date": "2027-02-24",
    "status": "ok",
    "fare": {
-    "price": 377,
-    "price_text": "$377",
+    "price": 374,
+    "price_text": "$374",
     "airline": "Hainan",
     "stops": 1,
     "duration": "28 hr 5 min",
     "departure_description": "9:05 PM on Wed, Feb 24",
     "verdict": "low",
-    "band_low": 385,
-    "band_high": 620,
+    "band_low": 405,
+    "band_high": 670,
     "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjctMDItMjQiIAoDTEhSEgoyMDI3LTAyLTI0GgNIQUsqAkhVMgQ3OTEyIh8KA0hBSxIKMjAyNy0wMi0yNhoDSEtHKgJIVTIDNzA1agUSA0xIUnIFEgNIS0dCAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-12-15T21:28:19.111Z",
+   "fetched_at": "2026-12-29T21:28:36.964Z",
    "source": "rest"
   },
   {
@@ -196,8 +189,8 @@
    "date": "2027-03-10",
    "status": "ok",
    "fare": {
-    "price": 377,
-    "price_text": "$377",
+    "price": 338,
+    "price_text": "$338",
     "airline": "Hainan",
     "stops": 1,
     "duration": "28 hr 5 min",
@@ -207,7 +200,7 @@
     "band_high": 720,
     "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjctMDMtMTAiIAoDTEhSEgoyMDI3LTAzLTEwGgNIQUsqAkhVMgQ3OTEyIh8KA0hBSxIKMjAyNy0wMy0xMhoDSEtHKgJIVTIDNzA1agUSA0xIUnIFEgNIS0dCAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-12-15T21:28:19.111Z",
+   "fetched_at": "2026-12-29T21:28:36.964Z",
    "source": "rest"
   },
   {
@@ -232,18 +225,18 @@
    "date": "2027-03-24",
    "status": "ok",
    "fare": {
-    "price": 763,
-    "price_text": "$763",
+    "price": 759,
+    "price_text": "$759",
     "airline": "British Airways, Cathay Pacific",
     "stops": 1,
-    "duration": "16 hr 30 min",
-    "departure_description": "6:45 AM on Wed, Mar 24",
+    "duration": "15 hr 45 min",
+    "departure_description": "6:55 AM on Wed, Mar 24",
     "verdict": "high",
     "band_low": 305,
     "band_high": 720,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDMtMjQiHwoDTEhSEgoyMDI3LTAzLTI0GgNBTVMqAkJBMgM0MzAiHwoDQU1TEgoyMDI3LTAzLTI0GgNIS0cqAkNYMgMyNzBqBRIDTEhScgUSA0hLR0IBAUgBmAEC&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDMtMjQiHwoDTEhSEgoyMDI3LTAzLTI0GgNDREcqAkJBMgMzMDIiHwoDQ0RHEgoyMDI3LTAzLTI0GgNIS0cqAkNYMgMyNjBqBRIDTEhScgUSA0hLR0IBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-15T21:28:19.111Z",
+   "fetched_at": "2026-12-29T21:28:36.964Z",
    "source": "rest"
   },
   {
@@ -257,18 +250,18 @@
    "date": "2027-04-07",
    "status": "ok",
    "fare": {
-    "price": 382,
-    "price_text": "$382",
+    "price": 378,
+    "price_text": "$378",
     "airline": "Hainan",
     "stops": 1,
     "duration": "28 hr 5 min",
     "departure_description": "10:00 PM on Wed, Apr 7",
     "verdict": "typical",
-    "band_low": 325,
+    "band_low": 320,
     "band_high": 550,
     "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjctMDQtMDciIAoDTEhSEgoyMDI3LTA0LTA3GgNIQUsqAkhVMgQ3OTEyIh8KA0hBSxIKMjAyNy0wNC0wORoDSEtHKgJIVTIDNzA1agUSA0xIUnIFEgNIS0dCAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-12-15T21:28:19.111Z",
+   "fetched_at": "2026-12-29T21:28:36.964Z",
    "source": "rest"
   },
   {
@@ -293,18 +286,18 @@
    "date": "2027-04-21",
    "status": "ok",
    "fare": {
-    "price": 382,
-    "price_text": "$382",
+    "price": 378,
+    "price_text": "$378",
     "airline": "Hainan",
     "stops": 1,
     "duration": "28 hr 5 min",
     "departure_description": "10:00 PM on Wed, Apr 21",
     "verdict": "typical",
-    "band_low": 325,
+    "band_low": 320,
     "band_high": 550,
     "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjctMDQtMjEiIAoDTEhSEgoyMDI3LTA0LTIxGgNIQUsqAkhVMgQ3OTEyIh8KA0hBSxIKMjAyNy0wNC0yMxoDSEtHKgJIVTIDNzA1agUSA0xIUnIFEgNIS0dCAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-12-15T21:27:28.060Z",
+   "fetched_at": "2026-12-29T21:28:36.964Z",
    "source": "rest"
   },
   {
@@ -329,18 +322,18 @@
    "date": "2027-05-05",
    "status": "ok",
    "fare": {
-    "price": 387,
-    "price_text": "$387",
+    "price": 383,
+    "price_text": "$383",
     "airline": "China Southern",
     "stops": 1,
-    "duration": "32 hr 25 min",
+    "duration": "18 hr 30 min",
     "departure_description": "9:00 PM on Wed, May 5",
     "verdict": "typical",
     "band_low": 380,
-    "band_high": 510,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDUtMDUiHwoDTEhSEgoyMDI3LTA1LTA1GgNQS1gqAkNaMgM2NzQiHwoDUEtYEgoyMDI3LTA1LTA3GgNIS0cqAkNaMgMzNTVqBRIDTEhScgUSA0hLR0IBAUgBmAEC&curr=usd"
+    "band_high": 500,
+    "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjctMDUtMDUiHwoDTEhSEgoyMDI3LTA1LTA1GgNQS1gqAkNaMgM2NzQiIAoDUEtYEgoyMDI3LTA1LTA2GgNIS0cqAkNaMgQ1MDA5agUSA0xIUnIFEgNIS0dCAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-12-15T21:27:28.060Z",
+   "fetched_at": "2026-12-29T21:27:09.394Z",
    "source": "rest"
   },
   {
@@ -365,18 +358,18 @@
    "date": "2027-05-19",
    "status": "ok",
    "fare": {
-    "price": 387,
-    "price_text": "$387",
+    "price": 383,
+    "price_text": "$383",
     "airline": "China Southern",
     "stops": 1,
     "duration": "18 hr 30 min",
     "departure_description": "9:00 PM on Wed, May 19",
     "verdict": "typical",
     "band_low": 380,
-    "band_high": 510,
+    "band_high": 500,
     "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjctMDUtMTkiHwoDTEhSEgoyMDI3LTA1LTE5GgNQS1gqAkNaMgM2NzQiIAoDUEtYEgoyMDI3LTA1LTIwGgNIS0cqAkNaMgQ1MDA5agUSA0xIUnIFEgNIS0dCAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-12-15T21:27:28.060Z",
+   "fetched_at": "2026-12-29T21:27:09.394Z",
    "source": "rest"
   },
   {
@@ -395,6 +388,24 @@
     "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjctMDUtMjYiIAoDTEhSEgoyMDI3LTA1LTI2GgNIQUsqAkhVMgQ3OTEyIh8KA0hBSxIKMjAyNy0wNS0yOBoDSEtHKgJIVTIDNzA1agUSA0xIUnIFEgNIS0dCAQFIAZgBAg&curr=usd"
    },
    "fetched_at": "2026-12-22T21:27:21.462Z",
+   "source": "rest"
+  },
+  {
+   "date": "2027-06-02",
+   "status": "ok",
+   "fare": {
+    "price": 383,
+    "price_text": "$383",
+    "airline": "China Southern",
+    "stops": 1,
+    "duration": "18 hr 30 min",
+    "departure_description": "9:00 PM on Wed, Jun 2",
+    "verdict": "low",
+    "band_low": 390,
+    "band_high": 500,
+    "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjctMDYtMDIiHwoDTEhSEgoyMDI3LTA2LTAyGgNQS1gqAkNaMgM2NzQiIAoDUEtYEgoyMDI3LTA2LTAzGgNIS0cqAkNaMgQ1MDA5agUSA0xIUnIFEgNIS0dCAQFIAZgBAg&curr=usd"
+   },
+   "fetched_at": "2026-12-29T21:27:09.394Z",
    "source": "rest"
   }
  ]

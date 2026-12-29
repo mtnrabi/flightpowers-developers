@@ -6,24 +6,6 @@
  "trip": "one-way, 1 adult, economy",
  "points": [
   {
-   "date": "2026-12-23",
-   "status": "ok",
-   "fare": {
-    "price": 1137,
-    "price_text": "$1137",
-    "airline": "Air Canada",
-    "stops": 2,
-    "duration": "21 hr 55 min",
-    "departure_description": "1:25 PM on Wed, Dec 23",
-    "verdict": "typical",
-    "band_low": 700,
-    "band_high": 1150,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GnwSCjIwMjYtMTItMjMiHwoDTUFEEgoyMDI2LTEyLTIzGgNZVUwqAkFDMgM4MzUiHwoDWVVMEgoyMDI2LTEyLTIzGgNZWVoqAkFDMgM0MjUiHgoDWVlaEgoyMDI2LTEyLTIzGgNCT0cqAkFDMgI5NGoFEgNNQURyBRIDQk9HQgEBSAGYAQI&curr=usd"
-   },
-   "fetched_at": "2026-12-08T21:28:06.367Z",
-   "source": "rest"
-  },
-  {
    "date": "2026-12-30",
    "status": "ok",
    "fare": {
@@ -63,18 +45,18 @@
    "date": "2027-01-13",
    "status": "ok",
    "fare": {
-    "price": 819,
-    "price_text": "$819",
-    "airline": "Aeromexico",
-    "stops": 1,
-    "duration": "21 hr",
-    "departure_description": "11:45 PM on Wed, Jan 13",
+    "price": 645,
+    "price_text": "$645",
+    "airline": "Avianca",
+    "stops": 0,
+    "duration": "10 hr 20 min",
+    "departure_description": "8:10 AM on Wed, Jan 13",
     "verdict": "typical",
-    "band_low": 385,
-    "band_high": 820,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlsSCjIwMjctMDEtMTMiHgoDTUFEEgoyMDI3LTAxLTEzGgNNRVgqAkFNMgIyMiIfCgNNRVgSCjIwMjctMDEtMTQaA0JPRyoCQU0yAzc2MWoFEgNNQURyBRIDQk9HQgEBSAGYAQI&curr=usd"
+    "band_low": 435,
+    "band_high": 810,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjoSCjIwMjctMDEtMTMiHgoDTUFEEgoyMDI3LTAxLTEzGgNCT0cqAkFWMgIyN2oFEgNNQURyBRIDQk9HQgEBSAGYAQI&curr=usd"
    },
-   "fetched_at": "2026-12-15T21:29:35.089Z",
+   "fetched_at": "2026-12-29T21:29:16.403Z",
    "source": "rest"
   },
   {
@@ -99,18 +81,18 @@
    "date": "2027-01-27",
    "status": "ok",
    "fare": {
-    "price": 464,
-    "price_text": "$464",
-    "airline": "Avianca",
-    "stops": 0,
-    "duration": "10 hr 25 min",
-    "departure_description": "1:25 AM on Wed, Jan 27",
-    "verdict": "typical",
-    "band_low": 385,
-    "band_high": 820,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjoSCjIwMjctMDEtMjciHgoDTUFEEgoyMDI3LTAxLTI3GgNCT0cqAkFWMgI0N2oFEgNNQURyBRIDQk9HQgEBSAGYAQI&curr=usd"
+    "price": 360,
+    "price_text": "$360",
+    "airline": "Aeromexico",
+    "stops": 1,
+    "duration": "20 hr",
+    "departure_description": "10:30 AM on Wed, Jan 27",
+    "verdict": "low",
+    "band_low": 435,
+    "band_high": 810,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GloSCjIwMjctMDEtMjciHQoDTUFEEgoyMDI3LTAxLTI3GgNNRVgqAkFNMgEyIh8KA01FWBIKMjAyNy0wMS0yNxoDQk9HKgJBTTIDNzA4agUSA01BRHIFEgNCT0dCAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-12-15T21:29:35.089Z",
+   "fetched_at": "2026-12-29T21:29:16.403Z",
    "source": "rest"
   },
   {
@@ -135,18 +117,18 @@
    "date": "2027-02-10",
    "status": "ok",
    "fare": {
-    "price": 464,
-    "price_text": "$464",
-    "airline": "AV",
+    "price": 458,
+    "price_text": "$458",
+    "airline": "Air Europa",
     "stops": 0,
-    "duration": "10 hr 25 min",
-    "departure_description": "1:25 AM",
-    "verdict": null,
-    "band_low": null,
-    "band_high": null,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjoSCjIwMjctMDItMTAiHgoDTUFEEgoyMDI3LTAyLTEwGgNCT0cqAkFWMgI0N2oFEgNNQURyBRIDQk9HQgEBSAGYAQI&curr=usd"
+    "duration": "10 hr 20 min",
+    "departure_description": "3:15 PM on Wed, Feb 10",
+    "verdict": "typical",
+    "band_low": 280,
+    "band_high": 460,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDItMTAiHwoDTUFEEgoyMDI3LTAyLTEwGgNCT0cqAlVYMgMxOTNqBRIDTUFEcgUSA0JPR0IBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-15T21:29:35.089Z",
+   "fetched_at": "2026-12-29T21:29:16.403Z",
    "source": "rest"
   },
   {
@@ -169,9 +151,20 @@
   },
   {
    "date": "2027-02-24",
-   "status": "failed",
-   "reason": "http 502",
-   "fetched_at": "2026-12-15T21:29:35.089Z",
+   "status": "ok",
+   "fare": {
+    "price": 458,
+    "price_text": "$458",
+    "airline": "Air Europa",
+    "stops": 0,
+    "duration": "10 hr 20 min",
+    "departure_description": "3:15 PM on Wed, Feb 24",
+    "verdict": "typical",
+    "band_low": 280,
+    "band_high": 460,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDItMjQiHwoDTUFEEgoyMDI3LTAyLTI0GgNCT0cqAlVYMgMxOTNqBRIDTUFEcgUSA0JPR0IBAUgBmAEC&curr=usd"
+   },
+   "fetched_at": "2026-12-29T21:29:16.403Z",
    "source": "rest"
   },
   {
@@ -196,18 +189,18 @@
    "date": "2027-03-10",
    "status": "ok",
    "fare": {
-    "price": 464,
-    "price_text": "$464",
-    "airline": "Avianca",
+    "price": 459,
+    "price_text": "$459",
+    "airline": "Iberia | LATAM",
     "stops": 0,
     "duration": "10 hr 25 min",
-    "departure_description": "1:25 AM on Wed, Mar 10",
+    "departure_description": "12:10 PM on Wed, Mar 10",
     "verdict": "high",
-    "band_low": 285,
-    "band_high": 335,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjoSCjIwMjctMDMtMTAiHgoDTUFEEgoyMDI3LTAzLTEwGgNCT0cqAkFWMgI0N2oFEgNNQURyBRIDQk9HQgEBSAGYAQI&curr=usd"
+    "band_low": 280,
+    "band_high": 330,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDMtMTAiHwoDTUFEEgoyMDI3LTAzLTEwGgNCT0cqAklCMgMxNTFqBRIDTUFEcgUSA0JPR0IBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-15T21:29:35.089Z",
+   "fetched_at": "2026-12-29T21:29:16.403Z",
    "source": "rest"
   },
   {
@@ -232,18 +225,18 @@
    "date": "2027-03-24",
    "status": "ok",
    "fare": {
-    "price": 464,
-    "price_text": "$464",
-    "airline": "Avianca",
+    "price": 458,
+    "price_text": "$458",
+    "airline": "Air Europa",
     "stops": 0,
-    "duration": "10 hr 25 min",
-    "departure_description": "1:25 AM on Wed, Mar 24",
+    "duration": "10 hr 20 min",
+    "departure_description": "3:15 PM on Wed, Mar 24",
     "verdict": "high",
-    "band_low": 285,
-    "band_high": 335,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjoSCjIwMjctMDMtMjQiHgoDTUFEEgoyMDI3LTAzLTI0GgNCT0cqAkFWMgI0N2oFEgNNQURyBRIDQk9HQgEBSAGYAQI&curr=usd"
+    "band_low": 280,
+    "band_high": 330,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDMtMjQiHwoDTUFEEgoyMDI3LTAzLTI0GgNCT0cqAlVYMgMxOTNqBRIDTUFEcgUSA0JPR0IBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-15T21:29:35.089Z",
+   "fetched_at": "2026-12-29T21:29:16.403Z",
    "source": "rest"
   },
   {
@@ -268,18 +261,18 @@
    "date": "2027-04-07",
    "status": "ok",
    "fare": {
-    "price": 464,
-    "price_text": "$464",
-    "airline": "Avianca",
+    "price": 458,
+    "price_text": "$458",
+    "airline": "Air Europa",
     "stops": 0,
-    "duration": "10 hr 20 min",
-    "departure_description": "2:20 AM on Wed, Apr 7",
+    "duration": "10 hr",
+    "departure_description": "3:15 PM on Wed, Apr 7",
     "verdict": "high",
-    "band_low": 265,
-    "band_high": 365,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjoSCjIwMjctMDQtMDciHgoDTUFEEgoyMDI3LTA0LTA3GgNCT0cqAkFWMgI0N2oFEgNNQURyBRIDQk9HQgEBSAGYAQI&curr=usd"
+    "band_low": 260,
+    "band_high": 360,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDQtMDciHwoDTUFEEgoyMDI3LTA0LTA3GgNCT0cqAlVYMgMxOTNqBRIDTUFEcgUSA0JPR0IBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-15T21:29:35.089Z",
+   "fetched_at": "2026-12-29T21:29:16.403Z",
    "source": "rest"
   },
   {
@@ -304,18 +297,18 @@
    "date": "2027-04-21",
    "status": "ok",
    "fare": {
-    "price": 464,
-    "price_text": "$464",
-    "airline": "Avianca",
+    "price": 458,
+    "price_text": "$458",
+    "airline": "Air Europa",
     "stops": 0,
-    "duration": "10 hr 20 min",
-    "departure_description": "2:20 AM on Wed, Apr 21",
+    "duration": "10 hr",
+    "departure_description": "3:15 PM on Wed, Apr 21",
     "verdict": "high",
-    "band_low": 265,
-    "band_high": 365,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjoSCjIwMjctMDQtMjEiHgoDTUFEEgoyMDI3LTA0LTIxGgNCT0cqAkFWMgI0N2oFEgNNQURyBRIDQk9HQgEBSAGYAQI&curr=usd"
+    "band_low": 260,
+    "band_high": 360,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDQtMjEiHwoDTUFEEgoyMDI3LTA0LTIxGgNCT0cqAlVYMgMxOTNqBRIDTUFEcgUSA0JPR0IBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-15T21:28:54.492Z",
+   "fetched_at": "2026-12-29T21:29:16.403Z",
    "source": "rest"
   },
   {
@@ -340,18 +333,18 @@
    "date": "2027-05-05",
    "status": "ok",
    "fare": {
-    "price": 464,
-    "price_text": "$464",
-    "airline": "Avianca",
+    "price": 458,
+    "price_text": "$458",
+    "airline": "Air Europa",
     "stops": 0,
-    "duration": "10 hr 20 min",
-    "departure_description": "2:20 AM on Wed, May 5",
+    "duration": "10 hr",
+    "departure_description": "3:15 PM on Wed, May 5",
     "verdict": "typical",
     "band_low": 270,
-    "band_high": 510,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjoSCjIwMjctMDUtMDUiHgoDTUFEEgoyMDI3LTA1LTA1GgNCT0cqAkFWMgI0N2oFEgNNQURyBRIDQk9HQgEBSAGYAQI&curr=usd"
+    "band_high": 495,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDUtMDUiHwoDTUFEEgoyMDI3LTA1LTA1GgNCT0cqAlVYMgMxOTNqBRIDTUFEcgUSA0JPR0IBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-15T21:28:54.492Z",
+   "fetched_at": "2026-12-29T21:28:44.928Z",
    "source": "rest"
   },
   {
@@ -376,18 +369,18 @@
    "date": "2027-05-19",
    "status": "ok",
    "fare": {
-    "price": 464,
-    "price_text": "$464",
-    "airline": "Avianca",
+    "price": 458,
+    "price_text": "$458",
+    "airline": "Air Europa",
     "stops": 0,
-    "duration": "10 hr 20 min",
-    "departure_description": "2:20 AM on Wed, May 19",
+    "duration": "10 hr",
+    "departure_description": "3:15 PM on Wed, May 19",
     "verdict": "typical",
     "band_low": 270,
-    "band_high": 510,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjoSCjIwMjctMDUtMTkiHgoDTUFEEgoyMDI3LTA1LTE5GgNCT0cqAkFWMgI0N2oFEgNNQURyBRIDQk9HQgEBSAGYAQI&curr=usd"
+    "band_high": 495,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDUtMTkiHwoDTUFEEgoyMDI3LTA1LTE5GgNCT0cqAlVYMgMxOTNqBRIDTUFEcgUSA0JPR0IBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-15T21:28:54.492Z",
+   "fetched_at": "2026-12-29T21:28:44.928Z",
    "source": "rest"
   },
   {
@@ -406,6 +399,24 @@
     "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDUtMjYiHwoDTUFEEgoyMDI3LTA1LTI2GgNCT0cqAlVYMgMxOTNqBRIDTUFEcgUSA0JPR0IBAUgBmAEC&curr=usd"
    },
    "fetched_at": "2026-12-22T21:29:19.391Z",
+   "source": "rest"
+  },
+  {
+   "date": "2027-06-02",
+   "status": "ok",
+   "fare": {
+    "price": 553,
+    "price_text": "$553",
+    "airline": "KLM",
+    "stops": 1,
+    "duration": "14 hr 40 min",
+    "departure_description": "6:00 AM on Wed, Jun 2",
+    "verdict": "typical",
+    "band_low": 480,
+    "band_high": 720,
+    "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjctMDYtMDIiIAoDTUFEEgoyMDI3LTA2LTAyGgNBTVMqAktMMgQxNTAwIh8KA0FNUxIKMjAyNy0wNi0wMhoDQk9HKgJLTDIDNzQxagUSA01BRHIFEgNCT0dCAQFIAZgBAg&curr=usd"
+   },
+   "fetched_at": "2026-12-29T21:28:44.928Z",
    "source": "rest"
   }
  ]

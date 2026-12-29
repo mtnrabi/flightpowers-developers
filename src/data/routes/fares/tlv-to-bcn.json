@@ -6,24 +6,6 @@
  "trip": "one-way, 1 adult, economy",
  "points": [
   {
-   "date": "2026-12-23",
-   "status": "ok",
-   "fare": {
-    "price": 169,
-    "price_text": "$169",
-    "airline": "Bluebird Airways",
-    "stops": 0,
-    "duration": "4 hr 40 min",
-    "departure_description": "10:05 AM on Wed, Dec 23",
-    "verdict": "typical",
-    "band_low": 145,
-    "band_high": 225,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjYtMTItMjMiHwoDVExWEgoyMDI2LTEyLTIzGgNCQ04qAkJaMgMyNTJqBRIDVExWcgUSA0JDTkIBAUgBmAEC&curr=usd"
-   },
-   "fetched_at": "2026-12-08T21:28:37.769Z",
-   "source": "rest"
-  },
-  {
    "date": "2026-12-30",
    "status": "ok",
    "fare": {
@@ -63,18 +45,18 @@
    "date": "2027-01-13",
    "status": "ok",
    "fare": {
-    "price": 170,
-    "price_text": "$170",
+    "price": 149,
+    "price_text": "$149",
     "airline": "Bluebird Airways",
     "stops": 0,
     "duration": "4 hr 40 min",
     "departure_description": "10:05 AM on Wed, Jan 13",
-    "verdict": "typical",
-    "band_low": 145,
-    "band_high": 200,
+    "verdict": "low",
+    "band_low": 155,
+    "band_high": 205,
     "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDEtMTMiHwoDVExWEgoyMDI3LTAxLTEzGgNCQ04qAkJaMgMyNTJqBRIDVExWcgUSA0JDTkIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-15T21:30:17.808Z",
+   "fetched_at": "2026-12-29T21:30:04.625Z",
    "source": "rest"
   },
   {
@@ -97,9 +79,20 @@
   },
   {
    "date": "2027-01-27",
-   "status": "failed",
-   "reason": "http 502",
-   "fetched_at": "2026-12-15T21:30:17.808Z",
+   "status": "ok",
+   "fare": {
+    "price": 198,
+    "price_text": "$198",
+    "airline": "SWISSOperated by Air Baltic",
+    "stops": 1,
+    "duration": "16 hr 5 min",
+    "departure_description": "6:00 PM on Wed, Jan 27",
+    "verdict": "typical",
+    "band_low": 155,
+    "band_high": 205,
+    "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjctMDEtMjciHwoDVExWEgoyMDI3LTAxLTI3GgNaUkgqAkxYMgMyNTMiIAoDWlJIEgoyMDI3LTAxLTI4GgNCQ04qAkxYMgQxOTUyagUSA1RMVnIFEgNCQ05CAQFIAZgBAg&curr=usd"
+   },
+   "fetched_at": "2026-12-29T21:30:04.625Z",
    "source": "rest"
   },
   {
@@ -124,18 +117,18 @@
    "date": "2027-02-10",
    "status": "ok",
    "fare": {
-    "price": 180,
-    "price_text": "$180",
+    "price": 198,
+    "price_text": "$198",
     "airline": "Bluebird Airways",
     "stops": 0,
     "duration": "4 hr 40 min",
     "departure_description": "10:05 AM on Wed, Feb 10",
     "verdict": "typical",
     "band_low": 135,
-    "band_high": 180,
+    "band_high": 200,
     "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDItMTAiHwoDVExWEgoyMDI3LTAyLTEwGgNCQ04qAkJaMgMyNTJqBRIDVExWcgUSA0JDTkIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-15T21:30:17.808Z",
+   "fetched_at": "2026-12-29T21:30:04.625Z",
    "source": "rest"
   },
   {
@@ -158,9 +151,20 @@
   },
   {
    "date": "2027-02-24",
-   "status": "failed",
-   "reason": "http 502",
-   "fetched_at": "2026-12-15T21:30:17.808Z",
+   "status": "ok",
+   "fare": {
+    "price": 198,
+    "price_text": "$198",
+    "airline": "Bluebird Airways",
+    "stops": 0,
+    "duration": "4 hr 40 min",
+    "departure_description": "10:05 AM on Wed, Feb 24",
+    "verdict": "typical",
+    "band_low": 135,
+    "band_high": 200,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDItMjQiHwoDVExWEgoyMDI3LTAyLTI0GgNCQ04qAkJaMgMyNTJqBRIDVExWcgUSA0JDTkIBAUgBmAEC&curr=usd"
+   },
+   "fetched_at": "2026-12-29T21:30:04.625Z",
    "source": "rest"
   },
   {
@@ -187,16 +191,16 @@
    "fare": {
     "price": 198,
     "price_text": "$198",
-    "airline": "Lufthansa",
-    "stops": 1,
-    "duration": "8 hr 45 min",
-    "departure_description": "5:15 AM on Wed, Mar 10",
+    "airline": "Bluebird Airways",
+    "stops": 0,
+    "duration": "4 hr 40 min",
+    "departure_description": "10:05 AM on Wed, Mar 10",
     "verdict": "typical",
     "band_low": 145,
     "band_high": 255,
-    "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjctMDMtMTAiHwoDVExWEgoyMDI3LTAzLTEwGgNGUkEqAkxIMgM2OTEiIAoDRlJBEgoyMDI3LTAzLTEwGgNCQ04qAkxIMgQxMTI4agUSA1RMVnIFEgNCQ05CAQFIAZgBAg&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDMtMTAiHwoDVExWEgoyMDI3LTAzLTEwGgNCQ04qAkJaMgMyNTJqBRIDVExWcgUSA0JDTkIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-15T21:30:17.808Z",
+   "fetched_at": "2026-12-29T21:30:04.625Z",
    "source": "rest"
   },
   {
@@ -221,18 +225,18 @@
    "date": "2027-03-24",
    "status": "ok",
    "fare": {
-    "price": 202,
-    "price_text": "$202",
-    "airline": "Iberia | Operated by Iberia Express",
-    "stops": 1,
-    "duration": "8 hr",
-    "departure_description": "5:30 AM on Wed, Mar 24",
+    "price": 198,
+    "price_text": "$198",
+    "airline": "Bluebird Airways",
+    "stops": 0,
+    "duration": "4 hr 40 min",
+    "departure_description": "10:05 AM on Wed, Mar 24",
     "verdict": "typical",
     "band_low": 145,
     "band_high": 255,
-    "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjctMDMtMjQiIAoDVExWEgoyMDI3LTAzLTI0GgNNQUQqAklCMgQxODc0Ih8KA01BRBIKMjAyNy0wMy0yNBoDQkNOKgJJQjIDODk3agUSA1RMVnIFEgNCQ05CAQFIAZgBAg&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDMtMjQiHwoDVExWEgoyMDI3LTAzLTI0GgNCQ04qAkJaMgMyNTJqBRIDVExWcgUSA0JDTkIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-15T21:30:17.808Z",
+   "fetched_at": "2026-12-29T21:30:04.625Z",
    "source": "rest"
   },
   {
@@ -262,13 +266,13 @@
     "airline": "El Al | Iberia",
     "stops": 0,
     "duration": "4 hr 40 min",
-    "departure_description": "5:35 AM on Wed, Apr 7",
+    "departure_description": "5:55 PM on Wed, Apr 7",
     "verdict": "typical",
     "band_low": 145,
     "band_high": 320,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDQtMDciHwoDVExWEgoyMDI3LTA0LTA3GgNCQ04qAkxZMgMzOTNqBRIDVExWcgUSA0JDTkIBAUgBmAEC&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDQtMDciHwoDVExWEgoyMDI3LTA0LTA3GgNCQ04qAkxZMgMzOTFqBRIDVExWcgUSA0JDTkIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-15T21:30:17.808Z",
+   "fetched_at": "2026-12-29T21:30:04.625Z",
    "source": "rest"
   },
   {
@@ -293,18 +297,18 @@
    "date": "2027-04-21",
    "status": "ok",
    "fare": {
-    "price": 282,
-    "price_text": "$282",
-    "airline": "Iberia | Operated by Iberia Express",
-    "stops": 1,
-    "duration": "16 hr 10 min",
-    "departure_description": "6:35 PM on Wed, Apr 21",
+    "price": 318,
+    "price_text": "$318",
+    "airline": "Bluebird Airways",
+    "stops": 0,
+    "duration": "4 hr 40 min",
+    "departure_description": "1:35 PM on Wed, Apr 21",
     "verdict": "typical",
     "band_low": 145,
     "band_high": 320,
-    "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjctMDQtMjEiIAoDVExWEgoyMDI3LTA0LTIxGgNNQUQqAklCMgQxODcyIh8KA01BRBIKMjAyNy0wNC0yMhoDQkNOKgJJQjIDNDA3agUSA1RMVnIFEgNCQ05CAQFIAZgBAg&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDQtMjEiHwoDVExWEgoyMDI3LTA0LTIxGgNCQ04qAkJaMgMyNTJqBRIDVExWcgUSA0JDTkIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-15T21:29:29.928Z",
+   "fetched_at": "2026-12-29T21:30:04.625Z",
    "source": "rest"
   },
   {
@@ -340,7 +344,7 @@
     "band_high": 255,
     "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjctMDUtMDUiIAoDVExWEgoyMDI3LTA1LTA1GgNNQUQqAklCMgQxODc0Ih8KA01BRBIKMjAyNy0wNS0wNRoDQkNOKgJJQjIDNDExagUSA1RMVnIFEgNCQ05CAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-12-15T21:29:29.928Z",
+   "fetched_at": "2026-12-29T21:29:21.469Z",
    "source": "rest"
   },
   {
@@ -365,18 +369,18 @@
    "date": "2027-05-19",
    "status": "ok",
    "fare": {
-    "price": 200,
-    "price_text": "$200",
-    "airline": "El Al | Iberia",
+    "price": 198,
+    "price_text": "$198",
+    "airline": "Bluebird Airways",
     "stops": 0,
     "duration": "4 hr 40 min",
-    "departure_description": "5:55 PM on Wed, May 19",
+    "departure_description": "1:35 PM on Wed, May 19",
     "verdict": "typical",
     "band_low": 175,
     "band_high": 255,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDUtMTkiHwoDVExWEgoyMDI3LTA1LTE5GgNCQ04qAkxZMgMzOTFqBRIDVExWcgUSA0JDTkIBAUgBmAEC&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDUtMTkiHwoDVExWEgoyMDI3LTA1LTE5GgNCQ04qAkJaMgMyNTJqBRIDVExWcgUSA0JDTkIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-15T21:29:29.928Z",
+   "fetched_at": "2026-12-29T21:29:21.469Z",
    "source": "rest"
   },
   {
@@ -395,6 +399,24 @@
     "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDUtMjYiHwoDVExWEgoyMDI3LTA1LTI2GgNCQ04qAkJaMgMyNTJqBRIDVExWcgUSA0JDTkIBAUgBmAEC&curr=usd"
    },
    "fetched_at": "2026-12-22T21:29:54.381Z",
+   "source": "rest"
+  },
+  {
+   "date": "2027-06-02",
+   "status": "ok",
+   "fare": {
+    "price": 200,
+    "price_text": "$200",
+    "airline": "Brussels Airlines",
+    "stops": 1,
+    "duration": "16 hr 45 min",
+    "departure_description": "4:45 AM on Wed, Jun 2",
+    "verdict": "typical",
+    "band_low": 195,
+    "band_high": 240,
+    "buy_link": "https://www.google.com/travel/flights?tfs=Gl4SCjIwMjctMDYtMDIiIAoDVExWEgoyMDI3LTA2LTAyGgNCUlUqAlNOMgQzMjk0IiAKA0JSVRIKMjAyNy0wNi0wMhoDQkNOKgJTTjIEMzcwNWoFEgNUTFZyBRIDQkNOQgEBSAGYAQI&curr=usd"
+   },
+   "fetched_at": "2026-12-29T21:29:21.469Z",
    "source": "rest"
   }
  ]

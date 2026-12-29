@@ -6,24 +6,6 @@
  "trip": "one-way, 1 adult, economy",
  "points": [
   {
-   "date": "2026-12-23",
-   "status": "ok",
-   "fare": {
-    "price": 326,
-    "price_text": "$326",
-    "airline": "US-Bangla Airlines",
-    "stops": 1,
-    "duration": "12 hr 25 min",
-    "departure_description": "9:45 PM on Wed, Dec 23",
-    "verdict": "typical",
-    "band_low": 295,
-    "band_high": 420,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjYtMTItMjMiHwoDRFhCEgoyMDI2LTEyLTIzGgNEQUMqAkJTMgMzNDIiHwoDREFDEgoyMDI2LTEyLTI0GgNCS0sqAkJTMgMyMTdqBRIDRFhCcgUSA0JLS0IBAUgBmAEC&curr=usd"
-   },
-   "fetched_at": "2026-12-08T21:28:40.125Z",
-   "source": "rest"
-  },
-  {
    "date": "2026-12-30",
    "status": "ok",
    "fare": {
@@ -70,11 +52,11 @@
     "duration": "19 hr 40 min",
     "departure_description": "9:20 PM on Wed, Jan 13",
     "verdict": "typical",
-    "band_low": 185,
+    "band_low": 200,
     "band_high": 375,
     "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjctMDEtMTMiHwoDRFhCEgoyMDI3LTAxLTEzGgNCQUgqAkdGMgM1MTEiIAoDQkFIEgoyMDI3LTAxLTE0GgNCS0sqAkdGMgQyMTUyagUSA0RYQnIFEgNCS0tCAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-12-15T21:30:27.442Z",
+   "fetched_at": "2026-12-29T21:30:25.947Z",
    "source": "rest"
   },
   {
@@ -99,18 +81,18 @@
    "date": "2027-01-27",
    "status": "ok",
    "fare": {
-    "price": 318,
-    "price_text": "$318",
+    "price": 233,
+    "price_text": "$233",
     "airline": "Oman Air",
     "stops": 1,
-    "duration": "15 hr 55 min",
-    "departure_description": "10:20 PM on Wed, Jan 27",
+    "duration": "8 hr 55 min",
+    "departure_description": "8:05 PM on Wed, Jan 27",
     "verdict": "typical",
-    "band_low": 185,
+    "band_low": 200,
     "band_high": 375,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDEtMjciHwoDRFhCEgoyMDI3LTAxLTI3GgNNQ1QqAldZMgM2MTIiHwoDTUNUEgoyMDI3LTAxLTI4GgNCS0sqAldZMgM4MTVqBRIDRFhCcgUSA0JLS0IBAUgBmAEC&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDEtMjciHwoDRFhCEgoyMDI3LTAxLTI3GgNNQ1QqAldZMgM2MjQiHwoDTUNUEgoyMDI3LTAxLTI3GgNCS0sqAldZMgM4MTdqBRIDRFhCcgUSA0JLS0IBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-15T21:30:27.442Z",
+   "fetched_at": "2026-12-29T21:30:25.947Z",
    "source": "rest"
   },
   {
@@ -135,18 +117,18 @@
    "date": "2027-02-10",
    "status": "ok",
    "fare": {
-    "price": 293,
-    "price_text": "$293",
-    "airline": "Kuwait Airways",
+    "price": 233,
+    "price_text": "$233",
+    "airline": "Oman Air",
     "stops": 1,
-    "duration": "12 hr 35 min",
-    "departure_description": "6:55 PM on Wed, Feb 10",
-    "verdict": "high",
+    "duration": "10 hr 45 min",
+    "departure_description": "5:00 PM on Wed, Feb 10",
+    "verdict": "typical",
     "band_low": 175,
-    "band_high": 225,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDItMTAiHwoDRFhCEgoyMDI3LTAyLTEwGgNLV0kqAktVMgM2NzQiHwoDS1dJEgoyMDI3LTAyLTEwGgNCS0sqAktVMgM0MTFqBRIDRFhCcgUSA0JLS0IBAUgBmAEC&curr=usd"
+    "band_high": 255,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDItMTAiHwoDRFhCEgoyMDI3LTAyLTEwGgNNQ1QqAldZMgM2MTAiHwoDTUNUEgoyMDI3LTAyLTEwGgNCS0sqAldZMgM4MTdqBRIDRFhCcgUSA0JLS0IBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-15T21:30:27.442Z",
+   "fetched_at": "2026-12-29T21:30:25.947Z",
    "source": "rest"
   },
   {
@@ -171,18 +153,18 @@
    "date": "2027-02-24",
    "status": "ok",
    "fare": {
-    "price": 293,
-    "price_text": "$293",
-    "airline": "Kuwait Airways",
+    "price": 233,
+    "price_text": "$233",
+    "airline": "Oman Air",
     "stops": 1,
-    "duration": "12 hr 35 min",
-    "departure_description": "6:55 PM on Wed, Feb 24",
-    "verdict": "high",
+    "duration": "15 hr 55 min",
+    "departure_description": "10:20 PM on Wed, Feb 24",
+    "verdict": "typical",
     "band_low": 175,
-    "band_high": 225,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDItMjQiHwoDRFhCEgoyMDI3LTAyLTI0GgNLV0kqAktVMgM2NzQiHwoDS1dJEgoyMDI3LTAyLTI0GgNCS0sqAktVMgM0MTFqBRIDRFhCcgUSA0JLS0IBAUgBmAEC&curr=usd"
+    "band_high": 255,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDItMjQiHwoDRFhCEgoyMDI3LTAyLTI0GgNNQ1QqAldZMgM2MTIiHwoDTUNUEgoyMDI3LTAyLTI1GgNCS0sqAldZMgM4MTVqBRIDRFhCcgUSA0JLS0IBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-15T21:30:27.442Z",
+   "fetched_at": "2026-12-29T21:30:25.947Z",
    "source": "rest"
   },
   {
@@ -218,7 +200,7 @@
     "band_high": 270,
     "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDMtMTAiHwoDRFhCEgoyMDI3LTAzLTEwGgNLV0kqAktVMgM2NzQiHwoDS1dJEgoyMDI3LTAzLTEwGgNCS0sqAktVMgM0MTFqBRIDRFhCcgUSA0JLS0IBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-15T21:30:27.442Z",
+   "fetched_at": "2026-12-29T21:30:25.947Z",
    "source": "rest"
   },
   {
@@ -243,18 +225,18 @@
    "date": "2027-03-24",
    "status": "ok",
    "fare": {
-    "price": 318,
-    "price_text": "$318",
+    "price": 233,
+    "price_text": "$233",
     "airline": "Oman Air",
     "stops": 1,
     "duration": "8 hr 55 min",
     "departure_description": "8:05 PM on Wed, Mar 24",
-    "verdict": "high",
+    "verdict": "typical",
     "band_low": 190,
     "band_high": 270,
     "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDMtMjQiHwoDRFhCEgoyMDI3LTAzLTI0GgNNQ1QqAldZMgM2MjQiHwoDTUNUEgoyMDI3LTAzLTI0GgNCS0sqAldZMgM4MTdqBRIDRFhCcgUSA0JLS0IBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-15T21:30:27.442Z",
+   "fetched_at": "2026-12-29T21:30:25.947Z",
    "source": "rest"
   },
   {
@@ -279,18 +261,18 @@
    "date": "2027-04-07",
    "status": "ok",
    "fare": {
-    "price": 326,
-    "price_text": "$326",
-    "airline": "US-Bangla Airlines",
-    "stops": 2,
-    "duration": "22 hr 10 min",
-    "departure_description": "12:30 PM on Wed, Apr 7",
+    "price": 261,
+    "price_text": "$261",
+    "airline": "Oman Air",
+    "stops": 1,
+    "duration": "10 hr 45 min",
+    "departure_description": "5:10 PM on Wed, Apr 7",
     "verdict": "typical",
     "band_low": 185,
     "band_high": 355,
-    "buy_link": "https://www.google.com/travel/flights?tfs=Gn0SCjIwMjctMDQtMDciHwoDRFhCEgoyMDI3LTA0LTA3GgNDR1AqAkJTMgMzNDQiHwoDQ0dQEgoyMDI3LTA0LTA3GgNEQUMqAkJTMgMzNDQiHwoDREFDEgoyMDI3LTA0LTA4GgNCS0sqAkJTMgMyMTdqBRIDRFhCcgUSA0JLS0IBAUgBmAEC&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDQtMDciHwoDRFhCEgoyMDI3LTA0LTA3GgNNQ1QqAldZMgM2MTAiHwoDTUNUEgoyMDI3LTA0LTA3GgNCS0sqAldZMgM4MTdqBRIDRFhCcgUSA0JLS0IBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-15T21:30:27.442Z",
+   "fetched_at": "2026-12-29T21:30:25.947Z",
    "source": "rest"
   },
   {
@@ -315,8 +297,8 @@
    "date": "2027-04-21",
    "status": "ok",
    "fare": {
-    "price": 318,
-    "price_text": "$318",
+    "price": 233,
+    "price_text": "$233",
     "airline": "Oman Air",
     "stops": 1,
     "duration": "10 hr 45 min",
@@ -326,7 +308,7 @@
     "band_high": 355,
     "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDQtMjEiHwoDRFhCEgoyMDI3LTA0LTIxGgNNQ1QqAldZMgM2MTAiHwoDTUNUEgoyMDI3LTA0LTIxGgNCS0sqAldZMgM4MTdqBRIDRFhCcgUSA0JLS0IBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-15T21:29:55.557Z",
+   "fetched_at": "2026-12-29T21:30:25.947Z",
    "source": "rest"
   },
   {
@@ -351,18 +333,18 @@
    "date": "2027-05-05",
    "status": "ok",
    "fare": {
-    "price": 318,
-    "price_text": "$318",
+    "price": 233,
+    "price_text": "$233",
     "airline": "Oman Air",
     "stops": 1,
     "duration": "10 hr 45 min",
     "departure_description": "5:10 PM on Wed, May 5",
-    "verdict": "typical",
+    "verdict": "low",
     "band_low": 260,
     "band_high": 385,
     "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDUtMDUiHwoDRFhCEgoyMDI3LTA1LTA1GgNNQ1QqAldZMgM2MTAiHwoDTUNUEgoyMDI3LTA1LTA1GgNCS0sqAldZMgM4MTdqBRIDRFhCcgUSA0JLS0IBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-15T21:29:55.557Z",
+   "fetched_at": "2026-12-29T21:29:51.601Z",
    "source": "rest"
   },
   {
@@ -387,18 +369,18 @@
    "date": "2027-05-19",
    "status": "ok",
    "fare": {
-    "price": 318,
-    "price_text": "$318",
-    "airline": "Oman Air",
-    "stops": 1,
-    "duration": "10 hr 45 min",
-    "departure_description": "5:10 PM on Wed, May 19",
+    "price": 326,
+    "price_text": "$326",
+    "airline": "US-Bangla Airlines",
+    "stops": 2,
+    "duration": "22 hr 10 min",
+    "departure_description": "12:30 PM on Wed, May 19",
     "verdict": "typical",
     "band_low": 260,
     "band_high": 385,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDUtMTkiHwoDRFhCEgoyMDI3LTA1LTE5GgNNQ1QqAldZMgM2MTAiHwoDTUNUEgoyMDI3LTA1LTE5GgNCS0sqAldZMgM4MTdqBRIDRFhCcgUSA0JLS0IBAUgBmAEC&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=Gn0SCjIwMjctMDUtMTkiHwoDRFhCEgoyMDI3LTA1LTE5GgNDR1AqAkJTMgMzNDQiHwoDQ0dQEgoyMDI3LTA1LTE5GgNEQUMqAkJTMgMzNDQiHwoDREFDEgoyMDI3LTA1LTIwGgNCS0sqAkJTMgMyMTdqBRIDRFhCcgUSA0JLS0IBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-15T21:29:55.557Z",
+   "fetched_at": "2026-12-29T21:29:51.601Z",
    "source": "rest"
   },
   {
@@ -417,6 +399,24 @@
     "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDUtMjYiHwoDRFhCEgoyMDI3LTA1LTI2GgNNQ1QqAldZMgM2MTAiHwoDTUNUEgoyMDI3LTA1LTI2GgNCS0sqAldZMgM4MTdqBRIDRFhCcgUSA0JLS0IBAUgBmAEC&curr=usd"
    },
    "fetched_at": "2026-12-22T21:30:14.829Z",
+   "source": "rest"
+  },
+  {
+   "date": "2027-06-02",
+   "status": "ok",
+   "fare": {
+    "price": 323,
+    "price_text": "$323",
+    "airline": "Oman Air",
+    "stops": 1,
+    "duration": "10 hr 45 min",
+    "departure_description": "5:10 PM on Wed, Jun 2",
+    "verdict": "typical",
+    "band_low": 290,
+    "band_high": 440,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDYtMDIiHwoDRFhCEgoyMDI3LTA2LTAyGgNNQ1QqAldZMgM2MTAiHwoDTUNUEgoyMDI3LTA2LTAyGgNCS0sqAldZMgM4MTdqBRIDRFhCcgUSA0JLS0IBAUgBmAEC&curr=usd"
+   },
+   "fetched_at": "2026-12-29T21:29:51.601Z",
    "source": "rest"
   }
  ]

@@ -6,24 +6,6 @@
  "trip": "one-way, 1 adult, economy",
  "points": [
   {
-   "date": "2026-12-23",
-   "status": "ok",
-   "fare": {
-    "price": 597,
-    "price_text": "$597",
-    "airline": "COPA",
-    "stops": 1,
-    "duration": "32 hr 1 min",
-    "departure_description": "5:19 PM on Wed, Dec 23",
-    "verdict": "high",
-    "band_low": 235,
-    "band_high": 530,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjYtMTItMjMiHwoDTUlBEgoyMDI2LTEyLTIzGgNQVFkqAkNNMgMyMjciHwoDUFRZEgoyMDI2LTEyLTI0GgNMSU0qAkNNMgMyNjNqBRIDTUlBcgUSA0xJTUIBAUgBmAEC&curr=usd"
-   },
-   "fetched_at": "2026-12-08T21:25:34.684Z",
-   "source": "rest"
-  },
-  {
    "date": "2026-12-30",
    "status": "ok",
    "fare": {
@@ -63,18 +45,18 @@
    "date": "2027-01-13",
    "status": "ok",
    "fare": {
-    "price": 443,
-    "price_text": "$443",
-    "airline": "Air Canada",
+    "price": 232,
+    "price_text": "$232",
+    "airline": "COPA",
     "stops": 1,
-    "duration": "19 hr 15 min",
-    "departure_description": "8:00 AM on Wed, Jan 13",
-    "verdict": "high",
+    "duration": "7 hr 43 min",
+    "departure_description": "4:42 AM on Wed, Jan 13",
+    "verdict": "typical",
     "band_low": 205,
-    "band_high": 355,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDEtMTMiIAoDTUlBEgoyMDI3LTAxLTEzGgNZVUwqAkFDMgQxMjA1Ih4KA1lVTBIKMjAyNy0wMS0xMxoDTElNKgJBQzICODhqBRIDTUlBcgUSA0xJTUIBAUgBmAEC&curr=usd"
+    "band_high": 385,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDEtMTMiHwoDTUlBEgoyMDI3LTAxLTEzGgNQVFkqAkNNMgMxNzMiHwoDUFRZEgoyMDI3LTAxLTEzGgNMSU0qAkNNMgM3NjFqBRIDTUlBcgUSA0xJTUIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-15T21:27:17.261Z",
+   "fetched_at": "2026-12-29T21:27:03.181Z",
    "source": "rest"
   },
   {
@@ -99,18 +81,18 @@
    "date": "2027-01-27",
    "status": "ok",
    "fare": {
-    "price": 284,
-    "price_text": "$284",
-    "airline": "Arajet",
+    "price": 232,
+    "price_text": "$232",
+    "airline": "COPA",
     "stops": 1,
-    "duration": "11 hr 6 min",
-    "departure_description": "1:09 PM on Wed, Jan 27",
+    "duration": "7 hr 43 min",
+    "departure_description": "4:42 AM on Wed, Jan 27",
     "verdict": "typical",
     "band_low": 205,
-    "band_high": 355,
-    "buy_link": "https://www.google.com/travel/flights?tfs=Gl4SCjIwMjctMDEtMjciIAoDTUlBEgoyMDI3LTAxLTI3GgNTRFEqAkRNMgQyMTAxIiAKA1NEURIKMjAyNy0wMS0yNxoDTElNKgJETTIEMzc2MGoFEgNNSUFyBRIDTElNQgEBSAGYAQI&curr=usd"
+    "band_high": 385,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDEtMjciHwoDTUlBEgoyMDI3LTAxLTI3GgNQVFkqAkNNMgMxNzMiHwoDUFRZEgoyMDI3LTAxLTI3GgNMSU0qAkNNMgM3NjFqBRIDTUlBcgUSA0xJTUIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-15T21:27:17.261Z",
+   "fetched_at": "2026-12-29T21:27:03.181Z",
    "source": "rest"
   },
   {
@@ -135,18 +117,18 @@
    "date": "2027-02-10",
    "status": "ok",
    "fare": {
-    "price": 310,
-    "price_text": "$310",
+    "price": 284,
+    "price_text": "$284",
     "airline": "Arajet",
     "stops": 1,
     "duration": "11 hr 6 min",
     "departure_description": "1:09 PM on Wed, Feb 10",
     "verdict": "high",
-    "band_low": 205,
-    "band_high": 245,
+    "band_low": 200,
+    "band_high": 255,
     "buy_link": "https://www.google.com/travel/flights?tfs=Gl4SCjIwMjctMDItMTAiIAoDTUlBEgoyMDI3LTAyLTEwGgNTRFEqAkRNMgQyMTAxIiAKA1NEURIKMjAyNy0wMi0xMBoDTElNKgJETTIEMzc2MGoFEgNNSUFyBRIDTElNQgEBSAGYAQI&curr=usd"
    },
-   "fetched_at": "2026-12-15T21:27:17.261Z",
+   "fetched_at": "2026-12-29T21:27:03.181Z",
    "source": "rest"
   },
   {
@@ -169,9 +151,20 @@
   },
   {
    "date": "2027-02-24",
-   "status": "failed",
-   "reason": "http 502",
-   "fetched_at": "2026-12-15T21:27:17.261Z",
+   "status": "ok",
+   "fare": {
+    "price": 232,
+    "price_text": "$232",
+    "airline": "COPA",
+    "stops": 1,
+    "duration": "7 hr 45 min",
+    "departure_description": "4:40 AM on Wed, Feb 24",
+    "verdict": "typical",
+    "band_low": 200,
+    "band_high": 255,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDItMjQiHwoDTUlBEgoyMDI3LTAyLTI0GgNQVFkqAkNNMgMxNzMiHwoDUFRZEgoyMDI3LTAyLTI0GgNMSU0qAkNNMgM3NjFqBRIDTUlBcgUSA0xJTUIBAUgBmAEC&curr=usd"
+   },
+   "fetched_at": "2026-12-29T21:27:03.181Z",
    "source": "rest"
   },
   {
@@ -207,7 +200,7 @@
     "band_high": 250,
     "buy_link": "https://www.google.com/travel/flights?tfs=Gl4SCjIwMjctMDMtMTAiIAoDTUlBEgoyMDI3LTAzLTEwGgNTRFEqAkRNMgQyMTAxIiAKA1NEURIKMjAyNy0wMy0xMBoDTElNKgJETTIEMzc2MGoFEgNNSUFyBRIDTElNQgEBSAGYAQI&curr=usd"
    },
-   "fetched_at": "2026-12-15T21:27:17.261Z",
+   "fetched_at": "2026-12-29T21:27:03.181Z",
    "source": "rest"
   },
   {
@@ -232,18 +225,18 @@
    "date": "2027-03-24",
    "status": "ok",
    "fare": {
-    "price": 417,
-    "price_text": "$417",
-    "airline": "Air Canada | Operated by Air Canada Rouge",
+    "price": 232,
+    "price_text": "$232",
+    "airline": "COPA",
     "stops": 1,
-    "duration": "33 hr 15 min",
-    "departure_description": "8:55 PM on Wed, Mar 24",
-    "verdict": "high",
+    "duration": "7 hr 18 min",
+    "departure_description": "2:52 AM on Wed, Mar 24",
+    "verdict": "typical",
     "band_low": 145,
     "band_high": 250,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDMtMjQiIAoDTUlBEgoyMDI3LTAzLTI0GgNZWVoqAkFDMgQxNjQ5Ih4KA1lZWhIKMjAyNy0wMy0yNRoDTElNKgJBQzICODZqBRIDTUlBcgUSA0xJTUIBAUgBmAEC&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDMtMjQiHwoDTUlBEgoyMDI3LTAzLTI0GgNQVFkqAkNNMgM2NjAiHwoDUFRZEgoyMDI3LTAzLTI0GgNMSU0qAkNNMgM2NjJqBRIDTUlBcgUSA0xJTUIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-15T21:27:17.261Z",
+   "fetched_at": "2026-12-29T21:27:03.181Z",
    "source": "rest"
   },
   {
@@ -268,18 +261,18 @@
    "date": "2027-04-07",
    "status": "ok",
    "fare": {
-    "price": 459,
-    "price_text": "$459",
-    "airline": "Aeromexico",
+    "price": 232,
+    "price_text": "$232",
+    "airline": "COPA",
     "stops": 1,
-    "duration": "11 hr 5 min",
-    "departure_description": "6:40 AM on Wed, Apr 7",
-    "verdict": "high",
+    "duration": "7 hr 38 min",
+    "departure_description": "2:52 AM on Wed, Apr 7",
+    "verdict": "typical",
     "band_low": 125,
     "band_high": 250,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlsSCjIwMjctMDQtMDciHwoDTUlBEgoyMDI3LTA0LTA3GgNNRVgqAkFNMgM0MjUiHgoDTUVYEgoyMDI3LTA0LTA3GgNMSU0qAkFNMgI0NmoFEgNNSUFyBRIDTElNQgEBSAGYAQI&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDQtMDciHwoDTUlBEgoyMDI3LTA0LTA3GgNQVFkqAkNNMgM2NjAiHwoDUFRZEgoyMDI3LTA0LTA3GgNMSU0qAkNNMgM2NjJqBRIDTUlBcgUSA0xJTUIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-15T21:27:17.261Z",
+   "fetched_at": "2026-12-29T21:27:03.181Z",
    "source": "rest"
   },
   {
@@ -304,18 +297,18 @@
    "date": "2027-04-21",
    "status": "ok",
    "fare": {
-    "price": 459,
-    "price_text": "$459",
-    "airline": "Aeromexico",
+    "price": 232,
+    "price_text": "$232",
+    "airline": "COPA",
     "stops": 1,
-    "duration": "11 hr 5 min",
-    "departure_description": "6:40 AM on Wed, Apr 21",
-    "verdict": "high",
+    "duration": "7 hr 38 min",
+    "departure_description": "2:52 AM on Wed, Apr 21",
+    "verdict": "typical",
     "band_low": 125,
     "band_high": 250,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlsSCjIwMjctMDQtMjEiHwoDTUlBEgoyMDI3LTA0LTIxGgNNRVgqAkFNMgM0MjUiHgoDTUVYEgoyMDI3LTA0LTIxGgNMSU0qAkFNMgI0NmoFEgNNSUFyBRIDTElNQgEBSAGYAQI&curr=usd"
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDQtMjEiHwoDTUlBEgoyMDI3LTA0LTIxGgNQVFkqAkNNMgM2NjAiHwoDUFRZEgoyMDI3LTA0LTIxGgNMSU0qAkNNMgM2NjJqBRIDTUlBcgUSA0xJTUIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-15T21:26:46.296Z",
+   "fetched_at": "2026-12-29T21:27:03.181Z",
    "source": "rest"
   },
   {
@@ -351,7 +344,7 @@
     "band_high": 370,
     "buy_link": "https://www.google.com/travel/flights?tfs=Gl4SCjIwMjctMDUtMDUiIAoDTUlBEgoyMDI3LTA1LTA1GgNQVUoqAkRNMgQ1MTAzIiAKA1BVShIKMjAyNy0wNS0wNRoDTElNKgJETTIENjc3NGoFEgNNSUFyBRIDTElNQgEBSAGYAQI&curr=usd"
    },
-   "fetched_at": "2026-12-15T21:26:46.296Z",
+   "fetched_at": "2026-12-29T21:26:37.360Z",
    "source": "rest"
   },
   {
@@ -387,7 +380,7 @@
     "band_high": 370,
     "buy_link": "https://www.google.com/travel/flights?tfs=Gl4SCjIwMjctMDUtMTkiIAoDTUlBEgoyMDI3LTA1LTE5GgNQVUoqAkRNMgQ1MTAzIiAKA1BVShIKMjAyNy0wNS0xORoDTElNKgJETTIENjc3NGoFEgNNSUFyBRIDTElNQgEBSAGYAQI&curr=usd"
    },
-   "fetched_at": "2026-12-15T21:26:46.296Z",
+   "fetched_at": "2026-12-29T21:26:37.360Z",
    "source": "rest"
   },
   {
@@ -406,6 +399,24 @@
     "buy_link": "https://www.google.com/travel/flights?tfs=Gl4SCjIwMjctMDUtMjYiIAoDTUlBEgoyMDI3LTA1LTI2GgNQVUoqAkRNMgQ1MTAzIiAKA1BVShIKMjAyNy0wNS0yNhoDTElNKgJETTIENjc3NGoFEgNNSUFyBRIDTElNQgEBSAGYAQI&curr=usd"
    },
    "fetched_at": "2026-12-22T21:26:42.790Z",
+   "source": "rest"
+  },
+  {
+   "date": "2027-06-02",
+   "status": "ok",
+   "fare": {
+    "price": 255,
+    "price_text": "$255",
+    "airline": "COPA",
+    "stops": 1,
+    "duration": "7 hr 38 min",
+    "departure_description": "2:52 AM on Wed, Jun 2",
+    "verdict": "typical",
+    "band_low": 215,
+    "band_high": 390,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDYtMDIiHwoDTUlBEgoyMDI3LTA2LTAyGgNQVFkqAkNNMgM2NjAiHwoDUFRZEgoyMDI3LTA2LTAyGgNMSU0qAkNNMgM2NjJqBRIDTUlBcgUSA0xJTUIBAUgBmAEC&curr=usd"
+   },
+   "fetched_at": "2026-12-29T21:26:37.360Z",
    "source": "rest"
   }
  ]

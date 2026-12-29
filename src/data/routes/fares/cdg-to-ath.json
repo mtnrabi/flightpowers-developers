@@ -6,24 +6,6 @@
  "trip": "one-way, 1 adult, economy",
  "points": [
   {
-   "date": "2026-12-23",
-   "status": "ok",
-   "fare": {
-    "price": 199,
-    "price_text": "$199",
-    "airline": "Aegean",
-    "stops": 0,
-    "duration": "3 hr 5 min",
-    "departure_description": "8:35 PM on Wed, Dec 23",
-    "verdict": "typical",
-    "band_low": 105,
-    "band_high": 205,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjYtMTItMjMiHwoDQ0RHEgoyMDI2LTEyLTIzGgNBVEgqAkEzMgM2MTVqBRIDQ0RHcgUSA0FUSEIBAUgBmAEC&curr=usd"
-   },
-   "fetched_at": "2026-12-08T21:27:16.567Z",
-   "source": "rest"
-  },
-  {
    "date": "2026-12-30",
    "status": "ok",
    "fare": {
@@ -63,18 +45,18 @@
    "date": "2027-01-13",
    "status": "ok",
    "fare": {
-    "price": 89,
-    "price_text": "$89",
-    "airline": "Aegean",
+    "price": 106,
+    "price_text": "$106",
+    "airline": "SKY express",
     "stops": 0,
-    "duration": "3 hr 5 min",
-    "departure_description": "8:35 PM on Wed, Jan 13",
-    "verdict": "low",
+    "duration": "3 hr 10 min",
+    "departure_description": "2:05 PM on Wed, Jan 13",
+    "verdict": "typical",
     "band_low": 90,
-    "band_high": 140,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDEtMTMiHwoDQ0RHEgoyMDI3LTAxLTEzGgNBVEgqAkEzMgM2MTVqBRIDQ0RHcgUSA0FUSEIBAUgBmAEC&curr=usd"
+    "band_high": 135,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDEtMTMiHwoDQ0RHEgoyMDI3LTAxLTEzGgNBVEgqAkdRMgM5MDFqBRIDQ0RHcgUSA0FUSEIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-15T21:28:30.847Z",
+   "fetched_at": "2026-12-29T21:28:05.874Z",
    "source": "rest"
   },
   {
@@ -99,18 +81,18 @@
    "date": "2027-01-27",
    "status": "ok",
    "fare": {
-    "price": 137,
-    "price_text": "$137",
-    "airline": "Air Serbia | Operated by Airbaltic for Air Serbia, Bulgaria Air for Air Serbia",
+    "price": 128,
+    "price_text": "$128",
+    "airline": "Air France, KLM",
     "stops": 1,
-    "duration": "16 hr 25 min",
-    "departure_description": "10:00 AM on Wed, Jan 27",
+    "duration": "11 hr 50 min",
+    "departure_description": "12:30 PM on Wed, Jan 27",
     "verdict": "typical",
     "band_low": 90,
-    "band_high": 140,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDEtMjciHwoDQ0RHEgoyMDI3LTAxLTI3GgNCRUcqAkpVMgMyNDEiHwoDQkVHEgoyMDI3LTAxLTI4GgNBVEgqAkpVMgM1MzZqBRIDQ0RHcgUSA0FUSEIBAUgBmAEC&curr=usd"
+    "band_high": 135,
+    "buy_link": "https://www.google.com/travel/flights?tfs=Gl4SCjIwMjctMDEtMjciIAoDQ0RHEgoyMDI3LTAxLTI3GgNBTVMqAkFGMgQxNzQwIiAKA0FNUxIKMjAyNy0wMS0yNxoDQVRIKgJLTDIEMTk1N2oFEgNDREdyBRIDQVRIQgEBSAGYAQI&curr=usd"
    },
-   "fetched_at": "2026-12-15T21:28:30.847Z",
+   "fetched_at": "2026-12-29T21:28:05.874Z",
    "source": "rest"
   },
   {
@@ -135,18 +117,18 @@
    "date": "2027-02-10",
    "status": "ok",
    "fare": {
-    "price": 107,
-    "price_text": "$107",
-    "airline": "SKY express",
-    "stops": 0,
-    "duration": "3 hr 10 min",
-    "departure_description": "2:05 PM on Wed, Feb 10",
+    "price": 113,
+    "price_text": "$113",
+    "airline": "KLM",
+    "stops": 1,
+    "duration": "9 hr 50 min",
+    "departure_description": "2:30 PM on Wed, Feb 10",
     "verdict": "typical",
     "band_low": 105,
-    "band_high": 145,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDItMTAiHwoDQ0RHEgoyMDI3LTAyLTEwGgNBVEgqAkdRMgM5MDFqBRIDQ0RHcgUSA0FUSEIBAUgBmAEC&curr=usd"
+    "band_high": 140,
+    "buy_link": "https://www.google.com/travel/flights?tfs=Gl4SCjIwMjctMDItMTAiIAoDQ0RHEgoyMDI3LTAyLTEwGgNBTVMqAktMMgQxNDA4IiAKA0FNUxIKMjAyNy0wMi0xMBoDQVRIKgJLTDIEMTk1N2oFEgNDREdyBRIDQVRIQgEBSAGYAQI&curr=usd"
    },
-   "fetched_at": "2026-12-15T21:28:30.847Z",
+   "fetched_at": "2026-12-29T21:28:05.874Z",
    "source": "rest"
   },
   {
@@ -171,18 +153,18 @@
    "date": "2027-02-24",
    "status": "ok",
    "fare": {
-    "price": 110,
-    "price_text": "$110",
-    "airline": "Air France",
+    "price": 106,
+    "price_text": "$106",
+    "airline": "SKY express",
     "stops": 0,
-    "duration": "3 hr 20 min",
-    "departure_description": "9:20 AM on Wed, Feb 24",
+    "duration": "3 hr 10 min",
+    "departure_description": "2:05 PM on Wed, Feb 24",
     "verdict": "typical",
     "band_low": 105,
-    "band_high": 145,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GjwSCjIwMjctMDItMjQiIAoDQ0RHEgoyMDI3LTAyLTI0GgNBVEgqAkFGMgQxNTMyagUSA0NER3IFEgNBVEhCAQFIAZgBAg&curr=usd"
+    "band_high": 140,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDItMjQiHwoDQ0RHEgoyMDI3LTAyLTI0GgNBVEgqAkdRMgM5MDFqBRIDQ0RHcgUSA0FUSEIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-15T21:28:30.847Z",
+   "fetched_at": "2026-12-29T21:28:05.874Z",
    "source": "rest"
   },
   {
@@ -207,8 +189,8 @@
    "date": "2027-03-10",
    "status": "ok",
    "fare": {
-    "price": 119,
-    "price_text": "$119",
+    "price": 108,
+    "price_text": "$108",
     "airline": "Air France",
     "stops": 0,
     "duration": "3 hr 20 min",
@@ -218,7 +200,7 @@
     "band_high": 150,
     "buy_link": "https://www.google.com/travel/flights?tfs=GjwSCjIwMjctMDMtMTAiIAoDQ0RHEgoyMDI3LTAzLTEwGgNBVEgqAkFGMgQxNTMyagUSA0NER3IFEgNBVEhCAQFIAZgBAg&curr=usd"
    },
-   "fetched_at": "2026-12-15T21:28:30.847Z",
+   "fetched_at": "2026-12-29T21:28:05.874Z",
    "source": "rest"
   },
   {
@@ -243,8 +225,8 @@
    "date": "2027-03-24",
    "status": "ok",
    "fare": {
-    "price": 107,
-    "price_text": "$107",
+    "price": 106,
+    "price_text": "$106",
     "airline": "SKY express",
     "stops": 0,
     "duration": "3 hr 10 min",
@@ -254,7 +236,7 @@
     "band_high": 150,
     "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDMtMjQiHwoDQ0RHEgoyMDI3LTAzLTI0GgNBVEgqAkdRMgM5MDFqBRIDQ0RHcgUSA0FUSEIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-15T21:28:30.847Z",
+   "fetched_at": "2026-12-29T21:28:05.874Z",
    "source": "rest"
   },
   {
@@ -279,18 +261,18 @@
    "date": "2027-04-07",
    "status": "ok",
    "fare": {
-    "price": 117,
-    "price_text": "$117",
+    "price": 73,
+    "price_text": "$73",
     "airline": "TAROM",
     "stops": 1,
     "duration": "6 hr 10 min",
     "departure_description": "12:00 PM on Wed, Apr 7",
-    "verdict": "typical",
+    "verdict": "low",
     "band_low": 115,
-    "band_high": 170,
+    "band_high": 165,
     "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDQtMDciHwoDQ0RHEgoyMDI3LTA0LTA3GgNPVFAqAlJPMgMzODIiHwoDT1RQEgoyMDI3LTA0LTA3GgNBVEgqAlJPMgMyNzNqBRIDQ0RHcgUSA0FUSEIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-15T21:28:30.847Z",
+   "fetched_at": "2026-12-29T21:28:05.874Z",
    "source": "rest"
   },
   {
@@ -315,18 +297,18 @@
    "date": "2027-04-21",
    "status": "ok",
    "fare": {
-    "price": 115,
-    "price_text": "$115",
-    "airline": "Vueling | Iberia",
+    "price": 102,
+    "price_text": "$102",
+    "airline": "TAROM",
     "stops": 1,
-    "duration": "11 hr 30 min",
-    "departure_description": "9:40 PM on Wed, Apr 21",
-    "verdict": "typical",
+    "duration": "6 hr 10 min",
+    "departure_description": "12:00 PM on Wed, Apr 21",
+    "verdict": "low",
     "band_low": 115,
-    "band_high": 170,
-    "buy_link": "https://www.google.com/travel/flights?tfs=Gl4SCjIwMjctMDQtMjEiIAoDQ0RHEgoyMDI3LTA0LTIxGgNCQ04qAlZZMgQ4MDY1IiAKA0JDThIKMjAyNy0wNC0yMhoDQVRIKgJWWTIEMTA2OGoFEgNDREdyBRIDQVRIQgEBSAGYAQI&curr=usd"
+    "band_high": 165,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDQtMjEiHwoDQ0RHEgoyMDI3LTA0LTIxGgNPVFAqAlJPMgMzODIiHwoDT1RQEgoyMDI3LTA0LTIxGgNBVEgqAlJPMgMyNzNqBRIDQ0RHcgUSA0FUSEIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-15T21:27:47.933Z",
+   "fetched_at": "2026-12-29T21:28:05.874Z",
    "source": "rest"
   },
   {
@@ -351,18 +333,18 @@
    "date": "2027-05-05",
    "status": "ok",
    "fare": {
-    "price": 137,
-    "price_text": "$137",
-    "airline": "Air Serbia",
+    "price": 145,
+    "price_text": "$145",
+    "airline": "TAROM",
     "stops": 1,
-    "duration": "22 hr 35 min",
-    "departure_description": "10:00 AM on Wed, May 5",
+    "duration": "6 hr 10 min",
+    "departure_description": "12:00 PM on Wed, May 5",
     "verdict": "typical",
     "band_low": 105,
-    "band_high": 165,
-    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDUtMDUiHwoDQ0RHEgoyMDI3LTA1LTA1GgNCRUcqAkpVMgMyNDEiHwoDQkVHEgoyMDI3LTA1LTA2GgNBVEgqAkpVMgM1MzBqBRIDQ0RHcgUSA0FUSEIBAUgBmAEC&curr=usd"
+    "band_high": 160,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDUtMDUiHwoDQ0RHEgoyMDI3LTA1LTA1GgNPVFAqAlJPMgMzODIiHwoDT1RQEgoyMDI3LTA1LTA1GgNBVEgqAlJPMgMyNzNqBRIDQ0RHcgUSA0FUSEIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-15T21:27:47.933Z",
+   "fetched_at": "2026-12-29T21:27:28.053Z",
    "source": "rest"
   },
   {
@@ -387,18 +369,18 @@
    "date": "2027-05-19",
    "status": "ok",
    "fare": {
-    "price": 100,
-    "price_text": "$100",
+    "price": 82,
+    "price_text": "$82",
     "airline": "TAROM",
     "stops": 1,
     "duration": "6 hr 10 min",
     "departure_description": "12:00 PM on Wed, May 19",
     "verdict": "low",
     "band_low": 105,
-    "band_high": 165,
+    "band_high": 160,
     "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDUtMTkiHwoDQ0RHEgoyMDI3LTA1LTE5GgNPVFAqAlJPMgMzODIiHwoDT1RQEgoyMDI3LTA1LTE5GgNBVEgqAlJPMgMyNzNqBRIDQ0RHcgUSA0FUSEIBAUgBmAEC&curr=usd"
    },
-   "fetched_at": "2026-12-15T21:27:47.933Z",
+   "fetched_at": "2026-12-29T21:27:28.053Z",
    "source": "rest"
   },
   {
@@ -417,6 +399,24 @@
     "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDUtMjYiHwoDQ0RHEgoyMDI3LTA1LTI2GgNPVFAqAlJPMgMzODIiHwoDT1RQEgoyMDI3LTA1LTI2GgNBVEgqAlJPMgMyNzNqBRIDQ0RHcgUSA0FUSEIBAUgBmAEC&curr=usd"
    },
    "fetched_at": "2026-12-22T21:28:07.407Z",
+   "source": "rest"
+  },
+  {
+   "date": "2027-06-02",
+   "status": "ok",
+   "fare": {
+    "price": 82,
+    "price_text": "$82",
+    "airline": "TAROM",
+    "stops": 1,
+    "duration": "5 hr 55 min",
+    "departure_description": "12:00 PM on Wed, Jun 2",
+    "verdict": "low",
+    "band_low": 90,
+    "band_high": 140,
+    "buy_link": "https://www.google.com/travel/flights?tfs=GlwSCjIwMjctMDYtMDIiHwoDQ0RHEgoyMDI3LTA2LTAyGgNPVFAqAlJPMgMzODIiHwoDT1RQEgoyMDI3LTA2LTAyGgNBVEgqAlJPMgMyNzNqBRIDQ0RHcgUSA0FUSEIBAUgBmAEC&curr=usd"
+   },
+   "fetched_at": "2026-12-29T21:27:28.053Z",
    "source": "rest"
   }
  ]
