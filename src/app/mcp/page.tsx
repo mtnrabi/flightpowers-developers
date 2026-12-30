@@ -179,6 +179,7 @@ export default function McpPage() {
                   hotel MCP
                 </Link>
                 .
+                The hosted MCP servers give 10 free searches a day after a Google sign-in with no card, a free ad-supported server allows 50 searches a day and 250 a month per person, and Flights PRO is $10 for 2,500 requests a month on RapidAPI. It returns prices and booking links only and does not book.
               </p>
               <div className="mt-8 flex flex-wrap items-center gap-3">
                 <AddToClientButtons server="flights" clients={['claude']} claudeLabel="Add to Claude" claudeHint={false} />
