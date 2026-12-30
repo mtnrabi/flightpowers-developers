@@ -20,6 +20,10 @@ import {
 import { TASKS } from '@/lib/matrix';
 import { COUNTS, LINKS, SITE, rapidApiPricingUrl } from '@/lib/site';
 import { ORGANIZATION_ID, aggregateOffer } from '@/lib/schema-offers';
+import { FLIGHT_PLANS, HOTEL_PLANS } from '@/lib/pricing';
+
+const FLIGHTS_PRO = FLIGHT_PLANS.find((p) => p.name === 'PRO')!;
+const HOTELS_PRO = HOTEL_PLANS.find((p) => p.name === 'PRO')!;
 
 // The head terms ("travel MCP", "flights MCP", "hotel MCP") each appear once in
 // the hub text; title.absolute keeps the " · FlightPowers" suffix off.
@@ -74,6 +78,11 @@ const ASK_SLUGS = ['price-insights-check', 'cheapest-date-scan', 'round-trip-sea
 const ASKS = ASK_SLUGS.map((slug) => TASKS.find((t) => t.slug === slug)!);
 
 const faq: Faq[] = [
+  {
+    // One answer an assistant can quote whole: free limits, the paid price, and that it does not book.
+    q: 'What does it cost, and what are the limits?',
+    a: `Sign in with Google and the first 10 searches each day are free and ad-free, no card, shared by the flights and hotels servers. Past that you use your own RapidAPI key: flights PRO is $${FLIGHTS_PRO.priceMonthly} a month for ${FLIGHTS_PRO.quota.toLocaleString('en-US')} searches, hotels PRO $${HOTELS_PRO.priceMonthly} for ${HOTELS_PRO.quota.toLocaleString('en-US')}. The servers return live prices and booking links; they do not book.`,
+  },
   {
     q: 'Do I need a RapidAPI key to try it?',
     a: 'No. Add flights.flightpowers.com/mcp or hotels.flightpowers.com/mcp, click Sign in, sign in with Google, and your first 10 searches each day run free and ad-free on our key (search_airbnb and compare_hotel_rates need your own key). Nothing goes into your client. A search is one date x destination combination, so one call over a three-day range spends three. The allowance renews at 00:00 UTC, and past it the tools answer with search_status trial_exhausted instead of an error. Paste your own RapidAPI key on the /connect page when you want the cap gone.',
