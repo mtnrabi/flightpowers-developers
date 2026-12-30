@@ -243,7 +243,7 @@ export default function HotelsApiHubPage() {
                 Hotel price API for live <span className="text-signal-500">Booking.com rates</span>
               </h1>
               <p className="lede mt-5">
-                Live Booking.com room rates by destination or hotel name. Hotel data, not a booking engine.
+                Live Booking.com room rates as JSON, by destination and dates or by hotel name, so a stay search can show real prices with no partner contract. Hotel data, not a booking engine.
               </p>
               <ul className="mt-6 space-y-2.5 text-[15px] leading-snug text-ink-300">
                 {[
