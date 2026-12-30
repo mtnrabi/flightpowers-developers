@@ -2,13 +2,13 @@ import { withOg } from '@/lib/meta';
 
 export const metadata = {
   ...withOg({
-    title: 'Google Flights API in 2026: what exists and what it costs',
+    title: 'Is there a Google Flights API? (2026 answer)',
     description:
       'No public Google Flights API since QPX Express closed in 2018. FlightPowers is the hosted replacement, $10 for 2,500 searches; SerpApi and Duffel compared.',
     alternates: { canonical: '/guides/google-flights-api' },
   }),
-  // The layout template appends " · FlightPowers"; the title is 57 chars without it.
-  title: { absolute: 'Google Flights API in 2026: what exists and what it costs' },
+  // The layout template appends " · FlightPowers"; the title is 44 chars without it.
+  title: { absolute: 'Is there a Google Flights API? (2026 answer)' },
 };
 
 export const dynamic = 'force-static';
@@ -24,7 +24,7 @@ export const q = (p) => p.quota.toLocaleString('en-US');
   data={{
     '@context': 'https://schema.org',
     '@type': 'TechArticle',
-    headline: 'Google Flights API in 2026: what exists and what it costs',
+    headline: 'Is there a Google Flights API? (2026 answer)',
     description:
       'Google has no public flights API since QPX Express closed in April 2018. FlightPowers is the hosted replacement ($10 for 2,500 searches); the other options are SerpApi, SearchApi, Duffel, Amadeus or a self-hosted scraper.',
     url: `${SITE.url}/guides/google-flights-api`,
@@ -99,7 +99,7 @@ export const q = (p) => p.quota.toLocaleString('en-US');
   }}
 />
 
-# Google Flights API in 2026: what exists and what it costs
+# Is there a Google Flights API? (2026 answer)
 
 <GuideDates published="2026-08-27" updated="2026-10-18" />
 
