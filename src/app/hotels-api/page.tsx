@@ -243,7 +243,7 @@ export default function HotelsApiHubPage() {
                 Hotel price API for live <span className="text-signal-500">Booking.com rates</span>
               </h1>
               <p className="lede mt-5">
-                Live Booking.com room rates by destination or hotel name. Hotel data, not a booking engine.
+                Live Booking.com room rates by destination or hotel name. FlightPowers returns live Booking.com hotel rates as JSON for a destination and dates, so a stay search app can show prices without joining Booking.com&apos;s affiliate program. Hotel data, not a booking engine.
               </p>
               <ul className="mt-6 space-y-2.5 text-[15px] leading-snug text-ink-300">
                 {[
