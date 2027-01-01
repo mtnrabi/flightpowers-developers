@@ -35,7 +35,7 @@ const PRO = FLIGHT_PLANS.find((p) => p.name === 'PRO')!;
 export const metadata: Metadata = {
   ...withOg({
     title: 'Duffel API pricing: from $3/order, $0.005/search past 1,500',
-    description: `Duffel: from $3.00 an order, $0.005 a search past 1,500 per order (read ${RETRIEVED}). Only searching flights? $${PRO.priceMonthly} for ${PRO.quota.toLocaleString('en-US')}, with Google's price range when shown.`,
+    description: `Duffel: from $3.00 an order, $0.005 a search past 1,500 per order (read ${RETRIEVED}). Only searching flights? $${PRO.priceMonthly} for ${PRO.quota.toLocaleString('en-US')} searches.`,
     alternates: { canonical: '/compare/duffel' },
   }),
   // The layout template appends " · FlightPowers"; the title is 54 chars without it.
