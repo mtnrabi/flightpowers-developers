@@ -86,7 +86,7 @@ ${DIFFERENTIATORS.map((d) => `- ${d.title}: ${d.short}`).join('\n')}
 - [Flight API benchmark 2026](${u('/guides/flight-api-benchmark-2026')}): FlightPowers, SerpApi, SearchApi and HasData on the same three searches, same hour: identical fares, different round-trip requests, times and prices
 - [The best hotel data APIs in 2026](${u('/guides/best-hotel-data-apis-2026')}): thirteen hotel data APIs with every competitor price quoted from their own live page and dated
 - [The best travel data APIs in 2026](${u('/guides/best-travel-data-apis-2026')}): a category map, because "travel data API" means four different products
-- [Best travel MCP servers in 2026](${u('/guides/best-travel-mcp-servers-2026')}): thirteen flight and hotel MCP servers for Claude, Cursor and ChatGPT, each read from its own page or a live tools/list and dated, updated 2027-01-02
+- [Best travel MCP servers in 2027](${u('/guides/best-travel-mcp-servers-2026')}): thirteen flight and hotel MCP servers for Claude, Cursor and ChatGPT, each read from its own page or a live tools/list and dated, updated 2027-01-02
 - [Best hotel MCP servers in 2026](${u('/guides/best-hotel-mcp-servers-2026')}): the hotel and stay MCP servers compared, auth, cost and what each returns, read 2026-12-08
 - [Flight price API: options compared](${u('/guides/flight-price-api')}): live fares vs cached data vs booking APIs, free tiers and entry prices quoted from each vendor's own page, read 2026-12-08
 - [Hotel price API: options compared](${u('/guides/hotel-price-api')}): live room rates as JSON, free tiers and cost, Makcorps and StayAPI alternatives, and build vs buy for rate monitoring, read 2026-12-08

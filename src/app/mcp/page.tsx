@@ -309,7 +309,7 @@ export default function McpPage() {
         <p className="mt-6 text-[14px] text-ink-400 leading-relaxed">
           How these compare with twelve other travel MCP servers:{' '}
           <Link href="/guides/best-travel-mcp-servers-2026" className="text-signal-400 underline underline-offset-4">
-            best travel MCP servers in 2026
+            best travel MCP servers in 2027
           </Link>
           . What we check on them: <Link href="/status" className="text-signal-400 underline underline-offset-4">status</Link>.
           Source mirror:{' '}
