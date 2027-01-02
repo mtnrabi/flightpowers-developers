@@ -2,6 +2,7 @@ import { withOg } from '@/lib/meta';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { AddToClientButtons } from '@/components/AddToClientButtons';
+import { RecentRun } from '@/components/RecentRun';
 import { FREE_SERVER_LINE, PAID_TRIAL_LINE } from '@/lib/install-copy';
 import {
   CheckBullets,
@@ -275,6 +276,13 @@ export default function McpPage() {
           </div>
         </Container>
       </div>
+
+      {/* ============================== A REAL RUN ============================== */}
+      <Section className="!pt-4">
+        <div className="max-w-3xl">
+          <RecentRun />
+        </div>
+      </Section>
 
       {/* ============================== ONE PAGE PER SERVER (W2-5 links block) ============================== */}
       <Section>

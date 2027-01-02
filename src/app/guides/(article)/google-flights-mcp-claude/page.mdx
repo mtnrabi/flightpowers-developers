@@ -17,6 +17,7 @@ export const metadata = {
 export const dynamic = 'force-static';
 
 import { GuideDates, JsonLd } from '@/components/ui';
+import { RecentRun } from '@/components/RecentRun';
 import { CtaBand } from '@/components/bands';
 import { AddToClientButtons } from '@/components/AddToClientButtons';
 import { CLAUDE_AUTH_HINT, rapidApiPricingUrl } from '@/lib/site';
@@ -35,7 +36,7 @@ export const HOTEL_PRO = HOTEL_PLANS.find((p) => p.name === 'PRO');
       'Connect a Google Flights MCP server to Claude, Claude Desktop and Claude Code: live Google Flights fares and Booking.com hotel rates mid-conversation, 10 free searches a day after a Google sign-in.',
     url: `https://flightpowers.com/guides/google-flights-mcp-claude`,
     datePublished: '2026-09-01',
-    dateModified: '2026-11-07',
+    dateModified: '2027-01-02',
     author: { '@type': 'Person', name: 'Matan Rabi' },
     publisher: { '@type': 'Organization', name: 'FlightPowers' },
   }}
@@ -43,7 +44,7 @@ export const HOTEL_PRO = HOTEL_PLANS.find((p) => p.name === 'PRO');
 
 # The Google Flights MCP in Claude
 
-<GuideDates published="2026-09-01" updated="2026-11-07" />
+<GuideDates published="2026-09-01" updated="2027-01-02" />
 
 **Short answer:** Add `https://flights.flightpowers.com/mcp` to Claude as a custom connector
 (and `https://hotels.flightpowers.com/mcp` for hotels), sign in with Google, and Claude can
@@ -58,8 +59,11 @@ Flights MCP" is a server someone else runs that reads Google Flights for your as
 nothing runs on your machine. Its two flight tools return each fare's price, airline, stops, a
 booking link and Google's own price range for the route when Google shows one. Other travel MCP
 servers exist, open source and hosted; [the travel MCP roundup](/guides/best-travel-mcp-servers-2026)
-compares twelve, mine included: three cover hotels only, three get their fares from Kiwi.com,
-Duffel or Aviasales, two do not say where their fares come from, and four read Google Flights.
+compares thirteen, mine included, with where each one gets its fares.
+
+Here is what it returns, from a real run today:
+
+<RecentRun />
 
 ## What you need
 

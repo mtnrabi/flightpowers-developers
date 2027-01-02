@@ -1,6 +1,7 @@
 import { withOg } from '@/lib/meta';
 import type { Metadata } from 'next';
 import { AgentIntegrationPage, type ConnectStep, type ToolLine } from '../_agent-page';
+import { RecentRun } from '@/components/RecentRun';
 import Link from 'next/link';
 import { Section, SectionHead, type Faq } from '@/components/ui';
 import { CLAUDE_FARE_ALERT_PAGE } from '@/lib/matrix';
@@ -164,6 +165,7 @@ export default function ClaudeIntegrationPage() {
           </p>
         </Section>
       }
+      run={<RecentRun />}
       faq={faq}
       install="claude"
       stepsNote={
