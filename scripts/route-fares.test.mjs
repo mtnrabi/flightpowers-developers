@@ -78,7 +78,10 @@ test('summary: cheapest date, cheapest month, and a thin route gets no page', ()
   const s = summarise(ROUTES, { slug: 'jfk-to-lhr', from: 'JFK', to: 'LHR', currency: 'usd', trip: 't', points: pts });
   assert.equal(s.cheapest.date, '2027-01-06');
   assert.equal(s.cheapestMonth.month, '2027-01');
-  assert.equal(s.months.find((m) => m.month === '2027-01').searched, 2);
+  // the failed 2027-01-13 search is left out of the page: not charted, not counted
+  assert.equal(s.points.some((p) => p.status === 'failed'), false);
+  assert.equal(s.points.length, 7);
+  assert.equal(s.months.find((m) => m.month === '2027-01').searched, 1);
   assert.equal(s.months.find((m) => m.month === '2027-01').priced, 1);
   assert.deepEqual(spacingText(s), { cadence: 'one a week', weekday: 'Wednesday' });
   assert.ok(routeFareDescription(s).length <= 155);
