@@ -1,7 +1,7 @@
 import { withOg } from '@/lib/meta';
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import { Cta, Container, FaqSection, JsonLd, KeyPoints, Section, SectionHead, type Faq } from '@/components/ui';
+import { Code, Cta, Container, FaqSection, JsonLd, KeyPoints, Section, SectionHead, type Faq } from '@/components/ui';
 import { Playground, type PlaygroundInitial } from '@/components/Playground';
 import { IntegrationGrid } from '@/components/IntegrationLogos';
 import { HOME_INTEGRATIONS } from '@/lib/integrations';
@@ -11,6 +11,7 @@ import { playgroundDates } from '@/lib/format';
 import { CLAUDE_AUTH_HINT_LABELLED, COUNTS, SITE, rapidApiPricingUrl } from '@/lib/site';
 import { AddToClientButtons } from '@/components/AddToClientButtons';
 import { PAID_TRIAL_LINE } from '@/lib/install-copy';
+import { onewaySnippets } from '@/lib/snippets';
 
 // The home page targets "travel data API" / "travel APIs"; title.absolute
 // because the title already starts with the brand and the template would
@@ -115,6 +116,41 @@ const HERO_FACTS: [string, string][] = [
 export default function HomePage() {
   const oneway = FIXTURES.onewayJfkCun;
   const geo = FIXTURES.hotelGeoRixos;
+  const flightsPro = FLIGHT_PLANS.find((p) => p.priceMonthly > 0)!;
+  const hotelsPro = HOTEL_PLANS.find((p) => p.priceMonthly > 0)!;
+
+  // The worked example under the hero: the cheapest row of the captured run.
+  const ex = [...oneway.data].sort((a, b) => a.price_as_number - b.price_as_number)[0]!;
+  const exCity = (airport: string) => airport.split(' (')[0]!;
+  const exDate = new Date(`${ex.departure_date}T00:00:00Z`).toLocaleDateString('en-US', {
+    month: 'short',
+    day: 'numeric',
+    year: 'numeric',
+    timeZone: 'UTC',
+  });
+  const exRequest = onewaySnippets({
+    from: String(oneway.request.body.from_airport),
+    to: String(oneway.request.body.to_airport),
+    date: String(oneway.request.body.departure_date),
+  }).curl;
+  const exResponse = JSON.stringify(
+    {
+      from_airport: ex.from_airport,
+      to_airport: ex.to_airport,
+      departure_date: ex.departure_date,
+      airline: ex.airline,
+      price: ex.price,
+      price_as_number: ex.price_as_number,
+      duration: ex.duration,
+      stops: ex.stops,
+      price_insights_low: ex.price_insights_low,
+      price_insights_high: ex.price_insights_high,
+      price_range_in_relation_to_other_periods: ex.price_range_in_relation_to_other_periods,
+      buy_link: 'https://www.google.com/travel/flights?tfs=…',
+    },
+    null,
+    2
+  );
 
   // First paint for the playground: captured runs, labelled as such.
   const playgroundInitial: PlaygroundInitial = {
@@ -169,7 +205,8 @@ export default function HomePage() {
                 </span>
               </h1>
               <p className="mt-5 max-w-xl text-[17px] leading-relaxed text-ink-300">
-                Live Google Flights and Booking.com prices as clean JSON, for your app or your AI agent.
+                FlightPowers is a travel data API: live Google Flights fares and Booking.com hotel rates as clean JSON, for your
+                app or your AI agent.
               </p>
               <ul className="mt-6 space-y-2.5 text-[15px] leading-snug text-ink-300">
                 {HERO_FACTS.map(([lead, rest]) => (
@@ -181,7 +218,14 @@ export default function HomePage() {
                   </li>
                 ))}
               </ul>
-              <div className="mt-8 flex flex-wrap items-center gap-2.5 sm:gap-3">
+              {/* The price in plain words above the fold: the 12-09 declutter had moved the free tier
+                  and price lines out of the hero. */}
+              <p className="mt-5 text-[14.5px] leading-relaxed text-ink-300">
+                Free: <strong className="font-semibold text-ink-100">{FLIGHT_PLANS[0]!.quota} flight searches a month</strong>, no card.
+                Paid from <strong className="font-semibold text-ink-100">${flightsPro.priceMonthly} a month</strong> for{' '}
+                {flightsPro.quota.toLocaleString('en-US')} searches (hotels: {hotelsPro.quota.toLocaleString('en-US')}).
+              </p>
+              <div className="mt-7 flex flex-wrap items-center gap-2.5 sm:gap-3">
                 <Cta href={rapidApiPricingUrl('flights', 'hero')} external variant="accent">
                   Get a flights key →
                 </Cta>
@@ -198,6 +242,21 @@ export default function HomePage() {
           </div>
         </Container>
       </div>
+
+      {/* ======================== ONE REAL REQUEST ======================== */}
+      {/* One concrete example in plain sight: the exact request and the cheapest row it returned,
+          from the captured live run in lib/fixtures (the same run the demo box starts with). */}
+      <Section className="!pt-4">
+        <SectionHead
+          eyebrow="One request, one answer"
+          title={`${exCity(ex.from_airport)} to ${exCity(ex.to_airport)}, ${exDate}: ${ex.price}`}
+          lede={`One call to the flights API. The cheapest live fare it returned was ${ex.price} on ${ex.airline.split(" | ").join(" and ")}${ex.stops === 0 ? ', nonstop' : ''}. Google put the usual range for that date at $${ex.price_insights_low} to $${ex.price_insights_high} and marked it ${ex.price_range_in_relation_to_other_periods}.`}
+        />
+        <div className="mt-8 grid grid-cols-1 gap-4 lg:grid-cols-2">
+          <Code label="Request">{exRequest}</Code>
+          <Code label={`Response · cheapest row, trimmed · fetched ${oneway.captured_at}`}>{exResponse}</Code>
+        </div>
+      </Section>
 
       {/* ====================== PICK HOW YOU USE IT ====================== */}
       {/* One card per door, one button each. The fine print that sat under the hero
