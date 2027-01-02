@@ -180,7 +180,7 @@ export const RELATED: Record<string, RelatedLink[]> = {
   '/guides/google-flights-api': [
     { href: '/mcp/google-flights', label: 'Google Flights MCP server for Claude, Cursor and ChatGPT' },
     { href: '/guides/flight-price-api', label: 'Flight price API: 8 options compared (2026)' },
-    { href: '/guides/best-travel-mcp-servers-2026', label: 'Best travel MCP servers in 2026: flights, hotels, compared' },
+    { href: '/guides/best-travel-mcp-servers-2026', label: 'Best travel MCP servers in 2027: flights, hotels, compared' },
   ],
   '/guides/flight-price-api': [
     { href: '/use-cases/fare-alerts', label: 'Fare alerts built on live Google Flights fares' },
