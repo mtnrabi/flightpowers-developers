@@ -1,113 +1,170 @@
 {
- "captured_at": "2026-08-26",
- "captured_from": "api.flightpowers.com",
- "note": "Real response captured from a live request. Prices were live at capture time.",
- "request": {
-  "endpoint": "/v1/flights/oneway",
-  "body": {
-   "from_airport": "JFK",
-   "to_airport": "CUN",
-   "departure_date": "2027-01-01",
-   "limit": 5,
-   "currency": "usd"
-  }
- },
- "headers": {
-  "x-search-attempts": "1",
-  "x-search-combinations": "1",
-  "x-search-results": "5",
-  "x-search-status": "ok"
- },
- "data": [
-  {
-   "price_range_in_relation_to_other_periods": "typical",
-   "price_insights_low": 140,
-   "price_insights_high": 180,
-   "from_airport": "New York (JFK)",
-   "to_airport": "Cancun (CUN)",
-   "departure_date": "2027-01-01",
-   "price": "$177",
-   "price_as_number": 177,
-   "duration": "4 hr 25 min",
-   "duration_seconds": 15900,
-   "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDEtMDEiHwoDSkZLEgoyMDI3LTAxLTAxGgNDVU4qAkFBMgM4MTZqBRIDSkZLcgUSA0NVTkIBAUgBmAEC&curr=usd",
-   "airline": "American",
-   "stops": 0,
-   "stops_info": [],
-   "departure_description": "7:10 AM on Fri, Jan 1",
-   "arrival_description": "11:35 AM on Fri, Jan 1"
+  "captured_at": "2027-01-02",
+  "captured_from": "api.flightpowers.com",
+  "note": "Real response captured from a live request. Prices were live at capture time.",
+  "request": {
+    "endpoint": "/v1/flights/oneway",
+    "body": {
+      "from_airport": "JFK",
+      "to_airport": "CUN",
+      "departure_date": "2027-03-03",
+      "limit": 5,
+      "currency": "usd"
+    }
   },
-  {
-   "price_range_in_relation_to_other_periods": "typical",
-   "price_insights_low": 140,
-   "price_insights_high": 180,
-   "from_airport": "New York (JFK)",
-   "to_airport": "Cancun (CUN)",
-   "departure_date": "2027-01-01",
-   "price": "$177",
-   "price_as_number": 177,
-   "duration": "4 hr 30 min",
-   "duration_seconds": 16200,
-   "buy_link": "https://www.google.com/travel/flights?tfs=GjwSCjIwMjctMDEtMDEiIAoDSkZLEgoyMDI3LTAxLTAxGgNDVU4qAkFBMgQxMzI2agUSA0pGS3IFEgNDVU5CAQFIAZgBAg&curr=usd",
-   "airline": "American",
-   "stops": 0,
-   "stops_info": [],
-   "departure_description": "11:05 AM on Fri, Jan 1",
-   "arrival_description": "3:35 PM on Fri, Jan 1"
+  "headers": {
+    "x-search-attempts": "1",
+    "x-search-combinations": "1",
+    "x-search-results": "5",
+    "x-search-status": "ok"
   },
-  {
-   "price_range_in_relation_to_other_periods": "typical",
-   "price_insights_low": 140,
-   "price_insights_high": 180,
-   "from_airport": "New York (JFK)",
-   "to_airport": "Cancun (CUN)",
-   "departure_date": "2027-01-01",
-   "price": "$191",
-   "price_as_number": 191,
-   "duration": "4 hr 15 min",
-   "duration_seconds": 15300,
-   "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDEtMDEiHwoDSkZLEgoyMDI3LTAxLTAxGgNDVU4qAkI2MgMxNTFqBRIDSkZLcgUSA0NVTkIBAUgBmAEC&curr=usd",
-   "airline": "Jet | Blue",
-   "stops": 0,
-   "stops_info": [],
-   "departure_description": "7:00 AM on Fri, Jan 1",
-   "arrival_description": "11:15 AM on Fri, Jan 1"
-  },
-  {
-   "price_range_in_relation_to_other_periods": "typical",
-   "price_insights_low": 140,
-   "price_insights_high": 180,
-   "from_airport": "New York (JFK)",
-   "to_airport": "Cancun (CUN)",
-   "departure_date": "2027-01-01",
-   "price": "$191",
-   "price_as_number": 191,
-   "duration": "4 hr 25 min",
-   "duration_seconds": 15900,
-   "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDEtMDEiHwoDSkZLEgoyMDI3LTAxLTAxGgNDVU4qAkI2MgM3NTFqBRIDSkZLcgUSA0NVTkIBAUgBmAEC&curr=usd",
-   "airline": "Jet | Blue",
-   "stops": 0,
-   "stops_info": [],
-   "departure_description": "8:00 AM on Fri, Jan 1",
-   "arrival_description": "12:25 PM on Fri, Jan 1"
-  },
-  {
-   "price_range_in_relation_to_other_periods": "typical",
-   "price_insights_low": 140,
-   "price_insights_high": 180,
-   "from_airport": "New York (JFK)",
-   "to_airport": "Cancun (CUN)",
-   "departure_date": "2027-01-01",
-   "price": "$191",
-   "price_as_number": 191,
-   "duration": "4 hr 18 min",
-   "duration_seconds": 15480,
-   "buy_link": "https://www.google.com/travel/flights?tfs=GjwSCjIwMjctMDEtMDEiIAoDSkZLEgoyMDI3LTAxLTAxGgNDVU4qAkI2MgQxODUxagUSA0pGS3IFEgNDVU5CAQFIAZgBAg&curr=usd",
-   "airline": "Jet | Blue",
-   "stops": 0,
-   "stops_info": [],
-   "departure_description": "9:40 AM on Fri, Jan 1",
-   "arrival_description": "1:58 PM on Fri, Jan 1"
-  }
- ]
+  "data": [
+    {
+      "price_range_in_relation_to_other_periods": "typical",
+      "price_insights_low": 150,
+      "price_insights_high": 220,
+      "from_airport": "New York (JFK)",
+      "to_airport": "Cancun (CUN)",
+      "departure_date": "2027-03-03",
+      "price": "$183",
+      "price_as_number": 183,
+      "duration": "4 hr 12 min",
+      "duration_seconds": 15120,
+      "buy_link": "https://www.google.com/travel/flights?tfs=GjsSCjIwMjctMDMtMDMiHwoDSkZLEgoyMDI3LTAzLTAzGgNDVU4qAkRMMgM2MjFqBRIDSkZLcgUSA0NVTkIBAUgBmAEC&curr=usd",
+      "airline": "Delta | Aeromexico",
+      "stops": 0,
+      "stops_info": [],
+      "segments": [
+        {
+          "from_airport": "JFK",
+          "to_airport": "CUN",
+          "airline_code": "DL",
+          "flight_number": "621",
+          "departure_date": "2027-03-03"
+        }
+      ],
+      "departure_description": "8:41 AM on Wed, Mar 3",
+      "arrival_description": "12:53 PM on Wed, Mar 3"
+    },
+    {
+      "price_range_in_relation_to_other_periods": "typical",
+      "price_insights_low": 150,
+      "price_insights_high": 220,
+      "from_airport": "New York (JFK)",
+      "to_airport": "Cancun (CUN)",
+      "departure_date": "2027-03-03",
+      "price": "$183",
+      "price_as_number": 183,
+      "duration": "4 hr 25 min",
+      "duration_seconds": 15900,
+      "buy_link": "https://www.google.com/travel/flights?tfs=GjwSCjIwMjctMDMtMDMiIAoDSkZLEgoyMDI3LTAzLTAzGgNDVU4qAkI2MgQxODUxagUSA0pGS3IFEgNDVU5CAQFIAZgBAg&curr=usd",
+      "airline": "JetBlue",
+      "stops": 0,
+      "stops_info": [],
+      "segments": [
+        {
+          "from_airport": "JFK",
+          "to_airport": "CUN",
+          "airline_code": "B6",
+          "flight_number": "1851",
+          "departure_date": "2027-03-03"
+        }
+      ],
+      "departure_description": "10:25 AM on Wed, Mar 3",
+      "arrival_description": "2:50 PM on Wed, Mar 3"
+    },
+    {
+      "price_range_in_relation_to_other_periods": "typical",
+      "price_insights_low": 150,
+      "price_insights_high": 220,
+      "from_airport": "New York (JFK)",
+      "to_airport": "Cancun (CUN)",
+      "departure_date": "2027-03-03",
+      "price": "$183",
+      "price_as_number": 183,
+      "duration": "4 hr 7 min",
+      "duration_seconds": 14820,
+      "buy_link": "https://www.google.com/travel/flights?tfs=GjwSCjIwMjctMDMtMDMiIAoDSkZLEgoyMDI3LTAzLTAzGgNDVU4qAkRMMgQyNzk0agUSA0pGS3IFEgNDVU5CAQFIAZgBAg&curr=usd",
+      "airline": "Delta | Aeromexico",
+      "stops": 0,
+      "stops_info": [],
+      "segments": [
+        {
+          "from_airport": "JFK",
+          "to_airport": "CUN",
+          "airline_code": "DL",
+          "flight_number": "2794",
+          "departure_date": "2027-03-03"
+        }
+      ],
+      "departure_description": "11:10 AM on Wed, Mar 3",
+      "arrival_description": "3:17 PM on Wed, Mar 3"
+    },
+    {
+      "price_range_in_relation_to_other_periods": "typical",
+      "price_insights_low": 150,
+      "price_insights_high": 220,
+      "from_airport": "New York (JFK)",
+      "to_airport": "Cancun (CUN)",
+      "departure_date": "2027-03-03",
+      "price": "$188",
+      "price_as_number": 188,
+      "duration": "4 hr 25 min",
+      "duration_seconds": 15900,
+      "buy_link": "https://www.google.com/travel/flights?tfs=GjwSCjIwMjctMDMtMDMiIAoDSkZLEgoyMDI3LTAzLTAzGgNDVU4qAkFBMgQxMzI2agUSA0pGS3IFEgNDVU5CAQFIAZgBAg&curr=usd",
+      "airline": "American",
+      "stops": 0,
+      "stops_info": [],
+      "segments": [
+        {
+          "from_airport": "JFK",
+          "to_airport": "CUN",
+          "airline_code": "AA",
+          "flight_number": "1326",
+          "departure_date": "2027-03-03"
+        }
+      ],
+      "departure_description": "11:13 AM on Wed, Mar 3",
+      "arrival_description": "3:38 PM on Wed, Mar 3"
+    },
+    {
+      "price_range_in_relation_to_other_periods": "typical",
+      "price_insights_low": 150,
+      "price_insights_high": 220,
+      "from_airport": "New York (JFK)",
+      "to_airport": "Cancun (CUN)",
+      "departure_date": "2027-03-03",
+      "price": "$188",
+      "price_as_number": 188,
+      "duration": "6 hr 30 min",
+      "duration_seconds": 23400,
+      "buy_link": "https://www.google.com/travel/flights?tfs=Gl0SCjIwMjctMDMtMDMiIAoDSkZLEgoyMDI3LTAzLTAzGgNBVEwqAkRMMgQyMjg2Ih8KA0FUTBIKMjAyNy0wMy0wMxoDQ1VOKgJETDIDNTg2agUSA0pGS3IFEgNDVU5CAQFIAZgBAg&curr=usd",
+      "airline": "Delta",
+      "stops": 1,
+      "stops_info": [
+        {
+          "stop_airport": "ATL",
+          "stop_duration_seconds": 3660
+        }
+      ],
+      "segments": [
+        {
+          "from_airport": "JFK",
+          "to_airport": "ATL",
+          "airline_code": "DL",
+          "flight_number": "2286",
+          "departure_date": "2027-03-03"
+        },
+        {
+          "from_airport": "ATL",
+          "to_airport": "CUN",
+          "airline_code": "DL",
+          "flight_number": "586",
+          "departure_date": "2027-03-03"
+        }
+      ],
+      "departure_description": "6:00 AM on Wed, Mar 3",
+      "arrival_description": "12:30 PM on Wed, Mar 3"
+    }
+  ]
 }

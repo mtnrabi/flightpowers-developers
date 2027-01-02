@@ -29,7 +29,7 @@ const CHIPS: Record<string, () => unknown> = {
     return {
       mode: 'canned',
       capturedAt: f.captured_at,
-      question: 'Is $129 JFK→Cancún on Jan 1 a good price?',
+      question: 'Is $129 JFK→Cancún on Mar 3 a good price?',
       askedPrice: 129,
       kind: 'oneway',
       request: f.request,

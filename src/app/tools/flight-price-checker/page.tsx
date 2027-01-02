@@ -50,7 +50,7 @@ export default function FlightPriceCheckerPage() {
     flights: fx.data,
     headers: fx.headers ?? {},
     capturedAt: fx.captured_at,
-    query: { from: 'JFK', to: 'CUN', date: '2027-01-01' },
+    query: { from: 'JFK', to: 'CUN', date: String(fx.request.body.departure_date) },
   };
 
   return (
