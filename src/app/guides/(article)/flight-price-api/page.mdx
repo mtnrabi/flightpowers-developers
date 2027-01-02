@@ -2,13 +2,13 @@ import { withOg } from '@/lib/meta';
 
 export const metadata = {
   ...withOg({
-    title: 'Flight price API: 8 options compared (2026)',
+    title: 'Flight price API: 8 options compared (2027)',
     description:
-      'Flight price APIs compared on 2026-12-08: live fares vs cached data vs booking APIs, with free tiers and entry prices quoted from each vendor’s own page.',
+      'Flight price APIs compared on 2027-01-02: live fares vs cached data vs booking APIs, with free tiers and entry prices quoted from each vendor’s own page.',
     alternates: { canonical: '/guides/flight-price-api' },
   }),
   // The layout template appends " · FlightPowers"; the title is 43 chars without it.
-  title: { absolute: 'Flight price API: 8 options compared (2026)' },
+  title: { absolute: 'Flight price API: 8 options compared (2027)' },
 };
 
 export const dynamic = 'force-static';
@@ -25,7 +25,7 @@ export const faq = [
   },
   {
     q: 'Is there a free flight price API?',
-    a: `Yes, with small limits. Read on 2026-12-08: SerpApi gives 250 searches a month, SearchApi 100 searches at sign-up, HasData 1,000 credits a month, FlightAPI.io 20 calls at sign-up, and FlightPowers ${FLIGHT_PLANS[0].quota} searches a month on RapidAPI, plus a free ad-supported MCP server.`,
+    a: `Yes, with small limits. Read on 2027-01-02: SerpApi gives 250 searches a month, SearchApi 100 searches at sign-up, HasData 1,000 credits a month (67 Google Flights requests), FlightAPI.io 20 calls at sign-up, and FlightPowers ${FLIGHT_PLANS[0].quota} searches a month on RapidAPI, plus a free ad-supported MCP server.`,
   },
   {
     q: 'What is a flight price tracker API?',
@@ -33,7 +33,7 @@ export const faq = [
   },
   {
     q: 'Is the Amadeus flight price API still available?',
-    a: 'Not for new self-service sign-ups. Amadeus’s own developer-guides repository says "The Amadeus for Developers Self-Service offer has been deprecated" (read 2026-12-08).',
+    a: 'Not for new self-service sign-ups. Amadeus’s own developer-guides repository says "The Amadeus for Developers Self-Service offer has been deprecated" (read 2027-01-02).',
   },
   {
     q: 'What is an airfare monitoring API?',
@@ -45,12 +45,12 @@ export const faq = [
   data={{
     '@context': 'https://schema.org',
     '@type': 'TechArticle',
-    headline: 'Flight price API: 8 options compared (2026)',
+    headline: 'Flight price API: 8 options compared (2027)',
     description:
       'Eight flight price APIs compared by data type (live, cached, booking) with dated, quoted prices and disclosed bias.',
     url: `${SITE.url}/guides/flight-price-api`,
     datePublished: '2026-12-08',
-    dateModified: '2026-12-08',
+    dateModified: '2027-01-02',
     author: { '@type': 'Person', name: 'Matan Rabi' },
     publisher: { '@type': 'Organization', name: 'FlightPowers' },
   }}
@@ -68,9 +68,9 @@ export const faq = [
   }}
 />
 
-# Flight price API: 8 options compared (2026)
+# Flight price API: 8 options compared (2027)
 
-<GuideDates published="2026-12-08" updated="2026-12-08" />
+<GuideDates published="2026-12-08" updated="2027-01-02" />
 
 **Short answer:** a flight price API returns the fare for a route and date, and the first thing to
 check is where that fare comes from. It is either a live price fetched at request time (SerpApi,
@@ -79,7 +79,7 @@ from an airline-inventory booking API that is built for selling a ticket (Duffel
 APIs). For a price tracker or an airfare alert you want the first kind.
 
 I built FlightPowers, so weigh my bias. Every competitor fact below comes from that vendor's own
-page, read on **2026-12-08**, and where a rival is the better pick I say so.
+page, read on **2027-01-02**, and where a rival is the better pick I say so.
 
 ## Three kinds of flight price data
 
@@ -92,12 +92,12 @@ page, read on **2026-12-08**, and where a rival is the better pick I say so.
 
 ## The comparison
 
-| Option | Kind of data | Free tier | Entry price (read 2026-12-08) |
+| Option | Kind of data | Free tier | Entry price (read 2027-01-02) |
 | --- | --- | --- | --- |
 | FlightPowers (mine) | Live Google Flights fare | {FLIGHT_PLANS[0].quota} searches a month on RapidAPI; free MCP server with ads | PRO ${FLIGHT_PLANS[1].priceMonthly} for {FLIGHT_PLANS[1].quota.toLocaleString('en-US')} searches |
 | SerpApi | Live Google Flights | 250 searches a month | Starter $25 for 1,000 searches |
 | SearchApi | Live Google Flights | 100 searches at sign-up | Developer $40 for 10,000 searches |
-| HasData | Live Google Flights | 1,000 credits a month | Startup $59 a month ($49 a month billed yearly), 13,333 Google Flights requests |
+| HasData | Live Google Flights | 1,000 credits a month (67 Google Flights requests) | Startup $59 a month ($49 a month billed yearly), 13,333 Google Flights requests |
 | FlightAPI.io | Live multi-vendor fares | 20 calls at sign-up | Lite $49 a month, 30,000 credits |
 | Travelpayouts | Cached affiliate data | Free for registered affiliates | No price: affiliate network |
 | Duffel | Airline booking API | No search quota, see below | $3.00 per order |
@@ -114,10 +114,11 @@ My own API returns the fare Google Flights shows, with Google's price range and 
 high verdict, and prices a round trip as one request. The free plan is {FLIGHT_PLANS[0].quota}
 searches a month, then PRO is ${FLIGHT_PLANS[1].priceMonthly} for
 {FLIGHT_PLANS[1].quota.toLocaleString('en-US')} searches (${((FLIGHT_PLANS[1].priceMonthly / FLIGHT_PLANS[1].quota) * 1000).toFixed(2)} per 1,000),
-ULTRA ${FLIGHT_PLANS[2].priceMonthly} for {FLIGHT_PLANS[2].quota.toLocaleString('en-US')}. Trade-offs: the REST
-API takes one date pair per request, so a calendar scan is many parallel calls (date ranges exist
-only in the [MCP servers](/guides/best-travel-mcp-servers-2026)); no multi-city; it prices flights
-and does not book them. Details on the [flights API page](/flights-api) and [pricing](/pricing).
+ULTRA ${FLIGHT_PLANS[2].priceMonthly} for {FLIGHT_PLANS[2].quota.toLocaleString('en-US')}. A full itinerary search takes one
+date pair per request, but [cheapest dates](/flights-api/cheapest-dates) returns the lowest fare Google
+Flights shows for every departure date of a month (up to 61 days) in one request, and the
+[multi-airport](/flights-api/multi-airport) endpoints take 1 to 4 airports a side, up to 8 airport
+pairs. Trade-offs: no multi-city; it prices flights and does not book them. Details on the [flights API page](/flights-api) and [pricing](/pricing).
 
 ## SerpApi
 
@@ -137,10 +138,13 @@ details need a departure token and a second request, as at SerpApi, and its resp
 
 ## HasData
 
-A scraping platform with a Google Flights API. Its free plan is 1,000 credits a month, and its
-pricing page shows Google Flights at $3.69 per 1,000 requests on the Startup plan ($49 a month,
-13,333 requests; the page has a "billed annually" switch, so check your billing view). That is a
-little under my $4.00 per 1,000 at PRO, with a $49 entry instead of $10. Side-by-side:
+A scraping platform with a Google Flights API. Its free plan is 1,000 credits a month, which is 67
+Google Flights requests (each one uses 15 credits). Its pricing page shows Google Flights at $3.69
+per 1,000 requests on the Startup plan billed yearly ($590 a year, 13,333 requests a month);
+month to month the plan is $59, or $4.43 per 1,000. That is under my $4.00 per 1,000 at PRO only on
+yearly billing, with a $49 to $59 entry instead of $10. Its response carries Google's price range
+and a low / typical / high level, and a separate calendar API returns the cheapest price for every
+date in a range in one request. Side-by-side:
 [FlightPowers vs HasData](/compare/hasdata).
 
 ## FlightAPI.io
@@ -182,14 +186,16 @@ Developers Self-Service offer has been deprecated." Alternatives are in
   per route per day, store the price, alert on a drop. Setup in
   [run it daily](/docs/run-daily) and [build a flight price alert](/guides/build-a-flight-price-alert).
 - **Alert that should fire on its own:** use an API that returns Google's price range and verdict
-  with the fare, so you can flag a cheap fare with no history of your own. SerpApi, SearchApi and
-  FlightPowers return a range and level; check HasData's own response for yours.
+  with the fare, so you can flag a cheap fare with no history of your own. SerpApi, SearchApi,
+  HasData and FlightPowers all return a range and a level.
 - **Large volume at the lowest per-request price:** compare HasData, FlightAPI.io and SearchApi
   at your monthly count, not at the entry plan.
 - **Selling tickets:** Duffel.
 - **A content site with static "from" prices:** cached affiliate data.
-- **Several date pairs at once:** each REST API here prices one date pair per request, so budget
-  the number of requests, not the number of routes.
+- **Several date pairs at once:** a full itinerary is one date pair per request everywhere here,
+  so budget the number of requests, not the number of routes. To pick the cheapest day first,
+  SearchApi, HasData and FlightPowers each have a calendar call that returns the cheapest price
+  per date in one request.
 
 Test on your three hardest routes before paying anyone, mine included, and count requests per
 completed search. The [flight data API ranking](/guides/best-flight-data-apis-2026) and the

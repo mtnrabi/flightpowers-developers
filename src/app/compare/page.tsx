@@ -222,11 +222,11 @@ export default function CompareIndexPage() {
           , read from our live RapidAPI listings. The pages refreshed on {READ} also carry one real request through our API, with the time it ran.
           The wider field, including APIs cheaper per request than ours, is in{' '}
           <Link href="/guides/best-flight-data-apis-2026" className="text-signal-400 underline underline-offset-4">
-            the best flight data APIs in 2026
+            the best flight data APIs in 2027
           </Link>{' '}
           and{' '}
           <Link href="/guides/best-hotel-data-apis-2026" className="text-signal-400 underline underline-offset-4">
-            the best hotel data APIs in 2026
+            the best hotel data APIs in 2027
           </Link>
           .
         </p>

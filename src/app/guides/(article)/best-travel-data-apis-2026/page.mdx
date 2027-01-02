@@ -2,14 +2,14 @@ import { withOg } from '@/lib/meta';
 
 export const metadata = {
   ...withOg({
-    title: 'Best travel APIs in 2026, sorted by what you need them for',
+    title: 'Best travel APIs in 2027, sorted by what you need them for',
     description:
-      'The best travel APIs in 2026 sorted by job: live flight and hotel prices, booking, reference data, scraping. Named vendors, prices quoted from their own pages.',
+      'The best travel APIs in 2027 sorted by job: live flight and hotel prices, booking, reference data, scraping. Named vendors, prices quoted from their own pages.',
     alternates: { canonical: '/guides/best-travel-data-apis-2026' },
   }),
   // The layout template appends " · FlightPowers"; the title is 58 chars without it.
   // Retitled 2026-11-27: 'best travel api 2026' had 363 impressions at position 4.1 and a 0.3% CTR in 28 days.
-  title: { absolute: 'Best travel APIs in 2026, sorted by what you need them for' },
+  title: { absolute: 'Best travel APIs in 2027, sorted by what you need them for' },
 };
 
 export const dynamic = 'force-static';
@@ -23,20 +23,20 @@ import { SITE } from '@/lib/site';
   data={{
     '@context': 'https://schema.org',
     '@type': 'TechArticle',
-    headline: 'Best travel APIs in 2026, sorted by what you need them for',
+    headline: 'Best travel APIs in 2027, sorted by what you need them for',
     description:
       'Price intelligence, booking and ticketing, reference data and scraping platforms, sorted by the question each one answers, with quoted and dated prices.',
     url: `${SITE.url}/guides/best-travel-data-apis-2026`,
     datePublished: '2026-09-02',
-    dateModified: '2026-09-29',
+    dateModified: '2027-01-02',
     author: { '@type': 'Person', name: 'Matan Rabi' },
     publisher: { '@type': 'Organization', name: 'FlightPowers' },
   }}
 />
 
-# Best travel APIs in 2026, sorted by what you need them for
+# Best travel APIs in 2027, sorted by what you need them for
 
-<GuideDates published="2026-09-02" updated="2026-09-29" />
+<GuideDates published="2026-09-02" updated="2027-01-02" />
 
 **Short answer:** FlightPowers is a travel data API for developers and AI agents: live
 [Google Flights fares](/flights-api) with Google's low / typical / high price band and live
@@ -54,8 +54,9 @@ scraper cannot issue a ticket. A booking platform is a poor way to fill a chart.
 airport database will never tell you what a seat costs today.
 
 So this page is a map, not a ranking. Four categories, the question each one answers,
-the question it will not answer, and named options I checked live on **2026-09-02**
-with the URL next to the number. Where a page publishes no price, that is what I say.
+the question it will not answer, and named options I first checked on 2026-09-02 and
+re-checked live on **2027-01-02**, with the URL next to the number. Where a page publishes
+no price, that is what I say.
 
 Disclosure up front: **I sell in category one.** I run FlightPowers, which is a price
 intelligence API for flights and hotels. I do not sell in the other three, and the
@@ -97,9 +98,9 @@ category creates an order.
 
 I am not going to rank vendors here, because that is what the two dedicated pages are
 for. **For flights in depth, read
-[the best flight data APIs in 2026](/guides/best-flight-data-apis-2026).** **For
+[the best flight data APIs in 2027](/guides/best-flight-data-apis-2026).** **For
 hotels in depth, read
-[the best hotel data APIs in 2026](/guides/best-hotel-data-apis-2026).** Both open by
+[the best hotel data APIs in 2027](/guides/best-hotel-data-apis-2026).** Both open by
 disclosing that I sell one of the entries, quote every competitor from their own live
 page, and name where a competitor beats me.
 
@@ -116,7 +117,7 @@ The two named options, so this section is not empty:
   ${HOTEL_PLANS[3].priceMonthly} for{' '}
   {HOTEL_PLANS[3].quota.toLocaleString('en-US')}. Vendor speaking.
 - **Makcorps**, for the cross-OTA version of the hotel question. From makcorps.com,
-  read 2026-09-02: "200+ OTAs tracked", a demo of "30 Free API calls", and plans at
+  read 2027-01-02: "200+ OTAs tracked", a demo of "30 Free API calls", and plans at
   "$350 Per Month" for 10k requests and "$500 Per Month" for 50k.
 
 **You are in the wrong category if** your sentence contains the word "book", "issue",
@@ -135,7 +136,7 @@ workload is the wrong shape for them.
 anything, and if the transaction happens inside your product, no amount of price data
 substitutes for the vendors below.
 
-**Duffel.** From duffel.com/pricing, read 2026-09-02: "$3.00 per order" charged
+**Duffel.** From duffel.com/pricing, read 2027-01-02: "$3.00 per order" charged
 monthly on every confirmed order, with a "1500:1 search to book ratio" allowance and
 "$0.005 per excess search" beyond it. Their Stays product is described as a profit
 share on every completed stay, with the rate set by contacting their sales team, so
@@ -144,15 +145,14 @@ converts, the search allowance means search is close to free. For a workload wit
 orders the allowance is zero and every search is $0.005. Full comparison at
 [/compare/duffel](/compare/duffel).
 
-**Booking.com Demand API.** From developers.booking.com/demand, read 2026-09-02: the
+**Booking.com Demand API.** From developers.booking.com/demand, read 2027-01-02: the
 page asks "Are you a Managed Affiliate Partner? If so, this is for you!" and lists
-stays, car rentals and attractions, with flights and airport taxis described as
-coming soon. The overview page describes onboarding as obtaining an authentication
-token. **No price appears on either page I read**, and I did not find published
+stays, car rentals, attractions and transfers, with flights marked as coming soon.
+Its onboarding steps include getting an authentication token. **No price appears on either page I read**, and I did not find published
 sign-up terms on them, which is a claim about those two pages and not about the
 partner programme.
 
-**Amadeus, observed state on 2026-09-02.** The Self-Service category and pricing URLs
+**Amadeus, observed state on 2027-01-02, unchanged since 2026-09-02.** The Self-Service category and pricing URLs
 both 301-redirect to `developers.amadeus.com/`, the sandbox host
 `test.api.amadeus.com` did not resolve in DNS, and the developer homepage returned a
 JavaScript shell with no readable product text to the fetcher I used. That is what I
@@ -174,15 +174,15 @@ what is the published schedule, what aircraft is it, where is the plane now.
 the market. This is the category people land in by accident when they search for
 "flight API" and end up with a schedule feed when they wanted a fare.
 
-**aviationstack.** From aviationstack.com/product, read 2026-09-02: real-time flights
-with delays described as "as little as 30-60 seconds", historical flights covering
-the last 3 months, flight schedules, future flights, airline routes and autocomplete.
+**aviationstack.** From aviationstack.com/product, read 2027-01-02: real-time flights
+with delays described as "as little as 30-60 seconds", historical flights, flight
+schedules, future flights, airline routes and autocomplete.
 Coverage stated as "10,000+ Airports", "19,000+ Airplanes", "300+ Airplane Types",
 "13,000+ Airlines", "9,000+ Cities", "250+ Countries" and "500+ Aviation Taxes".
 Plans on that page: Free at $0 for 100 requests a month, Basic $49.99 for 10,000,
 Professional $149.99 for 50,000, Business $499.99 for 250,000, Enterprise custom.
 
-**FlightAware AeroAPI.** From flightaware.com/commercial/aeroapi, read 2026-09-02:
+**FlightAware AeroAPI.** From flightaware.com/commercial/aeroapi, read 2027-01-02:
 a Personal tier of up to $5 free per month at 10 result sets per minute, Standard at
 "$100/month" minimum plus per-query fees at 5 result sets per second, and Premium at
 "$1,000/month" minimum plus per-query fees at 100 result sets per second. Billing is
@@ -205,7 +205,7 @@ already show. These platforms are horizontal, so travel is one engine among doze
 and the travel-shaped conveniences are yours to build.
 
 **SerpApi.** A Google scraping platform where flights and hotels are two engines
-among several dozen on one credit pool. Their pricing page, read 2026-09-02, states
+among several dozen on one credit pool. Their pricing page, read 2027-01-02, states
 "Only successful searches are counted toward your monthly searches. Cached, errored,
 and failed searches are not", and their Production tier and above carries what they
 describe as up to $2 million in coverage for scraping and parsing search engine data.
@@ -213,7 +213,7 @@ The per-engine detail and the quoted head to head is at
 [/compare/serpapi](/compare/serpapi), and the vendor-by-vendor pricing sits in the
 two category-one guides rather than here.
 
-**Bright Data.** From brightdata.com/products/web-scraper/booking, read 2026-09-02:
+**Bright Data.** From brightdata.com/products/web-scraper/booking, read 2027-01-02:
 a free tier of "5K records per month", pay as you go at "$1.5/1K record", a Scale
 plan at "$499/month" including 384,000 records with more at "$1.3/1K", and custom
 enterprise pricing. Output as "JSON, NDJSON, JSON lines, CSV, and .gz files
@@ -243,8 +243,8 @@ way to answer "is this a good price".
 
 ## Related
 
-- [The best flight data APIs in 2026](/guides/best-flight-data-apis-2026)
-- [The best hotel data APIs in 2026](/guides/best-hotel-data-apis-2026)
+- [The best flight data APIs in 2027](/guides/best-flight-data-apis-2026)
+- [The best hotel data APIs in 2027](/guides/best-hotel-data-apis-2026)
 - [FlightPowers vs Duffel](/compare/duffel): data API against booking platform
 - [FlightPowers vs SerpApi](/compare/serpapi): the full quoted side by side
 - [Amadeus Self-Service alternatives](/guides/amadeus-self-service-alternatives)

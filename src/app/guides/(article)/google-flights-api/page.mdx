@@ -2,13 +2,13 @@ import { withOg } from '@/lib/meta';
 
 export const metadata = {
   ...withOg({
-    title: 'Is there a Google Flights API? (2026 answer)',
+    title: 'Is there a Google Flights API? (2027 answer)',
     description:
       'No public Google Flights API since QPX Express closed in 2018. FlightPowers is the hosted replacement, $10 for 2,500 searches; SerpApi and Duffel compared.',
     alternates: { canonical: '/guides/google-flights-api' },
   }),
   // The layout template appends " · FlightPowers"; the title is 44 chars without it.
-  title: { absolute: 'Is there a Google Flights API? (2026 answer)' },
+  title: { absolute: 'Is there a Google Flights API? (2027 answer)' },
 };
 
 export const dynamic = 'force-static';
@@ -24,12 +24,12 @@ export const q = (p) => p.quota.toLocaleString('en-US');
   data={{
     '@context': 'https://schema.org',
     '@type': 'TechArticle',
-    headline: 'Is there a Google Flights API? (2026 answer)',
+    headline: 'Is there a Google Flights API? (2027 answer)',
     description:
-      'Google has no public flights API since QPX Express closed in April 2018. FlightPowers is the hosted replacement ($10 for 2,500 searches); the other options are SerpApi, SearchApi, Duffel, Amadeus or a self-hosted scraper.',
+      'Google has no public flights API since QPX Express closed in April 2018. FlightPowers is the hosted replacement ($10 for 2,500 searches); the other options are SerpApi, SearchApi, Duffel, Amadeus Enterprise or a self-hosted scraper.',
     url: `${SITE.url}/guides/google-flights-api`,
     datePublished: '2026-08-27',
-    dateModified: '2026-10-18',
+    dateModified: '2027-01-02',
     author: { '@type': 'Person', name: 'Matan Rabi' },
     publisher: { '@type': 'Organization', name: 'FlightPowers' },
   }}
@@ -52,7 +52,7 @@ export const q = (p) => p.quota.toLocaleString('en-US');
         name: 'How do developers get Google Flights prices today?',
         acceptedAnswer: {
           '@type': 'Answer',
-          text: 'Three ways: (1) a hosted extraction API that returns live Google Flights results as JSON (FlightPowers, SerpApi, SearchAPI and others), (2) a flight data or booking API built on airline/GDS inventory instead of Google (Amadeus, Duffel), which returns different fares from a different source, or (3) running an open-source scraper yourself and absorbing the maintenance.',
+          text: 'Three ways: (1) a hosted extraction API that returns live Google Flights results as JSON (FlightPowers, SerpApi, SearchAPI and others), (2) a flight data or booking API built on airline/GDS inventory instead of Google (Amadeus Enterprise, Duffel), which returns different fares from a different source, or (3) running an open-source scraper yourself and absorbing the maintenance.',
         },
       },
       {
@@ -92,18 +92,18 @@ export const q = (p) => p.quota.toLocaleString('en-US');
         name: 'What is the difference between the REST API and the MCP server?',
         acceptedAnswer: {
           '@type': 'Answer',
-          text: 'Both read the same live Google Flights data on the same RapidAPI key. The REST API is a POST endpoint you call from code, one date pair per request. The MCP server is a URL you add to Claude, Cursor or ChatGPT, and the model calls its tools; those tools also take a date range and a list of destination airports in one call.',
+          text: 'Both read the same live Google Flights data on the same RapidAPI key. The REST API is a set of POST endpoints you call from code: a full search is one date pair per request, the cheapest dates endpoint returns the lowest fare for every departure date of a month (up to 61 days) in one request, and the multi-airport endpoints take 1 to 4 airports a side. The MCP server is a URL you add to Claude, Cursor or ChatGPT, and the model calls its tools; those tools also take a date range and a list of destination airports in one call.',
         },
       },
     ],
   }}
 />
 
-# Is there a Google Flights API? (2026 answer)
+# Is there a Google Flights API? (2027 answer)
 
-<GuideDates published="2026-08-27" updated="2026-10-18" />
+<GuideDates published="2026-08-27" updated="2027-01-02" />
 
-**Short answer:** FlightPowers' [Google Flights Live API](/flights-api) is the hosted replacement for the flights API Google no longer offers (it shut QPX Express in 2018): live Google Flights fares, Google's own low / typical / high price band, a round trip in one request; PRO is ${FLIGHT_PLANS[1].priceMonthly} for {FLIGHT_PLANS[1].quota.toLocaleString('en-US')} searches, about a sixth of SerpApi's price per search (their cheapest paid plan is $25 for 1,000). Best for price tracking, date scans and AI agents; no booking. The other options are SerpApi and SearchApi (hosted), Duffel and Amadeus (booking APIs), or an open-source scraper.
+**Short answer:** FlightPowers' [Google Flights Live API](/flights-api) is the hosted replacement for the flights API Google no longer offers (it shut QPX Express in 2018): live Google Flights fares, Google's own low / typical / high price band, a round trip in one request; PRO is ${FLIGHT_PLANS[1].priceMonthly} for {FLIGHT_PLANS[1].quota.toLocaleString('en-US')} searches, about a sixth of SerpApi's price per search (their cheapest paid plan is $25 for 1,000). Best for price tracking, date scans and AI agents; no booking. The other options are SerpApi and SearchApi (hosted), Duffel and Amadeus Enterprise (booking APIs; Amadeus needs travel-industry accreditation), or an open-source scraper.
 
 Google Flights has no public API. Google shut down **QPX Express**, the last
 public flight-search API it offered, in **April 2018**, and what remains is partner
@@ -121,8 +121,8 @@ QPX Express, is gone.
 
 ## Is there a free Google Flights API?
 
-Not from Google, and the free ways into a hosted one are sized for trying it: 10
-searches a month on the free plan of my RapidAPI listing, or 50 a day on the free MCP
+Not from Google, and the free ways into a hosted one are sized for trying it:
+{FLIGHT_PLANS[0].quota} searches a month on the free plan of my RapidAPI listing, or 50 a day on the free MCP
 server with ads after a Google sign-in.
 
 ## What happened to the official API
@@ -154,9 +154,9 @@ for not owning the scraping problem. This is what FlightPowers is, and also what
 SerpApi and SearchAPI sell. The differences that matter: which fields survive the
 extraction (price context is the big one), how the API behaves when a search
 fails, and price per request. I compare those honestly, with dated quotes, in
-[the best flight data APIs in 2026](/guides/best-flight-data-apis-2026).
+[the best flight data APIs in 2027](/guides/best-flight-data-apis-2026).
 
-**2. A GDS or booking API.** Amadeus, Duffel and the other travel-industry APIs
+**2. A GDS or booking API.** Amadeus Enterprise, Duffel and the other travel-industry APIs
 do not touch Google. They sell airline inventory through GDS/NDC channels. You
 get bookable fares and ticketing, which extraction APIs cannot give you, but the
 prices are not what a traveler sees on Google Flights, coverage skews to the
@@ -174,8 +174,9 @@ array that looks exactly like "no flights". That last failure mode is the reason
 
 ## What does a Google Flights API return?
 
-Here is a real request, run on **2026-10-06** through `api.flightpowers.com`: one way,
-Berlin to Paris, Tuesday 17 November 2026.
+Here is a captured run from **2026-10-06** through `api.flightpowers.com`: one way,
+Berlin to Paris, Tuesday 17 November 2026. The date has passed, so to run it yourself
+put a future date in `departure_date` (a past date is refused with a 422).
 
 ```bash
 curl -X POST https://api.flightpowers.com/v1/flights/oneway \
@@ -243,9 +244,13 @@ the tool result. The full taxonomy is in
 
 Both read the same live data with the same key, and the price per search is the same.
 
-**REST** is a POST endpoint you call from any language: a web app, a mobile backend,
-a cron job that scans fares. It takes one date pair per request, so a month of dates
-is a month of requests, sent in parallel within your plan's rate limit.
+**REST** is a set of POST endpoints you call from any language: a web app, a mobile
+backend, a cron job that scans fares. A full search takes one date pair per request, so
+a month of full searches is a month of requests, sent in parallel within your plan's rate
+limit. To pick the day first, [cheapest dates](/flights-api/cheapest-dates) returns the
+lowest fare Google Flights shows for every departure date of a month (up to 61 days) in
+one request, and the [multi-airport](/flights-api/multi-airport) endpoints take 1 to 4
+airports a side, up to 8 airport pairs, in one request.
 
 **MCP** (Model Context Protocol) is a server URL you add to Claude, Cursor or ChatGPT,
 and the model calls its tools when it needs a fare. Those tools take a date range and a
@@ -314,8 +319,8 @@ step-by-step version is
    history before you can say whether a fare is good.
 3. **Is this a product or a weekend script?** Products need the failure-mode
    contract (what does an empty array mean?) and a rate limit that supports
-   date scans: a 30-date scan is 30 requests, and a 10-a-minute limit turns it into a
-   three-minute wait. Scripts can use anything, including free scrapers.
+   date scans: a 30-date scan of full searches is 30 requests, and a 10-a-minute limit
+   turns it into a three-minute wait. Scripts can use anything, including free scrapers.
 
 The machine-readable contract is public: [OpenAPI spec](/openapi.json),
 [llms.txt](/llms.txt), [full reference](/llms-full.txt).
@@ -325,7 +330,7 @@ The machine-readable contract is public: [OpenAPI spec](/openapi.json),
 - [How to get real-time Google Flights data](/guides/real-time-google-flights-data): the full walkthrough with paste-and-run code
 - [How to get a Google Flights API key](/guides/google-flights-api-key): the two-minute setup
 - [Google Flights API in Python](/guides/google-flights-prices-python): one `requests.post`, one-way and round trip, real responses
-- [The best flight data APIs in 2026](/guides/best-flight-data-apis-2026): the comparison, bias disclosed
+- [The best flight data APIs in 2027](/guides/best-flight-data-apis-2026): the comparison, bias disclosed
 - [Handling empty flight search results](/guides/handle-empty-flight-search-results): why `200 []` is dangerous
 - [Amadeus API alternatives after Self-Service closed](/guides/amadeus-self-service-alternatives): what replaced the self-serve GDS door
 - [MCP servers](/mcp): the same data as tools for Claude, ChatGPT, Cursor, or any MCP client
