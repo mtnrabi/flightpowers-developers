@@ -162,7 +162,7 @@ export const RELATED: Record<string, RelatedLink[]> = {
   ],
   // 2026-12-08 SEO pass: links into the two fastest-growing pages and the new comparison guides.
   '/guides/ai-travel-agent': [
-    { href: '/guides/best-travel-mcp-servers-2026', label: 'Twelve travel MCP servers compared, each read and dated' },
+    { href: '/guides/best-travel-mcp-servers-2026', label: 'Thirteen travel MCP servers compared, each read and dated' },
     { href: '/mcp/google-flights', label: 'The Google Flights MCP server: setup and one real run' },
     { href: '/guides/best-hotel-mcp-servers-2026', label: 'Hotel MCP servers compared: Booking.com, Airbnb, trivago and more' },
     { href: '/guides/best-hotel-data-apis-2026', label: 'The hotel data APIs an agent can call, compared' },

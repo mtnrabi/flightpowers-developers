@@ -4,7 +4,7 @@ export const metadata = {
   ...withOg({
     title: 'Best travel MCP servers in 2026: flights, hotels, compared',
     description:
-      'Twelve travel MCP servers for Claude, Cursor and ChatGPT, each read and dated with prices: Kiwi.com, trivago, HasData, Ignav, SerpApi, fli, Doorfarer, mine and more.',
+      'Thirteen travel MCP servers for Claude, Cursor and ChatGPT, each read and dated with prices: Kiwi.com, trivago, HasData, Ignav, SerpApi, fli, Doorfarer, Jinko, mine and more.',
     alternates: { canonical: '/guides/best-travel-mcp-servers-2026' },
   }),
   // The layout template appends " · FlightPowers"; the title is 57 chars without it.
@@ -25,10 +25,10 @@ import { LINKS, SITE } from '@/lib/site';
     '@type': 'TechArticle',
     headline: 'Best travel MCP servers in 2026: flights, hotels, compared',
     description:
-      'Kiwi.com, trivago, HasData, Ignav, SerpApi, flight-mcp.com, StayingAPI, fli, flights-mcp (Duffel), FlightPowers, Blue Pillow and Doorfarer MCP servers compared from their own pages and live tools/list reads (2026-10-06; Doorfarer 2026-11-11), with disclosed bias.',
+      'Kiwi.com, trivago, HasData, Ignav, SerpApi, flight-mcp.com, StayingAPI, fli, flights-mcp (Duffel), FlightPowers, Blue Pillow, Doorfarer and Jinko MCP servers compared from their own pages and live tools/list reads (2026-10-06; Doorfarer 2026-11-11; Jinko 2027-01-02), with disclosed bias.',
     url: `${SITE.url}/guides/best-travel-mcp-servers-2026`,
     datePublished: '2026-10-06',
-    dateModified: '2026-12-08',
+    dateModified: '2027-01-02',
     author: { '@type': 'Person', name: 'Matan Rabi' },
     publisher: { '@type': 'Organization', name: 'FlightPowers' },
   }}
@@ -68,7 +68,7 @@ import { LINKS, SITE } from '@/lib/site';
         name: 'Which travel MCP covers both flights and hotels?',
         acceptedAnswer: {
           '@type': 'Answer',
-          text: 'Of the twelve read here: HasData (Google Flights, Booking.com, Google Hotels and Airbnb on one key), SerpApi (its Google Flights and Google Hotels engines through one search tool) and FlightPowers (Google Flights on one server; Booking.com, and Airbnb since 2026-10-26, on the other).',
+          text: 'Of the thirteen read here: HasData (Google Flights, Booking.com, Google Hotels and Airbnb on one key), SerpApi (its Google Flights and Google Hotels engines through one search tool), Jinko (flights, hotels and rental cars, bookable) and FlightPowers (Google Flights on one server; Booking.com, and Airbnb since 2026-10-26, on the other).',
         },
       },
       {
@@ -76,7 +76,7 @@ import { LINKS, SITE } from '@/lib/site';
         name: 'Can a travel MCP book a flight or a hotel?',
         acceptedAnswer: {
           '@type': 'Answer',
-          text: 'None of the twelve read here books. They return prices and a link to book on the airline, the agency or the hotel site.',
+          text: 'One of the thirteen read here does: Jinko builds a trip, takes payment and returns a booking for flights, hotels and rental cars. The other twelve return prices and a link to book on the airline, the agency or the hotel site.',
         },
       },
       {
@@ -84,7 +84,7 @@ import { LINKS, SITE } from '@/lib/site';
         name: 'What is the best flight booking MCP connector?',
         acceptedAnswer: {
           '@type': 'Answer',
-          text: 'None of the twelve books a ticket; they return a link to book from. Kiwi.com returns a bookingUrl, Ignav a booking_url, and FlightPowers a buy_link that opens Google Flights on that itinerary with Google\'s low / typical / high verdict on the fare. Buying inside your own app needs a booking API such as Duffel.',
+          text: 'Jinko is the one server here that books the ticket itself (a trip, a checkout, then payment by a browser link or a shared payment token). The others return a link to book from: Kiwi.com returns a bookingUrl, Ignav a booking_url, and FlightPowers a buy_link that opens Google Flights on that itinerary with Google\'s low / typical / high verdict on the fare. Buying inside your own app needs a booking API such as Duffel.',
         },
       },
     ],
@@ -93,7 +93,7 @@ import { LINKS, SITE } from '@/lib/site';
 
 # Best travel MCP servers in 2026: flights and hotels, compared
 
-<GuideDates published="2026-10-06" updated="2026-12-08" />
+<GuideDates published="2026-10-06" updated="2027-01-02" />
 
 **Short answer:** for a free flights MCP with no key, Kiwi.com's; for free hotel search,
 trivago's; for Google Flights, Booking.com, Google Hotels and Airbnb behind one key,
@@ -103,7 +103,7 @@ live Booking.com rates, mine, FlightPowers: the flights MCP `flights.flightpower
 and the hotel MCP `hotels.flightpowers.com/mcp` on your own RapidAPI key, or both free with
 ads at `free-trial.flightpowers.com/mcp` (Google sign-in, 50 searches a day). I read the
 first eleven servers below on
-**2026-10-06** and Doorfarer on **2026-11-11**, from their own pages, READMEs or a live
+**2026-10-06**, Doorfarer on **2026-11-11** and Jinko on **2027-01-02**, from their own pages, READMEs or a live
 `tools/list`, and every figure carries its date.
 
 I build FlightPowers, so read entry 10 as a vendor describing his own product. The order is
@@ -112,7 +112,7 @@ are the fastest way to see what a travel MCP does, and the table is the comparis
 
 ## The table
 
-Rows 1 to 11 read 2026-10-06, 19:45 to 20:00 UTC; row 12 read 2026-11-11, 07:01 UTC. "Not documented" means I did not find it on the pages
+Rows 1 to 11 read 2026-10-06, 19:45 to 20:00 UTC; row 12 read 2026-11-11, 07:01 UTC; row 13 read 2027-01-02, 02:50 UTC. "Not documented" means I did not find it on the pages
 I read, not that it cannot exist.
 
 | # | Server | Covers | Data from | Sign-in | Free path | Paid entry | Date range in one call | Round trip | Price band |
@@ -129,6 +129,7 @@ I read, not that it cannot exist.
 | 10 | FlightPowers (mine) | flights, hotels, Airbnb (since 2026-10-26) | Google Flights, Booking.com, Airbnb (keyed hotels server only) | Google sign-in or RapidAPI key | free with ads, 50 searches a day | ${FLIGHT_PLANS[1].priceMonthly} for {FLIGHT_PLANS[1].quota.toLocaleString('en-US')} flight searches | yes, flights and hotels | one call | yes |
 | 11 | Blue Pillow | hotels and stays | "16+ booking sites" | free anonymous key | free, no signup | none published | not documented | n/a | n/a |
 | 12 | Doorfarer | flights, door to door (train or bus to the airport included) | recent Aviasales searches, cached | none asked | free, no key (affiliate links) | none published | yes | one call | its own month calendar, not Google's |
+| 13 | Jinko | flights, hotels, rental cars, and booking them | airline sources not named; cached fares for discovery, live search before booking | OAuth or key | discovery tools free; a sandbox with a test airline | pay as you go: 1% of each flight booking, $0.005 per search past 1,500 searches per booking | yes (cached discovery) | one call | not documented |
 
 "Price band" means Google's own historical range for the route with a low / typical / high
 verdict, the field that tells you whether a fare is a good one. "Round trip: two calls" means
@@ -338,6 +339,29 @@ through labelled affiliate links.
 **Best for:** "which airport should I fly from" when you live between several, with the
 ground trip counted.
 
+## 13. Jinko: search and book flights, hotels and cars
+
+Jinko runs `https://mcp.builders.gojinko.com/mcp`, with OAuth for clients that support it
+and a bearer API key for the rest; a sandbox endpoint with a fake test airline runs the
+whole flow on isolated data. Its cofounder wrote to me asking to be listed; no commission
+or affiliate link is involved. On 2027-01-02 the server answered an unsigned `initialize`
+with 401 and an OAuth pointer, so I read the tools from its docs, not a live `tools/list`.
+
+What sets it apart: it books. The docs list tools for discovery (`find_destination`,
+`flight_calendar`, `price_monitoring`), a live `flight_search` before booking, hotels
+(`hotel_search`, `hotel_details`, `hotel_reviews`), cars (`car_search`), and a trip flow
+(`trip`, `checkout`, `submit_agent_payment`, `get_booking`) plus refunds, exchanges and
+cancellations. The discovery tools take date ranges and stay lengths but price from
+cached fares for one adult; the live search takes exact dates. The docs do not name the
+airline sources, and I found no Google-style price band.
+
+Price, from `gojinko.com/pricing`: no up-front fee, discovery calls free, 1% of each flight
+booking, and $0.005 per search past 1,500 searches per booking. Hotels and cars pay you a
+share of the commission instead. A pure search workload with few bookings pays the excess
+search fee, so it fits an agent that sells trips better than one that only watches fares.
+
+**Best for:** an assistant or app that should complete the booking, not hand off a link.
+
 ## Pick by what you need
 
 - **Free, nothing to set up:** Kiwi.com for flights, trivago for hotels.
@@ -347,6 +371,7 @@ ground trip counted.
 - **Vacation rentals:** StayingAPI, HasData or FlightPowers (Airbnb).
 - **Run it yourself:** fli, or flights-mcp if you are on Duffel.
 - **Flights from your home town, ground trip included:** Doorfarer.
+- **Booking inside the conversation (flights, hotels, cars):** Jinko.
 
 ## How I checked
 
@@ -354,7 +379,8 @@ Entries 1 to 11 were read on 2026-10-06 between 19:45 and 20:00 UTC: the vendor'
 page, pricing page or README, GitHub's API for stars and last commit, and, for Kiwi.com and
 trivago, an MCP `initialize` plus `tools/list` against the live server. Doorfarer was read
 on 2026-11-11 at 07:01 UTC the same way: its home and privacy pages plus `initialize` and
-`tools/list` against the live server. I made no paid
+`tools/list` against the live server. Jinko was read on 2027-01-02 from its docs and
+pricing page; its server asks for sign-in before `tools/list`. I made no paid
 calls to anyone else's server. My own run is on [the flights MCP page](/mcp/google-flights)
 with its timestamp. If something here is out of date, the date on each line is the day it
 was true.
@@ -388,24 +414,26 @@ guessing from training data.
 
 ## Which travel MCP covers both flights and hotels?
 
-Of the twelve here: HasData (Google Flights, Booking.com, Google Hotels and Airbnb on one
-key), SerpApi (its Google Flights and Google Hotels engines through one tool) and
-FlightPowers (Google Flights on one server; Booking.com, and Airbnb since 2026-10-26, on the
+Of the thirteen here: HasData (Google Flights, Booking.com, Google Hotels and Airbnb on one
+key), SerpApi (its Google Flights and Google Hotels engines through one tool), Jinko
+(flights, hotels and rental cars, bookable) and FlightPowers (Google Flights on one server; Booking.com, and Airbnb since 2026-10-26, on the
 other).
 
 ## Can a travel MCP book a flight or a hotel?
 
-None of the twelve read here books. They return prices and a link to book on the airline,
-the agency or the hotel site.
+One does: Jinko builds a trip, takes payment and returns a booking for flights, hotels and
+rental cars. The other twelve return prices and a link to book on the airline, the agency
+or the hotel site.
 
 ## What is the best flight booking MCP connector?
 
-Since none of them books, the useful question is which one hands you the best link to book
-from. Kiwi.com's `search-flight` returns a `bookingUrl` per itinerary and Ignav's a
+Jinko is the one that books: a trip, a checkout, then payment by a browser link or a shared
+payment token. For the others, the useful question is which one hands you the best link to
+book from. Kiwi.com's `search-flight` returns a `bookingUrl` per itinerary and Ignav's a
 `booking_url` to an airline or agency page. Mine returns a `buy_link` that opens Google
 Flights on that exact itinerary, so you pick the airline or agency there, with Google's
 low / typical / high verdict on the fare next to it. If you need the purchase itself inside
-your own app, that is a booking API such as Duffel, not an MCP connector; flights-mcp
+your own app, that is Jinko (entry 13) or a booking API such as Duffel; flights-mcp
 (entry 9) searches Duffel's API but stops before the purchase.
 
 Setup for each client: [Claude](/guides/google-flights-mcp-claude),

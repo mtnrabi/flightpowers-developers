@@ -306,7 +306,7 @@ const GUIDES = [
   {
     href: '/guides/best-travel-mcp-servers-2026',
     title: 'Best travel MCP servers in 2026: flights, hotels, compared',
-    sub: 'Twelve flight and hotel MCP servers for Claude, Cursor and ChatGPT, each read from its own page or a live tools/list and dated, mine included and disclosed.',
+    sub: 'Thirteen flight and hotel MCP servers for Claude, Cursor and ChatGPT, each read from its own page or a live tools/list and dated, mine included and disclosed.',
     tag: 'comparison',
   },
   {
