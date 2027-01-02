@@ -2,16 +2,16 @@ import { withOg } from '@/lib/meta';
 
 export const metadata = {
   ...withOg({
-    title: 'Best hotel data APIs 2026: StayAPI and Makcorps alternatives',
+    title: 'Best hotel data APIs 2027: StayAPI and Makcorps alternatives',
     description:
       'Thirteen hotel data APIs, prices from their own pages. Mine: live Booking.com rates, 10 free searches, PRO $10 for 2,000, priced as seen from a country you pick.',
     alternates: { canonical: '/guides/best-hotel-data-apis-2026' },
   }),
   // The layout template appends " · FlightPowers"; the title is 60 chars without it.
   // Retitled 2026-12-08: 'stayapi alternatives' sat at position 1.0 and 'makcorps alternatives' at 1.7 with 0 clicks.
-  // Retitled 2026-11-07 (growth push, funnel.md lever 5): 2,075 impressions at 0.9% CTR,
+  // Retitled 2026-11-07 (growth push): 2,075 impressions at 0.9% CTR,
   // position 5.5. Prices and the one edge (price as seen from a country) in the description.
-  title: { absolute: 'Best hotel data APIs 2026: StayAPI and Makcorps alternatives' },
+  title: { absolute: 'Best hotel data APIs 2027: StayAPI and Makcorps alternatives' },
 };
 
 export const dynamic = 'force-static';
@@ -26,7 +26,7 @@ import { COUNTS, LINKS, SITE } from '@/lib/site';
   hotel prices" and "Google Hotels API alternative", answered in their words.
   One array feeds the FAQPage markup and the visible block, so they cannot drift.
   The Travel Partner API line is from developers.google.com/hotels/hotel-prices/
-  api-reference/rest, read 2026-10-12; the Google Hotels readers are sections 2,
+  api-reference/rest, re-read 2027-01-02; the Google Hotels readers are sections 2,
   7, 8 and 11 below.
 */}
 
@@ -45,12 +45,12 @@ export const HOTEL_FAQ = [
   data={{
     '@context': 'https://schema.org',
     '@type': 'TechArticle',
-    headline: 'The best hotel data APIs in 2026, compared honestly',
+    headline: 'The best hotel data APIs in 2027, compared honestly',
     description:
       'Booking.com Live API, SerpApi Google Hotels, Makcorps, Bright Data, Apify, StayAPI, HasData, SearchApi, StayingAPI, Blue Pillow, DataCrawler and the Booking.com Demand API compared with quoted, dated prices and disclosed bias.',
     url: `${SITE.url}/guides/best-hotel-data-apis-2026`,
     datePublished: '2026-09-02',
-    dateModified: '2026-10-23',
+    dateModified: '2027-01-02',
     author: { '@type': 'Person', name: 'Matan Rabi' },
     publisher: { '@type': 'Organization', name: 'FlightPowers' },
   }}
@@ -68,9 +68,9 @@ export const HOTEL_FAQ = [
   }}
 />
 
-# The best hotel data APIs in 2026, compared
+# The best hotel data APIs in 2027, compared
 
-<GuideDates published="2026-09-02" updated="2026-10-23" />
+<GuideDates published="2026-09-02" updated="2027-01-02" />
 
 **Short answer:** The first entry is mine: FlightPowers' [Booking.com Live API](/hotels-api)
 returns live Booking.com room rates by destination or by hotel name, with a `proxy_country`
@@ -82,7 +82,7 @@ Google; no country parameter there). Past that, PRO is ${HOTEL_PLANS[1].priceMon
 {HOTEL_PLANS[1].quota.toLocaleString('en-US')} searches. It is a hotel data API, not a
 booking engine. Best for rate tracking, parity checks and AI agents. The other twelve
 (SerpApi Google Hotels, Makcorps, Bright Data, Apify scrapers, StayAPI, HasData,
-SearchApi, StayingAPI, Blue Pillow, DataCrawler, the Booking.com Demand API and Amadeus Hotel Search) are the ones people actually shortlist in 2026, every price quoted
+SearchApi, StayingAPI, Blue Pillow, DataCrawler, the Booking.com Demand API and Amadeus Hotel Search) are the ones people actually shortlist in 2027, every price quoted
 live from the vendor's own page below, including seven priced lower per unit than my
 ${HOTEL_PLANS[1].priceMonthly} tier.
 
@@ -97,8 +97,8 @@ I said it in the first sentence and I will say it again: **the first entry is mi
 I run FlightPowers and sell the Booking.com Live API, so read that section as a vendor
 describing his own product. Everything about everyone else is quoted from their own
 live page, with the URL in the table. The page first went up on 2026-09-02 and every
-rival page on it was checked **2026-10-23**; DataCrawler was
-added that day. If their page disagrees with this one today, believe their page.
+rival page on it was re-checked **2027-01-02**; DataCrawler was
+added on 2026-10-23. If their page disagrees with this one today, believe their page.
 Where a page does not publish a price, that is what I write, because guessing one
 would be worse than leaving it blank. And seven vendors here carry a lower list price
 per unit than my ${HOTEL_PLANS[1].priceMonthly} tier: Bright Data, the Apify scrapers, HasData,
@@ -108,21 +108,21 @@ SearchApi, StayAPI at its Scale tier, SerpApi's Cloud plans and DataCrawler. The
 
 | API | Sits on | Published price | Read from |
 |---|---|---|---|
-| Booking.com Live API (mine) | Booking.com | ${HOTEL_PLANS[1].priceMonthly} / mo for {HOTEL_PLANS[1].quota.toLocaleString('en-US')} requests, up to ${HOTEL_PLANS[3].priceMonthly} / mo for {HOTEL_PLANS[3].quota.toLocaleString('en-US')} | RapidAPI listing, 2026-10-23 |
-| SerpApi Google Hotels | Google Hotels | $25 / mo for 1,000 searches, $2,750 / mo for 500,000, larger plans past that | serpapi.com/pricing, 2026-10-23 |
-| Makcorps | 200+ OTAs | $350 / mo for 10k requests; $500 / mo for 50k; $4,000 / mo enterprise | makcorps.com, 2026-10-23 |
-| Bright Data Booking scraper | Booking.com | $1.5 per 1,000 records pay as you go; $499 / mo Scale | brightdata.com, 2026-10-23 |
-| Apify `voyager/booking-scraper` | Booking.com | from $2.00 per 1,000 scraped place results | apify.com, 2026-10-23 |
-| Apify actor (mine) | Booking.com | from $5.00 per 1,000 hotel lookups | apify.com, 2026-11-08 |
-| StayAPI | Booking.com, Airbnb and others, about twenty sites in all, one API per site | 50 free requests once, then $49 / mo for 1,500; $149 / mo for 10,000 or $249 for 25,000; $450 / mo for 100,000 | stayapi.com, 2026-10-23 |
-| HasData | Google Hotels, Booking.com, Airbnb | free plan, then $59 / $119 / $249 a month; the Airbnb, Booking.com and Google Hotels lines each print $2.46 per 1,000 requests on the entry plan billed annually ($2.95 billed monthly) | hasdata.com/prices, 2026-10-23 |
-| SearchApi | Booking.com, Airbnb, Google Hotels | 100 free requests, then $40 / mo for 10,000 searches ($4 per 1,000), down to $1 per 1,000 at 5M | searchapi.io, 2026-10-23 |
-| StayingAPI | Airbnb, Booking.com, Vrbo and Google Hotels in one schema | 300 free credits valid 90 days, then $19 / mo for 1,900 credits; $99 / mo for 9,900; $499 / mo for 49,900. Their own note: "1 credit ≈ $0.01 nominal". A cross-OTA `/v1/price-compare` call is 30 credits | stayingapi.com/pricing, 2026-10-23 |
-| Blue Pillow (B2A) | "16+ booking operators" | No price published on the pages I read. A `b2a_get_key` tool issues a free anonymous key, and their listing reads "No signup, no OAuth, no card" | b2a.bluepillow.com, registry.smithery.ai, 2026-10-23 |
-| DataCrawler `booking-com15` (RapidAPI) | Booking.com | 20 free requests a month, then $9.99 / mo for 35,000; $50 for 500,000; $100 for 3,000,000 | rapidapi.com/DataCrawler/api/booking-com15, 2026-10-23 |
-| DataCrawler `airbnb19` (RapidAPI) | Airbnb | 10 free requests a month, then $7.99 / mo for 4,000; $45 for 40,000; $200 for 700,000 | rapidapi.com/DataCrawler/api/airbnb19, 2026-10-23 |
-| Booking.com Demand API | Booking.com inventory | no price on the pages I read | developers.booking.com, 2026-10-23 |
-| Amadeus Hotel Search | Amadeus | Self-Service URLs redirect, see below | developers.amadeus.com, 2026-10-23 |
+| Booking.com Live API (mine) | Booking.com | ${HOTEL_PLANS[1].priceMonthly} / mo for {HOTEL_PLANS[1].quota.toLocaleString('en-US')} requests, up to ${HOTEL_PLANS[3].priceMonthly} / mo for {HOTEL_PLANS[3].quota.toLocaleString('en-US')} | RapidAPI listing, 2026-11-25 |
+| SerpApi Google Hotels | Google Hotels | $25 / mo for 1,000 searches, $2,750 / mo for 500,000, larger plans past that | serpapi.com/pricing, 2027-01-02 |
+| Makcorps | 200+ OTAs | $350 / mo for 10k requests; $500 / mo for 50k; $4,000 / mo enterprise | makcorps.com, 2027-01-02 |
+| Bright Data Booking scraper | Booking.com | $1.5 per 1,000 records pay as you go; $499 / mo Scale | brightdata.com, 2027-01-02 |
+| Apify `voyager/booking-scraper` | Booking.com | from $2.00 per 1,000 scraped place results | apify.com, 2027-01-02 |
+| Apify actor (mine) | Booking.com | from $5.00 per 1,000 hotel lookups | apify.com, 2027-01-02 |
+| StayAPI | Booking.com, Airbnb and others, about twenty sites in all, one API per site | 50 free requests once, then $49 / mo for 1,500; $149 / mo for 10,000 or $249 for 25,000; $450 / mo for 100,000 | stayapi.com, 2027-01-02 |
+| HasData | Google Hotels, Booking.com, Airbnb | free plan, then $59 / $119 / $249 a month; the Airbnb, Booking.com and Google Hotels lines each print $2.46 per 1,000 requests on the entry plan billed annually ($2.95 billed monthly) | hasdata.com/prices, 2027-01-02 |
+| SearchApi | Booking.com, Airbnb, Google Hotels | 100 free requests, then $40 / mo for 10,000 searches ($4 per 1,000), down to $1 per 1,000 at 5M | searchapi.io, 2027-01-02 |
+| StayingAPI | Airbnb, Booking.com, Vrbo, Google Hotels and Expedia in one schema | 300 free credits valid 90 days, then $19 / mo for 1,900 credits; $99 / mo for 9,900; $499 / mo for 49,900. Their own note: "1 credit ≈ $0.01 nominal". A cross-OTA `/v1/price-compare` call is 30 credits | stayingapi.com/pricing, 2027-01-02 |
+| Blue Pillow (B2A) | "16+ booking sites" | No price published on the pages I read. A `get_anonymous_key` tool issues a free anonymous key, and their site reads "No signup. No login. Permanent key." | b2a.bluepillow.com, registry.modelcontextprotocol.io, 2027-01-02 |
+| DataCrawler `booking-com15` (RapidAPI) | Booking.com | 100 free requests a month, then $9.99 / mo for 35,000; $50 for 500,000; $100 for 3,000,000 | rapidapi.com/DataCrawler/api/booking-com15, 2027-01-02 |
+| DataCrawler `airbnb19` (RapidAPI) | Airbnb | 10 free requests a month, then $7.99 / mo for 4,000; $45 for 40,000; $200 for 700,000 | rapidapi.com/DataCrawler/api/airbnb19, 2027-01-02 |
+| Booking.com Demand API | Booking.com inventory | no price on the pages I read | developers.booking.com, 2027-01-02 |
+| Amadeus Hotel Search | Amadeus | Self-Service URLs redirect, see below | developers.amadeus.com, 2027-01-02 |
 
 Units differ and the table cannot fix that. A "request" on mine returns a page of
 properties. A "record" on Bright Data is one property. A StayAPI request is one call
@@ -157,7 +157,7 @@ The response keys are short and stable: `name`, `price_string`, `price`,
 map position from Booking.com, enough to plot the results or filter by distance from a
 point. There are {COUNTS.hotelFilters} documented filters.
 
-Plans, from the live listing on 2026-11-01: free tier {HOTEL_PLANS[0].quota} requests
+Plans, from the live listing on 2026-11-25: free tier {HOTEL_PLANS[0].quota} requests
 a month as a hard cap, then ${HOTEL_PLANS[1].priceMonthly} for{' '}
 {HOTEL_PLANS[1].quota.toLocaleString('en-US')} ({perThousand(HOTEL_PLANS[1])} per
 1,000), ${HOTEL_PLANS[2].priceMonthly} for{' '}
@@ -193,7 +193,7 @@ response has no amenity list.
 
 **Sits on: Google Hotels. Best for: teams that want more of Google than hotels.**
 
-From serpapi.com/google-hotels-api, read 2026-09-02 and re-checked 2026-10-23: it takes `q`,
+From serpapi.com/google-hotels-api, read 2026-09-02 and re-checked 2027-01-02: it takes `q`,
 `check_in_date`, `check_out_date`, plus `gl` for a two-letter country, `hl`,
 `currency`, `adults`, `children`, `children_ages`, `property_types`, `sort_by` and a
 `min_price` / `max_price` range. Per property it documents `rate_per_night`,
@@ -206,7 +206,7 @@ Two of those beat mine outright, and I would rather say so than have you find ou
 later: amenities come back in the response, and vacation rentals are documented. I have
 no documented vacation-rental endpoint in my reference.
 
-Pricing from serpapi.com/pricing, re-read 2026-10-23: free 250
+Pricing from serpapi.com/pricing, re-read 2027-01-02: free 250
 searches, then $25 for
 1,000, $75 for 5,000, $150 for 15,000, $275 for 30,000, $2,750 for 500,000, and larger
 plans from a million searches up. Their page
@@ -228,9 +228,9 @@ if your legal team wants the indemnity.
 
 **Sits on: many OTAs. Best for: cross-OTA price comparison in one call.**
 
-From makcorps.com, read 2026-09-02 and re-read 2026-10-23: "200+ OTAs tracked", a demo of "30 Free API
-calls" with no credit card, and the API returns "hotel prices from top cheapest OTAs
-in JSON form" with "rates and availability in real time". Published plans on that
+From makcorps.com, read 2026-09-02 and re-read 2027-01-02: "200+ OTAs tracked", a demo of "30 Free API
+calls" with no credit card, and the API returns "Prices from the cheapest OTAs in
+JSON form" with "rates and availability in real time". Published plans on that
 page: Basic "$350 Per Month" for 10k requests, Advance "$500 Per Month" for 50k and
 marked Popular, Enterprise "$4,000 Per Month" for 10M credits. Annual billing is
 offered at two months free.
@@ -248,7 +248,7 @@ $350 floor is inside your budget.
 **Sits on: Booking.com. Best for: bulk extraction into a warehouse.**
 
 From brightdata.com/products/web-scraper/booking, read 2026-09-02 and re-read
-2026-10-23: a free tier of
+2027-01-02: a free tier of
 "5K records per month" with no card, pay as you go at "$1.5/1K record", a Scale plan
 at "$499/month" including 384,000 records with additional records at "$1.3/1K", and
 custom enterprise pricing. Output as "JSON, NDJSON, JSON lines, CSV, and .gz files
@@ -270,7 +270,7 @@ a live product.
 
 **Sits on: Booking.com. Best for: a run you can schedule from a console.**
 
-`voyager/booking-scraper` on apify.com, read 2026-09-02 and re-read 2026-10-23: "from
+`voyager/booking-scraper` on apify.com, read 2026-09-02 and re-read 2027-01-02: "from
 $2.00 / 1,000 scraped
 place results", pay per event. Its own page states "The Booking.com website will only
 display a maximum of 1,000 results, so that's how much the scraper can get at once",
@@ -278,7 +278,7 @@ with a toggle to go past it. It extracts names, addresses, room availability,
 pricing, features, review counts, ratings, stars and image URLs.
 
 Disclosure: <a href={LINKS.apifyHotels} rel="noopener">my own actor</a> is also on
-Apify, priced on its page at "from $5.00 / 1,000 hotel lookups", re-read 2026-11-08.
+Apify, priced on its page at "from $5.00 / 1,000 hotel lookups", re-read 2027-01-02.
 It is the same backend as the REST API above, with `endpoint` selecting `/search`,
 `/hotel_by_name`, `/hotel` or `/resolve`. On the list price per unit shown on the two
 pages, `voyager/booking-scraper` is the cheaper one.
@@ -292,10 +292,10 @@ a user request and you need it to answer now.
 **Sits on: Booking.com, Airbnb and others, about twenty sites in all, one API per site. Best for:
 reviews, photos and calendars next to rates.**
 
-From stayapi.com/apis/booking and stayapi.com/apis/airbnb, re-read 2026-10-23: 50 free
+From stayapi.com/apis/booking and stayapi.com/apis/airbnb, re-read 2027-01-02: 50 free
 requests once rather than monthly, then Basic at "$49" for 1,500 requests, Startup at
-"$149" for 10,000 or "$249" for 25,000, Scale at "$450" for 100,000 (their page shows $900
-struck through) and a Custom tier from 1M. Their billing note is "1 request = 1 credit. No
+"$149" for 10,000 or "$249" for 25,000, Scale at "$450" for 100,000, up to "$3,000" for
+1,000,000, and a Custom tier above 1M. Their billing note is "1 request = 1 credit. No
 per-endpoint multipliers". That works out to $32.67 per 1,000 at Basic, $14.90 or $9.96 at
 Startup and $4.50 at Scale.
 
@@ -326,7 +326,7 @@ request a page; mine returns one page a search.
 **Sits on: Google Hotels, Booking.com and Airbnb. Best for: several lodging sources
 on one credit balance.**
 
-From hasdata.com/prices, re-read 2026-10-23: a free plan, then $59, $119 and $249 a
+From hasdata.com/prices, re-read 2027-01-02: a free plan, then $59, $119 and $249 a
 month, with annual prices of $590, $1,190 and $2,490, and larger plans at $415, $830 and
 $1,660 a month for 5M, 10M and 20M credits. One warning if you read that page
 quickly: the number printed on the card is the annual-equivalent, and the monthly
@@ -352,7 +352,7 @@ and one credit balance, and $59 is inside your budget.
 **Sits on: Booking.com, Airbnb and Google Hotels. Best for: one flat search rate
 across many engines.**
 
-Read 2026-09-09, re-read 2026-10-23. They sell a Booking.com Search API and an Airbnb Search API next to
+Read 2026-09-09, re-read 2027-01-02. They sell a Booking.com Search API and an Airbnb Search API next to
 Google Hotels and Google Flights. searchapi.io/booking-api describes itself as
 "Scrape Booking.com property search, destination autocomplete and full property
 details: prices, reviews, filters, rooms and nearby places, in JSON", and
@@ -363,7 +363,7 @@ and `engine="airbnb"` with `q="Barcelona"` plus `check_in_date` and
 `check_out_date`. Both pages state "Only pay for successful searches", "Get 100 Free
 Requests" and "No credit card required".
 
-Pricing from searchapi.io/pricing, re-read 2026-10-23: Developer at $40 a month for
+Pricing from searchapi.io/pricing, re-read 2027-01-02: Developer at $40 a month for
 10,000 searches, which the page itself prints as "$4 per 1,000 searches", then
 Production at $100 ($3 per 1,000), BigData at $250 ($2.50), Scale at $500 ($2) and on
 down to $1 per 1,000 at their 5M plan. There is no per-engine multiplier on that
@@ -389,7 +389,7 @@ Flights on one key at one flat search rate, and the $40 entry is fine.
 **Sits on: Booking.com inventory, directly. Best for: approved partners.**
 
 This is the official route, and the gate is the whole story. From
-developers.booking.com/demand, re-read 2026-10-23, the page asks "Are you a Managed
+developers.booking.com/demand, re-read 2027-01-02, the page asks "Are you a Managed
 Affiliate Partner? If so, this is for you!" It lists stays, car rentals, attractions
 and transfers, with flights marked as coming soon, and its onboarding steps include
 getting an authentication token. The overview page opens with "Bring Booking.com
@@ -404,7 +404,7 @@ become one. Nothing on this page beats first-party inventory access if you can g
 
 ## 10. Amadeus Hotel Search
 
-**Observed state, 2026-09-02, unchanged on 2026-10-23.** The Self-Service hotel category URL
+**Observed state, 2026-09-02, unchanged on 2027-01-02.** The Self-Service hotel category URL
 (`developers.amadeus.com/self-service/category/hotels`) and the Self-Service pricing
 URL both return a 301 redirect to `developers.amadeus.com/`. The test sandbox host
 `test.api.amadeus.com` did not resolve in DNS. The developer homepage itself returns
@@ -419,10 +419,10 @@ Self-Service is at [/compare/amadeus](/compare/amadeus).
 
 ## 11. StayingAPI
 
-**Read 2026-09-10, re-read 2026-10-23.** A cross-OTA comparator rather than a single-source rate API. Their
+**Read 2026-09-10, re-read 2027-01-02.** A cross-OTA comparator rather than a single-source rate API. Their
 own headline is "Availability, search & price — one call, every platform," and the
-platforms they name are Airbnb, Booking.com, Vrbo and Google Hotels, returned in one
-normalized schema. The endpoint they call the flagship is `/v1/price-compare`: you pass a
+platforms they name are Airbnb, Booking.com, Vrbo, Google Hotels and Expedia, returned in
+one normalized schema. The endpoint they call the flagship is `/v1/price-compare`: you pass a
 property name and dates and get back one `offers` array with a `totalPrice` per OTA plus a
 `min` and a `median`. There is a REST API and a native MCP server, and their MCP page says
 the MCP does OAuth 2.1 / PKCE.
@@ -432,7 +432,7 @@ card, Starter is $19 a month for 1,900 credits, Pro $99 for 9,900, Scale $499 fo
 Enterprise custom. Their own note under the credit table reads "1 credit ≈ $0.01 nominal,"
 and top-ups sell at a flat $0.0100 per credit. What a credit buys, from their own table:
 `/v1/price-compare` 30 credits per call, `/v1/search` 2 credits per Airbnb result, 1 per
-result on Booking.com and Vrbo and 15 per page of up to 20 hotels on Google Hotels, with a
+result on Booking.com, Vrbo and Expedia and 15 per page of up to 20 hotels on Google Hotels, with a
 minimum of 5 per platform, `/v1/availability` at least 5 (12 on Vrbo, more for longer date ranges),
 `/v1/reviews` "5 credits · per review · min 5", `/v1/listing/{id}` and `/v1/price` 3, async
 job polling 0. They also state that failed and
@@ -448,17 +448,17 @@ sell that and they do.
 
 ## 12. Blue Pillow (B2A)
 
-**Read 2026-09-10, re-read 2026-10-23.** An agent-facing accommodation comparator. Their MCP listing describes
+**Read 2026-09-10, re-read 2027-01-02.** An agent-facing accommodation comparator. Their MCP listing describes
 "Neutral hotel & stay price comparison for AI agents: live prices from 16+ booking
-operators," and the six tools they document are `b2a_get_key`, `resolve_destination`,
+sites," and the six tools they document are `get_anonymous_key`, `resolve_destination`,
 `discover_destinations_near`, `search_stays`, `get_property_details` and
 `check_property_availability`. `check_property_availability` is the interesting one: live
 per-operator quotes and booking links for one property over one stay window.
 
 They publish no price on the pages I read. Access is anonymous: their own text is "No
-signup, no OAuth, no card," and the `b2a_get_key` tool hands out a permanent anonymous key
-in-band. Their listing also scopes itself explicitly — accommodation search and booking
-handoff, "not flights, attractions or restaurants."
+signup. No login. Permanent key." and the `get_anonymous_key` tool hands out that key
+in-band. Their server also scopes itself explicitly: accommodation lookup and booking
+handoff, with sightseeing, attractions, restaurants and things to do falling "outside" it.
 
 I cannot tell you what this costs at volume, because they do not say, and I am not going to
 guess. What it is worth knowing for a shortlist: a free, no-signup, multi-operator
@@ -468,14 +468,14 @@ Booking.com's number," it belongs on your list.
 
 ## 13. DataCrawler on RapidAPI
 
-**Read 2026-10-23.** DataCrawler sells travel data as separate RapidAPI listings, and two of
+**Read 2026-10-23, re-read 2027-01-02.** DataCrawler sells travel data as separate RapidAPI listings, and two of
 them belong on this page. `booking-com15` covers Booking.com hotels, plus flights, car
 rentals, taxis and attractions; its hotel endpoints include `searchDestination`,
 `searchHotels`, `searchHotelsByCoordinates`, `getRoomListWithAvailability`, reviews, photos
 and policies. `airbnb19` covers Airbnb: search by place, location or coordinates, property
 details, the checkout price and reviews.
 
-Pricing from the two listings' pricing pages: `booking-com15` BASIC is 20 requests a month
+Pricing from the two listings' pricing pages: `booking-com15` BASIC is 100 requests a month
 as a hard cap (plus 50 on a separate "Premium" meter), PRO $9.99 for 35,000 requests (plus
 2,000 Premium), ULTRA $50 for 500,000 and MEGA $100 for 3,000,000. `airbnb19` BASIC is 10 a
 month, PRO $7.99 for 4,000, ULTRA $45 for 40,000 and MEGA $200 for 700,000.
@@ -500,7 +500,7 @@ Straightforwardly:
   one key.
 - **You need one property's price from several OTAs in one answer.** That is a
   comparator, and I am not one. StayingAPI sells a `price-compare` endpoint across
-  Airbnb, Booking.com, Vrbo and Google Hotels; Blue Pillow returns per-operator quotes
+  Airbnb, Booking.com, Vrbo, Google Hotels and Expedia; Blue Pillow returns per-operator quotes
   across what it calls 16+ booking operators. Sections 11 and 12.
 - **You need Airbnb from this API.** This one reads Booking.com only. I sell Airbnb as a
   separate listing, the [Airbnb Live API](/hotels-api/airbnb): one page of live search
@@ -564,7 +564,7 @@ Then price your own job, in your own units, on both.
 - [Geo-pricing and rate parity](/hotels-api/geo-pricing): what `proxy_country` is for
 - [Monitor hotel rate parity](/guides/monitor-hotel-rate-parity): the worked example
 - [FlightPowers vs SerpApi](/compare/serpapi): the full quoted side by side
-- [The best travel data APIs in 2026](/guides/best-travel-data-apis-2026): the
+- [The best travel data APIs in 2027](/guides/best-travel-data-apis-2026): the
   category map, including booking-side options
 - [Flight data APIs](/guides/best-flight-data-apis-2026): the same treatment, the
   other half of the trip

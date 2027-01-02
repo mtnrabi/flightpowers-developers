@@ -29,7 +29,7 @@ const GUIDES = [
   },
   {
     href: '/guides/google-flights-api-key',
-    title: 'How to get a Google Flights API Key in 2026',
+    title: 'How to get a Google Flights API Key in 2027',
     sub: 'Step-by-step guide to getting a Google Flights API key through RapidAPI. Since Google shut down QPX Express in 2018, this is the path to live flight data as JSON. Takes under 2 minutes, includes a free tier.',
     tag: 'getting started',
   },
@@ -71,7 +71,7 @@ const GUIDES = [
   },
   {
     href: '/guides/airbnb-api',
-    title: 'Airbnb API in 2026: is there a public one, and a key you can buy',
+    title: 'Airbnb API in 2027: is there a public one, and a key you can buy',
     sub: 'Airbnb\'s own API serves host software under partner programs, with no guest search. Live Airbnb listings with the stay total and the price per night on a RapidAPI key, a real captured response, which filters run at Airbnb, the limits, and the alternatives with dated prices.',
     tag: 'hotels',
   },
@@ -95,7 +95,7 @@ const GUIDES = [
   },
   {
     href: '/guides/google-flights-api',
-    title: 'Google Flights API in 2026: what exists and what it costs',
+    title: 'Google Flights API in 2027: what exists and what it costs',
     sub: 'No, and there has not been one since QPX Express closed in April 2018. The three real options today: extraction APIs, GDS/booking APIs, and self-hosted scrapers, with the trade-offs stated plainly.',
     tag: 'explainer',
   },
@@ -287,19 +287,19 @@ const GUIDES = [
   },
   {
     href: '/guides/best-flight-data-apis-2026',
-    title: 'The best flight data APIs in 2026',
+    title: 'The best flight data APIs in 2027',
     sub: 'The listicle, with disclosed bias: it starts with our own API and says so, quotes every competitor price with a retrieval date, and names the competitor that is cheaper per request than we are.',
     tag: 'comparison',
   },
   {
     href: '/guides/best-hotel-data-apis-2026',
-    title: 'The best hotel data APIs in 2026',
+    title: 'The best hotel data APIs in 2027',
     sub: 'Thirteen hotel data APIs with every competitor price quoted from their own live page and dated, including the seven whose unit price beats ours.',
     tag: 'comparison',
   },
   {
     href: '/guides/best-travel-data-apis-2026',
-    title: 'Best travel APIs in 2026, sorted by what you need them for',
+    title: 'Best travel APIs in 2027, sorted by what you need them for',
     sub: '\u201cTravel data API\u201d is four different products. A category map that sends you to the right shortlist before you call a vendor.',
     tag: 'comparison',
   },
@@ -311,7 +311,7 @@ const GUIDES = [
   },
   {
     href: '/guides/best-hotel-mcp-servers-2026',
-    title: 'Best hotel MCP servers in 2026',
+    title: 'Best hotel MCP servers in 2027',
     sub: 'The hotel and stay MCP servers side by side: what each returns, how it signs you in, what it costs.',
     tag: 'comparison',
   },

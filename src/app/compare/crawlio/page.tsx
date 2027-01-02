@@ -230,7 +230,7 @@ export default function CompareCrawlioPage() {
           {[
             { href: '/compare/datacrawler', label: 'vs DataCrawler', sub: 'Comprehensive platform vs specialist' },
             { href: '/compare/serpapi', label: 'vs SerpApi', sub: 'Platform vs specialist' },
-            { href: '/guides/best-flight-data-apis-2026', label: 'Best flight data APIs 2026', sub: 'The full field, disclosed bias' },
+            { href: '/guides/best-flight-data-apis-2026', label: 'Best flight data APIs 2027', sub: 'The full field, disclosed bias' },
             { href: '/flights-api/round-trip', label: 'Round-Trip API', sub: 'Paired legs, one request' },
           ].map((l) => (
             <Link key={l.href} href={l.href} className="rounded-2xl border rule bg-ink-900/50 p-5 hover:border-ink-500 transition-colors">

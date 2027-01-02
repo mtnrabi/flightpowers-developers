@@ -2,13 +2,13 @@ import { withOg } from '@/lib/meta';
 
 export const metadata = {
   ...withOg({
-    title: 'Best hotel MCP servers in 2026: Booking, Airbnb, compared',
+    title: 'Best hotel MCP servers in 2027: Booking, Airbnb, compared',
     description:
       'Eight hotel and holiday-rental MCP servers for Claude, Cursor and ChatGPT, read and dated: trivago, Blue Pillow, OpenBnB, StayingAPI, HasData, trvl, Expedia and mine.',
     alternates: { canonical: '/guides/best-hotel-mcp-servers-2026' },
   }),
   // The layout template appends " · FlightPowers"; the title is 57 chars without it.
-  title: { absolute: 'Best hotel MCP servers in 2026: Booking, Airbnb, compared' },
+  title: { absolute: 'Best hotel MCP servers in 2027: Booking, Airbnb, compared' },
 };
 
 export const dynamic = 'force-static';
@@ -22,12 +22,12 @@ import { LINKS, SITE } from '@/lib/site';
   data={{
     '@context': 'https://schema.org',
     '@type': 'TechArticle',
-    headline: 'Best hotel MCP servers in 2026: Booking, Airbnb, compared',
+    headline: 'Best hotel MCP servers in 2027: Booking, Airbnb, compared',
     description:
-      'trivago, Blue Pillow, OpenBnB, StayingAPI, HasData, trvl, Expedia Group and FlightPowers hotel and holiday-rental MCP servers compared from their own pages, READMEs and live tools/list reads on 2026-12-08, with disclosed bias.',
+      'trivago, Blue Pillow, OpenBnB, StayingAPI, HasData, trvl, Expedia Group and FlightPowers hotel and holiday-rental MCP servers compared from their own pages, READMEs and live tools/list reads on 2027-01-02, with disclosed bias.',
     url: `${SITE.url}/guides/best-hotel-mcp-servers-2026`,
     datePublished: '2026-12-08',
-    dateModified: '2026-12-08',
+    dateModified: '2027-01-02',
     author: { '@type': 'Person', name: 'Matan Rabi' },
     publisher: { '@type': 'Organization', name: 'FlightPowers' },
   }}
@@ -43,7 +43,7 @@ import { LINKS, SITE } from '@/lib/site';
         name: 'What is the best hotel MCP server?',
         acceptedAnswer: {
           '@type': 'Answer',
-          text: 'It depends on the job. For a free search across many booking sites, trivago or Blue Pillow, which asked for no account on 2026-12-08. For Booking.com and Airbnb rates on your own key, FlightPowers or HasData. For Airbnb only, OpenBnB.',
+          text: 'It depends on the job. For a free search across many booking sites, trivago or Blue Pillow, which asked for no account on 2027-01-02. For Booking.com and Airbnb rates on your own key, FlightPowers or HasData. For Airbnb only, OpenBnB.',
         },
       },
       {
@@ -51,7 +51,7 @@ import { LINKS, SITE } from '@/lib/site';
         name: 'Is there a Booking.com MCP server?',
         acceptedAnswer: {
           '@type': 'Answer',
-          text: 'I found none published by Booking.com itself in the official MCP registry on 2026-12-08. Third-party servers read Booking.com for you: FlightPowers (live rates by destination or hotel name), HasData (booking_search and booking_place) and StayingAPI.',
+          text: 'I found none published by Booking.com itself in the official MCP registry on 2027-01-02. Third-party servers read Booking.com for you: FlightPowers (live rates by destination or hotel name), HasData (booking_search and booking_place) and StayingAPI.',
         },
       },
       {
@@ -59,7 +59,7 @@ import { LINKS, SITE } from '@/lib/site';
         name: 'Is there an Airbnb MCP server?',
         acceptedAnswer: {
           '@type': 'Answer',
-          text: 'Yes. OpenBnB is open source (MIT, 573 GitHub stars on 2026-12-08) and runs on your machine, with a hosted version at openbnb.ai. HasData, StayingAPI and FlightPowers also read Airbnb. None of them is run by Airbnb.',
+          text: 'Yes. OpenBnB is open source (MIT, 591 GitHub stars on 2027-01-02) and runs on your machine, with a hosted version at openbnb.ai. HasData, StayingAPI and FlightPowers also read Airbnb. None of them is run by Airbnb.',
         },
       },
       {
@@ -75,7 +75,7 @@ import { LINKS, SITE } from '@/lib/site';
         name: 'Which MCP server covers holiday rentals?',
         acceptedAnswer: {
           '@type': 'Answer',
-          text: 'OpenBnB (Airbnb), Blue Pillow (hotels, apartments, villas and more from several operators), StayingAPI (Airbnb, Vrbo, Booking.com, Google Hotels), HasData (Airbnb) and FlightPowers (Airbnb on its keyed hotel server).',
+          text: 'OpenBnB (Airbnb), Blue Pillow (hotels, apartments, villas and more from several operators), StayingAPI (Airbnb, Vrbo, Booking.com, Google Hotels, Expedia), HasData (Airbnb) and FlightPowers (Airbnb on its keyed hotel server).',
         },
       },
       {
@@ -90,17 +90,17 @@ import { LINKS, SITE } from '@/lib/site';
   }}
 />
 
-# Best hotel MCP servers in 2026: Booking, Airbnb, compared
+# Best hotel MCP servers in 2027: Booking, Airbnb, compared
 
-<GuideDates published="2026-12-08" updated="2026-12-08" />
+<GuideDates published="2026-12-08" updated="2027-01-02" />
 
 **Short answer:** for a free hotel search across many booking sites, trivago's MCP or Blue
-Pillow's, neither of which asked for an account on **2026-12-08**; for Airbnb alone, OpenBnB;
+Pillow's, neither of which asked for an account on **2027-01-02**; for Airbnb alone, OpenBnB;
 for Booking.com and Airbnb rates side by side on your own key, mine (FlightPowers) or HasData;
 for stays across four platforms in one schema, StayingAPI. None of them books the room: they
 return prices and a link.
 
-I read every server below on 2026-12-08 from its own page, README, pricing page, or a live
+I read every server below on 2027-01-02 from its own page, README, pricing page, or a live
 `tools/list` call to its public endpoint. I build FlightPowers, so read entry 8 as a vendor
 describing his own product. The order is not a ranking. This is the hotels-only deep dive of
 my [best travel MCP servers](/guides/best-travel-mcp-servers-2026) guide, which also covers
@@ -116,7 +116,7 @@ flights.
 | 2 | Blue Pillow | per-operator live prices, ratings, reviews, rooms left, free-cancellation flags | free anonymous key from a tool | free, no signup | none published | hosted |
 | 3 | OpenBnB (open source) | Airbnb listings and listing details | none | free, MIT | none | your machine |
 | 3b | openbnb.ai (hosted) | Airbnb search, listing details, map lookups | account | $2 free credit | 2 cents a call | hosted |
-| 4 | StayingAPI | stays on Airbnb, Booking.com, Vrbo, Google Hotels in one schema; reviews; price compare | OAuth 2.1 | 300 credits, once | $19 a month for 1,900 credits | hosted |
+| 4 | StayingAPI | stays on Airbnb, Booking.com, Vrbo, Google Hotels, Expedia in one schema; reviews; price compare | OAuth 2.1 | 300 credits, once | $19 a month for 1,900 credits | hosted |
 | 5 | HasData | Booking.com, Airbnb, Google Hotels as structured data | sign-in or key | 1,000 credits a month | Startup $59 a month ($49 billed yearly) for 200K credits | hosted |
 | 6 | trvl | hotels plus flights, trains, cars from many free sources | none | free for noncommercial use only | none | your machine |
 | 7 | Expedia Group | Expedia hotel recommendations | Expedia API key | code free, Apache-2.0 | needs Expedia access | your machine |
@@ -124,7 +124,7 @@ flights.
 
 ## 1. trivago MCP: free, many sites at once
 
-trivago runs it at `https://mcp.trivago.com/mcp`. On 2026-12-08 it answered `initialize`
+trivago runs it at `https://mcp.trivago.com/mcp`. On 2027-01-02 it answered `initialize`
 with no key (server version 0.6.0) and listed three tools: `trivago-accommodation-radius-search`
 (around a latitude and longitude), `trivago-accommodation-search` (by name or free text) and
 `trivago-destination-price-trends`. Its description of the search tools: live listings
@@ -154,16 +154,16 @@ exact hotel's Booking.com rate".
 
 ## 3. OpenBnB: the Airbnb server
 
-`openbnb-org/mcp-server-airbnb` is MIT, had 573 GitHub stars on 2026-12-08 and was pushed the
-same day. It runs on your machine (Node.js 22 or newer) and has two tools,
+`openbnb-org/mcp-server-airbnb` is MIT, had 591 GitHub stars on 2027-01-02 and was last pushed on
+2026-12-29. It runs on your machine (Node.js 22 or newer) and has two tools,
 `airbnb_search` and `airbnb_listing_details`. Search takes dates, adults, children, infants,
 pets, a min and max price per night and a property type. It says it is unofficial, "not
 affiliated with Airbnb, Inc.", and that it honours robots.txt by default.
 
 Claude on the web, ChatGPT and similar clients cannot run local servers, so the README points
 them to the hosted **openbnb.ai**. Its pricing page, read the same day: "$2 free to start",
-Airbnb search and listings "2¢ a call", and a repeat of the same search within 24 hours is
-free. The hosted version adds map and nearby-place lookups.
+Airbnb search and listings "2¢ a call", price checks 2¢ per listing, and a failed call is
+not charged. The hosted version adds map and nearby-place lookups.
 
 **Best for:** Airbnb and only Airbnb. **Trade-off:** no hotels, and the free version needs a
 local setup.
@@ -171,21 +171,23 @@ local setup.
 ## 4. StayingAPI: four platforms, one schema
 
 StayingAPI's MCP at `https://mcp.stayingapi.com/mcp` needs OAuth 2.1: an unauthenticated
-call returned 401 on 2026-12-08, so I could not read its live tool list. Its README lists
+call returned 401 on 2027-01-02, so I could not read its live tool list. Its site lists
 seven read-only tools, including `search_stays`, `check_availability`, `get_price`,
-`compare_prices` and `get_reviews`, across Airbnb, Booking.com, Vrbo and Google Hotels.
+`compare_prices` and `get_reviews`, across Airbnb, Booking.com, Vrbo, Google Hotels and
+Expedia.
 
 From its pricing page: 300 free credits once (valid 90 days), Starter $19 a month for 1,900
-credits, Pro $99 for 9,900. A Booking.com or Vrbo result costs 1 credit and an Airbnb result
+credits, Pro $99 for 9,900. A Booking.com, Vrbo or Expedia result costs 1 credit and an Airbnb result
 2; failed and empty calls are free.
 
 **Best for:** vacation rentals plus hotels in one normalised schema.
 
 ## 5. HasData: a general scraping server with hotel tools
 
-HasData's one server (`https://mcp.hasdata.com/mcp`) exposes 105 tools by default; an
-`?apis=` parameter narrows it. The hotel ones are `booking_search`, `booking_place`,
-`airbnb_listing`, `airbnb_property` and `google_travel_hotels`. Sign in or send an API key.
+HasData's one server (`https://mcp.hasdata.com/mcp`) exposes 120 tools by default; an
+`?apis=` parameter narrows it. The hotel ones include `booking_search`, `booking_place`,
+`airbnb_listing`, `airbnb_property`, `google_travel_hotels` (plus a Google Hotels calendar)
+and Skyscanner hotels. Sign in or send an API key.
 Per its pricing page a Booking.com, Airbnb or Google Hotels call is 10 credits; the free plan
 gives 1,000 credits a month (about 100 calls) and Startup is $49 a month for 200K credits.
 
@@ -193,19 +195,19 @@ gives 1,000 credits a month (about 100 calls) and Startup is $49 a month for 200
 
 ## 6. trvl: free, but not for commercial use
 
-`MikkoParkkola/trvl` (99 stars on 2026-12-08) is a single local binary covering hotels,
+`MikkoParkkola/trvl` (107 stars on 2027-01-02) is a single local binary covering hotels,
 flights, trains and more from free public sources, no key. Its licence is PolyForm
 Noncommercial 1.0.0, so it is free for personal projects and not for a product you charge for.
 
 ## 7. Expedia Group's own server: recommendations, with a key
 
-`ExpediaGroup/expedia-travel-recommendations-mcp` (Apache-2.0, 25 stars, last push
+`ExpediaGroup/expedia-travel-recommendations-mcp` (Apache-2.0, 27 stars, last push
 2026-03-26) wraps Expedia's Travel Recommendations API for hotels, flights, activities and
 cars. You run it yourself and need an Expedia API key. Its README describes recommendations,
 and I did not find a live-rate guarantee in it.
 
 I found no MCP server published by Booking.com itself: a search of the official MCP registry
-on 2026-12-08 for "booking" returned only other companies' servers.
+on 2027-01-02 for "booking" returned only other companies' servers.
 
 ## 8. FlightPowers: mine
 
@@ -238,9 +240,9 @@ return review text. Airbnb adds a second subscription.
 
 ## How I checked
 
-Every line is from 2026-12-08, between about 08:15 and 08:45 UTC. For trivago and Blue
+Every line is from 2027-01-02, between about 12:05 and 12:20 UTC. For trivago and Blue
 Pillow I sent a JSON-RPC `initialize` and `tools/list` to the public endpoint; for StayingAPI
-that call returned 401, so I used its README. Everything else is from the vendor's pricing
+that call returned 401, so I used its own site. Everything else is from the vendor's pricing
 page, docs or README, and GitHub's API for stars and licence. I made no paid calls to anyone
 else's service. If something here is out of date, the date is the day it was true.
 
@@ -252,12 +254,12 @@ OpenBnB.
 
 ## Is there a Booking.com MCP server?
 
-I found none published by Booking.com itself in the official MCP registry on 2026-12-08.
+I found none published by Booking.com itself in the official MCP registry on 2027-01-02.
 Third-party servers read Booking.com for you: FlightPowers, HasData and StayingAPI.
 
 ## Is there an Airbnb MCP server?
 
-Yes. OpenBnB is open source (MIT, 573 GitHub stars on 2026-12-08) and runs on your machine,
+Yes. OpenBnB is open source (MIT, 591 GitHub stars on 2027-01-02) and runs on your machine,
 with a hosted version at openbnb.ai. HasData, StayingAPI and FlightPowers also read Airbnb.
 None of them is run by Airbnb.
 
@@ -269,7 +271,7 @@ finish the booking on the hotel or booking site.
 ## Which MCP server covers holiday rentals?
 
 OpenBnB (Airbnb), Blue Pillow (hotels, apartments and villas from several operators),
-StayingAPI (Airbnb, Vrbo, Booking.com, Google Hotels), HasData (Airbnb) and FlightPowers
+StayingAPI (Airbnb, Vrbo, Booking.com, Google Hotels, Expedia), HasData (Airbnb) and FlightPowers
 (Airbnb on its keyed hotel server).
 
 ## How do I connect Booking.com to Claude?

@@ -2,13 +2,13 @@ import { withOg } from '@/lib/meta';
 
 export const metadata = {
   ...withOg({
-    title: 'Hotel price API: live rates, free tiers, cost (2026)',
+    title: 'Hotel price API: live rates, free tiers, cost (2027)',
     description:
-      'A hotel price API returns live room rates as JSON. Eight options compared with prices read 2026-12-08: free tiers, cost per 1,000, Google Hotels and Booking.com.',
+      'A hotel price API returns live room rates as JSON. Eight options compared with prices read 2027-01-02: free tiers, cost per 1,000, Google Hotels and Booking.com.',
     alternates: { canonical: '/guides/hotel-price-api' },
   }),
   // The layout template appends " · FlightPowers"; the title is 52 chars without it.
-  title: { absolute: 'Hotel price API: live rates, free tiers, cost (2026)' },
+  title: { absolute: 'Hotel price API: live rates, free tiers, cost (2027)' },
 };
 
 export const dynamic = 'force-static';
@@ -20,8 +20,7 @@ import { AIRBNB_PLANS, GOOGLE_HOTELS_PLANS, HOTEL_PLANS, perThousand } from '@/l
 import { LINKS, SITE } from '@/lib/site';
 
 {/*
-  Competitor facts read 2026-12-08 from each vendor's own page; the quoted lines
-  are kept in the agents repo (sources-hotel-price-api.md). One array feeds the
+  Competitor facts re-read 2027-01-02 from each vendor's own page. One array feeds the
   FAQPage markup and the visible block, so they cannot drift.
 */}
 
@@ -32,7 +31,7 @@ export const FAQ = [
   },
   {
     q: 'Is there a free hotel API?',
-    a: `Yes, but only as a trial tier. Read 2026-12-08: SerpApi gives 250 searches a month, SearchApi and HasData 100, Makcorps 30 calls, StayAPI 50 once, StayingAPI 300 credits for 90 days. Mine gives ${HOTEL_PLANS[0].quota} Booking.com searches a month on RapidAPI, ${GOOGLE_HOTELS_PLANS[0].quota} on the Google Hotels listing, and 50 a day on the free ad-supported MCP server.`,
+    a: `Yes, but only as a trial tier. Read 2027-01-02: SerpApi gives 250 searches a month, SearchApi and HasData 100, Makcorps 30 calls, StayAPI 50 once, StayingAPI 300 credits for 90 days. Mine gives ${HOTEL_PLANS[0].quota} Booking.com searches a month on RapidAPI, ${GOOGLE_HOTELS_PLANS[0].quota} on the Google Hotels listing, and 50 a day on the free ad-supported MCP server.`,
   },
   {
     q: 'Is there a Hotels.com API?',
@@ -44,7 +43,7 @@ export const FAQ = [
   },
   {
     q: 'What does a hotel price API cost?',
-    a: `Read 2026-12-08: HasData prints $2.46 per 1,000 requests on its entry plan (annual billing), SearchApi $4 per 1,000, SerpApi Starter $25 for 1,000 searches, StayAPI $49 for 1,500 requests and Makcorps $350 a month for 10k requests. Mine is ${perThousand(HOTEL_PLANS[1])} per 1,000 on Booking.com PRO and ${perThousand(GOOGLE_HOTELS_PLANS[1])} on Google Hotels PRO. Units differ, so price your own job.`,
+    a: `Read 2027-01-02: HasData prints $2.46 per 1,000 requests on its entry plan (annual billing), SearchApi $4 per 1,000, SerpApi Starter $25 for 1,000 searches, StayAPI $49 for 1,500 requests and Makcorps $350 a month for 10k requests. Mine is ${perThousand(HOTEL_PLANS[1])} per 1,000 on Booking.com PRO and ${perThousand(GOOGLE_HOTELS_PLANS[1])} on Google Hotels PRO. Units differ, so price your own job.`,
   },
   {
     q: 'Should I build hotel rate monitoring in-house or use an API?',
@@ -56,12 +55,12 @@ export const FAQ = [
   data={{
     '@context': 'https://schema.org',
     '@type': 'TechArticle',
-    headline: 'Hotel price API: live rates, free tiers and cost compared (2026)',
+    headline: 'Hotel price API: live rates, free tiers and cost compared (2027)',
     description:
       'Hotel price APIs compared with dated, quoted prices: Makcorps, StayAPI, SearchApi, HasData, SerpApi, StayingAPI, Booking.com Demand API, Expedia Rapid and FlightPowers.',
     url: `${SITE.url}/guides/hotel-price-api`,
     datePublished: '2026-12-08',
-    dateModified: '2026-12-08',
+    dateModified: '2027-01-02',
     author: { '@type': 'Person', name: 'Matan Rabi' },
     publisher: { '@type': 'Organization', name: 'FlightPowers' },
   }}
@@ -79,9 +78,9 @@ export const FAQ = [
   }}
 />
 
-# Hotel price API: the options compared (2026)
+# Hotel price API: the options compared (2027)
 
-<GuideDates published="2026-12-08" updated="2026-12-08" />
+<GuideDates published="2026-12-08" updated="2027-01-02" />
 
 **Short answer:** a hotel price API turns a destination or a hotel name plus dates into room
 rates as JSON. If you need live rates from a site you can name, a scraper-based API
@@ -91,7 +90,7 @@ at a much higher price. The official routes (Booking.com's Demand API, Expedia's
 for approved partners.
 
 I built FlightPowers, so weigh my bias. Everything about the others below comes from
-their own pages, read **2026-12-08**, with the line I relied on. If their page says something
+their own pages, read **2027-01-02**, with the line I relied on. If their page says something
 different today, believe their page. Where a page does not print a price, I say so.
 
 ## The options, side by side
@@ -105,7 +104,7 @@ different today, believe their page. Where a page does not print a price, I say 
 | SearchApi | Booking.com, Airbnb, Google Hotels | 100 requests | $40 a month, "$4 per 1,000 searches" | searchapi.io/pricing |
 | HasData | Google Hotels, Booking.com, Airbnb | 100 requests a month | $2.46 per 1,000 on the 20,000-request entry plan | hasdata.com/prices |
 | SerpApi | Google Hotels | 250 searches a month | Starter $25 a month for 1,000 searches | serpapi.com/pricing |
-| StayingAPI | Airbnb, Booking.com, Vrbo, Google Hotels | 300 credits, 90 days | $19 a month (Starter) | stayingapi.com/pricing |
+| StayingAPI | Airbnb, Booking.com, Vrbo, Google Hotels, Expedia | 300 credits, 90 days | $19 a month (Starter) | stayingapi.com/pricing |
 | Booking.com Demand API | Booking.com inventory | none stated | none stated | developers.booking.com/demand |
 | Expedia Rapid API | Expedia Group supply | none stated | none stated | developers.expediagroup.com/rapid |
 
@@ -190,10 +189,10 @@ of several Google surfaces you need.
 
 ## 6. StayingAPI
 
-A cross-site comparator: Airbnb, Booking.com, Vrbo and Google Hotels in one schema. Its pricing
-page says "Free tier with 300 credits and no card. Failed and empty calls are always free", with
-Starter at $19 a month. **Pick StayingAPI if** you want one property compared across those
-four sources in one call.
+A cross-site comparator: Airbnb, Booking.com, Vrbo, Google Hotels and Expedia in one schema. Its
+pricing page offers "300 credits (one per person, valid 90 days), no card required" and says "Failed
+and empty calls are always free", with Starter at $19 a month. **Pick StayingAPI if** you want one
+property compared across those five sources in one call.
 
 ## 7. Hotels.com, Booking.com and Google: the official routes
 
@@ -244,7 +243,7 @@ error or an empty `200`.
 ## Related
 
 - [Booking.com Hotels API](/hotels-api) and [Google Hotels API](/hotels-api/google-hotels)
-- [Best hotel data APIs 2026](/guides/best-hotel-data-apis-2026): thirteen vendors, longer
+- [Best hotel data APIs 2027](/guides/best-hotel-data-apis-2026): thirteen vendors, longer
 - [Monitor hotel rate parity](/guides/monitor-hotel-rate-parity)
 - [Hotel rates API benchmark 2026](/guides/hotel-rates-api-benchmark-2026)
 - [Pricing](/pricing)

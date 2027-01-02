@@ -174,12 +174,12 @@ export const RELATED: Record<string, RelatedLink[]> = {
   ],
   '/guides/best-hotel-data-apis-2026': [
     { href: '/guides/hotel-price-api', label: 'Hotel price APIs: live room rates, free tiers and cost per 1,000' },
-    { href: '/guides/best-hotel-mcp-servers-2026', label: 'Best hotel MCP servers in 2026' },
+    { href: '/guides/best-hotel-mcp-servers-2026', label: 'Best hotel MCP servers in 2027' },
     { href: '/mcp/booking-hotels', label: 'The hotel MCP server for Claude, Cursor and ChatGPT' },
   ],
   '/guides/google-flights-api': [
     { href: '/mcp/google-flights', label: 'Google Flights MCP server for Claude, Cursor and ChatGPT' },
-    { href: '/guides/flight-price-api', label: 'Flight price API: 8 options compared (2026)' },
+    { href: '/guides/flight-price-api', label: 'Flight price API: 8 options compared (2027)' },
     { href: '/guides/best-travel-mcp-servers-2026', label: 'Best travel MCP servers in 2027: flights, hotels, compared' },
   ],
   '/guides/flight-price-api': [
@@ -196,7 +196,7 @@ export const RELATED: Record<string, RelatedLink[]> = {
   '/guides/best-hotel-mcp-servers-2026': [
     { href: '/guides/hotel-price-api', label: 'The REST side: hotel price APIs compared' },
     { href: '/guides/hotel-prices-by-country-api', label: 'Do hotel prices change by country? A repeat-sampled test' },
-    { href: '/guides/airbnb-api', label: 'Airbnb API in 2026: is there a public one' },
+    { href: '/guides/airbnb-api', label: 'Airbnb API in 2027: is there a public one' },
   ],
   '/guides/best-travel-mcp-servers-2026': [
     { href: '/guides/ai-travel-agent', label: 'Build an AI travel agent on live fares and rates' },

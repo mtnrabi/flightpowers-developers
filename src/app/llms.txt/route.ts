@@ -80,16 +80,16 @@ ${DIFFERENTIATORS.map((d) => `- ${d.title}: ${d.short}`).join('\n')}
 ## Guides
 
 - [How to get real-time Google Flights data](${u('/guides/real-time-google-flights-data')}): endpoints, paste-and-run code, price-insight fields, parallel month scans
-- [Google Flights API in 2026: what actually exists](${u('/guides/google-flights-api')}): what happened to Google's official API and the real options today
+- [Google Flights API in 2027: what actually exists](${u('/guides/google-flights-api')}): what happened to Google's official API and the real options today
 - [Handling empty flight search results](${u('/guides/handle-empty-flight-search-results')}): why 200 [] is dangerous and how X-Search-Status fixes it
-- [The best flight data APIs in 2026](${u('/guides/best-flight-data-apis-2026')}): the comparison, with disclosed bias and dated competitor prices
+- [The best flight data APIs in 2027](${u('/guides/best-flight-data-apis-2026')}): the comparison, with disclosed bias and dated competitor prices
 - [Flight API benchmark 2026](${u('/guides/flight-api-benchmark-2026')}): FlightPowers, SerpApi, SearchApi and HasData on the same three searches, same hour: identical fares, different round-trip requests, times and prices
-- [The best hotel data APIs in 2026](${u('/guides/best-hotel-data-apis-2026')}): thirteen hotel data APIs with every competitor price quoted from their own live page and dated
-- [The best travel data APIs in 2026](${u('/guides/best-travel-data-apis-2026')}): a category map, because "travel data API" means four different products
+- [The best hotel data APIs in 2027](${u('/guides/best-hotel-data-apis-2026')}): thirteen hotel data APIs with every competitor price quoted from their own live page and dated
+- [The best travel data APIs in 2027](${u('/guides/best-travel-data-apis-2026')}): a category map, because "travel data API" means four different products
 - [Best travel MCP servers in 2027](${u('/guides/best-travel-mcp-servers-2026')}): thirteen flight and hotel MCP servers for Claude, Cursor and ChatGPT, each read from its own page or a live tools/list and dated, updated 2027-01-02
-- [Best hotel MCP servers in 2026](${u('/guides/best-hotel-mcp-servers-2026')}): the hotel and stay MCP servers compared, auth, cost and what each returns, read 2026-12-08
-- [Flight price API: options compared](${u('/guides/flight-price-api')}): live fares vs cached data vs booking APIs, free tiers and entry prices quoted from each vendor's own page, read 2026-12-08
-- [Hotel price API: options compared](${u('/guides/hotel-price-api')}): live room rates as JSON, free tiers and cost, Makcorps and StayAPI alternatives, and build vs buy for rate monitoring, read 2026-12-08
+- [Best hotel MCP servers in 2027](${u('/guides/best-hotel-mcp-servers-2026')}): the hotel and stay MCP servers compared, auth, cost and what each returns, re-read 2027-01-02
+- [Flight price API: options compared](${u('/guides/flight-price-api')}): live fares vs cached data vs booking APIs, free tiers and entry prices quoted from each vendor's own page, re-read 2027-01-02
+- [Hotel price API: options compared](${u('/guides/hotel-price-api')}): live room rates as JSON, free tiers and cost, Makcorps and StayAPI alternatives, and build vs buy for rate monitoring, re-read 2027-01-02
 - [How to scrape Google Flights with Python](${u('/guides/scrape-google-flights-python')}): the honest DIY route with Playwright, and where it stops paying for itself
 - [How to scrape Google Flights with Puppeteer](${u('/guides/scrape-google-flights-puppeteer')}): the Node version, including the browser-pool maths behind a 30-date scan
 - [How to scrape Booking.com prices with Python](${u('/guides/scrape-booking-com-prices')}): why row 1 is a different hotel on every run, and the rest of what bites
@@ -107,7 +107,7 @@ ${DIFFERENTIATORS.map((d) => `- ${d.title}: ${d.short}`).join('\n')}
 - [How to check if your company is overpaying for flights](${u('/guides/overpaying-for-flights')}): grading the forward book against Google's own price band, with the cabin trap and the trips it cannot judge
 - [Cheapest destinations from one airport this month](${u('/guides/cheapest-destinations-from-one-airport')}): a destination list and a date range in one call, a captured 15-combination run, and the limit that drops a destination
 - [Booking.com API alternative: live rates without approval](${u('/guides/booking-com-api-alternative')}): the Demand API is for approved affiliate partners; live Booking.com rates by hotel name or destination on a self-serve key, priced from a chosen country, and when another provider fits better
-- [Airbnb API in 2026: is there a public one, and a key you can buy](${u('/guides/airbnb-api')}): Airbnb's own API serves host software under partner programs; live Airbnb search results on a RapidAPI key, a real captured response, which filters run at Airbnb and which run after, the limits, and the alternatives with dated prices
+- [Airbnb API in 2027: is there a public one, and a key you can buy](${u('/guides/airbnb-api')}): Airbnb's own API serves host software under partner programs; live Airbnb search results on a RapidAPI key, a real captured response, which filters run at Airbnb and which run after, the limits, and the alternatives with dated prices
 - [Hotel rates API benchmark 2026](${u('/guides/hotel-rates-api-benchmark-2026')}): the same Lisbon search and the same Rome hotel sent to seven hotel price APIs on 2026-10-07, three runs each, with speed, rows, tax handling, per-country pricing and price per request, measured, not quoted
 - [How to get hotel prices by hotel name with an API](${u('/guides/hotel-prices-by-hotel-name-api')}): POST the name a human would type, no property ID or catalogue sync
 - [Do hotel prices change by country?](${u('/guides/hotel-prices-by-country-api')}): a repeat-sampled proxy_country run across three markets, and why one call per country is not a measurement

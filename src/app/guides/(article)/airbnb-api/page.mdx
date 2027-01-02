@@ -2,7 +2,7 @@ import { withOg } from '@/lib/meta';
 
 export const metadata = {
   ...withOg({
-    title: 'Airbnb API in 2026: is there a public one, and a key you can buy',
+    title: 'Airbnb API in 2027: is there a public one, and a key you can buy',
     description:
       "Airbnb's own API serves host software under partner programs, with no guest search. How to get live Airbnb listings and nightly prices as JSON on a RapidAPI key, with a real captured response.",
     alternates: { canonical: '/guides/airbnb-api' },
@@ -11,8 +11,8 @@ export const metadata = {
   // next to the product page /hotels-api/airbnb, which owns "Airbnb API: live listings".
   // Every FlightPowers claim comes from /hotels-api/airbnb (reviewed listing copy) or the
   // captured Lisbon response in src/lib/fixtures/airbnb-search-lisbon-front.json. Rival
-  // prices were read from their own pages on 2026-10-23; re-read before editing a number.
-  title: { absolute: 'Airbnb API in 2026: is there a public one, and a key you can buy' },
+  // prices were read from their own pages on 2027-01-02; re-read before editing a number.
+  title: { absolute: 'Airbnb API in 2027: is there a public one, and a key you can buy' },
 };
 
 export const dynamic = 'force-static';
@@ -73,7 +73,7 @@ export const EXCERPT = JSON.stringify(
 export const AIRBNB_FAQ = [
   {
     q: 'Does Airbnb have a public API?',
-    a: "Not for searching listings. Airbnb's API Terms describe its API programs as connections for host services: property management, channel management, operations management, connected devices and hospitality providers, the Preferred Software Partner Program, and activity and tour booking software. Its developer docs cover a Homes API and an Activities API (listings, availability checks, reservations, messages). There is no guest-side search endpoint in that documentation (read 2026-10-23).",
+    a: "Not for searching listings. Airbnb's API Terms describe its API programs as connections for host services: property management, channel management, operations management, connected devices and hospitality providers, the Preferred Software Partner Program, and activity and tour booking software. Its developer docs cover a Homes API and an Activities API (listings, availability checks, reservations, messages). There is no guest-side search endpoint in that documentation (read 2027-01-02).",
   },
   {
     q: 'How do I get Airbnb listings and prices as JSON?',
@@ -101,12 +101,12 @@ export const AIRBNB_FAQ = [
   data={{
     '@context': 'https://schema.org',
     '@type': 'TechArticle',
-    headline: 'Airbnb API in 2026: is there a public one, and a key you can buy',
+    headline: 'Airbnb API in 2027: is there a public one, and a key you can buy',
     description:
       "What Airbnb's own API covers, and how to get live Airbnb listings and nightly prices as JSON with a captured request and response, the filters, the limits and dated alternatives.",
     url: `${SITE.url}/guides/airbnb-api`,
     datePublished: '2026-10-23',
-    dateModified: '2026-10-27',
+    dateModified: '2027-01-02',
     author: { '@type': 'Person', name: 'Matan Rabi' },
     publisher: { '@type': 'Organization', name: 'FlightPowers' },
   }}
@@ -124,9 +124,9 @@ export const AIRBNB_FAQ = [
   }}
 />
 
-# Airbnb API in 2026: is there a public one, and a key you can buy
+# Airbnb API in 2027: is there a public one, and a key you can buy
 
-<GuideDates published="2026-10-23" updated="2026-10-27" />
+<GuideDates published="2026-10-23" updated="2027-01-02" />
 
 **Short answer:** Airbnb has an API, but it is for software that serves hosts (property
 managers, channel managers and the like), accepted into one of its partner programs. It
@@ -140,7 +140,7 @@ as numbers. BASIC is free for {BASIC.quota} requests a month, PRO is ${PRO.price
 ## What does Airbnb offer developers?
 
 Airbnb's [API Terms of Service](https://www.airbnb.com/help/article/3418) (last updated
-October 15, 2025, read 2026-10-23) open with what the API is for: "We make the API available
+October 15, 2025, read 2027-01-02) open with what the API is for: "We make the API available
 to facilitate a variety of Host Services and other functionality on or in connection with
 use of the Airbnb Platform". The examples they list are connections to property management,
 channel management, operations management, connected device and hospitality providers, the
@@ -326,13 +326,13 @@ filter and every field is on every plan, the free one too.
 Units differ, so read them before the sticker: one request on mine is one search page of 20
 to 30 listings; on StayAPI one request is one call (a search page holds 18 listings);
 HasData, SearchApi and DataCrawler price per request too. All prices below were read from
-each vendor's own page on 2026-10-23. I have not benchmarked their Airbnb responses.
+each vendor's own page on 2027-01-02. I have not benchmarked their Airbnb responses.
 
 **StayAPI** (stayapi.com). An Airbnb search by city or postal code, "18 per page, pages
 1–15", plus per-listing endpoints mine does not have: a calendar, a nightly price breakdown
 for a listing and dates, reviews, photos and details. Their own note on search: "no
 availability confirmation or property-name lookup". Pricing: 50 free requests once, then
-$49 a month for 1,500, $149 for 10,000 or $249 for 25,000, $450 for 100,000. Best fit if
+$49 a month for 1,500, $149 for 10,000 or $249 for 25,000, $450 for 100,000, up to $3,000 for 1,000,000. Best fit if
 your job starts from a listing you already know.
 
 **HasData** (hasdata.com). An Airbnb Scraper API among many scrapers on one credit plan. Their
@@ -368,7 +368,7 @@ prices are StayAPI's and DataCrawler's.
 ## Related
 
 - [Airbnb Live API reference](/hotels-api/airbnb): every field, every filter, the error table
-- [The best hotel data APIs in 2026](/guides/best-hotel-data-apis-2026): thirteen hotel APIs, prices quoted and dated
+- [The best hotel data APIs in 2027](/guides/best-hotel-data-apis-2026): thirteen hotel APIs, prices quoted and dated
 - [Booking.com API key: how to get one](/guides/booking-com-api-key): the same question for Booking.com
 
 <CtaBand

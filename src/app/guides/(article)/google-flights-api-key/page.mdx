@@ -1,7 +1,7 @@
 import { withOg } from '@/lib/meta';
 
 export const metadata = withOg({
-  title: 'How to get a Google Flights API Key in 2026',
+  title: 'How to get a Google Flights API Key in 2027',
   description:
     'Google has no public flights API, so the key comes from a hosted one: free for 50 searches a month, PRO $10 for 2,500. Get it on RapidAPI in two minutes.',
   alternates: { canonical: '/guides/google-flights-api-key' },
@@ -18,12 +18,12 @@ import { SITE, rapidApiPricingUrl } from '@/lib/site';
   data={{
     '@context': 'https://schema.org',
     '@type': 'TechArticle',
-    headline: 'How to get a Google Flights API Key in 2026',
+    headline: 'How to get a Google Flights API Key in 2027',
     description:
       'Step-by-step guide to obtaining a Google Flights API key through RapidAPI since Google no longer offers a public flights API.',
     url: `${SITE.url}/guides/google-flights-api-key`,
     datePublished: '2026-09-01',
-    dateModified: '2026-10-18',
+    dateModified: '2027-01-02',
     author: { '@type': 'Person', name: 'Matan Rabi' },
     publisher: { '@type': 'Organization', name: 'FlightPowers' },
   }}
@@ -117,13 +117,13 @@ import { SITE, rapidApiPricingUrl } from '@/lib/site';
   }}
 />
 
-# How to get a Google Flights API Key in 2026
+# How to get a Google Flights API Key in 2027
 
-<GuideDates published="2026-09-01" updated="2026-10-18" />
+<GuideDates published="2026-09-01" updated="2027-01-02" />
 
 **Short answer:** How do I get a Google Flights API key? Google has none to give: it has had no public flights API since QPX Express closed in 2018. You get a key from FlightPowers' [Google Flights Live API](/flights-api) on RapidAPI: subscribe, copy the key, and the first {FLIGHT_PLANS[0].quota} searches a month are free; PRO is ${FLIGHT_PLANS[1].priceMonthly} for {FLIGHT_PLANS[1].quota.toLocaleString('en-US')}. Every result is a live fare with Google's own price context. No key at all? The free MCP server with ads gives 50 searches a day after a Google sign-in.
 
-Google shut down **QPX Express**, its public flight-search API, in **April 2018** and offers no public flights API today. Every "Google Flights API key" you can get in 2026 comes from a third-party service that extracts data from the public Google Flights website. This guide walks you through getting a key for the **Google Flights Live API** on RapidAPI, the extraction API that returns Google's own price context with every fare when Google shows one.
+Google shut down **QPX Express**, its public flight-search API, in **April 2018** and offers no public flights API today. Every "Google Flights API key" you can get in 2027 comes from a third-party service that extracts data from the public Google Flights website. This guide walks you through getting a key for the **Google Flights Live API** on RapidAPI, the extraction API that returns Google's own price context with every fare when Google shows one.
 
 The process takes under 2 minutes. You'll have a working API key, a free tier to test with, and paste-ready code examples.
 
@@ -184,12 +184,12 @@ curl -X POST https://google-flights-live-api.p.rapidapi.com/api/google_flights/o
   -d '{
     "from_airport": "BER",
     "to_airport": "CDG",
-    "departure_date": "2026-11-17",
+    "departure_date": "2027-04-15",
     "currency": "usd"
   }'
 ```
 
-Replace `YOUR_RAPIDAPI_KEY` with your actual key. Success is a JSON array of itineraries. The first one from the same search, run on 2026-10-06 through `api.flightpowers.com` with the same key, trimmed to the fields that matter here:
+Replace `YOUR_RAPIDAPI_KEY` with your actual key. Success is a JSON array of itineraries. Here is a captured run of the same route for 2026-11-17, run on 2026-10-06 through `api.flightpowers.com` with the same key, first itinerary trimmed to the fields that matter here:
 
 ```json
 {
@@ -218,7 +218,7 @@ Three fields do the work a raw fare feed leaves to you:
 
 These fields turn a raw price feed into actionable "is this a good deal?" logic on day one, without building your own price history database.
 
-Be precise about who else has them. SerpApi and HasData both document a comparable price-insights object, and HasData also returns a price history array we do not (both pages read 2026-09-06). Where the fields are absent is the RapidAPI shelf: none of the four Google Flights listings ranked above ours documents a price-insights band, a low / typical / high field, or a search-status header, checked the same day. The difference that holds against everyone is the round trip. On SerpApi you get the outbound, then spend a second search with a `departure_token` to see the return, and HasData does the same with a `departureToken`. Here both legs are priced together and come back as one total with one booking link, so a round trip costs one call, not two.
+Be precise about who else has them. SerpApi and HasData both document a comparable price-insights object, and both also return a price history array we do not (both pages read 2027-01-02). Where the fields are absent is the RapidAPI shelf: none of the four Google Flights listings ranked above ours documents a price-insights band, a low / typical / high field, or a search-status header, checked on 2026-09-06. The difference that holds against everyone is the round trip. On SerpApi you get the outbound, then spend a second search with a `departure_token` to see the return, and HasData does the same with a `departureToken`. Here both legs are priced together and come back as one total with one booking link, so a round trip costs one call, not two.
 
 ## Next steps
 
@@ -234,10 +234,10 @@ Be precise about who else has them. SerpApi and HasData both document a comparab
 - [Price Insights API documentation](/flights-api/price-insights)
 
 **Compare alternatives:**
-- [Google Flights API in 2026](/guides/google-flights-api): what exists since QPX Express closed, and what each option costs
+- [Google Flights API in 2027](/guides/google-flights-api): what exists since QPX Express closed, and what each option costs
 - [FlightPowers vs SerpApi](/compare/serpapi)
 - [FlightPowers vs Amadeus](/compare/amadeus)
-- [Best flight data APIs in 2026](/guides/best-flight-data-apis-2026)
+- [Best flight data APIs in 2027](/guides/best-flight-data-apis-2026)
 
 ## FAQs
 
