@@ -43,6 +43,7 @@ export function AgentIntegrationPage({
   toolsLede,
   tools,
   extra,
+  run,
   faq,
   install,
   stepsNote,
@@ -62,6 +63,8 @@ export function AgentIntegrationPage({
   tools: ToolLine[];
   /** optional agent-specific section, rendered before the FAQ */
   extra?: ReactNode;
+  /** one real, dated run (components/RecentRun), shown under the prompts */
+  run?: ReactNode;
   faq: Faq[];
   /**
    * The client this page is about. When set, the hero leads with install
@@ -209,6 +212,12 @@ export function AgentIntegrationPage({
           ))}
         </div>
       </Section>
+
+      {run ? (
+        <Section>
+          <div className="max-w-3xl">{run}</div>
+        </Section>
+      ) : null}
 
       <Section>
         <SectionHead eyebrow={toolsEyebrow} title={toolsTitle} lede={toolsLede} />

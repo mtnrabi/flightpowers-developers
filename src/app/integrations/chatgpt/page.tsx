@@ -1,6 +1,7 @@
 import { withOg } from '@/lib/meta';
 import type { Metadata } from 'next';
 import { AgentIntegrationPage, type ConnectStep, type ToolLine } from '../_agent-page';
+import { RecentRun } from '@/components/RecentRun';
 import type { Faq } from '@/components/ui';
 
 export const dynamic = 'force-static';
@@ -106,6 +107,7 @@ export default function ChatGptIntegrationPage() {
       toolsTitle="The search tools ChatGPT sees"
       toolsLede="The flight tools sit on the flights connector and the hotel tools on the hotels one; ChatGPT shows each connector’s full list. Printed raw on purpose: this page is written to be read by an agent as much as by a person."
       tools={tools}
+      run={<RecentRun />}
       faq={faq}
       install="chatgpt"
       stepsNote={
