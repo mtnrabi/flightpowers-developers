@@ -46,8 +46,7 @@ export const HOTEL_PLANS: Plan[] = [
 
 /**
  * Airbnb Live API (rapidapi.com/mtnrabi/api/airbnb-live-api), its own listing
- * and subscription. Ladder decided 2026-10-23 (PLAN §4.3 + the burst test,
- * state/gtm/research/multi-ota-2026-10-23 in the agents repo). The listing was
+ * and subscription. Ladder set 2026-10-23 from measured cost. The listing was
  * not public when this was written: scripts/check-pricing.mjs reads it like the
  * other two, so run it once the listing is public and before this deploys.
  * null until that check passes: the table then makes no "read from the live

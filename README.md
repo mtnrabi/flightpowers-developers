@@ -1,8 +1,7 @@
 # flightpowers.com — the FlightPowers marketing site
 
 The apex marketing site for the FlightPowers travel-data APIs (live Google Flights +
-Booking.com pricing). Built to the blueprint in the ops workspace's
-`state/gtm/SITE_SPEC.md` (2026-08-26). Currently deployed on the Vercel project
+Booking.com pricing). Currently deployed on the Vercel project
 `flightpowers-developers` (serving developers.flightpowers.com and the project's
 *.vercel.app URL); it becomes `flightpowers.com` via the apex-swap runbook below.
 

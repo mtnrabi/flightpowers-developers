@@ -1,5 +1,5 @@
 {
-  "_about": "Read by /status. The daily-read worker updates nightlyTests.nights (one row per nightly RapidAPI Testing result mail) and, after each weekly read, hubCards. Copy values as they appear on the source; never estimate. Source of the 2026-10-06 values: api-growth state/gtm/weekly/2026-10-06.md sections 4 and 5.",
+  "_about": "Read by /status. The daily update refreshes nightlyTests.nights (one row per nightly RapidAPI Testing result mail) and, after each weekly read, hubCards. Copy values as they appear on the source; never estimate.",
   "nightlyTests": {
     "suite": "8 RapidAPI Testing tests across our listings, among them one-way and round-trip flight searches, hotel lookups by ID and by name, and a health check on each listing",
     "schedule": "run every night against the live listings",

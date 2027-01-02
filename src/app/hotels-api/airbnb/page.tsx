@@ -22,10 +22,9 @@ import { AIRBNB_PLANS, AIRBNB_READ_ON, FLIGHT_PLANS } from '@/lib/pricing';
 import { SITE, rapidApiPricingUrl } from '@/lib/site';
 
 /*
- * Every claim on this page comes from the reviewed listing copy
- * (state/gtm/PASTE-airbnb-listing-2026-10-23.md in the agents repo, whose
- * claims audit points each one at hotel_agent ota_lite code) or from the
- * captured Rome response in src/lib/fixtures/airbnb-search-rome.json.
+ * Every claim on this page comes from the reviewed listing copy (each claim
+ * checked against the backend code) or from the captured response in
+ * src/lib/fixtures/.
  * Plan numbers come from lib/pricing.ts. Do not add a claim that is in
  * neither. The hotels MCP (hotels.flightpowers.com/mcp) serves search_airbnb and
  * compare_hotel_rates on this same subscription since 2026-10-26, switched on

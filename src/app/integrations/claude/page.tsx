@@ -12,10 +12,7 @@ const FLIGHTS_PRO = FLIGHT_PLANS.find((p) => p.name === 'PRO')!;
 const HOTELS_PRO = HOTEL_PLANS.find((p) => p.name === 'PRO')!;
 
 /*
- * Conversion pass 2026-10-23 (state/gtm/research/site-fronts-2026-10-23.md in the
- * agents repo). This page produced a payer the same day (Google -> this page ->
- * paid connector sign-in -> 10 free searches -> PRO), while fp_events showed 0
- * install_click on it since the Add buttons shipped 10-22 (9 sessions). So the
+ * Conversion pass 2026-10-23. The
  * Add buttons and the free-then-$10 line move into the phone's first screen, and
  * the box carries one first prompt sized to fit the free 10 a day: a 7-date
  * scan, where a month across three cities (90 searches) is refused on the free

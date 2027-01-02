@@ -457,10 +457,14 @@ export function roundTripPlannerTitle(r: GridRoute): string {
   return `Round-Trip ${r.from.city} to ${r.to.city} Prices (${routeArrow(r)})`;
 }
 
+/** Read once per build so the page title and its share card always agree. */
+const BUILD_YEAR = new Date().getUTCFullYear();
+
 export function hotelPriceCheckTitle(c: GridCity): string {
   // The page prints one live search (totals for the stay, cheapest first) and
   // computes no average, so the title promises live rates and nothing else.
-  return `${c.name} hotel prices (2026): what a booking costs, live`;
+  // The search is live on the visitor's dates, so the year is the build year.
+  return `${c.name} hotel prices (${BUILD_YEAR}): what a booking costs, live`;
 }
 
 /** Every title the grid puts on a page, for the share-card prerender. */

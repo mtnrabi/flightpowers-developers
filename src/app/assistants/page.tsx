@@ -20,9 +20,8 @@ import { LINKS, SITE, rapidApiPricingUrl } from '@/lib/site';
 /**
  * A one-pager for teams building consumer AI assistants.
  *
- * Every claim on this page comes from the api-growth agent's facts sheet for
- * the assistants pitch (state/gtm/gtm/ASSISTANTS-PITCH-FINAL-2026-09-29.md:
- * "One-pager", "Facts sheet", "Objection handling") or from lib/pricing.ts.
+ * Every claim on this page comes from a checked facts sheet or from
+ * lib/pricing.ts.
  * The example is ONE recorded paid-MCP run (2026-09-29, 13:06:50Z to
  * 13:08:56Z); its numbers are that run's and are never re-typed from memory.
  * Only the paid servers are named here: an assistant product does not route
@@ -46,14 +45,12 @@ export const dynamic = 'force-static';
 const CONTACT_EMAIL = 'matan@flightpowers.com';
 
 /**
- * Request volume, not a customer count: a count goes stale the day it moves
- * and the 2026-09-28 review replaced count lines with volume everywhere. The
- * figure is the RapidAPI provider dashboard's 8-day window, read on the date
- * shown (api-growth handoff recap §1).
+ * Request volume, read from the RapidAPI provider dashboard's 8-day window on
+ * the date shown.
  */
 const VOLUME = { calls: '1.2M calls per 8 days', readOn: '2026-08-17' } as const;
 
-/** The recorded run (facts sheet 8; key fields from the product draft's Run A). */
+/** The recorded run (key fields only). */
 const RUN = {
   stamp: '2026-09-29 13:08Z',
   combinations: 270,
