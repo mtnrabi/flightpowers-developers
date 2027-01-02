@@ -125,8 +125,7 @@ export type LaneMetrics = {
     directBlocked: number;
     /**
      * transport_used = `direct` ÷ every call, every lane. In practice this is
-     * almost entirely the SECRET lane (it never touches a proxy, ever — see
-     * api-growth CLAUDE.md "secret_flights lane: NO retries, ever"), because
+     * almost entirely the SECRET lane (it never touches a proxy), because
      * the general lane only attempts direct for allowlisted users. Do not
      * read this as a general-lane number; that is `allowlistDirectAttempts`.
      */

@@ -24,12 +24,8 @@ import { SITE, rapidApiPricingUrl } from '@/lib/site';
  * Every claim on this page comes from one of:
  *  - the live listing rapidapi.com/mtnrabi/api/google-hotels-live-api (plans
  *    read from its /pricing payload on 2026-10-27, see lib/pricing.ts),
- *  - the reviewed listing copy and launch notes in the agents repo
- *    (state/gtm/PASTE-google-hotels-listing-2026-10-23.md,
- *    state/gtm/research/multi-ota-2026-10-23/google-hotels-launch-02.md and
- *    google-hotels-phase2.md),
- *  - hotel_agent main, nodejs_mvp/providers/google_hotels.js and
- *    nodejs_mvp/ota_lite/main.js (parameters, fields, refusals, statuses).
+ *  - the reviewed listing copy and launch notes,
+ *  - the backend code (parameters, fields, refusals, statuses).
  * The Rome rows below are from the post-deploy call of 2026-10-23
  * (Hotel Artemide, 2026-12-15 to 12-18, 2 adults, USD). Google Hotels is NOT
  * on the MCP servers: make no MCP claim here. Wording rule: "the sites Google

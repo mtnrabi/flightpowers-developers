@@ -14,7 +14,7 @@
 -- "Max Memory Used", "Memory Size" (the allocation), "Billed Duration", an
 -- "Init Duration" when the call paid a cold start, and `Status: timeout` when
 -- the Lambda was killed by its own timeout (this log group never prints "Task
--- timed out"; api-growth CLAUDE.md). Retention on the account is about a day,
+-- timed out"). Retention on the account is about a day,
 -- so the question "is 1024 MB the right allocation" cannot be answered from
 -- CloudWatch on a Monday about the Friday before. The same 20-minute rollups
 -- that already read these log groups aggregate the REPORT lines into

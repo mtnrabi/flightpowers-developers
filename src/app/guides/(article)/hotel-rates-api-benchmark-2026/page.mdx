@@ -23,13 +23,12 @@ export const q = (p) => p.quota.toLocaleString('en-US');
 {/*
   Every number on this page comes from a real call made on 2026-10-07 between
   14:00:39Z and 14:16:12Z from one GCP VM, three runs per query, saved raw
-  (request, UTC start, wall seconds, status, body) in the agents repo under
-  api-growth/state/gtm/research/benchmarks/hotels-2026-10-07/raw/, summarised by
-  analyze.py into summary.json. Rival prices were read from their own pages at
+  (request, UTC start, wall seconds, status, body) and summarised into a
+  summary file. Rival prices were read from their own pages at
   14:09Z the same day (saved alongside). FlightPowers prices come from
   lib/pricing.ts. Free tiers only, no card anywhere. One later re-check of the
   sort fix (2026-10-12 08:25Z, sort: price_asc, through api.flightpowers.com on
-  our own key) is saved as raw/flightpowers_recheck-sort-price-asc_2026-10-12.json.
+  our own key) is saved with them.
 */}
 
 {/* One array feeds the FAQPage markup and the visible Questions block, so they cannot drift.

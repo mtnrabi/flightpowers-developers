@@ -13,10 +13,10 @@
 --
 -- WHY THIS EXISTS
 -- CloudWatch Logs retention on this account is about one day (a deliberate
--- cost decision, api-growth CLAUDE.md rule 16). Every question Matan asked on
--- 2026-09-16 -- how many calls went down each lane, how many direct attempts
--- were blocked, what the average and the median execution time were for the
--- direct transport versus the proxied one -- needs a window longer than that,
+-- cost decision). The questions this table answers -- how many calls went
+-- down each lane, how many direct attempts were blocked, what the average and
+-- the median execution time were for the direct transport versus the proxied
+-- one -- need a window longer than that,
 -- and medians need the samples, not just a running mean. So the aggregation
 -- has to happen INSIDE the retention window and the result has to land
 -- somewhere permanent.

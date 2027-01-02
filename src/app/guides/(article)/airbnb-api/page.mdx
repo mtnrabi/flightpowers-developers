@@ -175,8 +175,8 @@ r = requests.post(
     json={
         "provider": "airbnb",
         "destination": "Lisbon, Portugal",
-        "checkin_date": "2026-12-04",
-        "checkout_date": "2026-12-07",
+        "checkin_date": "2027-03-05",
+        "checkout_date": "2027-03-08",
         "adults": 2,
         "currency": "EUR",
         "price_max": 200,                    # per night, Airbnb's own filter
@@ -203,7 +203,7 @@ curl -X POST "https://airbnb-live-api.p.rapidapi.com/search" \
   -H "Content-Type: application/json" \
   -H "x-rapidapi-host: airbnb-live-api.p.rapidapi.com" \
   -H "x-rapidapi-key: $RAPIDAPI_KEY" \
-  -d '{"destination":"Lisbon, Portugal","checkin_date":"2026-12-04","checkout_date":"2026-12-07","adults":2,"currency":"EUR","price_max":200}'
+  -d '{"destination":"Lisbon, Portugal","checkin_date":"2027-03-05","checkout_date":"2027-03-08","adults":2,"currency":"EUR","price_max":200}'
 ```
 
 ## What comes back?

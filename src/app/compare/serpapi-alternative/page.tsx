@@ -11,7 +11,7 @@ import { PRO, SwitchPage, link } from '../_components/SwitchPage';
  * "Starter $ 25 / month ... 1,000 searches per month", "Free $ 0 / month ...
  * 250 searches per month", and from the Google Flights docs: "To obtain the
  * returning flight information for Round Trip (1), you need to make another
- * request using a departure_token." Price line scoped as CLAUDE.md requires:
+ * request using a departure_token." Price line, scoped:
  * about a sixth of SerpApi's price per search, their cheapest paid plan is $25
  * for 1,000. Their first round-trip call already carries the round-trip total;
  * only the return flight's details need the departure_token request (2026-12-16). Re-read both pages before changing a number here.
