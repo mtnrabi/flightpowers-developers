@@ -99,9 +99,14 @@ function airport(file: RoutesFile, iata: string): RouteAirport {
   return { iata, ...a };
 }
 
-/** One route's file -> its page model, or null when it has too few priced dates for a page. */
+/**
+ * One route's file -> its page model, or null when it has too few priced dates for a page.
+ * A date whose search did not complete ('failed') is left out of the page entirely: it says
+ * nothing about the fare, so the chart, tables and counts show only dates that answered
+ * (a fare, or a real "no flights found"). The raw files keep every point.
+ */
 export function summarise(file: RoutesFile, raw: { slug: string; from: string; to: string; currency: string; trip: string; points: FarePoint[] }): RouteFares | null {
-  const points = [...raw.points].sort((a, b) => a.date.localeCompare(b.date));
+  const points = raw.points.filter((p) => p.status !== 'failed').sort((a, b) => a.date.localeCompare(b.date));
   const priced = points.filter((p): p is PricedPoint => p.status === 'ok' && !!p.fare && Number.isFinite(p.fare.price) && p.fare.price > 0);
   if (priced.length < MIN_PRICED_DATES) return null;
   const cheapest = priced.reduce((a, b) => (b.fare.price < a.fare.price ? b : a));
@@ -170,7 +175,7 @@ export function routeFareTitle(r: Pick<RouteFares, 'from' | 'to'>): string {
 
 /** Fits Google's ~155-character snippet; every figure in it comes from the data. */
 export function routeFareDescription(r: RouteFares): string {
-  const d = `${r.from.iata} to ${r.to.iata} one-way: cheapest ${money(r.cheapest.fare.price)} on ${dayLabel(r.cheapest.date)}, fetched ${dayLabel(r.fetchedLast)}. ${r.points.length} departure dates charted, plus the API request.`;
+  const d = `${r.from.iata} to ${r.to.iata} one-way: cheapest ${money(r.cheapest.fare.price)} on ${dayLabel(r.cheapest.date)}, fetched ${dayLabel(r.fetchedLast)}. ${r.priced.length} priced departure dates charted, plus the API request.`;
   return d.length <= 155 ? d : `${r.from.iata} to ${r.to.iata} one-way: cheapest ${money(r.cheapest.fare.price)} on ${dayLabel(r.cheapest.date)}, fetched ${dayLabel(r.fetchedLast)}, with the API request.`;
 }
 
@@ -217,7 +222,7 @@ export function routeDatasetJsonLd(r: RouteFares, siteUrl: string): Record<strin
     '@context': 'https://schema.org',
     '@type': 'Dataset',
     name: `${routeName(r)} one-way fares by departure date (${r.from.iata}-${r.to.iata})`,
-    description: `The cheapest one-way economy fare for one adult on each of ${r.points.length} departure dates from ${dayLabel(first)} to ${dayLabel(last)}, read from Google Flights through the FlightPowers flights API and fetched between ${dayLabel(r.fetchedFirst)} and ${dayLabel(r.fetchedLast)}, in US dollars.`,
+    description: `The cheapest one-way economy fare for one adult on each of ${r.priced.length} priced departure dates from ${dayLabel(first)} to ${dayLabel(last)}, read from Google Flights through the FlightPowers flights API and fetched between ${dayLabel(r.fetchedFirst)} and ${dayLabel(r.fetchedLast)}, in US dollars.`,
     url: `${siteUrl}/flights/${r.slug}`,
     license: `${siteUrl}${DATA_LICENSE_PATH}`,
     isAccessibleForFree: true,

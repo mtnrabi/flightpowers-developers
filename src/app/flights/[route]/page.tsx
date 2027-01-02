@@ -94,7 +94,6 @@ export default async function Page({ params }: Props) {
   const band = bandSentence(r);
   const first = r.points[0]!.date;
   const last = r.points[r.points.length - 1]!.date;
-  const failed = r.points.filter((p) => p.status === 'failed').length;
   const empty = r.points.filter((p) => p.status === 'empty').length;
   const prompt = `Find the cheapest one-way flight from ${r.from.iata} to ${r.to.iata} on any day in ${r.cheapestMonth.label}, and tell me how Google rates that price.`;
   const related = relatedRouteFares(r);
@@ -128,9 +127,11 @@ export default async function Page({ params }: Props) {
           {r.from.city} to {r.to.city}: <span className="text-signal-500">the cheapest dates to fly</span>
         </h1>
         <p className="lede mt-5 max-w-2xl">
-          We searched {r.points.length} departure dates, {sp.cadence} from {dayLabel(first)} to {dayLabel(last)}. The cheapest one-way
-          fare was <strong className="text-ink-100">{money(c.fare.price)}</strong> on {dayLabel(c.date)}, and the cheapest month was{' '}
-          {r.cheapestMonth.label}. {band}
+          The cheapest one-way fare we found was <strong className="text-ink-100">{money(c.fare.price)}</strong> on{' '}
+          <strong className="text-ink-100">{dayLabel(c.date)}</strong>
+          {c.fare.airline ? ` with ${airlineText(c.fare.airline)}` : ''}
+          {c.fare.stops != null ? `, ${stopsText(c.fare.stops)}` : ''}. The cheapest month was {r.cheapestMonth.label}. {band} That comes from {r.priced.length} priced departure dates, {sp.cadence} from{' '}
+          {dayLabel(first)} to {dayLabel(last)}.
         </p>
         <p className="mt-3 font-mono text-[12px] text-ink-400">
           {r.from.name} ({r.from.iata}) to {r.to.name} ({r.to.iata}) · 1 adult, economy, USD · fetched {dayLabel(r.fetchedFirst)}
@@ -203,7 +204,7 @@ export default async function Page({ params }: Props) {
               {r.months.map((m) => (
                 <tr key={m.month} className="border-t rule">
                   <td className="py-2.5 pr-4">{m.label}</td>
-                  <td className="py-2.5 pr-4 font-mono">{m.cheapest ? money(m.cheapest.fare.price) : 'no fare'}</td>
+                  <td className="py-2.5 pr-4 font-mono">{m.cheapest ? money(m.cheapest.fare.price) : 'no flights found'}</td>
                   <td className="py-2.5 pr-4">{m.cheapest ? dayLabel(m.cheapest.date, false) : '-'}</td>
                   <td className="py-2.5 pr-4">{m.cheapest ? <VerdictBadge verdict={m.cheapest.fare.verdict} /> : '-'}</td>
                   <td className="py-2.5">
@@ -233,7 +234,7 @@ export default async function Page({ params }: Props) {
                   <tr key={p.date} className="border-t rule">
                     <td className="py-2 pr-4">{dayLabel(p.date)}</td>
                     <td className="py-2 pr-4 font-mono">
-                      {p.fare ? money(p.fare.price) : p.status === 'empty' ? 'no flights found' : 'search failed'}
+                      {p.fare ? money(p.fare.price) : 'no flights found'}
                     </td>
                     <td className="py-2 pr-4">{p.fare?.airline ? airlineText(p.fare.airline) : '-'}</td>
                     <td className="py-2 pr-4">{p.fare ? stopsText(p.fare.stops) || '-' : '-'}</td>
@@ -263,9 +264,7 @@ export default async function Page({ params }: Props) {
             The fares are what Google showed on the day we fetched them ({dayLabel(r.fetchedFirst)}
             {r.fetchedLast !== r.fetchedFirst ? ` to ${dayLabel(r.fetchedLast)}` : ''}). They move within minutes, so treat this
             page as the shape of the season and check the live fare before you book.
-            {failed || empty
-              ? ` ${failed ? `${failed} date${failed === 1 ? '' : 's'} did not complete` : ''}${failed && empty ? ' and ' : ''}${empty ? `${empty} returned no flights` : ''}; they are gaps in the chart, not zeros.`
-              : ''}
+            {empty ? ` ${empty} date${empty === 1 ? '' : 's'} returned no flights; they are gaps in the chart, not zeros.` : ''}
           </p>
           <p>
             Google&apos;s low, typical and high verdict compares a fare with this route&apos;s own history. It is the useful part

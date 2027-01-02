@@ -8,8 +8,9 @@ import { dayLabel, money, type FarePoint } from '@/lib/route-fares';
  * that crops the axis makes a $20 gap look like half the price). The cheapest bar is
  * the only one direct-labelled; every bar carries a native tooltip (<title>) with its
  * date, fare and Google's verdict, and the full table sits under the chart for anyone
- * who cannot hover. A date with no fare is a gap with a small mark at the baseline,
- * labelled in its tooltip as "no flights found" or "search failed", never filled in.
+ * who cannot hover. A date where Google found no flights is a gap with a small mark at the
+ * baseline, never filled in. Dates whose search did not complete never reach this chart
+ * (summarise() in route-fares.ts drops them).
  */
 export function RouteFareChart({ points, cheapestDate }: { points: FarePoint[]; cheapestDate: string }) {
   const W = 720;
@@ -56,7 +57,7 @@ export function RouteFareChart({ points, cheapestDate }: { points: FarePoint[]; 
           if (p.status !== 'ok' || !p.fare) {
             return (
               <g key={p.date}>
-                <title>{`${dayLabel(p.date)}: ${p.status === 'empty' ? 'no flights found' : 'search failed'}`}</title>
+                <title>{`${dayLabel(p.date)}: no flights found`}</title>
                 <rect x={cx - slot / 2} y={pad.t} width={slot} height={ih} fill="transparent" />
                 <path d={`M${cx - 3} ${pad.t + ih - 9} l6 6 m0 -6 l-6 6`} stroke="var(--color-ink-400)" strokeWidth="1.4" />
               </g>
@@ -93,7 +94,7 @@ export function RouteFareChart({ points, cheapestDate }: { points: FarePoint[]; 
       </svg></div>
       <figcaption className="mt-2 px-1 text-[13px] leading-relaxed text-ink-400">
         One bar per departure date: the cheapest one-way fare found that day. The brightest bar is the cheapest. A cross at the
-        baseline marks a date with no fare (hover or tap it for the reason).
+        baseline marks a date where Google found no flights.
         <span className="sm:hidden"> Swipe the chart for later dates.</span>
       </figcaption>
     </figure>
